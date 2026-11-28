@@ -1,0 +1,106 @@
+[
+ {
+  "id": 2026020415,
+  "away": "MTL",
+  "home": "VGK",
+  "start": "2026-11-28T21:00:00Z",
+  "venue": "T-Mobile Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020416,
+  "away": "TBL",
+  "home": "FLA",
+  "start": "2026-11-28T23:00:00Z",
+  "venue": "Amerant Bank Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020417,
+  "away": "NSH",
+  "home": "DET",
+  "start": "2026-11-29T00:00:00Z",
+  "venue": "Little Caesars Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020418,
+  "away": "WPG",
+  "home": "NJD",
+  "start": "2026-11-29T00:00:00Z",
+  "venue": "Prudential Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020419,
+  "away": "CGY",
+  "home": "NYR",
+  "start": "2026-11-29T00:00:00Z",
+  "venue": "Madison Square Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020420,
+  "away": "TOR",
+  "home": "PIT",
+  "start": "2026-11-29T00:00:00Z",
+  "venue": "PPG Paints Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020421,
+  "away": "OTT",
+  "home": "CAR",
+  "start": "2026-11-29T00:00:00Z",
+  "venue": "Lenovo Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020422,
+  "away": "WSH",
+  "home": "STL",
+  "start": "2026-11-29T00:00:00Z",
+  "venue": "Enterprise Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020423,
+  "away": "NYI",
+  "home": "PHI",
+  "start": "2026-11-29T00:30:00Z",
+  "venue": "Xfinity Mobile Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020424,
+  "away": "UTA",
+  "home": "DAL",
+  "start": "2026-11-29T01:00:00Z",
+  "venue": "American Airlines Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020425,
+  "away": "SJS",
+  "home": "COL",
+  "start": "2026-11-29T02:00:00Z",
+  "venue": "Ball Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020426,
+  "away": "ANA",
+  "home": "LAK",
+  "start": "2026-11-29T02:00:00Z",
+  "venue": "Crypto.com Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020427,
+  "away": "EDM",
+  "home": "SEA",
+  "start": "2026-11-29T03:00:00Z",
+  "venue": "Climate Pledge Arena",
+  "neutral": false
+ }
+]
