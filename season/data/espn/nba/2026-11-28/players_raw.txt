@@ -1,4 +1,4 @@
-Built Nov 28 about 10:13 AM Phoenix from season_raw: 2026-27 regular season games, ESPN box scores. name|gp|min|P pts|R reb|A ast|T 3pm|team|last date|prev team|games this season
+Built Nov 28 about 3:29 PM Phoenix from season_raw: 2026-27 regular season games, ESPN box scores. name|gp|min|P pts|R reb|A ast|T 3pm|team|last date|prev team|games this season
 AJ Dybantsa|15|34|P19,17,21,9,11,19,21,13,5,16,21,23,20,16,20|R2,7,5,6,9,6,8,4,8,7,5,12,10,8,11|A2,1,2,3,3,3,1,2,4,1,3,2,6,6,7|T1,1,1,0,1,1,1,0,1,2,1,0,2,0,2|WAS|-|-|15
 Aaron Nesmith|16|27|P9,13,13,18,9,11,16,8,18,2,18,12,2,2,9,6|R4,1,0,2,3,3,1,5,2,1,7,4,3,10,2,4|A1,2,1,1,2,4,2,1,2,1,1,4,3,7,2,0|T1,2,3,3,1,0,2,2,4,0,2,0,0,0,0,0|IND|-|IND|16
 Ajay Mitchell|17|28|P4,12,18,30,29,6,20,23,35,12,14,14,13,8,17,12,25|R5,0,6,2,4,3,5,7,1,4,3,3,6,2,3,4,3|A6,0,4,5,3,5,1,4,5,0,3,5,6,4,3,3,3|T0,0,1,1,2,0,0,1,4,0,0,1,0,1,2,2,2|OKC|-|OKC|17
