@@ -1,0 +1,21 @@
+ESPN box scores 2026-27 totals, built Nov 29 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ATL|0.136,0.123,0.138,0.122|CJ McCollum(14g),Jock Landale(9g),Asa Newell(5g)
+BOS|0.034,0.087,0.024,0.000|Mitchell Robinson(14g)
+CLE|0.091,0.103,0.085,0.083|Evan Mobley(12g)
+DEN|0.000,0.000,0.000,0.000|
+DET|0.303,0.150,0.319,0.322|Duncan Robinson(12g),Jalen Duren(2g),Cade Cunningham(15g),Ebuka Okorie(5g),Taurean Prince(3g)
+GSW|0.132,0.044,0.075,0.150|Stephen Curry(10g)
+LAC|0.000,0.000,0.000,0.000|
+LAL|0.000,0.000,0.000,0.000|
+MEM|0.224,0.244,0.247,0.236|Cameron Boozer(16g),Jerami Grant(15g),GG Jackson(12g),Scotty Pippen Jr.(5g)
+MIA|0.000,0.000,0.000,0.000|
+MIN|0.223,0.136,0.257,0.320|LaMelo Ball(19g),Anthony Edwards(4g),Jaylen Clark(12g)
+NOP|0.082,0.071,0.114,0.065|Dejounte Murray(9g),Bennedict Mathurin(12g)
+NYK|0.230,0.287,0.132,0.242|OG Anunoby(15g),Andre Drummond(18g),Jordan Clarkson(12g),Miles McBride(16g)
+ORL|0.025,0.017,0.031,0.012|Paolo Banchero(2g)
+PHX|0.000,0.000,0.000,0.000|
+POR|0.237,0.127,0.251,0.263|Damian Lillard(18g),Ja Morant(4g),Yang Hansen(11g),Vit Krejci(7g),Chris Youngblood(6g)
+SAC|0.000,0.000,0.000,0.000|
+SAS|0.000,0.000,0.000,0.000|
+TOR|0.164,0.142,0.125,0.116|Kawhi Leonard(2g),RJ Barrett(14g)
+UTA|0.097,0.083,0.048,0.133|Lauri Markkanen(8g),Jaren Jackson Jr.(4g)

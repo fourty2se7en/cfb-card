@@ -1,0 +1,224 @@
+Boise State|Maddux Madsen|pass|181/3,221/1,208/2,204/3,244/2,238/2,149/1,236/1,371/4,311/1,301/1
+Boise State|Max Cutforth|pass|131/3,317/4
+Boise State|Rasean Jones|rec|76/0,61/0,95/1,39/0,88/0,78/0,117/3,116/1,230/3,40/0,136/0
+Boise State|Akeem Wright|rec|84/1,23/0,23/0,36/0,15/0,24/0,116/1,39/0,11/0,30/1,76/0
+Boise State|Matt Wagner|rec|27/1,22/0,14/0,94/2,39/1,46/0,19/0,67/0,18/1,36/1,47/0,19/1
+Boise State|Dylan Riley|rec|5/0,11/0,18/0,15/0,7/0,64/1,5/0,5/0,88/1,10/0,89/0,28/0
+Boise State|Ben Ford|rec|8/0,29/0,6/1,49/1,45/0,6/0,24/0,17/0,33/0
+Boise State|Terrious Favors|rec|27/1,45/1,50/0,28/0
+Boise State|Cam Bates|rec|15/1,24/0,14/1,6/0,13/1,29/0,11/0,8/0
+Boise State|Sire Gaines|rec|44/1,4/0,10/0,0/0,10/0,32/0,8/0
+Boise State|Keawe Browne|rec|21/0,8/0,33/0,10/0,5/0,7/0
+Boise State|Qumonte Williams Jr.|rec|11/0,4/0,21/0,4/0
+Boise State|Romeo Carter|rec|12/0,21/0
+Boise State|Dylan Riley|rush|50/0,206/0,198/2,138/1,93/2,150/1,128/2,86/1,192/2,50/0,69/0,108/3
+Boise State|Sire Gaines|rush|39/0,93/1,102/1,120/1,64/1,73/1,17/0,98/1
+Boise State|Maddux Madsen|rush|5/0,10/1,19/0,29/0,42/0,5/0,34/0,-2/2,18/0,12/1,1/1
+Boise State|Harry Stewart III|rush|9/0,6/0,26/0,10/0,7/0,89/2
+Boise State|Juelz Goff|rush|22/0,5/0,14/0,12/0,11/0,43/0
+Boise State|Rasean Jones|rush|19/1,8/0,-1/0,13/0,9/0,3/0,14/1
+Boise State|Mariyon Sloan|rush|36/0
+Boise State|Terrious Favors|rush|10/0,19/0,3/0
+Georgia Southern|Max Johnson|pass|281/1,244/1,187/0,284/3,233/3,343/3,29/0,323/0,271/4,203/2,227/3,176/0
+Georgia Southern|Turner Helton|pass|70/0,206/1,7/0,32/0
+Georgia Southern|Alex Taylor|rec|34/0,2/0,11/0,119/2,77/1,24/0,75/0,93/0,94/1,92/0,70/1,82/1
+Georgia Southern|Josh Dallas|rec|41/0,41/0,43/0,45/0,9/0,111/0,34/0,86/0,1/0,25/1,19/0,67/0
+Georgia Southern|River Helms|rec|30/0,23/0,36/0,25/1,89/1,33/0,57/0,19/0,7/0,75/1,5/0,53/1
+Georgia Southern|Jeremiah Ware|rec|51/0,47/0,36/0,27/0,3/0,50/0,58/0,94/2,45/1
+Georgia Southern|Andre Greene Jr.|rec|37/0,10/0,10/0,32/0,22/1,61/0,13/0,12/1,47/0,97/2,18/0
+Georgia Southern|Ashton Hollins|rec|106/1,97/1,-1/0
+Georgia Southern|David Mbadinga|rec|30/0,40/0,9/0,18/0,4/0,41/0,5/0,11/0
+Georgia Southern|Taeo Todd|rec|24/0,46/0,4/0,25/1,0/0,41/0,8/0
+Georgia Southern|Terrance Gibbs|rec|4/0,38/0,18/1
+Georgia Southern|Taylor Bradshaw|rec|12/0,22/1,6/0,10/0,7/0
+Georgia Southern|Tyrese Woodgett|rec|22/0,8/0,31/0,-7/0
+Georgia Southern|Zay Hilliard|rec|5/0,18/1,13/0
+Georgia Southern|Cam King|rec|18/0,12/0
+Georgia Southern|David Mbadinga|rush|21/0,11/0,103/0,37/0,55/0,6/0,6/0,34/0,63/0,21/0,15/0
+Georgia Southern|Weston Bryan|rush|10/1,2/0,27/3,25/0,88/1,1/0,6/0,42/0,7/0,62/1,11/0,59/1
+Georgia Southern|Tyrese Woodgett|rush|6/0,65/0,77/0,28/0,41/0,5/1,20/0,46/0
+Georgia Southern|Taeo Todd|rush|35/0,6/0,0/0,2/0,5/0,8/0,7/0,17/1,20/0,77/0,66/1,12/0
+Georgia Southern|Jamarian Samuel|rush|46/1,2/0,34/0,4/0,-1/0,11/0,62/1
+Georgia Southern|Ty Cummings|rush|28/1,2/1,0/0,35/1,7/0,23/1,-2/0
+Georgia Southern|Terrance Gibbs|rush|19/0,24/0,44/1
+Georgia Southern|Max Johnson|rush|0/0,-3/0,12/0,-8/0,13/0,18/0,2/0,8/0,16/1,-18/0,-12/0,6/0
+Georgia Southern|Josh Dallas|rush|4/0,6/0,1/0,4/0,5/0
+Jacksonville State|Caden Creel|pass|85/0,327/5,265/1,194/2,241/1,311/1,214/2,104/1,246/2,164/2,266/2,243/0
+Jacksonville State|Deondre Johnson|rec|26/0,22/0,60/0,61/1,57/1,112/0,93/1,7/0,82/1,72/0,59/1,45/0
+Jacksonville State|Luke Gilbert|rec|10/0,46/1,82/1,4/0,39/0,50/0,55/1,60/1,20/0,55/1,50/0,51/0
+Jacksonville State|Jamill Williams|rec|5/0,144/4,39/0,7/0,43/0,8/1,18/0,12/0,50/1,25/1,26/0,24/0
+Jacksonville State|Darius Cannon|rec|4/0,26/0,9/0,54/0,48/0,24/0,11/0,74/0,5/0,30/0,71/0
+Jacksonville State|Ronnel Johnson|rec|11/0,33/0,25/0,38/0,35/0,34/0,9/0,23/0,26/0
+Jacksonville State|Jameson Scissum|rec|13/0,15/0,6/0,4/0,39/0,24/0
+Jacksonville State|Lucas Farrington|rec|14/0,34/0,24/0,6/0
+Jacksonville State|Khristian Lando|rec|6/0,16/0,10/0,42/1
+Jacksonville State|Jalen Likely|rec|17/0,2/0,16/1,26/0,-2/0,2/0
+Jacksonville State|Dylan Gentry|rec|14/0,15/0,25/0,-14/0,2/0
+Jacksonville State|David Alpers III|rec|6/0,34/0
+Jacksonville State|Andrevius Smith|rec|22/0,9/0
+Jacksonville State|Justus Savage|rec|3/0,6/0,-3/0,5/0,14/0
+Jacksonville State|Caden Creel|rush|44/1,54/0,120/1,38/0,119/1,30/1,95/0,213/1,87/1,17/0,75/1,59/3
+Jacksonville State|Jalen Likely|rush|48/0,73/1,8/0,32/0,40/1,39/1,53/1,24/0,13/0,3/1
+Jacksonville State|Lucas Farrington|rush|10/0,12/0,44/1,94/0,5/0,26/0,20/0
+Jacksonville State|Khristian Lando|rush|16/0,16/1,14/0,16/0,0/0,3/0,25/0,15/0,3/0,49/0,36/0
+Jacksonville State|Justus Savage|rush|44/1,28/0,3/0,4/0,20/0,17/0
+Jacksonville State|Cedric Kouemi|rush|2/0,25/0,16/0,13/0,1/0,1/0
+Jacksonville State|Jacob Cornejo|rush|39/1
+Liberty|Deshawn Purdie|pass|230/1,122/1,211/3,216/2,157/0,114/1,176/1,227/1,252/1,64/1,344/2,361/2
+Liberty|Jaylen Henderson|pass|64/1,37/1,0/0,11/0,19/0
+Liberty|Makai Jackson|rec|73/1,69/1,88/1,149/2,90/0,46/0,25/0,86/0,76/1,50/1,98/1
+Liberty|Jamari Person|rec|49/0,4/0,37/2,34/0,30/0,12/0,72/0,15/0,40/0,87/1,110/0
+Liberty|Darius Copeland|rec|54/1,43/0,18/0,10/0,13/0,31/0,53/0,7/0,65/0,76/1
+Liberty|Rashawn Cunningham|rec|17/0,17/0,51/0,46/0,95/1
+Liberty|Jaylon Coleman|rec|37/0,8/0,64/1,6/0,-1/0,17/0,51/0
+Liberty|LaKelsey Johnson Jr.|rec|15/0,37/0,9/0,31/0,12/0,17/0,27/0
+Liberty|Zeke Wimbush|rec|15/0,36/0,20/0,8/0,9/0,15/1,6/0,14/0
+Liberty|Bryce Randolph|rec|32/0,23/0,6/0,15/1,13/0,14/0,8/0
+Liberty|Jon Monteiro|rec|9/0,27/0
+Liberty|Terron Kellman|rec|21/1,8/0,1/0
+Liberty|Kam Davis|rush|51/0,67/0,26/1,166/0,147/2,67/1,59/1,20/2,63/1,126/1,29/0,91/3
+Liberty|Jaylon Coleman|rush|18/0,42/1,20/0,13/0,53/0,92/0,22/1,20/1,15/0,84/1,10/0,2/0
+Liberty|Peyton Jones|rush|25/0,76/0,35/0,66/0,37/1,20/0,47/0,24/0,11/1,5/0,41/0
+Liberty|Terron Kellman|rush|27/0,51/0,0/0,0/0,37/1,24/1,15/0,33/0,54/0,88/1,28/0
+Liberty|Deshawn Purdie|rush|3/0,-18/0,29/0,12/0,7/0,57/0,20/0,24/0,25/0,45/0,13/1,96/2
+Liberty|Kanye Udoh|rush|3/0,33/0,3/0,31/1,19/0,17/0,7/0
+Liberty|Jaylin Belford|rush|1/1,28/0,3/0,21/0,3/1,-3/0,31/0
+Liberty|Jaylen Henderson|rush|3/0,22/0,-1/0,3/0,0/0,55/1
+Liberty|Ethan Vasko|rush|2/0,4/1,8/1,1/0,4/2,5/2,-1/0,27/0,2/1,-2/0
+Liberty|Darius Copeland|rush|4/0,-10/0,17/0,6/0,2/0,20/0
+Liberty|Jachin Davis|rush|15/0,-6/0,29/0
+Liberty|Cam Wood|rush|12/0,11/0
+Louisiana Tech|Blake Baker|pass|232/3,128/1,0/0,319/3,178/2,303/1,167/3,177/1,236/3,291/4,123/0
+Louisiana Tech|Trey Kukuk|pass|45/2,15/0,223/1,185/0,0/0,-1/0,27/1,68/1,65/0,28/0,78/0
+Louisiana Tech|Jalen Mickens|rec|133/1,101/1,63/0,45/0,92/1,42/0,110/0,32/1,10/0,67/0,110/1,23/0
+Louisiana Tech|Eli Finley|rec|52/1,15/0,65/1,79/0,114/2,9/0,128/1,15/0,44/1,104/1,84/1,81/0
+Louisiana Tech|Marcus Calwise Jr.|rec|3/0,36/0,10/0,119/0,11/0,68/2,137/1,62/0,28/1,36/0
+Louisiana Tech|Talyn Shettron|rec|29/1,18/0,33/0,47/0,102/0,14/0,32/0,28/1,54/0
+Louisiana Tech|Rayshun Hurt|rec|4/0,21/0,67/0,6/0,10/0,52/1,7/0
+Louisiana Tech|Dylone Brooks|rec|16/0,81/1,11/0,9/0
+Louisiana Tech|Jay Wilkerson|rec|27/1,8/0,7/0,2/0,3/0,61/1,5/0
+Louisiana Tech|Luke Watkins|rec|35/1,3/0,4/1,16/0
+Louisiana Tech|Trey Kukuk|rec|8/0,23/0,14/0
+Louisiana Tech|Andrew Burnette|rec|3/0,-4/0,7/0,17/0,8/0,-1/0
+Louisiana Tech|Andrew Burnette|rush|34/0,16/0,18/1,54/0,85/0,79/0,63/0,16/1,20/1,9/0,20/1,25/0
+Louisiana Tech|Trey Kukuk|rush|50/0,2/0,75/0,40/1,19/0,17/1,6/0,26/0,8/0,32/0,19/0
+Louisiana Tech|Rayshun Hurt|rush|17/0,9/0,14/0,40/0,29/0,88/1,14/0,29/0
+Louisiana Tech|Dylone Brooks|rush|48/1,2/0,119/1,6/0,9/1,44/0,4/0
+Louisiana Tech|Jalen Mickens|rush|31/0,14/1,9/0,3/1,13/0,25/0,7/0,14/0,2/0,7/0
+Louisiana Tech|Sergio Snider|rush|9/1,8/0,24/1,18/0,9/1,5/0,10/0,20/1,2/1,7/0,1/0
+Louisiana Tech|Jaden Miller|rush|9/1,3/0,34/0,5/0,9/0,26/0
+Louisiana Tech|Marcus Calwise Jr.|rush|53/0,4/0,2/0,11/0
+Louisiana Tech|Talyn Shettron|rush|37/1,1/0,8/0,14/0,3/0
+Louisiana Tech|Blake Baker|rush|1/0,-27/0,54/1,-10/0,12/1,35/0,-15/0,-5/0,47/1,-46/0
+New Mexico|Toa Fa'avae|pass|43/0,91/1,79/0,177/1,249/3,59/0,92/0,101/1,150/1,40/1
+New Mexico|Luke Moga|pass|116/1,82/2,37/0,13/0,11/0,234/1,248/3
+New Mexico|Bailen George|rec|36/1,18/0,102/0,62/2,22/0,22/0,44/0,8/0,76/0,100/2
+New Mexico|Cade Keith|rec|28/0,63/1,78/0,34/1,9/0,53/0,30/1,63/1,26/1,42/1,46/0
+New Mexico|DJ Darling|rec|9/0,35/1,75/0,13/0,11/0,65/0,70/0,37/0
+New Mexico|Kiefer Sibley|rec|3/0,5/0,20/0,32/0,-3/0,4/0,4/0,40/0,45/0
+New Mexico|Troy Omeire|rec|20/0,70/1,22/0
+New Mexico|Massiah Mingo|rec|26/0,30/0,7/0,20/0,17/0
+New Mexico|Zhaiel Smith|rec|7/0,50/0,14/0,0/0
+New Mexico|Miles Williams|rec|19/0,8/0,8/0,17/0,6/0,7/0
+New Mexico|Tripp Walsh|rec|5/0,22/0,14/0,12/1
+New Mexico|Toa Fa'avae|rec|35/0
+New Mexico|Kiefer Sibley|rush|45/0,48/1,41/0,63/1,8/0,87/0,91/1,102/0,54/1,77/0,79/1,115/2
+New Mexico|Scottre Humphrey|rush|64/1,110/2,7/0,104/2,47/1,90/2,31/1,87/2,107/2,89/1,26/0
+New Mexico|Toa Fa'avae|rush|45/0,12/1,17/0,57/0,12/0,77/1,25/0,40/0,29/0,28/0,20/0
+New Mexico|Cameron Mathews|rush|13/0,28/0,108/1,16/0,15/0,3/0
+New Mexico|Deshaun Buchanan|rush|10/1,12/0,12/0,4/0,39/0,3/0,6/0,13/0,21/0,56/0
+New Mexico|James Laubstein|rush|18/2,0/0,3/0,17/2,38/1,12/0
+New Mexico|Darrion Bowers|rush|21/0,40/0,13/0
+New Mexico|Jerod Terry Jr.|rush|38/1
+North Dakota State|Nathan Hayes|pass|160/2,210/2,228/2,210/1,187/0,124/1,153/2,198/2,240/1,97/1,247/4
+North Dakota State|Preston Brown|pass|4/0,0/0,0/0,33/0,226/1
+North Dakota State|Jackson Williams|rec|58/0,38/0,53/0,134/1,75/0,16/0,58/0,71/0,111/0,8/0,104/1,117/1
+North Dakota State|Reis Kessel|rec|30/1,18/0,42/0,16/0,44/0,30/0,23/1,57/1,85/1
+North Dakota State|Mekhi Collins|rec|11/0,41/1,44/1,38/0,30/0,11/0,33/1,19/1,34/1,65/1
+North Dakota State|Chris Kiel|rec|50/1,30/1,28/0,19/0,24/0,51/0
+North Dakota State|Isiah St. Romain|rec|5/0,5/0,26/0,12/0,18/0,10/0,31/0,58/0
+North Dakota State|Jordan McCants|rec|44/1,35/0,9/0,10/1,20/0
+North Dakota State|DJ Scott|rec|12/0,16/0,8/0,18/0,6/0,5/0,6/0,7/0,9/0
+North Dakota State|Logan Conklin|rec|9/0,57/1,6/0
+North Dakota State|Jett Zabel|rec|11/0,17/0,22/1
+North Dakota State|Jeremiah Patterson|rec|12/0,5/0,3/0,7/0
+North Dakota State|Luke Kokat|rec|12/0,11/0,1/0
+North Dakota State|Cade Osterman|rec|4/0,19/0
+North Dakota State|DJ Scott|rush|51/0,60/2,34/0,80/1,73/1,8/0,8/0,50/1,35/1,86/0,86/2
+North Dakota State|Myles Mitchell|rush|74/0,45/0,61/2,34/1,91/0,49/0,39/0,10/0,16/0,2/0
+North Dakota State|Nyeoti Punni|rush|60/0,29/0,19/0,4/0,17/0,0/0,46/0,-3/0,38/0,34/0
+North Dakota State|Nathan Hayes|rush|14/0,-2/0,17/1,14/0,79/2,33/0,42/1,10/0,21/1,15/0,-21/0
+North Dakota State|Barry Kpeenu|rush|5/0,5/0,15/0,3/0,33/0,41/0,16/0,22/0,16/0
+North Dakota State|Jackson Williams|rush|18/0,19/0,18/0,-1/0,12/0,9/0,4/0
+North Dakota State|Preston Brown|rush|3/0,-8/0,13/0,21/0,3/0,4/0,10/0,31/1
+North Dakota State|Brady Wavrunek|rush|3/0,5/0,7/0,17/0,20/0,7/0
+San Diego State|Stone Saunders|pass|20/0,61/0,369/2,102/0,180/0,227/1,113/1
+San Diego State|Jayden Denegal|pass|137/2,45/1,209/1,209/1,109/0,78/1,112/1
+San Diego State|Draiden Trudeau|pass|0/0,53/1,13/0
+San Diego State|Jaylon Hawkins|rec|6/0,25/1,43/0,84/1,164/1,35/0,63/0,89/1
+San Diego State|Nathan Acevedo|rec|47/1,6/0,66/1,11/0,47/0,4/0,54/0,11/0,92/0,41/0,26/0
+San Diego State|Jordan Napier|rec|3/0,14/0,21/0,19/0,55/1,66/1,10/0,16/0,3/0
+San Diego State|Bert Emanuel Jr.|rec|10/0,50/0,20/0,34/0,29/0,47/0
+San Diego State|Javion Kinnard|rec|1/0,10/0,70/0,12/0,-1/0,13/0,66/1
+San Diego State|Jacob Bostick|rec|4/0,78/0,8/0,11/1,37/0
+San Diego State|Donovan Brown|rec|24/0,0/0,47/0,8/0,15/0,12/0
+San Diego State|Jackson Ford|rec|19/1,35/0,-1/0,2/1,35/0
+San Diego State|Justius Lowe|rec|56/1,6/0
+San Diego State|Ryan Wolfer|rec|6/0,11/1,4/0,7/0,22/0,8/0
+San Diego State|Daishaun Davis|rec|18/0,24/0,3/0
+San Diego State|Kai Wallin|rec|20/1
+San Diego State|Javion Kinnard|rush|79/0,48/0,181/1,4/0,43/0,77/0,94/2,87/2,113/0,86/0,1/0
+San Diego State|Lucky Sutton|rush|58/3,81/0,11/0,110/0,98/2,115/0,96/2,52/0,83/1
+San Diego State|Josiah Lucas|rush|30/0,18/0,111/2,10/0
+San Diego State|Jordin Thomas|rush|38/1,7/0,1/0,8/0,5/0,-4/0
+San Diego State|Stone Saunders|rush|-8/0,0/0,-1/0,41/1,9/0
+San Diego State|Bert Emanuel Jr.|rush|7/0,14/0,1/0,0/0,12/0,5/0,1/0
+San Diego State|Jordan Napier|rush|17/0,14/0
+San Diego State|Jayden Denegal|rush|21/0,-6/0,-2/0,2/0,-3/0,7/0,8/0,-1/0
+Texas Tech|Will Hammond|pass|298/1,189/1,257/1,224/1,134/1,232/1,227/0,5/0,4/0
+Texas Tech|Thomas Castellanos|pass|8/1,0/0,27/1,10/0,144/2,362/5,263/4,171/1,374/3
+Texas Tech|Kenny Johnson|rec|76/0,41/0,113/1,60/0,8/0,120/0,81/0,49/1,84/2,75/1,34/0,62/1
+Texas Tech|Micah Hudson|rec|26/0,18/0,18/0,16/0,34/0,12/0,17/0,76/0,89/1,47/0
+Texas Tech|Terrance Carter Jr.|rec|28/0,34/0,67/1,8/0,14/0,42/1,81/2,24/1,20/0,33/0
+Texas Tech|J'Koby Williams|rec|57/0,16/0,14/0,24/0,26/0,8/0,10/0,11/0,42/0,4/0,100/1
+Texas Tech|Malcolm Simmons|rec|64/1,27/1,45/1,61/1,110/1
+Texas Tech|Coy Eakin|rec|13/0,79/1,40/0,50/1,12/0,24/1,45/0,22/0,11/0
+Texas Tech|Jett Carpenter|rec|10/0,27/0,39/0,7/0,1/1,26/0,5/0
+Texas Tech|Cameron Dickey|rec|8/0,13/0,24/0,49/0,6/0
+Texas Tech|Chase Campbell|rec|10/0,5/0,10/0,56/0
+Texas Tech|Matt Ludwig|rec|30/1,24/0,6/0,15/0,5/0
+Texas Tech|Bryson Jones|rec|7/0,4/0,30/0,7/0
+Texas Tech|Quinten Joyner|rec|14/0,24/0
+Texas Tech|Jalen Jones|rec|9/0,-3/0,11/0,9/0
+Texas Tech|J'Koby Williams|rush|71/1,116/1,62/1,36/0,88/0,165/2,81/0,175/1,160/1,124/1,117/1,12/0
+Texas Tech|Thomas Castellanos|rush|15/1,3/1,26/0,21/0,117/1,102/0,38/0,92/0,9/0
+Texas Tech|Cameron Dickey|rush|48/0,23/1,65/1,91/2,15/0,34/0,8/0,5/1,28/0,41/1
+Texas Tech|Quinten Joyner|rush|43/1,23/0,11/0,12/0,62/1,24/0,69/1,2/0,10/1
+Texas Tech|Will Hammond|rush|11/0,-22/0,30/0,36/1,7/0,25/1,23/0
+Texas Tech|Ashton Rowden|rush|18/0,8/0,2/0,7/0,17/0
+Texas Tech|Malcolm Simmons|rush|20/0,1/0
+Utah|Devon Dampier|pass|176/3,261/2,253/2,206/2,238/3,278/3,204/0,260/3,177/2,204/2,278/2,393/5
+Utah|Byrd Ficklin|pass|93/2,40/0,33/0,20/0,6/0,0/0,27/0
+Utah|Braden Pegan|rec|81/1,32/0,122/2,29/1,72/0,86/2,37/0,46/0,86/2,52/0,75/1,134/2
+Utah|Creed Whittemore|rec|27/0,17/0,43/0,44/0,34/0,88/0,53/0,41/0,4/0,92/1,20/0
+Utah|Noah Bennee|rec|35/1,113/1,18/0,11/1,29/0,42/0,47/0,38/0,28/0
+Utah|Ricky Johnson|rec|25/0,17/0,43/0,16/0,104/1,28/0,15/0,18/0,35/0,35/0
+Utah|Larry Simmons|rec|41/0,17/0,37/0,17/0,8/0,12/0,114/1,74/1
+Utah|Wayshawn Parker|rec|23/2,65/1,1/0,65/1,36/0,11/0,46/0,17/0,5/0,18/1
+Utah|Hunter Andrews|rec|14/1,4/0,6/0,10/0,8/1,5/0,112/2,8/0,12/0
+Utah|Daniel Bray|rec|14/0,19/0,24/0,2/0,15/0,4/0,16/1,6/0,21/0,23/0
+Utah|Kyri Shoels|rec|11/0,49/1
+Utah|Byrd Ficklin|rec|11/0,-2/0,13/0,-1/0,4/1,19/0
+Utah|Mana Carvalho|rec|23/0,15/0
+Utah|LaMarcus Bell|rec|6/0,23/0
+Utah|Devon Dampier|rec|29/0
+Utah|Will Monney|rec|0/0,28/0
+Utah|Wayshawn Parker|rush|71/1,53/2,30/0,174/2,171/2,98/0,47/1,82/1,36/0,2/0,1/0,1/0
+Utah|Devon Dampier|rush|31/0,49/2,34/0,21/0,71/1,-8/0,150/2,45/0,89/2,100/2,62/2,29/0
+Utah|Daniel Bray|rush|13/0,-1/0,82/1,6/0,16/0,13/0,33/0,75/1,197/1,57/0,42/1
+Utah|Byrd Ficklin|rush|70/0,24/0,23/1,2/0,31/0,2/0,2/0,20/0,9/0,0/0
+Utah|LaMarcus Bell|rush|87/1,6/0,16/0,21/0
+Utah|Steve Chavez-Soto|rush|35/1,18/0,10/0,2/0,7/0
+Utah|Mateaki Helu|rush|25/0,2/0,9/0,27/0,1/0
+Utah|Hunter Andrews|rush|13/0,4/0,26/0,1/0,4/1,4/0
+Utah|Braden Pegan|rush|12/1,0/0,11/0
