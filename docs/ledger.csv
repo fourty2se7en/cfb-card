@@ -371,17 +371,17 @@ season,week,away,home,model,market,actual,model_err,market_err,closer,captured,c
 2026,13,Mississippi State,Ole Miss,19.0,19.0,24.0,5.0,5.0,tie,pre,2026-11-26T23:56+00:00
 2026,13,Florida,Florida State,-3.2,-5.5,-16.0,12.8,10.5,market,pre,2026-11-27T18:13+00:00
 2026,13,Texas,Texas A&M,-8.4,-10.5,-10.0,1.6,0.5,market,pre,2026-11-27T23:37+00:00
-2026,13,Washington,Oregon,16.0,13.5,,,,,pre,2026-11-28T22:12+00:00
+2026,13,Washington,Oregon,16.0,13.5,-6.0,22.0,19.5,market,pre,2026-11-28T22:12+00:00
 2026,13,Illinois,Northwestern,6.9,2.5,14.0,7.1,11.5,model,pre,2026-11-28T16:55+00:00
 2026,13,NC State,North Carolina,8.0,5.5,29.0,21.0,23.5,model,pre,2026-11-28T16:55+00:00
-2026,13,USC,UCLA,3.9,-7.0,,,,,pre,2026-11-28T16:55+00:00
-2026,13,South Carolina,Clemson,1.9,-4.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Auburn,Alabama,16.0,16.5,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Arizona State,Arizona,11.7,7.5,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Tennessee,Vanderbilt,-12.9,-12.0,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Virginia,Virginia Tech,-1.2,3.0,,,,,pre,2026-11-28T16:55+00:00
+2026,13,USC,UCLA,3.9,-7.0,-35.0,38.9,28.0,market,pre,2026-11-28T16:55+00:00
+2026,13,South Carolina,Clemson,1.9,-4.5,4.0,2.1,8.5,model,pre,2026-11-28T16:55+00:00
+2026,13,Auburn,Alabama,16.0,16.5,-7.0,23.0,23.5,model,pre,2026-11-28T22:12+00:00
+2026,13,Arizona State,Arizona,11.7,7.5,21.0,9.3,13.5,model,pre,2026-11-28T22:12+00:00
+2026,13,Tennessee,Vanderbilt,-12.9,-12.0,-14.0,1.1,2.0,model,pre,2026-11-28T22:12+00:00
+2026,13,Virginia,Virginia Tech,-1.2,3.0,-24.0,22.8,27.0,model,pre,2026-11-28T16:55+00:00
 2026,13,Michigan,Ohio State,16.5,11.0,45.0,28.5,34.0,model,pre,2026-11-28T16:55+00:00
-2026,15,Navy,Army,1.8,-2.5,,,,,pre,2026-11-28T22:12+00:00
+2026,15,Navy,Army,1.8,1.5,,,,,pre,2026-11-29T16:58+00:00
 2026,6,Florida State,Louisville,8.8,4.2,24.0,15.2,19.8,model,post,2026-10-10T03:29+00:00
 2026,6,Wyoming,San José State,5.8,4.2,-3.0,8.8,7.2,market,post,2026-10-10T14:29+00:00
 2026,6,Iowa,Washington,-3.3,3.0,-17.0,13.7,20.0,model,post,2026-10-10T14:29+00:00
@@ -713,8 +713,8 @@ season,week,away,home,model,market,actual,model_err,market_err,closer,captured,c
 2026,13,Nebraska,Iowa,7.0,6.0,24.0,17.0,18.0,model,pre,2026-11-26T23:56+00:00
 2026,13,Louisville,Kentucky,-3.3,-3.0,3.0,6.3,6.0,market,pre,2026-11-28T16:55+00:00
 2026,13,Notre Dame,Syracuse,-18.1,-26.0,-35.0,16.9,9.0,market,pre,2026-11-28T16:55+00:00
-2026,13,Oklahoma,Missouri,2.8,1.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Duke,Wake Forest,14.7,14.0,,,,,pre,2026-11-28T16:55+00:00
+2026,13,Oklahoma,Missouri,2.8,1.5,-3.0,5.8,4.5,market,pre,2026-11-28T16:55+00:00
+2026,13,Duke,Wake Forest,14.7,14.0,24.0,9.3,10.0,model,pre,2026-11-28T16:55+00:00
 2026,13,Miami (OH),Western Michigan,6.9,7.0,-4.0,10.9,11.0,model,pre,2026-11-24T23:59+00:00
 2026,13,Kent State,Eastern Michigan,9.9,6.0,5.0,4.9,1.0,market,pre,2026-11-24T23:59+00:00
 2026,13,Buffalo,Akron,-8.9,-8.5,-8.0,0.9,0.5,market,pre,2026-11-26T23:56+00:00
@@ -734,37 +734,40 @@ season,week,away,home,model,market,actual,model_err,market_err,closer,captured,c
 2026,13,LSU,Arkansas,-10.0,-13.5,-15.0,5.0,1.5,market,pre,2026-11-28T16:55+00:00
 2026,13,Southern Miss,Old Dominion,8.1,4.5,-17.0,25.1,21.5,market,pre,2026-11-28T16:55+00:00
 2026,13,Marshall,UL Monroe,-1.7,-4.5,-10.0,8.3,5.5,market,pre,2026-11-28T16:55+00:00
-2026,13,UCF,Colorado,-0.0,2.5,,,,,pre,2026-11-28T16:55+00:00
+2026,13,UCF,Colorado,-0.0,2.5,19.0,19.0,16.5,market,pre,2026-11-28T16:55+00:00
 2026,13,Army,Rice,-1.5,-6.5,-18.0,16.5,11.5,market,pre,2026-11-28T16:55+00:00
-2026,13,Louisiana,Georgia State,-2.0,-6.0,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Coastal Carolina,James Madison,16.4,15.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Massachusetts,Bowling Green,5.9,2.8,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Penn State,Maryland,-5.9,-7.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,UAB,North Texas,11.9,4.0,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Michigan State,Rutgers,2.1,-3.0,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Kansas,Oklahoma State,7.0,6.5,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Purdue,Indiana,23.1,22.0,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Baylor,Houston,3.2,5.5,,,,,pre,2026-11-28T22:12+00:00
+2026,13,Louisiana,Georgia State,-2.0,-6.0,-2.0,0.0,4.0,model,pre,2026-11-28T16:55+00:00
+2026,13,Coastal Carolina,James Madison,16.4,15.5,56.0,39.6,40.5,model,pre,2026-11-28T16:55+00:00
+2026,13,Massachusetts,Bowling Green,5.9,2.8,-3.0,8.9,5.8,market,pre,2026-11-28T16:55+00:00
+2026,13,Penn State,Maryland,-5.9,-7.5,-1.0,4.9,6.5,model,pre,2026-11-28T16:55+00:00
+2026,13,UAB,North Texas,11.9,4.0,15.0,3.1,11.0,model,pre,2026-11-28T16:55+00:00
+2026,13,Michigan State,Rutgers,2.1,-3.0,-4.0,6.1,1.0,market,pre,2026-11-28T16:55+00:00
+2026,13,Kansas,Oklahoma State,7.0,6.5,2.0,5.0,4.5,market,pre,2026-11-28T22:12+00:00
+2026,13,Purdue,Indiana,23.1,22.0,27.0,3.9,5.0,model,pre,2026-11-28T22:12+00:00
+2026,13,Baylor,Houston,3.2,5.5,3.0,0.2,2.5,model,pre,2026-11-28T22:12+00:00
 2026,13,Florida Atlantic,East Carolina,2.5,2.0,-26.0,28.5,28.0,market,pre,2026-11-28T16:55+00:00
 2026,13,Kennesaw State,Western Kentucky,0.3,-3.0,-4.0,4.3,1.0,market,pre,2026-11-28T16:55+00:00
-2026,13,Liberty,Missouri State,-11.8,-15.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,New Mexico State,Middle Tennessee,8.8,3.0,,,,,pre,2026-11-28T16:55+00:00
+2026,13,Liberty,Missouri State,-11.8,-15.5,-23.0,11.2,7.5,market,pre,2026-11-28T16:55+00:00
+2026,13,New Mexico State,Middle Tennessee,8.8,3.0,14.0,5.2,11.0,model,pre,2026-11-28T16:55+00:00
 2026,13,Kansas State,Iowa State,6.8,4.5,18.0,11.2,13.5,model,pre,2026-11-28T16:55+00:00
-2026,13,Sam Houston,Florida International,14.1,11.0,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Troy,Arkansas State,5.1,3.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Cincinnati,BYU,15.0,14.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,SMU,Stanford,-3.2,-8.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Georgia Tech,Georgia,35.2,35.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Jacksonville State,Delaware,2.0,2.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,UTEP,Northern Illinois,8.5,5.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Tulane,South Florida,11.0,6.5,,,,,pre,2026-11-28T16:55+00:00
-2026,13,Boise State,Colorado State,-16.2,-21.5,,,,,pre,2026-11-28T22:12+00:00
-2026,13,San Diego State,Washington State,4.5,-2.5,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Pittsburgh,California,-7.1,-9.0,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Nevada,UNLV,8.3,4.5,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Texas State,Utah State,-7.5,-7.2,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Oregon State,Fresno State,2.2,1.5,,,,,pre,2026-11-28T22:12+00:00
-2026,13,Sacramento State,Hawai'i,34.8,13.2,,,,,pre,2026-11-28T22:12+00:00
-2026,14,San Diego State,Boise State,13.5,15.5,,,,,pre,2026-11-28T22:12+00:00
-2026,14,Wake Forest,Miami,-1.7,2.5,,,,,pre,2026-11-28T22:12+00:00
-2026,14,Texas Tech,Utah,0.8,2.5,,,,,pre,2026-11-28T22:12+00:00
+2026,13,Sam Houston,Florida International,14.1,11.0,12.0,2.1,1.0,market,pre,2026-11-28T16:55+00:00
+2026,13,Troy,Arkansas State,5.1,3.5,14.0,8.9,10.5,model,pre,2026-11-28T16:55+00:00
+2026,13,Cincinnati,BYU,15.0,14.5,32.0,17.0,17.5,model,pre,2026-11-28T16:55+00:00
+2026,13,SMU,Stanford,-3.2,-8.5,1.0,4.2,9.5,model,pre,2026-11-28T16:55+00:00
+2026,13,Georgia Tech,Georgia,35.2,35.5,63.0,27.8,27.5,market,pre,2026-11-28T16:55+00:00
+2026,13,Jacksonville State,Delaware,2.0,2.5,-14.0,16.0,16.5,model,pre,2026-11-28T16:55+00:00
+2026,13,UTEP,Northern Illinois,8.5,5.5,7.0,1.5,1.5,tie,pre,2026-11-28T16:55+00:00
+2026,13,Tulane,South Florida,11.0,6.5,10.0,1.0,3.5,model,pre,2026-11-28T16:55+00:00
+2026,13,Boise State,Colorado State,-16.2,-21.5,-21.0,4.8,0.5,market,pre,2026-11-28T22:12+00:00
+2026,13,San Diego State,Washington State,4.5,-2.5,6.0,1.5,8.5,model,pre,2026-11-28T22:12+00:00
+2026,13,Pittsburgh,California,-7.1,-9.0,24.0,31.1,33.0,model,pre,2026-11-28T22:12+00:00
+2026,13,Nevada,UNLV,8.3,4.5,20.0,11.7,15.5,model,pre,2026-11-28T22:12+00:00
+2026,13,Texas State,Utah State,-7.5,-7.2,6.0,13.5,13.2,market,pre,2026-11-28T22:12+00:00
+2026,13,Oregon State,Fresno State,2.2,1.5,-28.0,30.2,29.5,market,pre,2026-11-28T22:12+00:00
+2026,13,Sacramento State,Hawai'i,34.8,13.2,3.0,31.8,10.2,market,pre,2026-11-28T22:12+00:00
+2026,14,San Diego State,Boise State,14.0,16.5,,,,,pre,2026-11-29T16:58+00:00
+2026,14,Wake Forest,Miami,-3.5,2.5,,,,,pre,2026-11-29T16:58+00:00
+2026,14,Texas Tech,Utah,1.0,2.5,,,,,pre,2026-11-29T16:58+00:00
+2026,14,Jacksonville State,Liberty,12.3,13.5,,,,,pre,2026-11-29T16:58+00:00
+2026,14,Texas,Georgia,8.9,9.5,,,,,pre,2026-11-29T16:58+00:00
+2026,14,North Texas,UTSA,2.0,7.5,,,,,pre,2026-11-29T16:58+00:00
