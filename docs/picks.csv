@@ -3868,7 +3868,7 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,Texas Tech,Utah,moneyline,moneyline_dog,PASS,D,Texas Tech,120.0,consensus,2026-11-29T16:58:10.921695+00:00,,,122.0,2026-11-29T21:35:17.562963+00:00
 2026,14,Texas Tech,Utah,total,total_model,AVOID,D,under,60.5,consensus,2026-11-29T16:58:10.921695+00:00,,,61.2,2026-11-29T21:35:17.562963+00:00
 2026,14,Wake Forest,Miami,spread,model_gap_late,AVOID,D,Wake Forest,2.5,consensus,2026-11-29T16:58:10.921695+00:00,,,2.5,2026-11-29T16:58:10.921695+00:00
-2026,14,Wake Forest,Miami,moneyline,moneyline_dog,PASS,C,Wake Forest,119.0,consensus,2026-11-29T16:58:10.921695+00:00,,,127.0,2026-11-29T21:35:17.562963+00:00
+2026,14,Wake Forest,Miami,moneyline,moneyline_dog,PASS,C,Wake Forest,119.0,consensus,2026-11-29T16:58:10.921695+00:00,,,128.0,2026-11-29T22:12:56.737453+00:00
 2026,14,Wake Forest,Miami,total,total_model,AVOID,D,over,56.5,consensus,2026-11-29T16:58:10.921695+00:00,,,56.5,2026-11-29T16:58:10.921695+00:00
 2026,14,Texas,Georgia,spread,model_gap_late,AVOID,D,Texas,9.5,consensus,2026-11-29T16:58:10.921695+00:00,,,9.2,2026-11-29T21:35:17.562963+00:00
 2026,14,Texas,Georgia,moneyline,moneyline_dog,PASS,D,Texas,270.0,consensus,2026-11-29T16:58:10.921695+00:00,,,275.0,2026-11-29T21:35:17.562963+00:00
@@ -3882,6 +3882,6 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,Toledo,Buffalo,spread,model_gap_late,AVOID,D,Buffalo,7.5,consensus,2026-11-29T21:35:17.562963+00:00,,,7.5,2026-11-29T21:35:17.562963+00:00
 2026,14,Toledo,Buffalo,moneyline,moneyline_dog,PASS,D,Buffalo,247.0,consensus,2026-11-29T21:35:17.562963+00:00,,,247.0,2026-11-29T21:35:17.562963+00:00
 2026,14,Toledo,Buffalo,total,total_model,AVOID,D,under,49.2,consensus,2026-11-29T21:35:17.562963+00:00,,,49.2,2026-11-29T21:35:17.562963+00:00
-2026,14,Indiana,UCLA,spread,model_gap_late,AVOID,D,UCLA,13.8,consensus,2026-11-29T21:35:17.562963+00:00,,,13.8,2026-11-29T21:35:17.562963+00:00
+2026,14,Indiana,UCLA,spread,model_gap_late,AVOID,D,UCLA,13.8,consensus,2026-11-29T21:35:17.562963+00:00,,,14.0,2026-11-29T22:12:56.737453+00:00
 2026,14,Indiana,UCLA,moneyline,moneyline_dog,PASS,D,UCLA,442.0,consensus,2026-11-29T21:35:17.562963+00:00,,,442.0,2026-11-29T21:35:17.562963+00:00
 2026,14,Indiana,UCLA,total,total_model,AVOID,D,over,39.5,consensus,2026-11-29T21:35:17.562963+00:00,,,39.5,2026-11-29T21:35:17.562963+00:00
