@@ -109,6 +109,13 @@ WX = {}
 for ln in (D/'weather.txt').read_text().splitlines():
     if ln.startswith('#') or not ln.strip(): continue
     t, temp, wind, rain = ln.split(); WX[t] = dict(t=float(temp), w=float(wind), p=float(rain))
+# Nov 29 (Trina): weather comes from the repo pull (season/espn_pull.py weather, Open-Meteo at kickoff) for every outdoor game in the
+# next 3 days; a hand-made weather.txt line still wins. Effective wind = max(sustained, 60% of the top gust).
+import glob as _g, gzip as _gz, json as _js
+for _f in sorted(_g.glob(str(D.parents[2] / 'season' / 'data' / 'espn' / 'nfl' / '*' / 'weather.json.gz')))[-4:]:
+    for _r in _js.load(_gz.open(_f)).values():
+        if _r.get('indoor') or _r.get('error') or _r.get('temp_f') is None or _r['home'] in WX: continue
+        WX[_r['home']] = dict(t=_r['temp_f'], w=max(_r.get('wind_mph') or 0, 0.6*(_r.get('gust_mph') or 0)), p=_r.get('rain_pct') or 0)
 
 # ---------------- team logs, standings, division strength ----------------
 def logs():
