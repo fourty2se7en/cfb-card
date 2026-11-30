@@ -112,7 +112,7 @@ for ln in (D/'weather.txt').read_text().splitlines():
 # Nov 29 (Trina): weather comes from the repo pull (season/espn_pull.py weather, Open-Meteo at kickoff) for every outdoor game in the
 # next 3 days; a hand-made weather.txt line still wins. Effective wind = max(sustained, 60% of the top gust).
 import glob as _g, gzip as _gz, json as _js
-for _f in sorted(_g.glob(str(D.parents[2] / 'season' / 'data' / 'espn' / 'nfl' / '*' / 'weather.json.gz')))[-4:]:
+for _f in sorted(_g.glob(os.environ.get('NFL_WX_GLOB', str(D.parents[2] / 'season' / 'data' / 'espn' / 'nfl' / '*' / 'weather.json.gz'))))[-4:]:
     for _r in _js.load(_gz.open(_f)).values():
         if _r.get('indoor') or _r.get('error') or _r.get('temp_f') is None or _r['home'] in WX: continue
         WX[_r['home']] = dict(t=_r['temp_f'], w=max(_r.get('wind_mph') or 0, 0.6*(_r.get('gust_mph') or 0)), p=_r.get('rain_pct') or 0)
@@ -238,7 +238,12 @@ for g in wk.itertuples():
         if q.get('qb1_out'):
             po = q.get('pts_off', SIG['qb_out_pts'])
             adj += sign*po; notes.append(f"{t} QB1 {q['qb1']} out ({q.get('note','')}), {q.get('starter','backup')} starts: {po:g} points off {t}")
-    qb_only = adj; tot_adj = 0.0
+    qb_only = adj
+    # Nov 30 fix (Nov 28 NE @ LAC: two backup QBs cancelled in the spread and left the total untouched): a QB1 out also takes
+    # his points off the game total, qb_out_total_frac (signals.json, default 1.0) of the same points, since the loss is that team's own scoring.
+    qb_tot = -SIG.get('qb_out_total_frac', 1.0)*sum(q.get('pts_off', SIG['qb_out_pts']) for q in (qa, qh) if q.get('qb1_out'))
+    tot_adj = qb_tot
+    if qb_tot: notes.append(f"QB change on the total: {qb_tot:+g} points")
     for t, sign in ((a, -1), (h, +1)):
         ra = RADJ.get(t)
         if ra and (ra['pts'] or ra['tot']):
@@ -248,8 +253,8 @@ for g in wk.itertuples():
     sim = M.simulate(R, h, a, location=g.location, home_rest=g.home_rest, away_rest=g.away_rest, roof=x['roof'],
                      spread_line=-L['spread_h'], total_line=L['total'], wx=wx, adj=adj, tot_adj=tot_adj, key=f'{a}@{h}')
     x['wx'] = wx; x['model_notes'] = notes
-    x['our_margin'] = round(sim['ms'], 1); x['our_total'] = round(sim['mt'], 1); x['hfa'] = sim['hfa']; x['rest_adj'] = sim['rest_adj']; x['wx_adj'] = sim['wxt']; x['qb_adj'] = qb_only
-    x['roster_adj'] = round(adj - qb_only, 2); x['roster_tot_adj'] = round(tot_adj, 2)
+    x['our_margin'] = round(sim['ms'], 1); x['our_total'] = round(sim['mt'], 1); x['hfa'] = sim['hfa']; x['rest_adj'] = sim['rest_adj']; x['wx_adj'] = sim['wxt']; x['qb_adj'] = qb_only; x['qb_tot_adj'] = round(qb_tot, 2)
+    x['roster_adj'] = round(adj - qb_only, 2); x['roster_tot_adj'] = round(tot_adj - qb_tot, 2)
     x['p_home_win'] = sim['pwin']
     cw, cp = M.cover_prob(sim['margin'], L['spread_h']); x['p_home_cover'] = cw/(1-cp) if cp < 1 else 0.5; x['p_push'] = cp
     ow, op = M.total_prob(sim['total'], L['total']); x['p_over'] = ow/(1-op) if op < 1 else 0.5
