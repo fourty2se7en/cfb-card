@@ -200,7 +200,7 @@ def weather(sport, day, days=2):
             k = dt.datetime.fromisoformat(e['date'].replace('Z', '+00:00')).strftime('%Y-%m-%dT%H:00')
             f = j('https://api.open-meteo.com/v1/forecast?latitude=%.4f&longitude=%.4f&hourly=temperature_2m,precipitation_probability,'
                   'precipitation,snowfall,wind_speed_10m,wind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph'
-                  '&precipitation_unit=inch&timezone=UTC&forecast_days=4' % tuple(ll))
+                  '&precipitation_unit=inch&timezone=UTC&past_days=1&forecast_days=4' % tuple(ll))
             h = (f or {}).get('hourly') or {}; t = h.get('time') or []
             if k not in t:
                 rec['error'] = 'kickoff hour not in forecast'; out[e['id']] = rec; continue
