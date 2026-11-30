@@ -5,6 +5,8 @@
           slate   today's scoreboard, injuries, standings, rankings, transactions (pick inputs)
           ahead   scoreboards for the next 7 Phoenix days (Upcoming games on Season Cards; Trina Nov 19, B161)
           news    today's game previews, game news, injuries and league headlines (Trina Nov 24, A92: why a line moved)
+          weather football only (nfl, fbs): Open-Meteo forecast at kickoff for every outdoor game today and the next 2 days
+                  (Trina Nov 29: the prop and game models must account for weather). Writes weather.json.gz per game day.
 Writes season/data/espn/<sport>/<date>/<name>.json.gz. A missing feed is skipped, never fatal."""
 import datetime as dt, gzip, json, sys, time
 from pathlib import Path
@@ -152,9 +154,72 @@ def news(sport, day):
     return save(sport, day, 'news', out) and len(out)
 
 
+STATES = {'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado', 'CT': 'Connecticut', 'DE': 'Delaware', 'DC': 'District of Columbia', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana', 'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'ME': 'Maine', 'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota', 'MS': 'Mississippi', 'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire', 'NJ': 'New Jersey', 'NM': 'New Mexico', 'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota', 'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island', 'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas', 'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington', 'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming'}
+GEO = Path(__file__).resolve().parent / 'data' / 'weather' / 'geo.json'
+
+
+def geocode(city, state, country):
+    """Open-Meteo geocoding by venue city, cached in season/data/weather/geo.json."""
+    cache = json.loads(GEO.read_text()) if GEO.exists() else {}
+    key = f'{city}|{state}|{country}'
+    if key in cache: return cache[key]
+    r = j('https://geocoding-api.open-meteo.com/v1/search?count=10&language=en&format=json&name=' + requests.utils.quote(city or ''))
+    hit = None
+    for x in (r or {}).get('results', []):
+        if country in ('USA', 'United States', None, '') and x.get('country_code') != 'US': continue
+        if state and x.get('admin1') not in (state, STATES.get(state)):
+            continue   # ESPN gives the two letter state; Open-Meteo admin1 is the full state name
+        hit = x; break
+    if not hit:
+        for x in (r or {}).get('results', []):
+            if country in ('USA', 'United States') and x.get('country_code') != 'US': continue
+            hit = x; break
+    val = [hit['latitude'], hit['longitude']] if hit else None
+    cache[key] = val; GEO.parent.mkdir(parents=True, exist_ok=True); GEO.write_text(json.dumps(cache, indent=0, sort_keys=True))
+    return val
+
+
+def weather(sport, day, days=2):
+    """Kickoff-hour weather for outdoor football games: temp F, wind and gusts mph, rain chance and amount, snow.
+    Kickoff hour plus the next 3 hours: wind and rain are averaged, gusts and rain chance take the highest hour."""
+    if sport not in ('nfl', 'fbs'): return 0
+    path, grp = SP[sport]; n = 0; d0 = dt.date.fromisoformat(day)
+    for i in range(days + 1):
+        d = (d0 + dt.timedelta(days=i)).isoformat(); out = {}
+        sb = j(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={d.replace('-','')}&limit=500" + (f'&groups={grp}' if grp else ''))
+        for e in (sb or {}).get('events', []):
+            c = (e.get('competitions') or [{}])[0]; v = c.get('venue') or {}; a = v.get('address') or {}
+            teams = {x.get('homeAway'): (x.get('team') or {}).get('abbreviation') for x in c.get('competitors', [])}
+            rec = dict(event=e['id'], away=teams.get('away'), home=teams.get('home'), kickoff=e.get('date'),
+                       venue=v.get('fullName'), city=a.get('city'), state=a.get('state'), indoor=bool(v.get('indoor')))
+            if rec['indoor']:
+                rec['source'] = 'ESPN venue: indoor or roof'; out[e['id']] = rec; continue
+            ll = geocode(a.get('city'), a.get('state'), a.get('country') or 'USA')
+            if not ll:
+                rec['error'] = 'venue city not geocoded'; out[e['id']] = rec; continue
+            k = dt.datetime.fromisoformat(e['date'].replace('Z', '+00:00')).strftime('%Y-%m-%dT%H:00')
+            f = j('https://api.open-meteo.com/v1/forecast?latitude=%.4f&longitude=%.4f&hourly=temperature_2m,precipitation_probability,'
+                  'precipitation,snowfall,wind_speed_10m,wind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph'
+                  '&precipitation_unit=inch&timezone=UTC&forecast_days=4' % tuple(ll))
+            h = (f or {}).get('hourly') or {}; t = h.get('time') or []
+            if k not in t:
+                rec['error'] = 'kickoff hour not in forecast'; out[e['id']] = rec; continue
+            ix = list(range(t.index(k), min(t.index(k) + 4, len(t))))
+            g = lambda key: [h.get(key)[x] for x in ix if (h.get(key) or [None])[x] is not None] if h.get(key) else []
+            mean = lambda xs: round(sum(xs) / len(xs), 2) if xs else None
+            rec.update(lat=ll[0], lon=ll[1], temp_f=mean(g('temperature_2m')), wind_mph=mean(g('wind_speed_10m')),
+                       gust_mph=max(g('wind_gusts_10m') or [0]) or None, rain_pct=max(g('precipitation_probability') or [0]),
+                       rain_in_hr=mean(g('precipitation')), snow_in_hr=mean(g('snowfall')),
+                       source='Open-Meteo forecast, kickoff hour plus 3 hours', read_utc=dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'))
+            out[e['id']] = rec
+            time.sleep(0.3)
+        n += save(sport, d, 'weather', out) and len(out)
+    return n
+
+
 if __name__ == '__main__':
     kind = sys.argv[1]; sports = [s for s in (sys.argv[2].split(',') if len(sys.argv) > 2 and sys.argv[2] else SP) if s in SP]
     day = sys.argv[3] if len(sys.argv) > 3 else dt.datetime.now(PHX).strftime('%Y-%m-%d')
     for s in sports:
-        try: print(s, kind, {'finals': finals, 'ahead': ahead, 'news': news, 'depth': depth}.get(kind, slate)(s, day))
+        try: print(s, kind, {'finals': finals, 'ahead': ahead, 'news': news, 'depth': depth, 'weather': weather}.get(kind, slate)(s, day))
         except Exception as e: print(s, kind, 'error', type(e).__name__, str(e)[:120])

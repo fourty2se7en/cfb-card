@@ -68,6 +68,8 @@ def tick():
     for k, t in (('espn_slate_am', 6 * 60), ('espn_slate_mid', 10 * 60), ('espn_slate_pm', 14 * 60)):
         if once(k, t): sh(['python3', 'season/espn_pull.py', 'slate', '', day])
     if once('espn_ahead', 6 * 60): sh(['python3', 'season/espn_pull.py', 'ahead', '', day])   # Nov 19 (B161): next 7 days for Upcoming games
+    for k, t in (('espn_wx_am', 7 * 60 + 15), ('espn_wx_mid', 11 * 60 + 15), ('espn_wx_pm', 15 * 60 + 15)):   # Nov 29 (Trina): football weather at kickoff
+        if once(k, t): sh(['python3', 'season/espn_pull.py', 'weather', 'nfl,fbs', day])
     for k, t in (('espn_news_am', 9 * 60 + 30), ('espn_news_pm', 13 * 60 + 30)):   # Nov 24 (A92): previews, game news, injuries
         if once(k, t): sh(['python3', 'season/espn_pull.py', 'news', '', day])
     for k, t in (('nhl_am', 6 * 60 + 30), ('nhl_pm', 13 * 60)):

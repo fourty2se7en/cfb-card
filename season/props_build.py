@@ -13,7 +13,8 @@ META = os.environ.get('META_DIR', '/tmp/hub/meta').rstrip('/') + '/'
 HUB = os.environ.get('HUB_DIR', '/tmp/hub')   # ledger unpack, for NCAA game docs
 NOW = dt.datetime.now(dt.timezone(dt.timedelta(hours=-7)))
 LOGGED = NOW.strftime('%Y-%m-%d %I:%M %p Phoenix').replace(' 0', ' ')
-VERSION = 'v3 (hit chance blended 50/50 with the no vig market; median price in win chance space)'
+VERSION = 'v3.1 (hit chance blended 50/50 with the no vig market; median price in win chance space; football weather at kickoff, Nov 29)'
+WXN, WXF = {}, {}
 HOLD_QB = {}   # FBS/NFL team -> reason, filled from game docs (A18)
 
 def imp(p):
@@ -152,6 +153,42 @@ def mdoc(opp, m, mf, side, src):
     return {'opp': opp, 'stat_label': m['stat_label'], 'allowed_per_game': m['allowed_per_game'], 'rank': m['rank'], 'of': m['of'],
             'vs': f"{m['stat_label']} allowed {m['allowed_per_game']} per game, {m['rank']} of {m['of']}",
             'adj': f'x{mf:.2f}', 'effect': eff, 'source': src}
+
+
+# ---------------- football weather (Trina Nov 29: the model must account for weather) ----------------
+# season/espn_pull.py weather writes season/data/espn/<nfl|fbs>/<date>/weather.json.gz: kickoff hour plus 3 hours at the venue
+# (Open-Meteo), or indoor from the ESPN venue flag. Outdoor games with no weather read get no prop pick (held).
+def wx_load(sport):
+    f = f'{REPO}/season/data/espn/{sport}/{DATE}/weather.json.gz'
+    if not os.path.exists(f): return {}
+    return {(r.get('away'), r.get('home')): r for r in json.load(gzip.open(f)).values()}
+
+def wx_factor(w, kind):
+    """Yards multiplier for one player stat. Passing and receiving drop with wind (sustained, or 60% of the top gust when
+    higher) above 10 mph, with rain, snow and hard cold; rushing gains a little when the weather pushes teams to run.
+    Returns (multiplier, sd widening, plain words). Model review (A67) refits these weights once graded props carry weather."""
+    if not w or w.get('indoor'): return 1.0, 1.0, 'indoors or under a roof'
+    wind = max(w.get('wind_mph') or 0, 0.6*(w.get('gust_mph') or 0))
+    pf = 1 - 0.012*max(0, wind - 10)
+    rp, rin, sn, tf = w.get('rain_pct') or 0, w.get('rain_in_hr') or 0, w.get('snow_in_hr') or 0, w.get('temp_f')
+    if rp >= 60 and rin >= 0.10: pf *= 0.92; rain = 'heavy rain'
+    elif rp >= 60 and rin >= 0.02: pf *= 0.96; rain = 'rain'
+    else: rain = None
+    if sn >= 0.10: pf *= 0.92
+    if tf is not None and tf <= 25: pf *= 0.97
+    pf = max(0.75, pf)
+    words = (f"{tf:.0f}F, wind {w.get('wind_mph') or 0:.0f} mph gusts {w.get('gust_mph') or 0:.0f}, rain chance {rp:.0f}%"
+             + (f", {rin:.2f} in per hour" if rin else '') + (f', snow {sn:.1f} in per hour' if sn else '') if tf is not None else 'forecast read')
+    if kind == 'rush': return min(1.06, 1 + 0.35*(1 - pf)), 1.0, words
+    return pf, 1 + 0.5*(1 - pf), words
+
+def wx_apply(d, w, kind, mult, words):
+    d['weather'] = dict(w or {}, prop_multiplier=round(mult, 3), summary=words)
+    if mult < 0.995 or mult > 1.005:
+        txt = f"Weather at kickoff ({words}) moves the projection x{mult:.2f}."
+        item = {'label': 'Weather', 'detail': txt, 'market': 'Prop', 'points': None, 'source': (w or {}).get('source', 'Open-Meteo')}
+        helps = (mult > 1) == (d['side'] in ('Over', 'over'))
+        (d['reasons'] if helps else d['against']).append(item)
 
 out = {'nba': [], 'nhl': [], 'fbs': [], 'nfl': [], 'ncaam': [], 'ncaaw': [], 'skipped': collections.defaultdict(list), 'held': collections.defaultdict(list)}
 
@@ -315,7 +352,7 @@ def fbs():
         p = ln.split('|')
         if len(p) < 4: continue
         logs[(p[0], norm(p[1]), p[2])] = [int(x.split('/')[0]) for x in p[3].split(',') if x]
-    rules = meta_rules('fbs')
+    rules = meta_rules('fbs'); global WXF; WXF = wx_load('fbs')
     for (away, home, com, player, mkt), q in props.items():
         if mkt not in FMK: continue
         if started(com): out['skipped']['fbs'].append(f'{player}: game started'); continue
@@ -334,11 +371,16 @@ def fbs():
         m = oT['matchup'].get(slab)
         lgv = [t['matchup'][slab]['allowed_per_game'] for t in teams.values() if t.get('ranked') and slab in t.get('matchup', {})]
         mf = max(0.88, min(1.12, 1 + 0.5*(m['allowed_per_game']/st.mean(lgv)-1))) if m and lgv else 1.0
-        proj = (0.6*mean + 0.4*l3)*mf
-        sd = max(st.pstdev(vals)*1.2 if len(vals) >= 3 else 0, 0.55*proj, 8)
+        w = WXF.get((tA['abbr'], tH['abbr']))
+        if not w or w.get('error'):
+            out['held']['fbs'].append(f'{player} {slab} {q["line"]:g}: no weather read for {nA} @ {nH} ({(w or {}).get("error", "no weather file")})'); continue
+        wm, wsd, wwords = wx_factor(w, kind)
+        proj = (0.6*mean + 0.4*l3)*mf*wm
+        sd = max(st.pstdev(vals)*1.2 if len(vals) >= 3 else 0, 0.55*proj, 8)*wsd
         best = decide(1 - phi((q['line'] - proj)/sd), q)
         if not best: continue
         d = football_doc('fbs', gid, nA, nH, team, opp, tA['display'] if team == nA else tH['display'], player, slab, lab, q, best, proj, vals, com, fpath, m, mf, f'season {mean:.1f}, last 3 {l3:.1f}', rules)
+        wx_apply(d, w, kind, wm, wwords)
         out['fbs'].append(d)
 
 def nfl():
@@ -363,7 +405,7 @@ def nfl():
                         except Exception: continue
                         nm = a['athlete']['displayName']; names[norm(nm)] = nm
                         logs[(ab, norm(nm), kind)].append((day, v))
-    rules = meta_rules('nfl')
+    rules = meta_rules('nfl'); global WXN; WXN = wx_load('nfl')
     inj = json.load(gzip.open(D+'injuries.json.gz')); status = {}
     for t in inj['injuries']:
         for i in t['injuries']: status[norm(i['athlete']['displayName'])] = (i['status'], i.get('shortComment', ''))
@@ -386,12 +428,17 @@ def nfl():
         m = oT.get('matchup', {}).get(slab)
         lgv = [t['matchup'][slab]['allowed_per_game'] for t in teams.values() if slab in t.get('matchup', {})]
         mf = max(0.9, min(1.1, 1 + 0.5*(m['allowed_per_game']/st.mean(lgv)-1))) if m and lgv else 1.0
-        proj = (0.6*mean + 0.4*l3)*mf
-        sd = max(st.pstdev(vals)*1.1 if len(vals) >= 3 else 0, 0.45*proj, 8)
+        w = WXN.get((cA, cH))
+        if not w or w.get('error'):
+            out['held']['nfl'].append(f'{player} {slab} {q["line"]:g}: no weather read for {cA} @ {cH} ({(w or {}).get("error", "no weather file")})'); continue
+        wm, wsd, wwords = wx_factor(w, kind)
+        proj = (0.6*mean + 0.4*l3)*mf*wm
+        sd = max(st.pstdev(vals)*1.1 if len(vals) >= 3 else 0, 0.45*proj, 8)*wsd
         best = decide(1 - phi((q['line'] - proj)/sd), q)
         if not best: continue
         if best['edge'] > 15: out['skipped']['nfl'].append(f'{player} {slab}: edge {best["edge"]:.0f} over 15 capped, no pick'); continue
         d = football_doc('nfl', gid, cA, cH, team, opp, tA['display'] if team == cA else tH['display'], player, slab, lab, q, best, proj, vals, com, fpath, m, mf, f'season {mean:.1f}, last 3 {l3:.1f}', rules)
+        wx_apply(d, w, kind, wm, wwords)
         if sts and sts[0].lower() == 'questionable': d['injury_flag'] = f'{player} listed Questionable (ESPN): {sts[1]}'
         out['nfl'].append(d)
 
