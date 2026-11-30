@@ -1,0 +1,15 @@
+ESPN box scores 2026-27 totals, built Nov 30 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+BKN|0.162,0.099,0.134,0.151|Moritz Wagner(17g),Nolan Traore(14g)
+BOS|0.033,0.083,0.023,0.000|Mitchell Robinson(14g)
+CHA|0.052,0.039,0.110,0.028|Dennis Schroder(9g),Kon Knueppel(1g)
+DAL|0.015,0.021,0.015,0.016|Sergio de Larrea(4g),Tobi Lawal(8g)
+DEN|0.000,0.000,0.000,0.000|
+DET|0.288,0.144,0.302,0.308|Duncan Robinson(12g),Jalen Duren(2g),Cade Cunningham(15g),Ebuka Okorie(5g),Taurean Prince(3g)
+HOU|0.011,0.032,0.012,0.000|Steven Adams(6g)
+LAL|0.000,0.000,0.000,0.000|
+MIL|0.066,0.127,0.092,0.087|Myles Turner(19g)
+NOP|0.244,0.176,0.211,0.090|Zion Williamson(18g),Dejounte Murray(9g),Bennedict Mathurin(12g)
+OKC|0.128,0.219,0.140,0.068|Chet Holmgren(3g),Jalen Williams(3g),Cason Wallace(3g),Jaylin Williams(9g),Aday Mara(16g),Nikola Topic(3g)
+SAC|0.161,0.076,0.088,0.184|Zach LaVine(16g)
+SAS|0.000,0.000,0.000,0.000|
+WAS|0.013,0.035,0.010,0.009|Justin Champagnie(4g),Reece Beekman(1g)
