@@ -881,12 +881,12 @@ Boston College,ACC,totalYards,3832
 Boston College,ACC,totalYardsOpponent,4658
 Boston College,ACC,turnovers,18
 Boston College,ACC,turnoversOpponent,18
-Bowling Green,Mid-American,firstDowns,173
-Bowling Green,Mid-American,firstDownsOpponent,214
+Bowling Green,Mid-American,firstDowns,184
+Bowling Green,Mid-American,firstDownsOpponent,227
 Bowling Green,Mid-American,fourthDownConversions,4
-Bowling Green,Mid-American,fourthDownConversionsOpponent,13
-Bowling Green,Mid-American,fourthDowns,11
-Bowling Green,Mid-American,fourthDownsOpponent,23
+Bowling Green,Mid-American,fourthDownConversionsOpponent,14
+Bowling Green,Mid-American,fourthDowns,12
+Bowling Green,Mid-American,fourthDownsOpponent,24
 Bowling Green,Mid-American,fumblesLost,5
 Bowling Green,Mid-American,fumblesLostOpponent,8
 Bowling Green,Mid-American,fumblesRecovered,8
@@ -898,50 +898,50 @@ Bowling Green,Mid-American,interceptionTDs,0
 Bowling Green,Mid-American,interceptionTDsOpponent,0
 Bowling Green,Mid-American,interceptionYards,0
 Bowling Green,Mid-American,interceptionYardsOpponent,24
-Bowling Green,Mid-American,kickReturns,27
-Bowling Green,Mid-American,kickReturnsOpponent,20
+Bowling Green,Mid-American,kickReturns,28
+Bowling Green,Mid-American,kickReturnsOpponent,22
 Bowling Green,Mid-American,kickReturnTDs,0
 Bowling Green,Mid-American,kickReturnTDsOpponent,1
-Bowling Green,Mid-American,kickReturnYards,528
-Bowling Green,Mid-American,kickReturnYardsOpponent,442
-Bowling Green,Mid-American,netPassingYards,1960
-Bowling Green,Mid-American,netPassingYardsOpponent,2016
-Bowling Green,Mid-American,passAttempts,280
-Bowling Green,Mid-American,passAttemptsOpponent,262
-Bowling Green,Mid-American,passCompletions,180
-Bowling Green,Mid-American,passCompletionsOpponent,162
+Bowling Green,Mid-American,kickReturnYards,527
+Bowling Green,Mid-American,kickReturnYardsOpponent,478
+Bowling Green,Mid-American,netPassingYards,2031
+Bowling Green,Mid-American,netPassingYardsOpponent,2072
+Bowling Green,Mid-American,passAttempts,293
+Bowling Green,Mid-American,passAttemptsOpponent,284
+Bowling Green,Mid-American,passCompletions,187
+Bowling Green,Mid-American,passCompletionsOpponent,169
 Bowling Green,Mid-American,passesIntercepted,4
 Bowling Green,Mid-American,passesInterceptedOpponent,9
 Bowling Green,Mid-American,passingTDs,14
 Bowling Green,Mid-American,passingTDsOpponent,16
-Bowling Green,Mid-American,penalties,60
-Bowling Green,Mid-American,penaltiesOpponent,60
-Bowling Green,Mid-American,penaltyYards,535
-Bowling Green,Mid-American,penaltyYardsOpponent,554
-Bowling Green,Mid-American,possessionTime,20061
-Bowling Green,Mid-American,possessionTimeOpponent,19539
-Bowling Green,Mid-American,puntReturns,10
-Bowling Green,Mid-American,puntReturnsOpponent,19
-Bowling Green,Mid-American,puntReturnTDs,0
+Bowling Green,Mid-American,penalties,68
+Bowling Green,Mid-American,penaltiesOpponent,67
+Bowling Green,Mid-American,penaltyYards,574
+Bowling Green,Mid-American,penaltyYardsOpponent,606
+Bowling Green,Mid-American,possessionTime,21569
+Bowling Green,Mid-American,possessionTimeOpponent,21631
+Bowling Green,Mid-American,puntReturns,13
+Bowling Green,Mid-American,puntReturnsOpponent,21
+Bowling Green,Mid-American,puntReturnTDs,1
 Bowling Green,Mid-American,puntReturnTDsOpponent,1
-Bowling Green,Mid-American,puntReturnYards,76
-Bowling Green,Mid-American,puntReturnYardsOpponent,210
-Bowling Green,Mid-American,rushingAttempts,362
-Bowling Green,Mid-American,rushingAttemptsOpponent,420
+Bowling Green,Mid-American,puntReturnYards,151
+Bowling Green,Mid-American,puntReturnYardsOpponent,241
+Bowling Green,Mid-American,rushingAttempts,399
+Bowling Green,Mid-American,rushingAttemptsOpponent,464
 Bowling Green,Mid-American,rushingTDs,7
-Bowling Green,Mid-American,rushingTDsOpponent,17
-Bowling Green,Mid-American,rushingYards,1153
-Bowling Green,Mid-American,rushingYardsOpponent,2084
-Bowling Green,Mid-American,sacks,35
-Bowling Green,Mid-American,sacksOpponent,23
-Bowling Green,Mid-American,tacklesForLoss,69
-Bowling Green,Mid-American,tacklesForLossOpponent,78
-Bowling Green,Mid-American,thirdDownConversions,53
-Bowling Green,Mid-American,thirdDownConversionsOpponent,46
-Bowling Green,Mid-American,thirdDowns,142
-Bowling Green,Mid-American,thirdDownsOpponent,137
-Bowling Green,Mid-American,totalYards,3113
-Bowling Green,Mid-American,totalYardsOpponent,4100
+Bowling Green,Mid-American,rushingTDsOpponent,18
+Bowling Green,Mid-American,rushingYards,1287
+Bowling Green,Mid-American,rushingYardsOpponent,2237
+Bowling Green,Mid-American,sacks,38
+Bowling Green,Mid-American,sacksOpponent,24
+Bowling Green,Mid-American,tacklesForLoss,79
+Bowling Green,Mid-American,tacklesForLossOpponent,85
+Bowling Green,Mid-American,thirdDownConversions,54
+Bowling Green,Mid-American,thirdDownConversionsOpponent,53
+Bowling Green,Mid-American,thirdDowns,152
+Bowling Green,Mid-American,thirdDownsOpponent,156
+Bowling Green,Mid-American,totalYards,3318
+Bowling Green,Mid-American,totalYardsOpponent,4309
 Bowling Green,Mid-American,turnovers,14
 Bowling Green,Mid-American,turnoversOpponent,12
 Buffalo,Mid-American,firstDowns,233
@@ -1484,15 +1484,15 @@ Colorado,Big 12,passingTDsOpponent,29
 Colorado,Big 12,penalties,103
 Colorado,Big 12,penaltiesOpponent,86
 Colorado,Big 12,penaltyYards,915
-Colorado,Big 12,penaltyYardsOpponent,671
+Colorado,Big 12,penaltyYardsOpponent,672
 Colorado,Big 12,possessionTime,20978
 Colorado,Big 12,possessionTimeOpponent,22222
 Colorado,Big 12,puntReturns,19
-Colorado,Big 12,puntReturnsOpponent,28
+Colorado,Big 12,puntReturnsOpponent,29
 Colorado,Big 12,puntReturnTDs,0
 Colorado,Big 12,puntReturnTDsOpponent,0
 Colorado,Big 12,puntReturnYards,92
-Colorado,Big 12,puntReturnYardsOpponent,265
+Colorado,Big 12,puntReturnYardsOpponent,266
 Colorado,Big 12,rushingAttempts,448
 Colorado,Big 12,rushingAttemptsOpponent,452
 Colorado,Big 12,rushingTDs,20
@@ -1738,7 +1738,7 @@ East Carolina,American Athletic,penaltiesOpponent,89
 East Carolina,American Athletic,penaltyYards,665
 East Carolina,American Athletic,penaltyYardsOpponent,726
 East Carolina,American Athletic,possessionTime,20453
-East Carolina,American Athletic,possessionTimeOpponent,22713
+East Carolina,American Athletic,possessionTimeOpponent,22743
 East Carolina,American Athletic,puntReturns,21
 East Carolina,American Athletic,puntReturnsOpponent,18
 East Carolina,American Athletic,puntReturnTDs,0
@@ -1771,7 +1771,7 @@ Eastern Michigan,Mid-American,fourthDowns,25
 Eastern Michigan,Mid-American,fourthDownsOpponent,27
 Eastern Michigan,Mid-American,fumblesLost,6
 Eastern Michigan,Mid-American,fumblesLostOpponent,9
-Eastern Michigan,Mid-American,fumblesRecovered,9
+Eastern Michigan,Mid-American,fumblesRecovered,10
 Eastern Michigan,Mid-American,fumblesRecoveredOpponent,6
 Eastern Michigan,Mid-American,games,12
 Eastern Michigan,Mid-American,interceptions,7
@@ -1926,7 +1926,7 @@ Florida Atlantic,American Athletic,penalties,88
 Florida Atlantic,American Athletic,penaltiesOpponent,78
 Florida Atlantic,American Athletic,penaltyYards,733
 Florida Atlantic,American Athletic,penaltyYardsOpponent,629
-Florida Atlantic,American Athletic,possessionTime,20628
+Florida Atlantic,American Athletic,possessionTime,20658
 Florida Atlantic,American Athletic,possessionTimeOpponent,22533
 Florida Atlantic,American Athletic,puntReturns,17
 Florida Atlantic,American Athletic,puntReturnsOpponent,5
@@ -2179,7 +2179,7 @@ Georgia,SEC,penaltiesOpponent,75
 Georgia,SEC,penaltyYards,519
 Georgia,SEC,penaltyYardsOpponent,613
 Georgia,SEC,possessionTime,23372
-Georgia,SEC,possessionTimeOpponent,19828
+Georgia,SEC,possessionTimeOpponent,19814
 Georgia,SEC,puntReturns,26
 Georgia,SEC,puntReturnsOpponent,6
 Georgia,SEC,puntReturnTDs,0
@@ -2305,7 +2305,7 @@ Georgia State,Sun Belt,penaltiesOpponent,66
 Georgia State,Sun Belt,penaltyYards,711
 Georgia State,Sun Belt,penaltyYardsOpponent,627
 Georgia State,Sun Belt,possessionTime,23203
-Georgia State,Sun Belt,possessionTimeOpponent,19986
+Georgia State,Sun Belt,possessionTimeOpponent,19997
 Georgia State,Sun Belt,puntReturns,9
 Georgia State,Sun Belt,puntReturnsOpponent,10
 Georgia State,Sun Belt,puntReturnTDs,0
@@ -2367,7 +2367,7 @@ Georgia Tech,ACC,penalties,85
 Georgia Tech,ACC,penaltiesOpponent,90
 Georgia Tech,ACC,penaltyYards,689
 Georgia Tech,ACC,penaltyYardsOpponent,894
-Georgia Tech,ACC,possessionTime,19768
+Georgia Tech,ACC,possessionTime,19754
 Georgia Tech,ACC,possessionTimeOpponent,23432
 Georgia Tech,ACC,puntReturns,11
 Georgia Tech,ACC,puntReturnsOpponent,18
@@ -2417,7 +2417,7 @@ Hawai'i,Mountain West,kickReturnTDsOpponent,0
 Hawai'i,Mountain West,kickReturnYards,240
 Hawai'i,Mountain West,kickReturnYardsOpponent,524
 Hawai'i,Mountain West,netPassingYards,3166
-Hawai'i,Mountain West,netPassingYardsOpponent,2049
+Hawai'i,Mountain West,netPassingYardsOpponent,2033
 Hawai'i,Mountain West,passAttempts,521
 Hawai'i,Mountain West,passAttemptsOpponent,284
 Hawai'i,Mountain West,passCompletions,316
@@ -2453,7 +2453,7 @@ Hawai'i,Mountain West,thirdDownConversionsOpponent,51
 Hawai'i,Mountain West,thirdDowns,187
 Hawai'i,Mountain West,thirdDownsOpponent,146
 Hawai'i,Mountain West,totalYards,4169
-Hawai'i,Mountain West,totalYardsOpponent,4016
+Hawai'i,Mountain West,totalYardsOpponent,4000
 Hawai'i,Mountain West,turnovers,15
 Hawai'i,Mountain West,turnoversOpponent,13
 Houston,Big 12,firstDowns,307
@@ -3095,7 +3095,7 @@ Kent State,Mid-American,fourthDownsOpponent,19
 Kent State,Mid-American,fumblesLost,9
 Kent State,Mid-American,fumblesLostOpponent,4
 Kent State,Mid-American,fumblesRecovered,4
-Kent State,Mid-American,fumblesRecoveredOpponent,9
+Kent State,Mid-American,fumblesRecoveredOpponent,10
 Kent State,Mid-American,games,12
 Kent State,Mid-American,interceptions,14
 Kent State,Mid-American,interceptionsOpponent,5
@@ -3312,7 +3312,7 @@ Louisiana,Sun Belt,penalties,66
 Louisiana,Sun Belt,penaltiesOpponent,73
 Louisiana,Sun Belt,penaltyYards,516
 Louisiana,Sun Belt,penaltyYardsOpponent,676
-Louisiana,Sun Belt,possessionTime,22898
+Louisiana,Sun Belt,possessionTime,22909
 Louisiana,Sun Belt,possessionTimeOpponent,20291
 Louisiana,Sun Belt,puntReturns,12
 Louisiana,Sun Belt,puntReturnsOpponent,15
@@ -3653,12 +3653,12 @@ Maryland,Big Ten,totalYards,4343
 Maryland,Big Ten,totalYardsOpponent,4408
 Maryland,Big Ten,turnovers,15
 Maryland,Big Ten,turnoversOpponent,17
-Massachusetts,Mid-American,firstDowns,185
-Massachusetts,Mid-American,firstDownsOpponent,203
-Massachusetts,Mid-American,fourthDownConversions,9
+Massachusetts,Mid-American,firstDowns,198
+Massachusetts,Mid-American,firstDownsOpponent,214
+Massachusetts,Mid-American,fourthDownConversions,10
 Massachusetts,Mid-American,fourthDownConversionsOpponent,13
-Massachusetts,Mid-American,fourthDowns,19
-Massachusetts,Mid-American,fourthDownsOpponent,21
+Massachusetts,Mid-American,fourthDowns,20
+Massachusetts,Mid-American,fourthDownsOpponent,22
 Massachusetts,Mid-American,fumblesLost,5
 Massachusetts,Mid-American,fumblesLostOpponent,6
 Massachusetts,Mid-American,fumblesRecovered,6
@@ -3670,50 +3670,50 @@ Massachusetts,Mid-American,interceptionTDs,2
 Massachusetts,Mid-American,interceptionTDsOpponent,1
 Massachusetts,Mid-American,interceptionYards,178
 Massachusetts,Mid-American,interceptionYardsOpponent,92
-Massachusetts,Mid-American,kickReturns,18
-Massachusetts,Mid-American,kickReturnsOpponent,14
+Massachusetts,Mid-American,kickReturns,20
+Massachusetts,Mid-American,kickReturnsOpponent,15
 Massachusetts,Mid-American,kickReturnTDs,0
 Massachusetts,Mid-American,kickReturnTDsOpponent,1
-Massachusetts,Mid-American,kickReturnYards,335
-Massachusetts,Mid-American,kickReturnYardsOpponent,462
-Massachusetts,Mid-American,netPassingYards,2030
-Massachusetts,Mid-American,netPassingYardsOpponent,1999
-Massachusetts,Mid-American,passAttempts,285
-Massachusetts,Mid-American,passAttemptsOpponent,308
-Massachusetts,Mid-American,passCompletions,178
-Massachusetts,Mid-American,passCompletionsOpponent,176
+Massachusetts,Mid-American,kickReturnYards,371
+Massachusetts,Mid-American,kickReturnYardsOpponent,461
+Massachusetts,Mid-American,netPassingYards,2086
+Massachusetts,Mid-American,netPassingYardsOpponent,2070
+Massachusetts,Mid-American,passAttempts,307
+Massachusetts,Mid-American,passAttemptsOpponent,321
+Massachusetts,Mid-American,passCompletions,185
+Massachusetts,Mid-American,passCompletionsOpponent,183
 Massachusetts,Mid-American,passesIntercepted,9
 Massachusetts,Mid-American,passesInterceptedOpponent,5
 Massachusetts,Mid-American,passingTDs,13
 Massachusetts,Mid-American,passingTDsOpponent,14
-Massachusetts,Mid-American,penalties,80
-Massachusetts,Mid-American,penaltiesOpponent,86
-Massachusetts,Mid-American,penaltyYards,714
-Massachusetts,Mid-American,penaltyYardsOpponent,733
-Massachusetts,Mid-American,possessionTime,19660
-Massachusetts,Mid-American,possessionTimeOpponent,19937
-Massachusetts,Mid-American,puntReturns,9
-Massachusetts,Mid-American,puntReturnsOpponent,13
+Massachusetts,Mid-American,penalties,87
+Massachusetts,Mid-American,penaltiesOpponent,94
+Massachusetts,Mid-American,penaltyYards,766
+Massachusetts,Mid-American,penaltyYardsOpponent,772
+Massachusetts,Mid-American,possessionTime,21752
+Massachusetts,Mid-American,possessionTimeOpponent,21445
+Massachusetts,Mid-American,puntReturns,11
+Massachusetts,Mid-American,puntReturnsOpponent,16
 Massachusetts,Mid-American,puntReturnTDs,1
-Massachusetts,Mid-American,puntReturnTDsOpponent,1
-Massachusetts,Mid-American,puntReturnYards,156
-Massachusetts,Mid-American,puntReturnYardsOpponent,100
-Massachusetts,Mid-American,rushingAttempts,380
-Massachusetts,Mid-American,rushingAttemptsOpponent,411
-Massachusetts,Mid-American,rushingTDs,18
+Massachusetts,Mid-American,puntReturnTDsOpponent,2
+Massachusetts,Mid-American,puntReturnYards,187
+Massachusetts,Mid-American,puntReturnYardsOpponent,175
+Massachusetts,Mid-American,rushingAttempts,424
+Massachusetts,Mid-American,rushingAttemptsOpponent,448
+Massachusetts,Mid-American,rushingTDs,19
 Massachusetts,Mid-American,rushingTDsOpponent,14
-Massachusetts,Mid-American,rushingYards,1663
-Massachusetts,Mid-American,rushingYardsOpponent,1762
-Massachusetts,Mid-American,sacks,25
-Massachusetts,Mid-American,sacksOpponent,17
-Massachusetts,Mid-American,tacklesForLoss,49
-Massachusetts,Mid-American,tacklesForLossOpponent,53
-Massachusetts,Mid-American,thirdDownConversions,45
-Massachusetts,Mid-American,thirdDownConversionsOpponent,57
-Massachusetts,Mid-American,thirdDowns,136
-Massachusetts,Mid-American,thirdDownsOpponent,151
-Massachusetts,Mid-American,totalYards,3693
-Massachusetts,Mid-American,totalYardsOpponent,3761
+Massachusetts,Mid-American,rushingYards,1816
+Massachusetts,Mid-American,rushingYardsOpponent,1896
+Massachusetts,Mid-American,sacks,26
+Massachusetts,Mid-American,sacksOpponent,20
+Massachusetts,Mid-American,tacklesForLoss,56
+Massachusetts,Mid-American,tacklesForLossOpponent,63
+Massachusetts,Mid-American,thirdDownConversions,52
+Massachusetts,Mid-American,thirdDownConversionsOpponent,58
+Massachusetts,Mid-American,thirdDowns,155
+Massachusetts,Mid-American,thirdDownsOpponent,161
+Massachusetts,Mid-American,totalYards,3902
+Massachusetts,Mid-American,totalYardsOpponent,3966
 Massachusetts,Mid-American,turnovers,10
 Massachusetts,Mid-American,turnoversOpponent,15
 Memphis,American Athletic,firstDowns,294
@@ -3879,19 +3879,19 @@ Miami (OH),Mid-American,penalties,84
 Miami (OH),Mid-American,penaltiesOpponent,76
 Miami (OH),Mid-American,penaltyYards,746
 Miami (OH),Mid-American,penaltyYardsOpponent,603
-Miami (OH),Mid-American,possessionTime,22053
-Miami (OH),Mid-American,possessionTimeOpponent,21132
+Miami (OH),Mid-American,possessionTime,22066
+Miami (OH),Mid-American,possessionTimeOpponent,21134
 Miami (OH),Mid-American,puntReturns,14
 Miami (OH),Mid-American,puntReturnsOpponent,10
 Miami (OH),Mid-American,puntReturnTDs,2
 Miami (OH),Mid-American,puntReturnTDsOpponent,0
 Miami (OH),Mid-American,puntReturnYards,171
 Miami (OH),Mid-American,puntReturnYardsOpponent,57
-Miami (OH),Mid-American,rushingAttempts,429
+Miami (OH),Mid-American,rushingAttempts,430
 Miami (OH),Mid-American,rushingAttemptsOpponent,366
 Miami (OH),Mid-American,rushingTDs,22
 Miami (OH),Mid-American,rushingTDsOpponent,15
-Miami (OH),Mid-American,rushingYards,2026
+Miami (OH),Mid-American,rushingYards,2025
 Miami (OH),Mid-American,rushingYardsOpponent,1358
 Miami (OH),Mid-American,sacks,26
 Miami (OH),Mid-American,sacksOpponent,28
@@ -3901,7 +3901,7 @@ Miami (OH),Mid-American,thirdDownConversions,50
 Miami (OH),Mid-American,thirdDownConversionsOpponent,65
 Miami (OH),Mid-American,thirdDowns,144
 Miami (OH),Mid-American,thirdDownsOpponent,163
-Miami (OH),Mid-American,totalYards,4406
+Miami (OH),Mid-American,totalYards,4405
 Miami (OH),Mid-American,totalYardsOpponent,4357
 Miami (OH),Mid-American,turnovers,8
 Miami (OH),Mid-American,turnoversOpponent,15
@@ -3942,7 +3942,7 @@ Michigan,Big Ten,penalties,73
 Michigan,Big Ten,penaltiesOpponent,63
 Michigan,Big Ten,penaltyYards,658
 Michigan,Big Ten,penaltyYardsOpponent,532
-Michigan,Big Ten,possessionTime,20810
+Michigan,Big Ten,possessionTime,20915
 Michigan,Big Ten,possessionTimeOpponent,22285
 Michigan,Big Ten,puntReturns,13
 Michigan,Big Ten,puntReturnsOpponent,13
@@ -4005,7 +4005,7 @@ Michigan State,Big Ten,penalties,67
 Michigan State,Big Ten,penaltiesOpponent,62
 Michigan State,Big Ten,penaltyYards,609
 Michigan State,Big Ten,penaltyYardsOpponent,518
-Michigan State,Big Ten,possessionTime,22412
+Michigan State,Big Ten,possessionTime,22408
 Michigan State,Big Ten,possessionTimeOpponent,20788
 Michigan State,Big Ten,puntReturns,17
 Michigan State,Big Ten,puntReturnsOpponent,8
@@ -4253,7 +4253,7 @@ Missouri,SEC,passesIntercepted,11
 Missouri,SEC,passesInterceptedOpponent,6
 Missouri,SEC,passingTDs,28
 Missouri,SEC,passingTDsOpponent,18
-Missouri,SEC,penalties,77
+Missouri,SEC,penalties,76
 Missouri,SEC,penaltiesOpponent,78
 Missouri,SEC,penaltyYards,701
 Missouri,SEC,penaltyYardsOpponent,709
@@ -4447,7 +4447,7 @@ NC State,ACC,penaltiesOpponent,72
 NC State,ACC,penaltyYards,577
 NC State,ACC,penaltyYardsOpponent,663
 NC State,ACC,possessionTime,22432
-NC State,ACC,possessionTimeOpponent,20440
+NC State,ACC,possessionTimeOpponent,20768
 NC State,ACC,puntReturns,16
 NC State,ACC,puntReturnsOpponent,14
 NC State,ACC,puntReturnTDs,0
@@ -4570,7 +4570,7 @@ Nevada,Mountain West,passingTDs,11
 Nevada,Mountain West,passingTDsOpponent,14
 Nevada,Mountain West,penalties,79
 Nevada,Mountain West,penaltiesOpponent,90
-Nevada,Mountain West,penaltyYards,677
+Nevada,Mountain West,penaltyYards,682
 Nevada,Mountain West,penaltyYardsOpponent,859
 Nevada,Mountain West,possessionTime,20570
 Nevada,Mountain West,possessionTimeOpponent,22630
@@ -4761,7 +4761,7 @@ North Carolina,ACC,penalties,64
 North Carolina,ACC,penaltiesOpponent,66
 North Carolina,ACC,penaltyYards,511
 North Carolina,ACC,penaltyYardsOpponent,595
-North Carolina,ACC,possessionTime,20755
+North Carolina,ACC,possessionTime,21083
 North Carolina,ACC,possessionTimeOpponent,22115
 North Carolina,ACC,puntReturns,15
 North Carolina,ACC,puntReturnsOpponent,14
@@ -4856,7 +4856,7 @@ Northern Illinois,Mountain West,fourthDownConversions,11
 Northern Illinois,Mountain West,fourthDownConversionsOpponent,10
 Northern Illinois,Mountain West,fourthDowns,26
 Northern Illinois,Mountain West,fourthDownsOpponent,18
-Northern Illinois,Mountain West,fumblesLost,10
+Northern Illinois,Mountain West,fumblesLost,9
 Northern Illinois,Mountain West,fumblesLostOpponent,2
 Northern Illinois,Mountain West,fumblesRecovered,2
 Northern Illinois,Mountain West,fumblesRecoveredOpponent,10
@@ -4887,7 +4887,7 @@ Northern Illinois,Mountain West,penalties,70
 Northern Illinois,Mountain West,penaltiesOpponent,62
 Northern Illinois,Mountain West,penaltyYards,663
 Northern Illinois,Mountain West,penaltyYardsOpponent,622
-Northern Illinois,Mountain West,possessionTime,19117
+Northern Illinois,Mountain West,possessionTime,20683
 Northern Illinois,Mountain West,possessionTimeOpponent,22517
 Northern Illinois,Mountain West,puntReturns,13
 Northern Illinois,Mountain West,puntReturnsOpponent,15
@@ -4911,7 +4911,7 @@ Northern Illinois,Mountain West,thirdDowns,155
 Northern Illinois,Mountain West,thirdDownsOpponent,155
 Northern Illinois,Mountain West,totalYards,4049
 Northern Illinois,Mountain West,totalYardsOpponent,4951
-Northern Illinois,Mountain West,turnovers,23
+Northern Illinois,Mountain West,turnovers,22
 Northern Illinois,Mountain West,turnoversOpponent,14
 North Texas,American Athletic,firstDowns,299
 North Texas,American Athletic,firstDownsOpponent,231
@@ -5203,7 +5203,7 @@ Ohio State,Big Ten,penaltiesOpponent,72
 Ohio State,Big Ten,penaltyYards,624
 Ohio State,Big Ten,penaltyYardsOpponent,562
 Ohio State,Big Ten,possessionTime,23240
-Ohio State,Big Ten,possessionTimeOpponent,19855
+Ohio State,Big Ten,possessionTimeOpponent,19960
 Ohio State,Big Ten,puntReturns,24
 Ohio State,Big Ten,puntReturnsOpponent,12
 Ohio State,Big Ten,puntReturnTDs,0
@@ -5262,7 +5262,7 @@ Oklahoma,SEC,passesInterceptedOpponent,11
 Oklahoma,SEC,passingTDs,19
 Oklahoma,SEC,passingTDsOpponent,16
 Oklahoma,SEC,penalties,77
-Oklahoma,SEC,penaltiesOpponent,78
+Oklahoma,SEC,penaltiesOpponent,77
 Oklahoma,SEC,penaltyYards,651
 Oklahoma,SEC,penaltyYardsOpponent,658
 Oklahoma,SEC,possessionTime,23277
@@ -5896,7 +5896,7 @@ Rutgers,Big Ten,penaltiesOpponent,73
 Rutgers,Big Ten,penaltyYards,453
 Rutgers,Big Ten,penaltyYardsOpponent,673
 Rutgers,Big Ten,possessionTime,21065
-Rutgers,Big Ten,possessionTimeOpponent,22135
+Rutgers,Big Ten,possessionTimeOpponent,22131
 Rutgers,Big Ten,puntReturns,4
 Rutgers,Big Ten,puntReturnsOpponent,4
 Rutgers,Big Ten,puntReturnTDs,0
@@ -5944,7 +5944,7 @@ Sacramento State,Mid-American,kickReturnTDs,0
 Sacramento State,Mid-American,kickReturnTDsOpponent,0
 Sacramento State,Mid-American,kickReturnYards,354
 Sacramento State,Mid-American,kickReturnYardsOpponent,402
-Sacramento State,Mid-American,netPassingYards,2162
+Sacramento State,Mid-American,netPassingYards,2146
 Sacramento State,Mid-American,netPassingYardsOpponent,2218
 Sacramento State,Mid-American,passAttempts,382
 Sacramento State,Mid-American,passAttemptsOpponent,318
@@ -5980,7 +5980,7 @@ Sacramento State,Mid-American,thirdDownConversions,54
 Sacramento State,Mid-American,thirdDownConversionsOpponent,64
 Sacramento State,Mid-American,thirdDowns,165
 Sacramento State,Mid-American,thirdDownsOpponent,153
-Sacramento State,Mid-American,totalYards,3368
+Sacramento State,Mid-American,totalYards,3352
 Sacramento State,Mid-American,totalYardsOpponent,4369
 Sacramento State,Mid-American,turnovers,17
 Sacramento State,Mid-American,turnoversOpponent,13
@@ -6085,7 +6085,7 @@ San Diego State,Pac-12,penaltiesOpponent,69
 San Diego State,Pac-12,penaltyYards,554
 San Diego State,Pac-12,penaltyYardsOpponent,564
 San Diego State,Pac-12,possessionTime,18358
-San Diego State,Pac-12,possessionTimeOpponent,24810
+San Diego State,Pac-12,possessionTimeOpponent,24842
 San Diego State,Pac-12,puntReturns,19
 San Diego State,Pac-12,puntReturnsOpponent,26
 San Diego State,Pac-12,puntReturnTDs,0
@@ -7405,15 +7405,15 @@ UCF,Big 12,passingTDs,23
 UCF,Big 12,passingTDsOpponent,12
 UCF,Big 12,penalties,72
 UCF,Big 12,penaltiesOpponent,91
-UCF,Big 12,penaltyYards,578
+UCF,Big 12,penaltyYards,579
 UCF,Big 12,penaltyYardsOpponent,730
 UCF,Big 12,possessionTime,20244
 UCF,Big 12,possessionTimeOpponent,22956
-UCF,Big 12,puntReturns,21
+UCF,Big 12,puntReturns,22
 UCF,Big 12,puntReturnsOpponent,20
 UCF,Big 12,puntReturnTDs,0
 UCF,Big 12,puntReturnTDsOpponent,0
-UCF,Big 12,puntReturnYards,265
+UCF,Big 12,puntReturnYards,266
 UCF,Big 12,puntReturnYardsOpponent,120
 UCF,Big 12,rushingAttempts,392
 UCF,Big 12,rushingAttemptsOpponent,473
@@ -7658,7 +7658,7 @@ UNLV,Mountain West,passingTDsOpponent,16
 UNLV,Mountain West,penalties,68
 UNLV,Mountain West,penaltiesOpponent,87
 UNLV,Mountain West,penaltyYards,654
-UNLV,Mountain West,penaltyYardsOpponent,772
+UNLV,Mountain West,penaltyYardsOpponent,777
 UNLV,Mountain West,possessionTime,21093
 UNLV,Mountain West,possessionTimeOpponent,22107
 UNLV,Mountain West,puntReturns,12
@@ -7881,7 +7881,7 @@ UTEP,Mountain West,fourthDownConversionsOpponent,13
 UTEP,Mountain West,fourthDowns,28
 UTEP,Mountain West,fourthDownsOpponent,16
 UTEP,Mountain West,fumblesLost,10
-UTEP,Mountain West,fumblesLostOpponent,10
+UTEP,Mountain West,fumblesLostOpponent,9
 UTEP,Mountain West,fumblesRecovered,10
 UTEP,Mountain West,fumblesRecoveredOpponent,10
 UTEP,Mountain West,games,12
@@ -7912,7 +7912,7 @@ UTEP,Mountain West,penaltiesOpponent,71
 UTEP,Mountain West,penaltyYards,649
 UTEP,Mountain West,penaltyYardsOpponent,617
 UTEP,Mountain West,possessionTime,19943
-UTEP,Mountain West,possessionTimeOpponent,21691
+UTEP,Mountain West,possessionTimeOpponent,23257
 UTEP,Mountain West,puntReturns,9
 UTEP,Mountain West,puntReturnsOpponent,18
 UTEP,Mountain West,puntReturnTDs,0
@@ -7936,7 +7936,7 @@ UTEP,Mountain West,thirdDownsOpponent,153
 UTEP,Mountain West,totalYards,3304
 UTEP,Mountain West,totalYardsOpponent,4971
 UTEP,Mountain West,turnovers,20
-UTEP,Mountain West,turnoversOpponent,17
+UTEP,Mountain West,turnoversOpponent,16
 UTSA,American Athletic,firstDowns,240
 UTSA,American Athletic,firstDownsOpponent,237
 UTSA,American Athletic,fourthDownConversions,16
@@ -8352,7 +8352,7 @@ Washington State,Pac-12,penalties,76
 Washington State,Pac-12,penaltiesOpponent,73
 Washington State,Pac-12,penaltyYards,639
 Washington State,Pac-12,penaltyYardsOpponent,724
-Washington State,Pac-12,possessionTime,22443
+Washington State,Pac-12,possessionTime,22475
 Washington State,Pac-12,possessionTimeOpponent,20725
 Washington State,Pac-12,puntReturns,20
 Washington State,Pac-12,puntReturnsOpponent,23
@@ -8478,8 +8478,8 @@ Western Michigan,Mid-American,penalties,61
 Western Michigan,Mid-American,penaltiesOpponent,81
 Western Michigan,Mid-American,penaltyYards,543
 Western Michigan,Mid-American,penaltyYardsOpponent,776
-Western Michigan,Mid-American,possessionTime,22630
-Western Michigan,Mid-American,possessionTimeOpponent,20555
+Western Michigan,Mid-American,possessionTime,22632
+Western Michigan,Mid-American,possessionTimeOpponent,20568
 Western Michigan,Mid-American,puntReturns,15
 Western Michigan,Mid-American,puntReturnsOpponent,8
 Western Michigan,Mid-American,puntReturnTDs,0
@@ -8487,11 +8487,11 @@ Western Michigan,Mid-American,puntReturnTDsOpponent,0
 Western Michigan,Mid-American,puntReturnYards,113
 Western Michigan,Mid-American,puntReturnYardsOpponent,73
 Western Michigan,Mid-American,rushingAttempts,483
-Western Michigan,Mid-American,rushingAttemptsOpponent,444
+Western Michigan,Mid-American,rushingAttemptsOpponent,445
 Western Michigan,Mid-American,rushingTDs,24
 Western Michigan,Mid-American,rushingTDsOpponent,15
 Western Michigan,Mid-American,rushingYards,2379
-Western Michigan,Mid-American,rushingYardsOpponent,1782
+Western Michigan,Mid-American,rushingYardsOpponent,1781
 Western Michigan,Mid-American,sacks,29
 Western Michigan,Mid-American,sacksOpponent,18
 Western Michigan,Mid-American,tacklesForLoss,56
@@ -8501,7 +8501,7 @@ Western Michigan,Mid-American,thirdDownConversionsOpponent,56
 Western Michigan,Mid-American,thirdDowns,159
 Western Michigan,Mid-American,thirdDownsOpponent,151
 Western Michigan,Mid-American,totalYards,4261
-Western Michigan,Mid-American,totalYardsOpponent,4191
+Western Michigan,Mid-American,totalYardsOpponent,4190
 Western Michigan,Mid-American,turnovers,11
 Western Michigan,Mid-American,turnoversOpponent,13
 West Virginia,Big 12,firstDowns,266
@@ -9008,8 +9008,8 @@ Arkansas-Pine Bluff,SWAC,totalYards,4279
 Arkansas-Pine Bluff,SWAC,totalYardsOpponent,4488
 Arkansas-Pine Bluff,SWAC,turnovers,12
 Arkansas-Pine Bluff,SWAC,turnoversOpponent,16
-Austin Peay,UAC,firstDowns,238
-Austin Peay,UAC,firstDownsOpponent,243
+Austin Peay,UAC,firstDowns,237
+Austin Peay,UAC,firstDownsOpponent,242
 Austin Peay,UAC,fourthDownConversions,15
 Austin Peay,UAC,fourthDownConversionsOpponent,18
 Austin Peay,UAC,fourthDowns,20
@@ -10179,7 +10179,7 @@ Dayton,Pioneer,penalties,58
 Dayton,Pioneer,penaltiesOpponent,80
 Dayton,Pioneer,penaltyYards,531
 Dayton,Pioneer,penaltyYardsOpponent,750
-Dayton,Pioneer,possessionTime,23368
+Dayton,Pioneer,possessionTime,23308
 Dayton,Pioneer,possessionTimeOpponent,19786
 Dayton,Pioneer,puntReturns,20
 Dayton,Pioneer,puntReturnsOpponent,6
@@ -11591,8 +11591,8 @@ Idaho State,Big Sky,totalYards,5364
 Idaho State,Big Sky,totalYardsOpponent,4847
 Idaho State,Big Sky,turnovers,18
 Idaho State,Big Sky,turnoversOpponent,23
-Illinois State,MVFC,firstDowns,293
-Illinois State,MVFC,firstDownsOpponent,217
+Illinois State,MVFC,firstDowns,292
+Illinois State,MVFC,firstDownsOpponent,216
 Illinois State,MVFC,fourthDownConversions,14
 Illinois State,MVFC,fourthDownConversionsOpponent,12
 Illinois State,MVFC,fourthDowns,26
@@ -15409,7 +15409,7 @@ Tennessee Tech,Southern,penaltiesOpponent,68
 Tennessee Tech,Southern,penaltyYards,981
 Tennessee Tech,Southern,penaltyYardsOpponent,581
 Tennessee Tech,Southern,possessionTime,26071
-Tennessee Tech,Southern,possessionTimeOpponent,20789
+Tennessee Tech,Southern,possessionTimeOpponent,20729
 Tennessee Tech,Southern,puntReturns,21
 Tennessee Tech,Southern,puntReturnsOpponent,16
 Tennessee Tech,Southern,puntReturnTDs,1
@@ -16239,7 +16239,7 @@ Weber State,Big Sky,rushingAttempts,424
 Weber State,Big Sky,rushingAttemptsOpponent,526
 Weber State,Big Sky,rushingTDs,23
 Weber State,Big Sky,rushingTDsOpponent,22
-Weber State,Big Sky,rushingYards,2274
+Weber State,Big Sky,rushingYards,2273
 Weber State,Big Sky,rushingYardsOpponent,2454
 Weber State,Big Sky,sacks,29
 Weber State,Big Sky,sacksOpponent,20
@@ -16249,7 +16249,7 @@ Weber State,Big Sky,thirdDownConversions,71
 Weber State,Big Sky,thirdDownConversionsOpponent,78
 Weber State,Big Sky,thirdDowns,168
 Weber State,Big Sky,thirdDownsOpponent,198
-Weber State,Big Sky,totalYards,5685
+Weber State,Big Sky,totalYards,5684
 Weber State,Big Sky,totalYardsOpponent,5700
 Weber State,Big Sky,turnovers,25
 Weber State,Big Sky,turnoversOpponent,18
@@ -16366,7 +16366,7 @@ Western Illinois,OVC,rushingAttemptsOpponent,416
 Western Illinois,OVC,rushingTDs,35
 Western Illinois,OVC,rushingTDsOpponent,17
 Western Illinois,OVC,rushingYards,2988
-Western Illinois,OVC,rushingYardsOpponent,1360
+Western Illinois,OVC,rushingYardsOpponent,1359
 Western Illinois,OVC,sacks,32
 Western Illinois,OVC,sacksOpponent,17
 Western Illinois,OVC,tacklesForLoss,79
@@ -16376,7 +16376,7 @@ Western Illinois,OVC,thirdDownConversionsOpponent,49
 Western Illinois,OVC,thirdDowns,172
 Western Illinois,OVC,thirdDownsOpponent,161
 Western Illinois,OVC,totalYards,5908
-Western Illinois,OVC,totalYardsOpponent,3897
+Western Illinois,OVC,totalYardsOpponent,3896
 Western Illinois,OVC,turnovers,15
 Western Illinois,OVC,turnoversOpponent,26
 West Florida,UAC,firstDowns,186
