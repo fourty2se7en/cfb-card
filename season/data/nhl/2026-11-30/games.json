@@ -1,0 +1,50 @@
+[
+ {
+  "id": 2026020430,
+  "away": "OTT",
+  "home": "NSH",
+  "start": "2026-11-30T18:00:00Z",
+  "venue": "Bridgestone Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020431,
+  "away": "CAR",
+  "home": "NYR",
+  "start": "2026-12-01T00:00:00Z",
+  "venue": "Madison Square Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020432,
+  "away": "CBJ",
+  "home": "PIT",
+  "start": "2026-12-01T00:00:00Z",
+  "venue": "PPG Paints Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020433,
+  "away": "PHI",
+  "home": "TOR",
+  "start": "2026-12-01T00:30:00Z",
+  "venue": "Scotiabank Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020434,
+  "away": "CHI",
+  "home": "WPG",
+  "start": "2026-12-01T00:30:00Z",
+  "venue": "Canada Life Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020435,
+  "away": "MTL",
+  "home": "UTA",
+  "start": "2026-12-01T02:30:00Z",
+  "venue": "Delta Center",
+  "neutral": false
+ }
+]
