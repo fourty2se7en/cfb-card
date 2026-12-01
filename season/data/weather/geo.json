@@ -1,4 +1,20 @@
 {
+"Albuquerque|NM|USA": [
+35.08449,
+-106.65114
+],
+"Boise|ID|USA": [
+43.6135,
+-116.20345
+],
+"Charlotte|NC|USA": [
+35.22709,
+-80.84313
+],
+"Chicago|IL|USA": [
+41.85003,
+-87.65005
+],
 "Cincinnati|OH|USA": [
 39.12711,
 -84.51439
@@ -6,6 +22,18 @@
 "Cleveland|OH|USA": [
 41.4995,
 -81.69541
+],
+"Denver|CO|USA": [
+39.73915,
+-104.9847
+],
+"East Rutherford|NJ|USA": [
+40.83399,
+-74.09709
+],
+"Foxborough|MA|USA": [
+42.06538,
+-71.24783
 ],
 "Inglewood|CA|USA": [
 33.96168,
@@ -15,13 +43,29 @@
 30.33218,
 -81.65565
 ],
+"Lynchburg|VA|USA": [
+37.41375,
+-79.14225
+],
 "Miami Gardens|FL|USA": [
 25.94204,
 -80.2456
 ],
+"Nashville|TN|USA": [
+36.16589,
+-86.78444
+],
+"Pittsburgh|PA|USA": [
+40.44062,
+-79.99589
+],
 "Santa Clara|CA|USA": [
 37.35411,
 -121.95524
+],
+"Statesboro|GA|USA": [
+32.44879,
+-81.78317
 ],
 "Tampa|FL|USA": [
 27.94752,
