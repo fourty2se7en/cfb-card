@@ -1,17 +1,17 @@
-ESPN box scores 2026-27 totals, built Dec 01 about 12:18 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
-ATL|0.000,0.000,0.000,0.000|
-CHI|0.000,0.000,0.000,0.000|
-CLE|0.000,0.000,0.000,0.000|
-GSW|0.000,0.000,0.000,0.000|
+ESPN box scores 2026-27 totals, built Dec 01 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ATL|0.128,0.115,0.129,0.113|CJ McCollum(14g),Jock Landale(9g),Asa Newell(5g)
+CHI|0.209,0.121,0.093,0.201|Caleb Wilson(10g),Norman Powell(13g)
+CLE|0.086,0.099,0.080,0.079|Evan Mobley(12g)
+GSW|0.125,0.042,0.071,0.142|Stephen Curry(10g)
 HOU|0.000,0.000,0.000,0.000|
-IND|0.000,0.000,0.000,0.000|
+IND|0.041,0.022,0.070,0.049|Tyrese Haliburton(4g),Ben Sheppard(1g)
 LAC|0.000,0.000,0.000,0.000|
-MEM|0.000,0.000,0.000,0.000|
+MEM|0.271,0.351,0.262,0.231|Cameron Boozer(16g),Zach Edey(16g),Jerami Grant(15g),GG Jackson(12g),Scotty Pippen Jr.(5g)
 MIA|0.000,0.000,0.000,0.000|
-MIN|0.000,0.000,0.000,0.000|
-NYK|0.000,0.000,0.000,0.000|
-PHI|0.000,0.000,0.000,0.000|
+MIN|0.212,0.129,0.244,0.308|LaMelo Ball(19g),Anthony Edwards(4g),Jaylen Clark(12g)
+NYK|0.031,0.146,0.032,0.007|Andre Drummond(18g)
+PHI|0.172,0.184,0.143,0.167|Jaylen Brown(16g),Dean Wade(15g)
 PHX|0.000,0.000,0.000,0.000|
-POR|0.000,0.000,0.000,0.000|
-TOR|0.000,0.000,0.000,0.000|
-UTA|0.000,0.000,0.000,0.000|
+POR|0.199,0.110,0.197,0.233|Damian Lillard(18g),Yang Hansen(11g),Vit Krejci(7g),Chris Youngblood(6g)
+TOR|0.155,0.135,0.117,0.111|Kawhi Leonard(2g),RJ Barrett(14g)
+UTA|0.156,0.131,0.107,0.244|Lauri Markkanen(8g),Jaren Jackson Jr.(4g),Svi Mykhailiuk(20g)
