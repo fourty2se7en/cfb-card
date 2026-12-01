@@ -1,0 +1,74 @@
+[
+ {
+  "id": 2026020436,
+  "away": "CGY",
+  "home": "DET",
+  "start": "2026-12-02T00:00:00Z",
+  "venue": "Little Caesars Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020438,
+  "away": "FLA",
+  "home": "NYI",
+  "start": "2026-12-02T00:00:00Z",
+  "venue": "UBS Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020439,
+  "away": "VAN",
+  "home": "WSH",
+  "start": "2026-12-02T00:00:00Z",
+  "venue": "Capital One Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020437,
+  "away": "SJS",
+  "home": "NJD",
+  "start": "2026-12-02T00:30:00Z",
+  "venue": "Prudential Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020440,
+  "away": "COL",
+  "home": "BOS",
+  "start": "2026-12-02T01:00:00Z",
+  "venue": "TD Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020441,
+  "away": "BUF",
+  "home": "EDM",
+  "start": "2026-12-02T01:00:00Z",
+  "venue": "Rogers Place",
+  "neutral": false
+ },
+ {
+  "id": 2026020442,
+  "away": "DAL",
+  "home": "SEA",
+  "start": "2026-12-02T02:40:00Z",
+  "venue": "Climate Pledge Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020443,
+  "away": "MIN",
+  "home": "ANA",
+  "start": "2026-12-02T03:00:00Z",
+  "venue": "Honda Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020444,
+  "away": "VGK",
+  "home": "LAK",
+  "start": "2026-12-02T03:00:00Z",
+  "venue": "Crypto.com Arena",
+  "neutral": false
+ }
+]
