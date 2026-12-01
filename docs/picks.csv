@@ -3862,7 +3862,7 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,Jacksonville State,Liberty,moneyline,moneyline_dog,PASS,D,Jacksonville State,440.0,consensus,2026-11-29T16:58:10.921695+00:00,,,410.0,2026-11-29T21:35:17.562963+00:00
 2026,14,Jacksonville State,Liberty,total,total_model,AVOID,D,under,52.5,consensus,2026-11-29T16:58:10.921695+00:00,,,51.5,2026-11-30T21:28:23.613125+00:00
 2026,14,San Diego State,Boise State,spread,model_gap_late,AVOID,D,San Diego State,16.5,consensus,2026-11-29T16:58:10.921695+00:00,,,16.8,2026-11-30T21:28:23.613125+00:00
-2026,14,San Diego State,Boise State,moneyline,moneyline_dog,PASS,D,San Diego State,525.0,consensus,2026-11-29T16:58:10.921695+00:00,,,512.0,2026-11-29T21:35:17.562963+00:00
+2026,14,San Diego State,Boise State,moneyline,moneyline_dog,PASS,D,San Diego State,525.0,consensus,2026-11-29T16:58:10.921695+00:00,,,525.0,2026-12-01T05:57:26.228903+00:00
 2026,14,San Diego State,Boise State,total,total_model,AVOID,D,under,57.5,consensus,2026-11-29T16:58:10.921695+00:00,,,57.8,2026-11-29T21:35:17.562963+00:00
 2026,14,Texas Tech,Utah,spread,model_gap_late,AVOID,D,Texas Tech,2.5,consensus,2026-11-29T16:58:10.921695+00:00,,,2.5,2026-11-29T16:58:10.921695+00:00
 2026,14,Texas Tech,Utah,moneyline,moneyline_dog,PASS,D,Texas Tech,120.0,consensus,2026-11-29T16:58:10.921695+00:00,,,120.0,2026-11-30T21:28:23.613125+00:00
@@ -3876,15 +3876,15 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,North Texas,UTSA,spread,model_gap_late,AVOID,D,North Texas,7.5,consensus,2026-11-29T16:58:10.921695+00:00,,,7.2,2026-11-30T21:28:23.613125+00:00
 2026,14,North Texas,UTSA,moneyline,moneyline_dog,PASS,D,North Texas,230.0,consensus,2026-11-29T16:58:10.921695+00:00,,,247.0,2026-11-29T21:35:17.562963+00:00
 2026,14,North Texas,UTSA,total,total_model,AVOID,D,over,53.5,consensus,2026-11-29T16:58:10.921695+00:00,,,54.2,2026-11-30T21:28:23.613125+00:00
-2026,14,Louisiana Tech,Georgia Southern,spread,model_gap_late,AVOID,D,Georgia Southern,-3.2,consensus,2026-11-29T21:35:17.562963+00:00,,,-3.0,2026-11-30T21:28:23.613125+00:00
-2026,14,Louisiana Tech,Georgia Southern,moneyline,moneyline_fav,AVOID,D,Georgia Southern,-166.0,consensus,2026-11-29T21:35:17.562963+00:00,,,-159.0,2026-11-30T21:28:23.613125+00:00
+2026,14,Louisiana Tech,Georgia Southern,spread,model_gap_late,AVOID,D,Georgia Southern,-3.2,consensus,2026-11-29T21:35:17.562963+00:00,,,-2.5,2026-12-01T05:57:26.228903+00:00
+2026,14,Louisiana Tech,Georgia Southern,moneyline,moneyline_fav,AVOID,D,Georgia Southern,-166.0,consensus,2026-11-29T21:35:17.562963+00:00,,,-156.0,2026-12-01T05:57:26.228903+00:00
 2026,14,Louisiana Tech,Georgia Southern,total,total_model,AVOID,D,over,51.5,consensus,2026-11-29T21:35:17.562963+00:00,,,52.0,2026-11-30T21:28:23.613125+00:00
 2026,14,Toledo,Buffalo,spread,model_gap_late,AVOID,D,Buffalo,7.5,consensus,2026-11-29T21:35:17.562963+00:00,,,7.5,2026-11-29T21:35:17.562963+00:00
-2026,14,Toledo,Buffalo,moneyline,moneyline_dog,PASS,D,Buffalo,247.0,consensus,2026-11-29T21:35:17.562963+00:00,,,247.0,2026-11-29T21:35:17.562963+00:00
+2026,14,Toledo,Buffalo,moneyline,moneyline_dog,PASS,D,Buffalo,247.0,consensus,2026-11-29T21:35:17.562963+00:00,,,245.0,2026-12-01T05:57:26.228903+00:00
 2026,14,Toledo,Buffalo,total,total_model,AVOID,D,under,49.2,consensus,2026-11-29T21:35:17.562963+00:00,,,49.2,2026-11-29T21:35:17.562963+00:00
 2026,14,Indiana,UCLA,spread,model_gap_late,AVOID,D,UCLA,13.8,consensus,2026-11-29T21:35:17.562963+00:00,,,14.0,2026-11-29T22:12:56.737453+00:00
 2026,14,Indiana,UCLA,moneyline,moneyline_dog,PASS,D,UCLA,442.0,consensus,2026-11-29T21:35:17.562963+00:00,,,457.0,2026-11-30T21:28:23.613125+00:00
 2026,14,Indiana,UCLA,total,total_model,AVOID,D,over,39.5,consensus,2026-11-29T21:35:17.562963+00:00,,,38.2,2026-11-30T21:28:23.613125+00:00
-2026,14,North Dakota State,New Mexico,spread,model_gap_late,AVOID,D,New Mexico,-7.0,consensus,2026-11-30T21:28:23.613125+00:00,,,-7.0,2026-11-30T21:28:23.613125+00:00
+2026,14,North Dakota State,New Mexico,spread,model_gap_late,AVOID,D,New Mexico,-7.0,consensus,2026-11-30T21:28:23.613125+00:00,,,-7.2,2026-12-01T05:57:26.228903+00:00
 2026,14,North Dakota State,New Mexico,moneyline,moneyline_fav,AVOID,D,New Mexico,-270.0,consensus,2026-11-30T21:28:23.613125+00:00,,,-270.0,2026-11-30T21:28:23.613125+00:00
-2026,14,North Dakota State,New Mexico,total,total_model,AVOID,D,over,40.2,consensus,2026-11-30T21:28:23.613125+00:00,,,40.2,2026-11-30T21:28:23.613125+00:00
+2026,14,North Dakota State,New Mexico,total,total_model,AVOID,D,over,40.2,consensus,2026-11-30T21:28:23.613125+00:00,,,39.8,2026-12-01T05:57:26.228903+00:00
