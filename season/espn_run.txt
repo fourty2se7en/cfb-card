@@ -1,1 +1,1 @@
-weather nfl,fbs
+news nba,nhl,ncaam,ncaaw,nfl
