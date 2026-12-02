@@ -1,4 +1,4 @@
-ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 02 about 10:13 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 02 about 10:38 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
 Aaron Gordon|a2.5:h3.2x19a2.1x17 p12.5:h14.7x19a17.8x17 r5.5:h5.8x19a5.8x17 t1.5:h1.4x19a2.1x17
 Aaron Nesmith|a1.5:h1.7x19a2.1x26 p12.5:h14.2x19a13.5x26 r3.5:h5.2x19a3.4x26 t1.5:h2.2x19a2.5x26
 Aday Mara|a1.5:h0.0x0a0.0x0 p8.5:h0.0x0a0.0x0 r6.5:h0.0x0a0.0x0
