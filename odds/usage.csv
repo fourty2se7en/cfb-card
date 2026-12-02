@@ -4201,3 +4201,7 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-02T21:13:00Z,props_open,nfl,event_odds,200,5,19403
 2026-12-02T21:13:11Z,close,ncaaw,odds,200,3,19400
 2026-12-02T21:43:00Z,close,ncaaw,odds,200,3,19397
+2026-12-02T22:13:00Z,close,ncaam,odds,200,3,19394
+2026-12-02T22:13:00Z,close,ncaam,event_odds,200,4,19390
+2026-12-02T22:13:00Z,close,ncaaw,odds,200,3,19387
+2026-12-02T22:13:00Z,close,ncaaw,event_odds,200,1,19386
