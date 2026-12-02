@@ -1,0 +1,23 @@
+ESPN box scores 2026-27 totals, built Dec 02 about 7:08 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ATL|0.122,0.109,0.124,0.110|CJ McCollum(14g),Jock Landale(9g),Asa Newell(5g)
+BKN|0.155,0.094,0.127,0.141|Moritz Wagner(17g),Nolan Traore(14g)
+BOS|0.000,0.000,0.000,0.000|
+CHA|0.049,0.037,0.103,0.026|Dennis Schroder(9g),Kon Knueppel(1g)
+DAL|0.041,0.036,0.052,0.055|Sergio de Larrea(4g),Marcus Sasser(13g),Tobi Lawal(8g)
+DEN|0.017,0.031,0.014,0.034|Spencer Jones(11g)
+DET|0.181,0.112,0.238,0.112|Jalen Duren(2g),Cade Cunningham(15g),Ebuka Okorie(5g),Taurean Prince(3g)
+IND|0.044,0.023,0.077,0.055|Tyrese Haliburton(5g),Ben Sheppard(1g)
+LAC|0.007,0.017,0.004,0.000|Yanic Konan Niederhauser(5g)
+LAL|0.000,0.000,0.000,0.000|
+MEM|0.261,0.336,0.250,0.223|Cameron Boozer(16g),Zach Edey(16g),Jerami Grant(15g),GG Jackson(12g),Scotty Pippen Jr.(5g)
+MIL|0.123,0.165,0.192,0.134|Myles Turner(19g),Kasparas Jakucionis(18g)
+MIN|0.203,0.122,0.234,0.293|LaMelo Ball(19g),Anthony Edwards(4g),Jaylen Clark(12g)
+NOP|0.048,0.043,0.078,0.036|Dejounte Murray(9g)
+NYK|0.106,0.276,0.170,0.090|Josh Hart(16g),Andre Drummond(18g),Jordan Clarkson(13g)
+OKC|0.052,0.084,0.064,0.061|Chet Holmgren(3g),Jalen Williams(3g),Cason Wallace(3g),Jaylin Williams(9g)
+ORL|0.024,0.016,0.029,0.011|Paolo Banchero(2g)
+PHI|0.165,0.175,0.136,0.163|Jaylen Brown(16g),Dean Wade(15g)
+PHX|0.000,0.000,0.000,0.000|
+SAC|0.153,0.073,0.085,0.178|Zach LaVine(16g)
+SAS|0.151,0.114,0.233,0.191|Stephon Castle(22g)
+TOR|0.147,0.129,0.112,0.106|Kawhi Leonard(2g),RJ Barrett(14g)
