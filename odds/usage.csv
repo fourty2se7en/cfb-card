@@ -4251,3 +4251,11 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-02T23:13:00Z,close,ncaam,event_odds,200,4,19209
 2026-12-02T23:13:00Z,close,ncaam,event_odds,200,4,19205
 2026-12-02T23:13:00Z,close,ncaaw,odds,200,3,19202
+2026-12-02T23:43:00Z,close,nba,odds,200,3,19199
+2026-12-02T23:43:00Z,close,nba,event_odds,200,7,19192
+2026-12-02T23:43:00Z,close,nhl,odds,200,3,19189
+2026-12-02T23:43:00Z,close,nhl,event_odds,200,6,19183
+2026-12-02T23:43:00Z,close,ncaam,odds,200,3,19180
+2026-12-02T23:43:00Z,close,ncaam,event_odds,200,4,19176
+2026-12-02T23:43:00Z,close,ncaam,event_odds,200,4,19172
+2026-12-02T23:43:00Z,close,ncaaw,odds,200,3,19169
