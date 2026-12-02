@@ -1,4 +1,4 @@
-ESPN box scores 2026-27 totals, built Dec 02 about 7:08 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ESPN box scores 2026-27 totals, built Dec 02 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
 ATL|0.122,0.109,0.124,0.110|CJ McCollum(14g),Jock Landale(9g),Asa Newell(5g)
 BKN|0.155,0.094,0.127,0.141|Moritz Wagner(17g),Nolan Traore(14g)
 BOS|0.000,0.000,0.000,0.000|
