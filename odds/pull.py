@@ -197,7 +197,8 @@ def run(mode, only=None):
                 if cfg['periods'] and ok(RESERVE_PERIODS):
                     ev = per_event(sport, e['id'], cfg['periods'], 'close_periods', mode)
                     if ev: per += rows(ev, 'close_periods', sport)
-                if cfg['props'] and ok(RESERVE_PROPS):
+                # Dec 2 (Trina, A102): while odds/props_once.txt exists, props are read once per game (props_open) with no closing props.
+                if cfg['props'] and ok(RESERVE_PROPS) and not (ROOT / 'props_once.txt').exists():
                     ev = per_event(sport, e['id'], cfg['props'], 'close_props', mode, PROP_BOOKS)
                     if ev: pr += rows(ev, 'close_props', sport)
                 S['closed'][e['id']] = iso(NOW)
@@ -215,6 +216,8 @@ if __name__ == '__main__':
     # spends credits only when its first line carries the word "credits" (for example "props_now nfl credits").
     first = (ROOT / 'run.txt').read_text().splitlines()[0] if (ROOT / 'run.txt').exists() else ''
     optin = os.environ.get('GITHUB_EVENT_NAME') == 'push' and 'credits' in first.split()
+    if (ROOT / 'props_once.txt').exists() and m == 'props_open' and not (ROOT / 'pause.txt').exists():
+        RESERVE_PROPS = int(os.environ.get('PAUSE_PROPS_RESERVE') or 1000)   # Dec 2 (A102): props stop under 1,000 credits
     if (ROOT / 'pause.txt').exists() and not optin and m == 'props_open':
         # Nov 23 (Trina): props keep running during the pause. Each game's props are read once (props_open: 10:05, with
         # 1:45 and 3:15 passes for games posted late), about 90 credits a day; no props_now rereads and no closing props,

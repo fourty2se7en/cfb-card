@@ -1,0 +1,1 @@
+Dec 2 2026 (Trina, A102 option 2): props read once per game (props_open 10:05 with late passes), no closing props. Delete this file to restore closing props.
