@@ -1,0 +1,13 @@
+MTL: Hutson 28g 5-19-24 60sh s2:18 s3:10 s4:4 p15 g4 a13 pp6 | Suzuki 22g 10-11-21 58sh s2:18 s3:11 s4:6 p13 g10 a7 pp4 | Caufield 28g 12-9-21 84sh s2:21 s3:17 s4:10 p14 g8 a8 pp4 | Slafkovský 28g 3-12-15 61sh s2:19 s3:11 s4:4 p11 g3 a9 pp5
+PIT: Malkin 23g 9-14-23 52sh s2:14 s3:9 s4:4 p14 g9 a9 pp7 | Karlsson 27g 3-19-22 58sh s2:16 s3:8 s4:6 p17 g3 a16 pp9 | Novak 27g 10-9-19 49sh s2:15 s3:8 s4:3 p12 g8 a8 pp6 | Crosby 27g 6-11-17 54sh s2:17 s3:8 s4:3 p13 g4 a10 pp3 | Rakell 26g 9-6-15 68sh s2:21 s3:13 s4:6 p11 g8 a6 pp6
+STL: Thomas 27g 6-22-28 37sh s2:14 s3:3 s4:1 p16 g6 a15 pp7 | Holloway 27g 9-13-22 64sh s2:18 s3:11 s4:5 p15 g6 a11 pp4 | Neighbours 27g 5-16-21 43sh s2:11 s3:7 s4:4 p12 g4 a9 pp7 | Snuggerud 24g 14-6-20 53sh s2:16 s3:10 s4:3 p13 g12 a6 pp5 | McTavish 27g 9-6-15 60sh s2:14 s3:11 s4:8 p12 g8 a6 pp3 | Broberg 27g 8-11-19 56sh s2:13 s3:9 s4:5 p13 g8 a9 pp7
+TBL: Kucherov 26g 10-23-33 76sh s2:18 s3:13 s4:6 p18 g7 a14 pp11 | Guentzel 26g 15-17-32 67sh s2:17 s3:11 s4:6 p19 g10 a13 pp11 | Hagel 22g 13-12-25 84sh s2:18 s3:17 s4:10 p14 g8 a10 pp4 | Carlson 26g 7-14-21 61sh s2:13 s3:10 s4:7 p12 g6 a8 pp7
+UTA: Keller 28g 6-25-31 71sh s2:20 s3:13 s4:10 p20 g5 a19 pp18 | Cooley 25g 15-16-31 43sh s2:13 s3:8 s4:2 p19 g9 a15 pp15 | Sergachev 28g 7-19-26 69sh s2:22 s3:12 s4:7 p18 g7 a15 pp13 | Schmaltz 19g 9-11-20 48sh s2:14 s3:10 s4:3 p12 g8 a7 pp12 | Lee 29g 5-9-14 62sh s2:15 s3:12 s4:7 p12 g4 a9 pp1
+WPG: Connor 29g 22-16-38 121sh s2:29 s3:21 s4:16 p19 g17 a12 pp10 | Scheifele 29g 9-26-35 63sh s2:20 s3:11 s4:3 p19 g8 a17 pp10 | Vilardi 29g 7-15-22 59sh s2:21 s3:8 s4:2 p15 g5 a13 pp8 | Perfetti 29g 10-12-22 73sh s2:21 s3:14 s4:9 p15 g9 a8 pp10
+GOALIES (season: GS W-L-OT GAA SV%)
+MTL Fowler 17 10-4-3 2.44 .913; Dobes 11 4-5-2 3.59 .859
+PIT Silovs 16 6-9-1 3.28 .874; Murashov 11 3-7-1 3.38 .887
+STL Hofer 19 11-6-2 2.36 .919; Binnington 8 3-4-1 4.67 .851
+TBL Vasilevskiy 19 12-6-1 2.48 .899; Hildeby 7 4-2-1 3.40 .864
+UTA Vejmelka 18 9-7-2 3.04 .877; Cossa 11 6-4-1 3.37 .871
+WPG Skinner 20 9-6-4 3.11 .889; Daws 5 4-2-0 2.33 .912; Stevenson 4 1-3-0 3.61 .870

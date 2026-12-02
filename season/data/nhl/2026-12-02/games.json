@@ -1,0 +1,26 @@
+[
+ {
+  "id": 2026020445,
+  "away": "TBL",
+  "home": "MTL",
+  "start": "2026-12-03T00:30:00Z",
+  "venue": "Centre Bell",
+  "neutral": false
+ },
+ {
+  "id": 2026020446,
+  "away": "PIT",
+  "home": "STL",
+  "start": "2026-12-03T01:00:00Z",
+  "venue": "Enterprise Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020447,
+  "away": "WPG",
+  "home": "UTA",
+  "start": "2026-12-03T02:30:00Z",
+  "venue": "Delta Center",
+  "neutral": false
+ }
+]
