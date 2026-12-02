@@ -258,3 +258,11 @@ Backtest (review/fatigue_back_bt.py, output fatigue_back_bt.json; run `cd review
 - Goalie No. 1 tiebreak: PHI Vladar and Woll 11 starts each; saves in starts from review/ng.txt (Woll 293, Vladar 262), saves.py. Eight of ten starters are backups tonight (all but Saros and Hart): seven teams on the second night of a back to back.
 - Lines from the 6:38 AM Odds API read (no 7:09 opening read yet at run time). No player props (posted after 10:05; the 10:35 AM task makes them).
 - validate: not run here (main chat runs tools/validate.py on the hub download).
+
+## Dec 2 run (Wed, 3 games: TBL @ MTL 5:30 PM, PIT @ STL 6:00 PM, WPG @ UTA 7:30 PM Phoenix; run about 10:00 to 11:05 AM)
+
+- Work dir /home/claude/season/nhl/dec02 (copy of dec01c). Order: tools/inj1202.py, tools/gen1202.py (repo NHL data + ESPN DraftKings open_1413/now_1658, AN splits in w/an_raw.txt, sharp report in w/sharp_*.txt), tools/edit1202.py (GAMES, OUT, SR, NOTES), tier_flags.json regenerated from /tmp/hub meta (no alias keys), run1202.sh, nb/news_build_local.py, tools/fix1202.py (post process, no preview yesterday so changes cleared), lineups_build.py merge (TBL: Jansen Harkins fills Kucherov), experts.py build and patches.
+- review/ng.txt and dk.txt appended with Nov 30 and Dec 1 (repo ng_yday and dk files). sb, ah, sh2 still stop at Nov 14, so recheck and backtest.py are not run (B item).
+- Key absences in the model: TBL Kucherov and Hagel (out, ESPN feed, back about Dec 5); UTA Sergachev and Schmaltz (IR). Hedman and Cernak (TBL) notes only.
+- Card picks: MTL ML -135 (ML1_3 Strong), Over 5.5 TBL-MTL -125 (TOT2_3 Strong), PIT +1.5 -218 (PL1_SA Lean), Over 6.5 PIT-STL -105 (TOT2_2 Solid), Over 6.5 WPG-UTA +105 (TOT2_3 Strong). 14 would-be picks including FG Expert Consensus UTA -1.5 (Lean, off).
+- experts.py pick_patch only reached total picks; moneyline picks (MTL ML card) got no Experts line (Covers 2 for MTL, CBS 1 against). Check experts.py market matching for NHL moneyline.

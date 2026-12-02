@@ -268,3 +268,50 @@ Earlier decisions from the retired chat (game list from the official ESPN schedu
 - post_nov17.py: pick and game doc write-ups built from the run's data (model numbers, line moves, ESPN team stat ranks, last results), conflict text from tier status records, started games handled via STARTED env.
 - Standings: every conference (32, 363 teams) from the repo ESPN standings, plus the AP Top 25 group.
 - No Action Network, no experts, no period lines (The Odds API lists none for these games); ESPN injuries feed empty for these teams.
+
+## Nov 26 run (Run All Cards subagent, Thanksgiving, 11:17 AM read)
+- Nov 25 graded by the nightly GitHub step (NCAAW all 1-4 -3.09u, card 1-1 -0.09u); no switches. Nov 25 game docs marked final in the hub.
+- Season files: tools/mk_y.py + fill_y.py 2026-11-25, append.py 20261125 added 4 lined games and 43 box rows. Backtest +13 docs for Nov 25 (source "backtest Nov 26"); out_W.json 398 docs.
+- Slate: 18 games, 2 with an AP Top 25 team (Week 4 poll). WVU at ND (Nassau, 9:30 AM) tipped before the run: game doc with no picks. MINN vs MOST (Cancun, 4:30 PM): no line at ESPN DraftKings or Action Network at the read, so No pick; a no-line board row was added before build.py.
+- No card picks, no would-be picks. Action Network (Chrome): WVU-ND opener and line only, no splits; MINN-MOST nothing posted.
+- post_nov26.py (copy of post_nov25 that keeps a game doc for started games); fix26.py sets the WVU-ND closing line ND -7.5 and notes. Lineups from season/lineups_build.py; validate.py passes for ncaaw.
+- Standings not rewritten: the hub doc (Nov 20, all 32 conferences) is kept, since extra_hub.py builds only the slate's conferences.
+
+## Nov 27 run (Run All Cards subagent, 9:35 AM read)
+- Nov 26 had no graded NCAAW picks. Nov 26 game docs (MINN-MOST 89-54, WVU-ND 64-78) marked final in the hub.
+- Season files: tools/mk_y.py + fill_y.py 2026-11-26, append.py 20261126 added 2 lined games and 18 box rows. Backtest +5 docs for Nov 26 (source "backtest Nov 27"); out_W.json 403 docs.
+- Slate: 78 games, 10 with an AP Top 25 team (Week 4 poll). MARQ vs ILL (Nassau, 9:00 AM) tipped before the run: game doc, no picks. 5 lined (ESPN DraftKings, credit pause); VILL-LSU, ME-UK, PSU-BAY, ARMY-UNC, CIN-MINN had no line at the read (no-line board rows added before build.py).
+- extra_hub.py must get HUB_META=/tmp/hub/meta/ncaaw.json (its default path ../../hub/meta does not exist in the run folder; without it the tier flags are skipped).
+- Card: LOU -41.5 and JOES +34.5 (FG Model Spread, Strong tier on), Under 132.5 TCU-GT, Under 136.5 USC-JOES, Under 141.5 OKST-WASH (FG Neutral Site Under, Lean tier on). 5 would-be picks. post_nov27.py, fix27.py; card_override.json rerenders the page with the final card.
+- Action Network (Chrome): opener and line only for the 4 lined games it lists, no ticket or money splits, empty sharp report, no NCAAW expert picks for today's games.
+- Hub game docs were written without lineups (lineups in ../lu/ncaaw for the main chat's lineup step). Standings not rewritten (hub doc keeps all 32 conferences).
+
+## Nov 28 run (Run All Cards subagent, 7:45 AM read)
+- Nov 27 graded by the nightly GitHub step (NCAAW all 5-5 -0.41u, card 4-1 +2.64u); no switches. Nov 27 game docs marked final in the hub (status and final only).
+- Season files: tools/mk_y.py + fill_y.py 2026-11-27, append.py 20261127 added 9 lined games and 73 box rows. Backtest +28 docs for Nov 27 (source "backtest Nov 28").
+- BUG FIX (append.py): at neutral sites ESPN's final scoreboard can list home and away the other way round from the pre-game board (Nov 27 USC-JOES, OKST-WASH; Nov 23 VAN-ARIZ). append.py took the board spread as the y-row home's spread, so those rows had the wrong sign. append.py now flips the board spread when the board's home is the y-row's away team. Reran 20261123 and 20261127; Nov 23 ARIZ-VAN backtest docs regraded (5 changed, EFF_SPREAD dropped; they were ledger-only, pending_hub).
+- Slate: 78 games, 8 with an AP Top 25 team (Week 4 poll). No ESPN DraftKings line for any of them at 7:45 AM (no odds/data/ncaaw/2026-11-28 file; ESPN scoreboard and core odds empty in Chrome); Action Network shows only a DUKE-CONN opener (UConn -5.5), no splits. No-line board rows added before build.py; no card or would-be picks. The 1:43 PM read can fill lines for a second run.
+- post_nov28.py = post_nov27.py with the post folder and times changed; the Action Network note and stray location notes were fixed in the docs afterward.
+- Lineups from season/lineups_build.py (private hub copy); hub game docs written without lineups (ledger lineups_ncaaw/ for the main chat lineup step).
+
+## Dec 1 PREVIEW run (built Nov 30, 9:15 PM Phoenix; Run All Cards preview subagent)
+- AP Week 5 (Nov 30) is out in the repo rankings pull: same 25 teams as Week 4, new order. data/ap_poll.json W_week "Week 5", ap_history_w.json 2026-11-30.
+- Dec 1 slate: 23 games, 3 with an AP Top 25 team: BALL at #18 MD 4:30 PM, #8 IOWA at DRKE 5:00 PM, OMA at #22 NEB 6:00 PM. No line at ESPN DraftKings (ahead scoreboard) or Action Network at 9:15 to 9:18 PM; odds/data/ncaaw/2026-12-01 had not landed. No-line board rows added; no preview, card or would-be picks.
+- Repo had only scoreboard_ahead for Dec 1: a private overlay repo (dec01p/repo, ahead copied to scoreboard.json.gz, Nov 30 rankings, injuries, news, team stats) fed adapt_college.py, mk_parsed.py and news_build_local.py.
+- BUG FIX extra_hub.py gamelog(): opp_rank took the team's own rank (f[10] for a home team). Now the opponent's rank (f[9] when home, f[10] when away). Older hub game docs carry the wrong opp_rank in trends.games.
+- post_dec01p.py = post_nov30.py with preview no-pick text, preview/as_of flags, a no-line line_history entry, and the stray location note dropped.
+- Hub writes were refused by the permission classifier in this subagent: game docs and the run log are ledger-only (pending_hub).
+
+## Dec 1 CLOSE-OUT (Dec 1, 9:40 AM Phoenix; light close-out subagent, dec01c)
+- Lines: repo odds/data/ncaaw/2026-12-01 open_1413 and now_1620 (ESPN DraftKings, credit pause). MD -29.5 to -31.5, IOWA -28.5 to -31.5, NEB -42.5 to -44.5; totals flat. adapt_college.py run against /home/claude/cfb-card (real Dec 1 files now present); ap_poll.json prev restored.
+- Action Network (Chrome): openers match DK; no ticket or money splits, empty sharp report, no expert picks. Every fit logged as would-be (conflict "splits missing at close-out"), including the FG Spread Move 1+ Strong (on since the Dec 1 nightly) and FG Model Spread Strong fits on NEB -44.5 (same bet).
+- extra_hub.py needs the date as argv[1] (default is 2026-11-06). post_dec01c.py + fix_dec01c.py (history merge from the preview game docs, change entries, splits-missing no-pick text). sed fixed "both books" wording (one book under the pause).
+- Hub written: 6 would-be picks, 3 game docs (with lineups), runs/2026-12-01_ncaaw_preview and runs/2026-12-01_ncaaw. validate.py on a private hub copy: 0 FAIL.
+- Not done (light close-out): season files append for Nov 29/30, Nov 30 backtest docs, standings.
+
+## Dec 2 run (Run All Cards subagent, 9:58 AM read, A101 option 2)
+- A101 option 2 (Trina, Dec 2): NCAAW posts card picks without splits; line movement used in place of splits. Every pick Why opens with "No splits for women's games (A101): line movement used in place of splits." FG Spread Move 1+ posts (line move rule); its "under 50% of tickets" filter cannot be checked and passes when splits are missing, as the live code always did. No rule fit today needed a ticket or money split, so nothing was held for splits.
+- Season files: tools/mk_y.py + fill_y.py + append.py for 2026-11-30 (2 lined, 15 box) and 2026-12-01 (3 lined, 16 box). Backtest +14 docs (Nov 30 and Dec 1, source "backtest Dec 2"). backtest.py: skips meta-only rules not in rules.RULES (EXPERT_CONSENSUS crashed it).
+- 7 AP Top 25 games, all 4:30 PM or later (none at 10 AM). ESPN DraftKings open_1443, now_1658. Action Network: openers and lines (match DK signs), splits N/A, sharp report stale (Dec 1), no expert picks; Covers /picks/ncaaw does not load; CBS, VSiN, ESPN none.
+- Card: CONN -36.5 and OSU -41.5 (FG Spread Move 1+ Strong; FG Model Spread Strong same bet, logged as shadow with same_bet_as and conflict "Same bet as the card pick", card doc carries rules[]), MISS +1.5 and MINN -29.5 (FG Model Spread Strong), Under 148.5 LSU-UNC (FG Early Under vs Open Solid). 13 would-be.
+- post_dec02.py (from post_dec01c: Moneyline write-up branch, same bet handling, EARLY_* opener sentence) + fix_dec02.py (one book wording, same bet model line, LSU-UNC Against, splits missing entries). Hub game docs written without lineups (ledger lineups_ncaaw for the main chat lineup step). validate.py on private copy: 0 FAIL. Standings not rewritten.

@@ -1,10 +1,12 @@
 {
- "_about": "QB status per team. qb1_out true only when two sources agree. Updated Wed Nov 11 for the trade deadline (transactions.json). SEA: Darnold ruled out, Lock starts (FOX 13 Seattle Nov 9 plus seahawks.com). BAL: Lamar Jackson out, Jacoby Brissett (traded from ARI Nov 6) starts (NFL.com Nov 9, Minter; ClutchPoints). ARI: Minshew to IR (elbow), rookie Carson Beck starts (Washington Post Nov 10, azfamily Nov 11). MIN: Kirk Cousins acquired from LV Nov 10, expected starter over Murray (hamstring) (CBS Minnesota Nov 10, NFL.com and Heavy Nov 11). LV: Cousins traded, Fernando Mendoza starts (NFL.com Nov 10, DK Network Nov 10). MIA: Malik Willis to IR (groin), Kyle McCord starts (ESPN and Yahoo Nov 10). pts_off: points off the team in the model (default signals.json qb_out_pts 3.0, the fitted QB change value); MIN uses the trade rule in transactions.py (new starter better rated than the starter he replaces, half credit in his first week). Nov 12: WAS Daniels and NYG McCarthy confirmed for Thursday (official report plus team and Field Level Media news). Nov 13: MIN Cousins named by two sources (CBS Minnesota, NFL Network Rapoport), status Confirmed; SEA Lock Questionable (elbow, oblique).",
+ "_about": "QB status per team. qb1_out true only when two sources agree. Updated Wed Nov 11 for the trade deadline (transactions.json). SEA: Darnold ruled out, Lock starts (FOX 13 Seattle Nov 9 plus seahawks.com). BAL: Lamar Jackson out, Jacoby Brissett (traded from ARI Nov 6) starts (NFL.com Nov 9, Minter; ClutchPoints). ARI: Minshew to IR (elbow), rookie Carson Beck starts (Washington Post Nov 10, azfamily Nov 11). MIN: Kirk Cousins acquired from LV Nov 10, expected starter over Murray (hamstring) (CBS Minnesota Nov 10, NFL.com and Heavy Nov 11). LV: Cousins traded, Fernando Mendoza starts (NFL.com Nov 10, DK Network Nov 10). MIA: Malik Willis to IR (groin), Kyle McCord starts (ESPN and Yahoo Nov 10). pts_off: points off the team in the model (default signals.json qb_out_pts 3.0, the fitted QB change value); MIN uses the trade rule in transactions.py (new starter better rated than the starter he replaces, half credit in his first week). Nov 12: WAS Daniels and NYG McCarthy confirmed for Thursday (official report plus team and Field Level Media news). Nov 13: MIN Cousins named by two sources (CBS Minnesota, NFL Network Rapoport), status Confirmed; SEA Lock Questionable (elbow, oblique). Nov 20 (r2): PHI Joe Milton III confirmed starter (Hurts IR); MIN Cousins now the QB1 (no QB change points); BAL, ARI, LV, MIA backups Expected for Week 11. Nov 23 (MNF r2): WAS Daniels Confirmed (no designation on the final Week 11 report, ESPN feed Active). Nov 25 (Week 12): PIT Rodgers absent, Rudolph starts Fri (ESPN injury feed citing Tom Pelissero, Nov 25; one source, Expected). NE Maye out (fibula), DeVito named starter (ESPN Mike Reiss, Vrabel Nov 23-24). IND Richardson named starter going forward (Steichen, Nov 20). LAC Herbert and SEA Darnold Questionable (kept as starters, props held). ARI Beck Questionable, Johnson expected again. Nov 26 (Thanksgiving): PIT released Aaron Rodgers Nov 25 (ESPN transactions) and Rudolph starts Friday (ESPN injury feed): two sources, Confirmed. PHI Milton starts at Dallas (ESPN feed, McKee healthy backup; A to Z Sports Nov 26). SF Purdy Questionable (ankle, no practice Wed, The Athletic via ESPN). SEA Darnold full practice Wed. ARI Josh Johnson preparing to start (LaFleur, Cardinals site via ESPN). LAC Herbert concussion, no practice Wed. Dec 1 preview (Week 13, built Mon Nov 30 9:15 PM Phoenix): no Week 13 practice reports yet (first report Tue Dec 1 for TNF, Wed Dec 2 for Sunday); every carried starter is Expected unless noted. CLE: Deshaun Watson season-ending knee injury (fractured tibial plateau), Shedeur Sanders named starter by Todd Monken (ESPN injury feed Nov 30 citing Monken and the Browns' official site; ESPN news Nov 30, NFL Network): two sources, Confirmed. ARI: QB week-to-week after Josh Johnson was benched for Kedon Slovis Nov 29 (ESPN Nov 30): starter not named, ARI pass and receiving props held. SEA: Macdonald noncommittal on Darnold (ESPN Brady Henderson Nov 30). CIN Burrow, NO Shough, CHI Williams Questionable (ESPN feed Nov 30, Nov 26).",
  "PHI": {
   "qb1": "Jalen Hurts",
   "qb1_out": true,
-  "starter": "Tanner McKee",
-  "note": "out for the season, blood clots (notes.json Oct 27; McKee started the Oct 26 Monday game). McKee Questionable (rib, limited) on the Week 9 report"
+  "starter": "Joe Milton III",
+  "note": "Hurts on IR (blood clots). Joe Milton III starts at Dallas on Thanksgiving (ESPN injury feed Nov 26: Milton active, McKee full participant as backup; A to Z Sports Nov 26 preview of Milton vs his former team). Confirmed.",
+  "depth": "QB3",
+  "status": "Expected"
  },
  "BAL": {
   "qb1": "Lamar Jackson",
@@ -12,30 +14,32 @@
   "starter": "Jacoby Brissett",
   "note": "Lamar Jackson out (thumb, IR). Jacoby Brissett, acquired from Arizona Nov 6, expected to start Week 10 (NFL.com Nov 9, coach Jesse Minter; ClutchPoints). Fagnano started Week 9; Huntley (toe) out for the season.",
   "depth": "QB2",
-  "status": "Confirmed"
+  "status": "Expected"
  },
  "SEA": {
   "qb1": "Sam Darnold",
-  "qb1_out": true,
-  "starter": "Drew Lock",
-  "note": "Darnold (quad) out for Week 10, expected back Week 12 (ESPN Nov 10; FOX 13 Seattle Nov 9). Drew Lock starts but is Questionable (right elbow and oblique), limited Thursday (seahawks.com, John Boyle, Nov 13); Jalen Milroe is next."
+  "qb1_out": false,
+  "starter": "Sam Darnold",
+  "depth": "QB1",
+  "status": "Expected",
+  "note": "Darnold (quadriceps) practiced fully Wednesday (Seahawks official site via ESPN feed, Nov 26); expected to start Sunday at San Francisco. Nov 27: Darnold (quadriceps) carries no designation for Sunday (Gregg Bell, KJR, via ESPN feed Nov 27). Nov 30: after nine sacks and two interceptions in the 20-17 loss to San Francisco, coach Mike Macdonald was noncommittal on Darnold keeping the job (ESPN, Brady Henderson, Nov 30). Drew Lock is the backup. Dec 1: Macdonald said Monday that Darnold remains the starter (Curtis Crabtree, FOX 13 Seattle, via ESPN feed); Drew Lock went on IR (elbow) and Jalen Milroe is QB2 (Seahawks official site, Dec 1)."
  },
  "MIN": {
   "qb1": "Kyler Murray",
   "qb1_out": true,
   "starter": "Kirk Cousins",
   "depth": "QB1",
-  "pts_off": -1.1,
-  "note": "Kirk Cousins acquired from Las Vegas Nov 10 and expected to start at Green Bay (CBS Minnesota Nov 10; NFL Network, Ian Rapoport, Nov 13). Murray (hamstring) Doubtful and did not practice; Wentz (ankle) limited, Questionable. Cousins is rated 69 against Murray 33, worth about 1.1 points to Minnesota at half credit in his first week.",
-  "status": "Confirmed"
+  "pts_off": -2.2,
+  "status": "Expected",
+  "note": "Kirk Cousins, acquired from Las Vegas Nov 10, starts again (second week with Minnesota). Rated 69 against Murray 33, worth about 2.2 points to Minnesota at full credit after his first week. Week 12: Kyler Murray listed Questionable (ESPN feed Nov 24); Cousins remains the starter. Nov 27: Murray (hamstring) limited Thursday (ESPN feed Nov 27)."
  },
  "ARI": {
   "qb1": "Gardner Minshew",
   "qb1_out": true,
   "starter": "Carson Beck",
-  "depth": "QB3",
-  "note": "Minshew (elbow, likely season ending) placed on IR Nov 10; rookie Carson Beck makes his first start (Washington Post Nov 10, azfamily Nov 11). Season starter Jacoby Brissett was benched, then traded to Baltimore Nov 6.",
-  "status": "Confirmed"
+  "depth": "QB2",
+  "note": "Coach Mike LaFleur said Wednesday that Josh Johnson is preparing to start Sunday vs Washington because of Carson Beck's back injury (Cardinals official site via ESPN feed, Nov 26). Minshew on IR; Arizona claimed Kedon Slovis Nov 25. Nov 27: Beck (back) was a non-participant Thursday (Darren Urban, Cardinals official site, via ESPN feed Nov 27); Johnson still expected. Nov 27: coach Mike LaFleur ruled Beck (back) out for Sunday; Josh Johnson starts (Darren Urban, Cardinals official site, and Josh Weinfuss, ESPN, Nov 27). Nov 30: Johnson (7 of 16, 66 yards, 3 INT) was benched for Kedon Slovis in the 27-17 loss to Washington; the Cardinals call the QB spot week-to-week and have not named a Week 13 starter (ESPN, Nov 30). Carson Beck (back) still Out on the ESPN feed. Dec 1: coach Mike LaFleur said Monday that Carson Beck (back) starts Sunday against Philadelphia if healthy, and Kedon Slovis starts if Beck cannot (Josh Weinfuss, ESPN, via ESPN feed Nov 30). Starter not settled; Arizona passing and receiving props held.",
+  "status": "Questionable"
  },
  "LV": {
   "qb1": "Kirk Cousins",
@@ -43,7 +47,7 @@
   "starter": "Fernando Mendoza",
   "depth": "QB2",
   "note": "Season starter Kirk Cousins traded to Minnesota Nov 10; No. 1 pick Fernando Mendoza named the starter (NFL.com Nov 10; DK Network Nov 10).",
-  "status": "Confirmed"
+  "status": "Expected"
  },
  "MIA": {
   "qb1": "Malik Willis",
@@ -51,22 +55,111 @@
   "starter": "Kyle McCord",
   "depth": "QB2",
   "note": "Malik Willis placed on IR Nov 10 (groin, out at least four games); Kyle McCord makes his first NFL start (ESPN and Yahoo Sports, Nov 10).",
-  "status": "Confirmed"
+  "status": "Expected"
  },
  "WAS": {
   "qb1": "Jayden Daniels",
   "qb1_out": false,
   "starter": "Jayden Daniels",
   "depth": "QB1",
-  "status": "Confirmed",
-  "note": "Daniels (left elbow) full participant all week, no game designation (official report via giants.com Nov 11). Only Out: C Lucas Patrick (concussion), TE Colson Yankoff (knee). WR Treylon Burks (foot) DNP Wednesday, no designation."
+  "status": "Expected",
+  "note": "Week 11 final report (Sat Nov 21): no injury designation; ESPN injury feed lists him Active (Nov 23). Starts Monday."
  },
  "NYG": {
   "qb1": "J.J. McCarthy",
   "qb1_out": false,
   "starter": "J.J. McCarthy",
   "depth": "QB1",
+  "status": "Expected",
+  "note": "Week 12: McCarthy started Nov 22 vs Jacksonville; no designation."
+ },
+ "PIT": {
+  "qb1": "Aaron Rodgers",
+  "qb1_out": true,
+  "starter": "Mason Rudolph",
+  "depth": "QB2",
+  "status": "Expected",
+  "note": "Pittsburgh released Aaron Rodgers on Nov 25 (ESPN transactions) and Mason Rudolph starts Friday vs Denver and could stay atop the depth chart for the rest of the season (ESPN injury feed, Nov 26). Two sources, Confirmed."
+ },
+ "NE": {
+  "qb1": "Drake Maye",
+  "qb1_out": true,
+  "starter": "Tommy DeVito",
+  "depth": "QB2",
+  "status": "Expected",
+  "note": "Drake Maye fractured his right fibula in Week 10 and remains out; coach Mike Vrabel named Tommy DeVito the starter (ESPN, Mike Reiss, Nov 23-24; ESPN injury report lists Maye Out)."
+ },
+ "IND": {
+  "qb1": "Daniel Jones",
+  "qb1_out": true,
+  "starter": "Anthony Richardson",
+  "depth": "QB2",
+  "status": "Expected",
+  "pts_off": 1.5,
+  "note": "Coach Shane Steichen announced Nov 20 that Anthony Richardson is the starter moving forward (ESPN feed). A benching, not an injury: the model moves 1.5 points (half the QB1 out value, no fitted value for a benching)."
+ },
+ "LAC": {
+  "qb1": "Justin Herbert",
+  "qb1_out": true,
+  "starter": "DJ Uiagalelei",
+  "depth": "QB2",
+  "status": "Expected",
+  "note": "Herbert entered the concussion protocol after the Nov 22 loss to the Jets (The Athletic, Noah Furtado, via ESPN feed Nov 23). Kept as the starter until ruled out; Chargers pass and receiving props held. Nov 26: Harbaugh said Herbert (concussion) would not practice Wednesday (The Athletic via ESPN feed). Nov 27: Herbert (concussion) was a non-participant in Thursday's practice (ESPN injury feed Nov 27); still Questionable, props held. Nov 27: Herbert (concussion) ruled out for Sunday; DJ Uiagalelei starts against New England (Mike Garafolo, NFL Network, and ESPN injury feed Nov 27). Chargers signed Jake Browning to the active roster Nov 26. Dec 1: Harbaugh said Herbert (concussion) is still in protocol and Uiagalelei starts Sunday at Tampa Bay if Herbert does not clear (Noah Furtado, The Athletic, via ESPN feed Dec 1)."
+ },
+ "GB": {
+  "qb1": "Jordan Love",
+  "qb1_out": false,
+  "starter": "Jordan Love",
+  "depth": "QB1",
+  "status": "Expected",
+  "note": "No injury designation on the Packers final report for Wednesday (ESPN feed, packers.com Wes Hodkiewicz); Love is listed Active."
+ },
+ "LA": {
+  "qb1": "Matthew Stafford",
+  "qb1_out": false,
+  "starter": "Matthew Stafford",
+  "depth": "QB1",
+  "status": "Expected",
+  "note": "Not on the Rams injury report for Wednesday (ESPN feed, Rams official site); starts."
+ },
+ "SF": {
+  "qb1": "Brock Purdy",
+  "qb1_out": true,
+  "starter": "Mac Jones",
+  "depth": "QB2",
+  "status": "Expected",
+  "note": "Purdy did not practice Wednesday (ankle) (The Athletic, Vic Tafur, via ESPN feed Nov 26). Kept as the starter until ruled out; San Francisco pass and receiving props held. Nov 27: Purdy (ankle) was a non-participant again on Thursday's report (Eric Branch, San Francisco Chronicle, via ESPN feed Nov 27); still Questionable, props held. Nov 27: coach Kyle Shanahan ruled Purdy (ankle) out for Sunday and announced Mac Jones will start (Jennifer Lee Chan, NBC Sports Bay Area, and ESPN injury feed Nov 27). Pass and receiving props follow Jones. Dec 1: Shanahan said Purdy (ankle) 'had a good weekend' and the team will see Wednesday whether he returns to practice (Matt Barrows, The Athletic, via ESPN feed Nov 30); Mac Jones stays the expected starter until Purdy is cleared."
+ },
+ "CLE": {
+  "qb1": "Deshaun Watson",
+  "qb1_out": true,
+  "starter": "Shedeur Sanders",
+  "depth": "QB2",
   "status": "Confirmed",
-  "note": "McCarthy (hip) full participant Tue and Wed, no game designation (official report via giants.com Nov 11; Field Level Media Nov 9: Harbaugh says he will play). RB Cam Skattebo (hamstring) full participant, no designation, expected back as lead back (Fantasy Footballers Nov 10). LB Malik Harrison Questionable."
+  "note": "Deshaun Watson fractured his left tibial plateau with ligament damage Nov 29 vs Las Vegas and is out for the season (Browns official site, Kelsey Russo, via ESPN feed Nov 30; ESPN and NFL Network sources Nov 30). Coach Todd Monken confirmed Shedeur Sanders takes over as the starter (ESPN injury feed Nov 30)."
+ },
+ "CIN": {
+  "qb1": "Joe Burrow",
+  "qb1_out": false,
+  "starter": "Joe Burrow",
+  "depth": "QB1",
+  "status": "Questionable",
+  "note": "Burrow (ankle) Questionable on the ESPN feed: Zac Taylor said Nov 30 he will be 'pretty sore' after the 19-9 win over New Orleans; no practice report yet. Joe Flacco is the backup."
+ },
+ "NO": {
+  "qb1": "Tyler Shough",
+  "qb1_out": true,
+  "starter": "Spencer Rattler",
+  "depth": "QB2",
+  "status": "Expected",
+  "note": "Tyler Shough is out indefinitely with a separated right shoulder (significant AC joint injury) from the Nov 30 loss to Cincinnati, about six weeks (ESPN, Adam Schefter, Dec 1). Spencer Rattler is in line to start Sunday against Green Bay (ESPN injury feed Dec 1); Zach Wilson was the emergency third quarterback. Two sources."
+ },
+ "CHI": {
+  "qb1": "Caleb Williams",
+  "qb1_out": false,
+  "starter": "Caleb Williams",
+  "depth": "QB1",
+  "status": "Expected",
+  "note": "Williams listed Questionable on the ESPN feed after the Thanksgiving win at Detroit; he called it a bruised abdomen and said he is fine (Chicago Sun-Times, Nov 26)."
  }
 }

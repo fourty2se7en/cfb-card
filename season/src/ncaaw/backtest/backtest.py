@@ -78,7 +78,7 @@ for g in G:
     proj = rh - ra + (0 if g['neutral'] else R.HCA)
     S = R.signals(g, dict(proj=proj, rest_h=dh, rest_a=da, form_h=fh, form_a=fa, avgm_h=ah, avgm_a=aa, lastm_h=lh, lastm_a=la))
     for rk in (FAM if T25.row_in_scope(g['hr'], g['ar'], LG) else []):
-        if R.RULES[rk].get('lg', LG) != LG: continue
+        if rk not in R.RULES or R.RULES[rk].get("lg", LG) != LG: continue   # Dec 2: skip meta-only rules (EXPERT_CONSENSUS)
         for c in R.candidates(g, S, {rk: dict(on=True, variant=VAR[rk])}):
             res = R.grade(c, g); M = S['M']
             inp = dict(variant=VAR[rk], spread_open_home=g['o1'], spread_close_home=g['c1'], total_open=g['t1o'], total_close=g['t1c'], ml_home=g['mlh'], ml_away=g['mla'],

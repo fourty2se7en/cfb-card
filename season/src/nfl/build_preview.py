@@ -50,7 +50,7 @@ def tot_items(g, sd): return [item(z, 'Total') for z in g['sig_tot'].get(sd, [])
 
 def tier_state(rule_key, tier):
     r = MR.get(rule_key, {}); t = (r.get('tiers') or {}).get(tier)
-    if t is None: return False, 'no status record yet, off until 2 green pick days (Nov 13 rule)', None   # Nov 13 A36/A37
+    if t is None: return False, 'no status record yet; it turns on at 10 graded picks with green units (A58)', None   # Nov 13 A36/A37
     return bool(t.get('on')), ('upgraded tier' if t.get('upgraded') else 'turned off tier' if t.get('downgraded') or not t.get('on') else 'tier on'), t
 def rec_txt(x):
     if not x: return None
@@ -87,6 +87,10 @@ def move_sentence(m, with_pts=True):
     t = m['team']; o = other_team(m); pn = POSN.get(m['pos'], m['pos'])
     if m['move'].startswith('Acquired'): s_ = f"{Ncap(t)} added {pn} {m['player']} from {N(o)} on {dtxt(m['date'])}"
     elif m['move'].startswith('Traded'): s_ = f"{Ncap(t)} traded {pn} {m['player']} to {N(o)} on {dtxt(m['date'])}"
+    elif m['move'].startswith('Signed'): s_ = f"{Ncap(t)} signed {pn} {m['player']} on {dtxt(m['date'])}"
+    elif m['move'].startswith('Released'): s_ = f"{Ncap(t)} released {pn} {m['player']} on {dtxt(m['date'])}"
+    elif m['move'].startswith('Activated'): s_ = f"{Ncap(t)} activated {pn} {m['player']} from IR on {dtxt(m['date'])}"
+    elif m['move'].startswith(('Out ', 'Meniscus')): s_ = f"{Ncap(t)} lost {pn} {m['player']} on {dtxt(m['date'])}, {m['move'][0].lower() + m['move'][1:]}"
     else: s_ = f"{Ncap(t)} put {pn} {m['player']} on IR on {dtxt(m['date'])}"
     i = radj_item(m)
     if m.get('already_in_data'): return s_ + ', a move our ratings already carry'
@@ -116,7 +120,7 @@ def game_trade_lines(g, k=2):
     qs = [qb_line(t) for t in (a, h) if INJ.get(t, {}).get('qb1_out') and any(m['slot'] == 'QB' for m in TRX if m['team'] == t)]
     ms = sorted([m for t in (a, h) for m in nonqb(t)], key=lambda m: -move_weight(m))
     out = [x + '.' for x in qs] + [move_sentence(m) + '.' for m in ms if not m.get('already_in_data') or not ms[0:1] or m is ms[0]]
-    if not out: return ["Neither team made a trade or put a starter on IR in the trade deadline window (Oct 27 to Nov 11)."]
+    if not out: return ["Neither team made a trade or put a starter on IR in the roster moves tracked since Oct 27."]
     return out[:k]
 def total_trade_line(g):
     a, h = g['away'], g['home']; tt = round(RADJ.get(a, {}).get('tot', 0) + RADJ.get(h, {}).get('tot', 0), 1)
@@ -134,7 +138,7 @@ def qb_for(t):
     if q and not q.get('qb1_out') and q.get('status') == 'Confirmed':   # Nov 12: official report plus team news agree
         return dict(name=q['qb1'], depth='QB1', status='Confirmed', note=q.get('note', ''), source='official injury report plus team news (two sources)')
     if q and not q.get('qb1_out'):
-        return dict(name=q['qb1'], depth='QB1', status='Questionable', note=q.get('note', ''), source='team news; official Week 10 report pending')
+        return dict(name=q['qb1'], depth='QB1', status='Questionable', note=q.get('note', ''), source='team news; official Week 11 report pending')
     return None
 def proj_scores(g):
     m, tot = g['our_margin'], g['our_total']
@@ -171,7 +175,8 @@ def qb_line(t):
         arr_txt = f" (acquired from {N(other_team(arr))} on {dtxt(arr['date'])})" if arr else ''
         return f"{Ncap(t)} {V(t, 'starts', 'start')} {q['starter']}{arr_txt}{how}, which costs them about {po:g} points in our numbers"
     if q and not q.get('qb1_out') and q.get('status') == 'Confirmed': return None
-    if q and not q.get('qb1_out'): return f"{Ncap(t)}'s starter {q['qb1']} is not confirmed for this game (hamstring); our numbers still use him"
+    if q and not q.get('qb1_out') and q.get('status') == 'Questionable': return f"{q['qb1']} is listed Questionable this week for {N(t)}; our numbers still use him"
+    if q and not q.get('qb1_out'): return None   # Dec 2: Expected starters with no designation get no sentence (was a fixed 'hamstring' text)
     return None
 
 def form_line(t, g):
@@ -277,7 +282,7 @@ def plain_none_total(g, GS):
 def trade_none(g, total=False):
     a, h = g['away'], g['home']
     ms = [m for t in (a, h) for m in team_moves(t)]
-    if not ms: return "Neither team made a trade or put a starter on IR in the trade deadline window (Oct 27 to Nov 11)."
+    if not ms: return "Neither team made a trade or put a starter on IR in the roster moves tracked since Oct 27."
     key = sorted(ms, key=lambda m: -move_weight(m))[0]
     o = other_team(key)
     nm = (f"{key['player']} going on IR" if key['move'] == 'IR' else f"the {key['player']} trade {'from' if key['move'].startswith('Acq') else 'to'} {N(o)}")
@@ -338,7 +343,7 @@ for g in S['games']:
     for s_, t in (('away', a), ('home', h)):
         q = qb_for(t) or dict(name=next((r['player'] for r in LINEUPS[t] if r['pos'] == 'QB'), None), depth='QB1',
                               status='Confirmed' if t in INJR else 'Expected',
-                              note=('Full practice on the first Week 10 report' if t in INJR else 'Season starter; no injury designation (official Week 10 report not out yet)'),
+                              note=('Full practice on the first Week 11 report' if t in INJR else 'Season starter; no injury designation (official Week 11 report not out yet)'),
                               source=('official injury report (nflverse)' if t in INJR else 'nflverse snap counts and depth chart'))
         doc['qbs'][s_] = q
     adj = []
@@ -368,7 +373,7 @@ for g in S['games']:
     for x_ in doc['transactions']:
         lab = 'Trade' if x_['move'].startswith(('Acquired', 'Traded')) else 'Roster move'
         doc['notes'].append(f"{lab}: {x_['team']} {x_['pos']} {x_['player']} {x_['move']} ({dtxt(x_['date'])}), {x_['role_now'].lower()} this week; model {x_['model_effect']}.")
-    if not doc['transactions']: doc['notes'].append('Trade: neither team made a trade or put a starter on IR between Oct 27 and Nov 11.')
+    if not doc['transactions']: doc['notes'].append('Trade: neither team made a trade or put a starter on IR since Oct 27 (moves tracked through Dec 2).')
     for t in (a, h):
         for r in LINEUPS[t]:
             if r['status'] in ('Out', 'Doubtful') and r['pos'] != 'QB':

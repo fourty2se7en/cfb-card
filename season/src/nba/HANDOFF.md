@@ -244,3 +244,73 @@ season-cards SKILL.md:
 - Graded Nov 16 (106 docs, CLV from the Odds API close via clv13 with repo paths): card games 2-1 +0.71u, prop card 17-19-2 -3.38u, would-be games 15-12 +0.28u, prop would-be 18-19-1 -2.30u.
 - Tier rebuild (TODAY 2026-11-17, meta nba v42): PROP_ASSISTS_OVER Solid and PROP_REBOUNDS_OVER Solid turn on. Every game rule tier stays off (A58 minimum 20). Today's posted props stay as posted.
 - Today: 15 would-be game docs, no card game picks. Backtest: 3 Nov 16 FAV_ML docs added.
+
+## 17. Nov 25 run (Run All Cards subagent, about 11:25 AM to 12:30 PM Phoenix, first tip 3:00 PM; folder /home/claude/season/nba/nov25)
+
+- Inputs: season/adapt_nba.py through the B184 wrapper (/home/claude/season/w24/adapt_nba_fix.py). Credit pause: ESPN DraftKings lines (open 7:13 AM for picks and prices, latest 11:23 AM for moves).
+- Data fix: the ESPN DraftKings open for MIN @ OKC had the spread signs swapped (MIN -9.5 with MIN +275); set by hand to MIN +9.5 -118 / OKC -9.5 -102 in t222.txt and dk_raw.txt.
+- Action Network splits, sharp report (sharp report market select is a <select>; set it with the native value setter) and expert picks (game page __NEXT_DATA__ experts, game markets only) read in Chrome; files in nov25/an/.
+- Season files: Nov 24 appended (fill_fix.py wraps season_fill.py with the B184 merge-by-key read). ratings 11/24 from the repo, rescaled.
+- BUG FIXED: season_fill.py wrote the AWAY spread (and away price before home price) in the first block field, while season_build.py reads the HOME spread then home price, away price. Every espn_odds and an_odds row from Nov 15 to Nov 24 was sign flipped (73 and 146 blocks); fixed in place (backups w/espn_odds.bak, w/an_odds.bak) and season_fill.py fixed. Re-check, backtest and newrules replays of spread rules for Nov 15 to 24 were wrong before this.
+- Backtest replay: 16 new doc ids (Oct 25 to Nov 24 catch-up), ledger only (pending_hub). 6 older hub backtest docs no longer replay (left alone).
+- Every game rule tier is off (A58 minimum 20), so every fit is a would-be pick: 37 docs. Props: the 10:35 task logged 114 (all 9 games); no props added.
+- Hub writes: 22 expert docs, 3 Nov 24 game finals. Games (9), would-be picks (37), standings and backtest (16) are ledger only with pending_hub: true (too large to write by hand; page fills from snapshots).
+
+## 18. Nov 26 preview run (Thanksgiving, no NBA games; preview of Fri Nov 27; folder /home/claude/season/nba/nov26)
+
+- Lines: no odds/data/nba/2026-11-27 in the repo; built privately with season/espn_lines.py --file scoreboard_ahead (nov26/repo mirror, never in the shared repo). 5 of 11 games had DraftKings lines (MIA-NYK, PHI-IND, ATL-BOS, LAL-SAS, DEN-UTA). The ESPN open spreads for MIA-NYK and LAL-SAS had swapped signs (fixed by hand), same bug as MIN-OKC Nov 25 (also fixed in season/espn_odds and an_odds Nov 25 rows).
+- The 6 no-line games ran with Action Network consensus numbers as a model-only stand-in (NO_T222), then fix27.py stripped lines and picks: game docs say No pick yet.
+- Season files: Nov 25 appended (neutral splits), ratings 11/25 from the repo rescaled x1.0196/x0.9740. Repo matchup_raw now names "Trail Blazers" and drops the 2025-26 row: nov25 2025-26 row reused, name mapped to Blazers. Repo player_logs format changed; lineups from w/plogs.py.
+- Preview pipeline: w/setup27.py, w/run27.sh, w/fix27.py (pick docs to sports/nba/preview with as_of 2026-11-26, game docs with preview, pick_history, line_history, news, move_why). The sport page was not republished (render.py still shows legacy card picks and texas222 labels; misleading for a preview).
+
+## 19. Nov 27 game day run (Run All Cards subagent, about 9:40 to 10:30 AM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/nov27)
+
+- Inputs: season/adapt_nba.py through /home/claude/season/w24/adapt_nba_fix.py (open_1413 for picks, now_1635 for moves). ESPN DraftKings opener spread signs swapped again for MIA-NYK and LAL-SAS (fixed by hand in t222.txt and dk_raw.txt against the moneyline).
+- Action Network: splits from api.actionnetwork.com publicbetting (book 15 consensus, book 30 open) in Chrome; sharp report through the market <select> (first grab right after load reads all grey: set the select, wait 4 s); experts from each game page __NEXT_DATA__ (game.experts[].picks, period game, no player props).
+- Sportradar win chances read (SR in model.py). INJ_ADJ: DET 6.0 (Cade Cunningham now Out), PHI 4.0 (Jaylen Brown now Out).
+- Pipeline: w/setup27.py, w/run27g.sh (render, hub_build, post, post2, nr_drive, newdocs, b91_post, post15 with TSDATE=2026-11-26 because team_stats for today is not in the repo yet, w/fix27g.py, writeups, w/patch27.py, w/lu_merge.py). Meta: w/meta_post27g.json = /tmp/hub/meta/nba.json plus the four legacy rules (FAV_ML, DOG_ML, SPREAD_MOVE, UNDER_DROP) the post scripts still look up.
+- Card picks (FG Model Only Spread, Lean tier on 12-9 +2.07u): IND +4.5 -110, LAC -2.5 -110. 40 would-be picks. Changes vs the Nov 26 preview in game doc changes and pick change fields (w/chg_reasons.json); move_why from news_build_local plus w/move_why27.json (web searches found nothing new for the big MIA-NYK and LAL-SAS total drops).
+- Validator: 0 FAIL with the docs swapped into a private copy of /tmp/hub (vhub). Lineups from season/lineups_build.py.
+- Hub: 2 card picks, 20 experts, runs log. Ledger only (pending_hub): 11 game docs, 40 would-be picks, standings.
+- Sport artifact not republished: render.py still shows the retired legacy rules (FAV_ML, UNDER_DROP) as card picks; nba.html saved as the archive copy only.
+
+## 20. Nov 28 game day run (Run All Cards subagent, about 7:40 to 8:25 AM Phoenix, first tip 3:00 PM ORL @ WAS; folder /home/claude/season/nba/nov28)
+
+- Inputs: adapt_nba_fix (open_1413 picks, now_1440 moves); every opener sign matched its moneyline today. Season files: Nov 27 appended (fill_fix.py); opener spread signs flipped by hand for MIA-NYK (-5.5 home) and LAL-SAS (-7.5 home) in espn_odds and an_odds; Nov 27 an_odds splits filled from the morning Action Network read (not neutral). Ratings row 11/26 from the repo (rescaled); the repo has no Nov 27 ratings yet.
+- Action Network in Chrome (own tab): publicbetting API (book 15/30), sharp report (select), experts from game pages (4 picks, 2 games).
+- Pipeline: w/setup28.py, w/run28g.sh (fix28g.py with no preview to compare: no change entries; patch28.py rewrites the IND-CHI card pick Against and syncs the game doc summary), lineups from season/lineups_build.py on vhub, w/lu_merge28.py. Validator 0 FAIL.
+- Card pick: IND +2.5 -110 (FG Model Only Spread, Lean). 16 would-be. Backtest: 13 new Nov 27 replay docs (ledger only).
+
+## 21. Nov 30 game day run (Run All Cards subagent, about 9:45 to 10:45 AM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/nov30)
+
+- Inputs: adapt_nba_fix (open_1413 picks, now_1620 moves); every opener sign matched its moneyline. Season files: Nov 28 and Nov 29 appended (w/fill_fix.py, now pointed at nov30); Nov 28 an_odds splits filled from the Nov 28 morning Action Network read; Nov 29 rows neutral (no read). Ratings rows 11/27 and 11/28 from the repo, rescaled.
+- Action Network in Chrome (own tab): publicbetting API, sharp report (select), experts from game pages (16 game market picks; player prop picks skipped).
+- Pipeline: w/setup30.py, w/run30g.sh, w/move_why30.json (web searches found no news behind BOS-DAL spread 2 pt and total 5 pt moves or the SAS-MIL total 3 pt move), lineups from season/lineups_build.py on vhub, w/lu_merge30.py. Validator 0 FAIL.
+- BUG: nr_drive.py had nov28 paths hard coded; the first try wrote nov28/newrules_today.json and newrules_replay.json. Fixed to nov30.
+- Card picks (FG Model Only Spread Lean): BOS -4.5 -105, DEN +1.5 -110, NOP -1.5 -110, SAS -14.5 -115. 24 would-be. Backtest: 10 new Nov 28/29 replay docs (ledger only).
+
+## 22. Dec 1 preview run (Run All Cards subagent, Mon Nov 30 about 9:15 to 10:15 PM Phoenix; folder /home/claude/season/nba/dec01p)
+
+- Lines: odds/data/nba/2026-12-01 had not landed; built privately with season/espn_lines.py open and now --file scoreboard_ahead (04:14 UTC pull) in dec01p/repo (never the shared repo). adapt_nba mapped LA Clippers to LAL: fixed by hand to LAC (t222, t222_now, dk_raw). Every opener sign matched its moneyline.
+- Injuries: ESPN Nov 30 feed (Dec 1 not pulled). Ratings row 11/29 from the repo, rescaled x1.0196 / pace x0.974. HOU Nov 30 back-to-back set by hand (context_raw S row, trends). Season files not appended (Nov 30 games not final at the start; nightly does the grading).
+- Action Network (Chrome, own tab): publicbetting API date=20261201, sharp report via Next Date button plus the market select, experts from game pages (2 picks).
+- Pipeline: w/setup01.py, w/run01p.sh, writeups, w/news_build_local01.py (Nov 30 news), w/fix01p.py (preview docs, active preview picks kept in game doc picks), w/patch01p.py, lineups_build on vhub. Validator 0 FAIL.
+- B225 fixed in render.py: with hub_picks.json (or HUB_PICKS) present, Tonight's picks shows the hub card or active preview picks instead of the retired legacy rules. Game tab pick cards still show the legacy rules (open).
+- Preview picks (active, FG Model Only Spread Lean): MIN +3.5 -110, GSW -4.5 -110. 28 would-be.
+
+## 23. Dec 1 close-out (subagent, Tue Dec 1 about 9:20 to 10:05 AM Phoenix; folder /home/claude/season/nba/dec01c)
+
+- Inputs: shared repo odds open_1413 and now_1620 copied into dec01c/repo (adapt_fix01.py -> in01c), ESPN Dec 1 injuries, news, Sportradar; Action Network splits, sharp report (all three markets via select) and experts in Chrome (own tab, closed).
+- Pipeline: w/setup01.py, w/run01c.sh (fix01c.py from fix30g.py, PV = dec01p preview_out.json, chg_reasons01c.json, move_why01c.json), w/patch01c.py (card pick write-ups), news_build_local01.py on Dec 1 news, lineups_build on vhub, w/lu_merge01c.py. Validator 0 FAIL.
+- BUG fixed in fix01c.py: legacy render picks (ids _side/_total) from tiers that are off were left as card picks (fix30g computed `on` but never shadowed them). Now shadowed and renamed with the rule key; game doc picks keep only docs in the active set.
+- Card picks (FG Model Only Spread Lean): CLE -5.5, HOU -7.5, GSW -4.5. MIN +3.5 dropped (tier Lean -> Strong, off). 31 would-be.
+- Hub: picks (34), experts (21), runs written. Ops files for main chat in ops/ (5 game docs, 30 preview docs, standings with ifVersion 14). IND-CLE, MEM-PHI, MIN-POR game docs over 30 KB: ledger only.
+
+## 24. Dec 2 game day run (Run All Cards subagent, Wed Dec 2 about 10:00 to 11:15 AM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/dec02)
+
+- Inputs: w/adapt_fix02.py (repo odds open_1413 picks and prices, now_1658 moves; every opener sign matched its moneyline). ESPN Dec 2 injuries, news, team stats and player files from the repo; Sportradar win chances (MIN @ LAC not posted). Season files: Nov 30 and Dec 1 appended with w/fill_fix.py; their an_odds splits filled from the Nov 30 and Dec 1 morning Action Network reads (w/fill_splits02.py). Ratings 11/30 and 12/01 from the repo, rescaled x1.0196 / pace x0.974 (rows zero padded).
+- Chrome (own tab, closed): Action Network publicbetting API (book 15/30), sharp report (all three markets via the select; row order changes per market, so teams are read per market), experts from game pages (nba-game/<slug>/<id>, no /picks suffix). CBS, Covers and Pickswise expert pages read into experts_raw; VSiN had no Dec 2 NBA article yet. experts.py: 54 picks, 6 FG Expert Consensus would-be picks; w/apply_experts02.py merges game_patch and pick_patch.
+- BUG avoided: hub_picks.json copied from dec01c still held Dec 1 picks; rebuilt from today's picks before the final render. Delete or rebuild hub_picks.json every run.
+- Pipeline: w/setup02.py, w/run02.sh (fix02.py with no preview to compare, patch02.py card pick write-ups), news_build_local02.py, w/move_why02.json (web searches found no news behind the ORL-DAL 3 point spread flip or the DEN-PHI, SAC-PHX and IND-ATL total moves), lineups_build on vhub, w/lu_merge02.py. Validator 0 FAIL.
+- Card picks (FG Model Total With Line Move, Strong, turned on last night): IND-ATL Under 230.5 -110, ORL-DAL Under 220.5 -106, SAC-PHX Under 225.5 -110. 39 would-be (33 rule fits plus 6 expert consensus).
+- Hub: 3 card picks and runs log written. Ledger only (pending_hub): 11 game docs (27 to 39 KB each), 39 would-be picks, 54 expert docs, standings (hub version 14), 19 backtest docs (Nov 30 and Dec 1).

@@ -123,3 +123,14 @@
 - build.py: ALIAS for APPALACHIAN ST, GRAMBLING, ALABAMA AM (texas222 names).
 - The Odds API: opening lines for 71 men's games saved as data/raw/odds_ncaam_20261109.json (from the cfb-card clone, odds/read.py). Not wired into build.py yet; no Odds API data exists before Nov 9.
 - New raw files: y_20261108, t_20261109, espn_board_20261109, an_m_20261109, t222_m_20261109 (MEN plus EXTRA GAMES), t222_m1h_20261109 (1H for all 17 main menu games), teaminfo_m_20261109, odds_ncaam_20261109.json.
+
+## Dec 2 run (Run All Cards subagent, about 10:00 to 11:20 AM Phoenix; folder /home/claude/season/ncaam/dec02)
+
+- No regrade, no tier changes (Dec 2 nightly applied by the main chat; tiers from /tmp/hub/meta/ncaam.json: FG Favorite ML Lead 2 Solid and FG Efficiency Spread 3+ Strong now off).
+- Inputs: adapt_college.py with ESPN DraftKings lines (credit pause), open_1413 vs now_1658; 71 games on the slate, 63 lined. espn_board label fixed to ESPN DraftKings before build. Every opener sign checked against the moneyline: no flips needed (NAVY@NJIT, CAM@LONG, COR@LIU, CAL@UTAH are real moves through zero; Action Network book 30 opens differ for NAVY and UNLV).
+- Season files: Nov 30 rows taken from dec01c, Dec 1 appended (mky.py + append.py): games_M/box_M 1353 rows. Backtest replay +191 docs (Nov 30 28, Dec 1 163), ledger only.
+- Started before posting: UMBC@ARMY 9a, BOBJ@GWEB 9a (no line), JKST@MEM 10a. No 11 AM games.
+- Action Network in Chrome 10:05 AM: public betting page data (book 15, open book 30); spread splits 0/0 on 38 of 66 games (not posted yet). Sharp report pro_report on 2 games only (CAL@UTAH, UNLV@SF).
+- Pipeline: tools/pipeline.sh (extras, newrules, post_nov11, enrich, news_build_local), gen30.py, fin.py, then new tools: apply_experts.py (experts.py patches), finalize.py (lineups from season/lineups_build.py, line source text), fixgame.py (game doc picks.side pointed at a would be pick dropped by the opposing picks rule on UTM@EKU and BELL@MORE; now the kept card pick), short.py (hub short forms), standings.py (ESPN standings + AP Week 5), mkledger2.py.
+- Experts (experts.py): CBS 124, Action Network 6 named, Covers 2, VSiN 1 (Burke ND +7.5); 3 FG Expert Consensus would be picks (NEB -7.5, ULM@LAM Under 162.5, ND +5.5 Solid).
+- Validator 0 FAIL on vhub. Hub: 74 card picks and 63 game docs (short form), runs doc. Ledger only: 250 would be picks, 133 experts, 52 Dec 1 finals, 191 backtest, standings.
