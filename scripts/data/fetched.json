@@ -1,31 +1,32 @@
 {
   "_quota": {
     "by_endpoint": {
-      "/games": 3,
-      "/lines": 3,
-      "/ratings/sp": 1,
-      "/stats/player/season": 6,
-      "/stats/season": 2
+      "/games": 4,
+      "/lines": 4,
+      "/ratings/sp": 2,
+      "/stats/player/season": 8,
+      "/stats/season": 4,
+      "/talent": 1
     },
-    "calls_this_month": 15,
-    "calls_this_run": 4,
+    "calls_this_month": 23,
+    "calls_this_run": 8,
     "header_seen": null,
-    "last_checked_utc": "2026-12-02T13:10+00:00",
+    "last_checked_utc": "2026-12-03T10:17+00:00",
     "limit": null,
     "month": "2026-12",
     "previous_month": "2026-11",
     "previous_month_calls": 335,
     "remaining": null,
     "reset": null,
-    "runs_this_month": 3
+    "runs_this_month": 4
   },
   "games.csv": {
-    "at": "2026-12-02T13:10:40+00:00",
+    "at": "2026-12-03T10:17:22+00:00",
     "max_age_days": 0
   },
   "games_prior.csv": "2026-09-09T05:31:04+00:00",
   "lines.csv": {
-    "at": "2026-12-02T13:10:42+00:00",
+    "at": "2026-12-03T10:17:25+00:00",
     "max_age_days": 0
   },
   "rankings.csv": {
@@ -37,19 +38,19 @@
     "max_age_days": 14
   },
   "returning_fcs.csv": {
-    "at": "2026-12-02T13:10:45+00:00",
+    "at": "2026-12-03T10:17:28+00:00",
     "max_age_days": 300
   },
   "season_stats.csv": {
-    "at": "2026-12-02T05:50:10+00:00",
+    "at": "2026-12-03T10:17:37+00:00",
     "max_age_days": 1
   },
   "sp_ratings.csv": {
-    "at": "2026-12-02T05:50:00+00:00",
+    "at": "2026-12-03T10:17:30+00:00",
     "max_age_days": 1
   },
   "talent_2026.csv": {
-    "at": "2026-11-18T22:39:11+00:00",
+    "at": "2026-12-03T10:17:26+00:00",
     "max_age_days": 14
   },
   "team_game_stats_wk1.csv": {

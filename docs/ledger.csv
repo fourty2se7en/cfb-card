@@ -381,7 +381,7 @@ season,week,away,home,model,market,actual,model_err,market_err,closer,captured,c
 2026,13,Tennessee,Vanderbilt,-12.9,-12.0,-14.0,1.1,2.0,model,pre,2026-11-28T22:12+00:00
 2026,13,Virginia,Virginia Tech,-1.2,3.0,-24.0,22.8,27.0,model,pre,2026-11-28T16:55+00:00
 2026,13,Michigan,Ohio State,16.5,11.0,45.0,28.5,34.0,model,pre,2026-11-28T16:55+00:00
-2026,15,Navy,Army,1.8,1.5,,,,,pre,2026-12-02T13:11+00:00
+2026,15,Navy,Army,1.8,1.5,,,,,pre,2026-12-03T10:18+00:00
 2026,6,Florida State,Louisville,8.8,4.2,24.0,15.2,19.8,model,post,2026-10-10T03:29+00:00
 2026,6,Wyoming,San José State,5.8,4.2,-3.0,8.8,7.2,market,post,2026-10-10T14:29+00:00
 2026,6,Iowa,Washington,-3.3,3.0,-17.0,13.7,20.0,model,post,2026-10-10T14:29+00:00
@@ -765,14 +765,14 @@ season,week,away,home,model,market,actual,model_err,market_err,closer,captured,c
 2026,13,Texas State,Utah State,-7.5,-7.2,6.0,13.5,13.2,market,pre,2026-11-28T22:12+00:00
 2026,13,Oregon State,Fresno State,2.2,1.5,-28.0,30.2,29.5,market,pre,2026-11-28T22:12+00:00
 2026,13,Sacramento State,Hawai'i,34.8,13.2,3.0,31.8,10.2,market,pre,2026-11-28T22:12+00:00
-2026,14,San Diego State,Boise State,14.0,16.5,,,,,pre,2026-12-02T13:11+00:00
-2026,14,Wake Forest,Miami,-3.5,2.5,,,,,pre,2026-12-02T13:11+00:00
-2026,14,Texas Tech,Utah,1.0,2.5,,,,,pre,2026-12-02T13:11+00:00
-2026,14,Jacksonville State,Liberty,12.3,13.2,,,,,pre,2026-12-02T13:11+00:00
-2026,14,Texas,Georgia,8.9,9.0,,,,,pre,2026-12-02T13:11+00:00
-2026,14,North Texas,UTSA,2.0,7.0,,,,,pre,2026-12-02T13:11+00:00
-2026,14,Louisiana Tech,Georgia Southern,9.6,2.5,,,,,pre,2026-12-02T13:11+00:00
-2026,14,Toledo,Buffalo,-4.6,-7.5,,,,,pre,2026-12-02T13:11+00:00
+2026,14,San Diego State,Boise State,14.0,17.5,,,,,pre,2026-12-03T10:18+00:00
+2026,14,Wake Forest,Miami,-3.5,2.5,,,,,pre,2026-12-03T10:18+00:00
+2026,14,Texas Tech,Utah,1.0,2.5,,,,,pre,2026-12-03T10:18+00:00
+2026,14,Jacksonville State,Liberty,12.3,13.2,,,,,pre,2026-12-03T10:18+00:00
+2026,14,Texas,Georgia,8.9,8.5,,,,,pre,2026-12-03T10:18+00:00
+2026,14,North Texas,UTSA,2.0,6.5,,,,,pre,2026-12-03T10:18+00:00
+2026,14,Louisiana Tech,Georgia Southern,9.6,3.0,,,,,pre,2026-12-03T10:18+00:00
+2026,14,Toledo,Buffalo,-4.6,-7.5,,,,,pre,2026-12-03T10:18+00:00
 2026,14,Indiana,UCLA,-9.4,-14.0,,,,,pre,2026-12-02T05:50+00:00
-2026,14,North Dakota State,New Mexico,30.1,7.0,,,,,pre,2026-12-02T13:11+00:00
-2026,14,UCLA,Indiana,9.4,-14.0,,,,,pre,2026-12-02T13:11+00:00
+2026,14,North Dakota State,New Mexico,30.1,7.0,,,,,pre,2026-12-03T10:18+00:00
+2026,14,UCLA,Indiana,9.4,-0.0,,,,,pre,2026-12-03T10:18+00:00
