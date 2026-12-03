@@ -1,0 +1,7 @@
+ESPN box scores 2026-27 totals, built Dec 03 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+CHI|0.198,0.116,0.088,0.187|Caleb Wilson(10g),Norman Powell(13g)
+CLE|0.092,0.128,0.093,0.079|Evan Mobley(12g),Norchad Omier(7g)
+MIA|0.000,0.000,0.000,0.000|
+POR|0.190,0.104,0.188,0.227|Damian Lillard(18g),Yang Hansen(11g),Vit Krejci(7g),Chris Youngblood(6g)
+UTA|0.185,0.160,0.135,0.286|Lauri Markkanen(8g),Jaren Jackson Jr.(4g),Svi Mykhailiuk(20g),Josh Green(20g)
+WAS|0.013,0.034,0.010,0.009|Justin Champagnie(4g)
