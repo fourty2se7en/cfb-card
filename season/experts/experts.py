@@ -349,7 +349,7 @@ def load_lines(sport, date, G=None, ix=None):
     spread and price for each side and the total with Over and Under prices. Rows carry full team names; match them to the
     game docs by name."""
     root = os.environ.get('REPO', '/home/claude/cfb-card')
-    fs = sorted(glob.glob(f'{root}/odds/data/{sport}/{date}/now_*.csv.gz')) or sorted(glob.glob(f'{root}/odds/data/{sport}/{date}/open_*.csv.gz'))
+    fs = sorted(f for f in glob.glob(f'{root}/odds/data/{sport}/{date}/now_*.csv.gz') if '_periods_' not in f) or sorted(glob.glob(f'{root}/odds/data/{sport}/{date}/open_*.csv.gz'))  # Dec 4: skip now_periods files (full game lines only)
     out = {}
     if not fs or not G: return out
     import csv
