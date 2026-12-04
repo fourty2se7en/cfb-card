@@ -79,6 +79,10 @@ def build(sport):
                 if tot is not None: row['t'] = tot
                 L = teams.setdefault(code, [])
                 if not any(r['d'] == day and r['o'] == row['o'] for r in L): L.append(row)
+                # Dec 4 (Trina): game docs key college teams by school name (e.g. TexasTech), ESPN by abbreviation (TTU);
+                # file the same list under the school name key too so the page finds saved lines either way.
+                loc = re.sub(r'[^A-Za-z0-9]', '', me['team'].get('location') or '')
+                if loc and loc != code and loc.upper() != code and loc not in teams: teams[loc] = L
     for L in teams.values(): L.sort(key=lambda r: r['d'])
     return teams
 
