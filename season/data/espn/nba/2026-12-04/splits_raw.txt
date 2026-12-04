@@ -1,3 +1,3 @@
-ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 04 about 10:13 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 04 about 10:36 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
 B2B|S|295,31.64,0.9165,1177,31.93,0.9133
 B2B|O|320,23.39,0.6849,1169,22.32,0.6630
