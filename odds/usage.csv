@@ -4593,3 +4593,7 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-04T23:13:00Z,close,ncaam,event_odds,200,4,17851
 2026-12-04T23:13:00Z,close,fbs,odds,200,3,17848
 2026-12-04T23:13:00Z,close,fbs,event_odds,200,4,17844
+2026-12-04T23:43:00Z,close,nba,odds,200,3,17841
+2026-12-04T23:43:00Z,close,nhl,odds,200,3,17838
+2026-12-04T23:43:00Z,close,ncaam,odds,200,3,17835
+2026-12-04T23:43:00Z,close,fbs,odds,200,3,17832
