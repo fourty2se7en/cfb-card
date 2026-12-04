@@ -101,7 +101,7 @@ for s in SPORTS:
     for p in picks:
         if p.get('date') == TODAY and not p.get('shadow') and p.get('market') != 'Prop': byg[(p.get('date'), p.get('game'))].append(p)
     for k, L in byg.items():
-        sides = {team(p) for p in L if p.get('market') != 'Total'}; tots = {str(p.get('pick', '')).split()[0] for p in L if p.get('market') == 'Total'}
+        sides = {team(p) for p in L if 'total' not in str(p.get('market', '')).lower() and 'prop' not in str(p.get('market', '')).lower()}; tots = {str(p.get('pick', '')).split()[0] for p in L if p.get('market') == 'Total'}
         if len(sides) > 1 or len(tots) > 1: fails.append(f'{s} {k[1]}: opposing card picks {[p["pick"] for p in L]}')
     # 7
     gids_all = {g['__id'] for g in games}
@@ -113,7 +113,7 @@ for s in SPORTS:
         if p.get('change') and not p['change'].get('reason'): fails.append(f'{s} preview {p["__id"]}: change without a reason')
         if p.get('as_of') == lastpv and not p.get('shadow') and not p.get('tracking') and p.get('market') != 'Prop': pg[p['game_id']].append(p)
     for k, L in pg.items():
-        sides = {team(p) for p in L if p.get('market') != 'Total'}; tots = {str(p.get('pick', '')).split()[0] for p in L if p.get('market') == 'Total'}
+        sides = {team(p) for p in L if 'total' not in str(p.get('market', '')).lower() and 'prop' not in str(p.get('market', '')).lower()}; tots = {str(p.get('pick', '')).split()[0] for p in L if p.get('market') == 'Total'}
         if len(sides) > 1 or len(tots) > 1: fails.append(f'{s} preview {k}: opposing picks {[p["pick"] for p in L]}')
     # 8
     if s in ('nfl', 'fbs'):

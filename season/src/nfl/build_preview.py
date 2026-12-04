@@ -66,7 +66,7 @@ try:
         if st: INJR.setdefault(r.team, {})[r.full_name] = st
 except Exception as e: print('injuries', e)
 
-QBX = {'CLE': dict(name='Deshaun Watson', depth='QB1', status='Confirmed', note='Back from a concussion and named the starter over Shedeur Sanders, who started Week 9 (TSN and FOX 26 Houston, Nov 9 to 10).', source='TSN, FOX 26 Houston')}
+QBX = {}  # Dec 4: the CLE Watson override (Nov 10) is stale: Watson is on IR for the season and injuries.json names Sanders
 HOLD_QB = {}   # Nov 13: MIN hold lifted, Cousins named the starter (CBS Minnesota Nov 10, NFL Network Rapoport Nov 13). Nov 11: LV hold lifted, Mendoza named the starter (NFL.com and DK Network, Nov 10)
 # ---------- trades and roster moves (Trina, Nov 11) ----------
 TRX = json.load(open(D/'transactions.json'))['moves']

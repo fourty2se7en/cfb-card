@@ -3,8 +3,8 @@ standings, meta and expert docs. Writes JSON files under hub/ and a batch list h
 import json, os, re, sys, glob, datetime, collections, math
 sys.argv = [sys.argv[0]]
 import render as R, model as M, rules as RL, signals as SG, standings as STD, divisions as DV
-D = '2026-11-15'; NOW = '7:30 AM'; DOW = 'Sun'; YD = '2026-11-14'; READ_AT = open('/home/claude/season/nhl15w/read_at.txt').read().strip()
-WK = '/home/claude/season/nhl15w'  # this run's scratch inputs (pull files, ledger download, plogs, game doc versions)
+D = '2026-12-04'; NOW = '12:15 PM'; DOW = 'Fri'; YD = '2026-12-03'; READ_AT = open('/home/claude/season/nhl/dec04/w/read_at.txt').read().strip()
+WK = '/home/claude/season/nhl/dec04/w'  # this run's scratch inputs (pull files, ledger download, plogs, game doc versions)
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, 'hub'); os.makedirs(OUT, exist_ok=True)
 SP = os.path.dirname(HERE)
 W = []
@@ -35,6 +35,19 @@ for g in GJ:
             tot = gf + ga; ou = 'P' if tot == tc['line'] else ('O' if tot > tc['line'] else 'U')
         TG[t].append(dict(date=g['date'], home=home, opp=g['h'] if not home else g['a'], gf=gf, ga=ga, res=res, ats=ats, ou=ou, id=g.get('id'), lp=g['lp'],
                            spread=(('+' if (plc['sp'] if not home else -plc['sp']) > 0 else '') + str(plc['sp'] if not home else -plc['sp'])) if plc else None, total=tc['line'] if tc else None))
+_seen = {g.get('id') for g in GJ}
+for ln in open(os.path.join(HERE, 'review', 'ng.txt')).read().split('\n'):   # Nov 21: games after games.json (no SBR close saved: ats/ou None)
+    f = ln.split('|')
+    if len(f) < 7 or not f[0].isdigit(): continue
+    gid = int(f[0])
+    if gid in _seen: continue
+    dt = '2026-' + f[1]
+    if dt <= '2026-11-13': continue
+    a_, h_, ag_, hg_, lp_ = f[2], f[3], int(f[4]), int(f[5]), f[6]
+    for side in ('a', 'h'):
+        t = a_ if side == 'a' else h_; home = side == 'h'
+        gf, ga = (hg_, ag_) if home else (ag_, hg_)
+        TG[t].append(dict(date=dt, home=home, opp=a_ if home else h_, gf=gf, ga=ga, res='W' if gf > ga else ('L' if lp_ == 'REG' else 'OTL'), ats=None, ou=None, id=gid, lp=lp_, spread=None, total=None))
 for t in TG: TG[t].sort(key=lambda x: x['date'])
 LS = {}
 for ln in open(os.path.join(WK, 'pull', 'linescores.txt')).read().split('\n'):
@@ -77,14 +90,14 @@ def hist(gs):
                 home_away=f"{rec(H)} home · {rec(A)} road", games=len(gs))
 def trend(t, T):
     gs = TG[t]; l5 = gs[-5:]
-    month = [x for x in gs if x['date'] >= '2026-11-01']; week = [x for x in gs if '2026-11-09' <= x['date'] <= '2026-11-15']
+    month = [x for x in gs if x['date'] >= '2026-12-01']; week = [x for x in gs if '2026-11-30' <= x['date'] <= '2026-12-06']
     st = next((r for r in STD.load()[0] if r['t'] == t), None)
     return dict(last5=['W' if x['res'] == 'W' else 'L' for x in l5], pf=T['gf'], pa=T['ga'],
                 last5_scores=[x['gf'] for x in l5], last5_against=[x['ga'] for x in l5], last5_totals=[x['gf']+x['ga'] for x in l5],
                 last5_margins=[x['gf']-x['ga'] for x in l5], rest_days=T['rest'], back_to_back=T['rest'] == 0,
                 streak=st['strk'] if st else None, last10=T['l10'], last_game=T['last'],
                 history=dict(season=hist(gs), month=hist(month), week=hist(week), last10=hist(gs[-10:]), last5=hist(l5)),
-                games=gamelog(t), history_note='ats = puck line at the SBR closing number (+1.5/-1.5); ou = vs the SBR closing total. Month = November; week = Mon Nov 9 to Sun Nov 15.')
+                games=gamelog(t), history_note='ats = puck line at the SBR closing number (+1.5/-1.5); ou = vs the SBR closing total. Month = December (no games yet); week = Mon Nov 30 to Sun Dec 6; games after Nov 14 have no saved SBR close (ats and ou blank).')
 
 # ---------- rule records (re-check) and card live records
 RC = json.load(open(os.path.join(HERE, 'review', 'recheck.json')))
@@ -129,7 +142,7 @@ def rule_record(rid):
                 month=cell(x['month']) if x['month'] else None, status=ST['rules'][rid]['status'])
 PCAT = {}
 for cat in ('shots', 'points', 'goals'):
-    s = card_rec(cat=cat, min_date='2026-01-01'); m = card_rec(cat=cat, min_date='2026-11-01'); l3 = card_rec(cat=cat, min_date=L3W)
+    s = card_rec(cat=cat, min_date='2026-01-01'); m = card_rec(cat=cat, min_date='2026-12-01'); l3 = card_rec(cat=cat, min_date=L3W)
     PCAT[cat] = dict(season=s, month=m, l3w=l3)
 def prop_rule_record(cat):
     x = PCAT[cat]; lab = {'shots': 'Shots on goal', 'points': 'Points', 'goals': 'Goals'}[cat] + ' · Over'
@@ -145,11 +158,11 @@ for ln in open(os.path.join(WK, 'plogs.txt')).read().split('\n'):
     PL5[(t, n)] = [tuple(int(v) if i else v for i, v in enumerate(x.split('/'))) for x in rest.split(',')]
 
 # ---------- experts (named people only)
-EXP = {}  # Nov 15 morning run: no named expert NHL picks posted yet (was: Nov 14 early run (~1:40 AM): Action Network NHL picks page showed only Nov 13 picks (graded); no named picks posted for Nov 14 yet
+EXP = {}  # experts come from season/experts/experts.py (Dec 4)
 for k, L in EXP.items():
     for e in L:
-        e['pulled_at'] = f'{D} ~1:24 PM Phoenix'; e['card_record'] = None
-        if e.get('record') is None: e.pop('record')
+        e['pulled_at'] = f'{D} ~9:45 AM Phoenix'; e['card_record'] = None
+        if e.get('record') is None: e.pop('record', None)
 def exp_ranked(k):
     def key(e):
         m = re.search(r'\(([+-][\d.]+)u\)', e.get('record') or '')
@@ -309,7 +322,7 @@ for x in R.PICKS:
     def _card(p, lab): return dict(pick=p[1]['pick'], price=p[1]['price'], tier=p[1]['tier'], rule_label=lab, doc_id=p[0])
     doc = dict(sport='nhl', date=D, time=G[k][2], kickoff_label=DOW + ' ' + G[k][2], status='scheduled', away=team(a, g['A'], 'A', gA), home=team(h, g['H'], 'H', gH),
                venue=g['venue'], neutral=False, conference_game=STROWS[a]['conf'] == STROWS[h]['conf'], division_game=STROWS[a]['div'] == STROWS[h]['div'],
-               lines=dict(book='texas222', read_at=READ_AT, spread_label='Puck line', periods=pperiods(a, h),
+               lines=dict(book='DraftKings (ESPN)', read_at=READ_AT, spread_label='Puck line', periods=pperiods(a, h),
                           spread=dict(away=f"{fmt(la['pl'][0]) if la['pl'][0] < 0 else '+'+str(la['pl'][0])} {fmt(la['pl'][1])}", home=f"{'+' if lh['pl'][0] > 0 else ''}{lh['pl'][0]} {fmt(lh['pl'][1])}"),
                           moneyline=dict(away=fmt(la['ml']), home=fmt(lh['ml'])),
                           total=dict(over=f"{c['line']:g} {fmt(c['tprice'][0])}", under=f"{c['line']:g} {fmt(c['tprice'][1])}"),

@@ -315,3 +315,19 @@ Earlier decisions from the retired chat (game list from the official ESPN schedu
 - 7 AP Top 25 games, all 4:30 PM or later (none at 10 AM). ESPN DraftKings open_1443, now_1658. Action Network: openers and lines (match DK signs), splits N/A, sharp report stale (Dec 1), no expert picks; Covers /picks/ncaaw does not load; CBS, VSiN, ESPN none.
 - Card: CONN -36.5 and OSU -41.5 (FG Spread Move 1+ Strong; FG Model Spread Strong same bet, logged as shadow with same_bet_as and conflict "Same bet as the card pick", card doc carries rules[]), MISS +1.5 and MINN -29.5 (FG Model Spread Strong), Under 148.5 LSU-UNC (FG Early Under vs Open Solid). 13 would-be.
 - post_dec02.py (from post_dec01c: Moneyline write-up branch, same bet handling, EARLY_* opener sentence) + fix_dec02.py (one book wording, same bet model line, LSU-UNC Against, splits missing entries). Hub game docs written without lineups (ledger lineups_ncaaw for the main chat lineup step). validate.py on private copy: 0 FAIL. Standings not rewritten.
+
+## Dec 4 PREVIEW run (built Dec 3, 9:30 PM Phoenix; Run All Cards preview subagent, dec04p)
+- Dec 4 slate (ESPN ahead scoreboard): 14 games, 1 with an AP Top 25 team (Week 5 poll): HARV at #23 WVU, 5:00 PM. No line at the read: odds/data/ncaaw/2026-12-04 does not exist (the 9:21 PM now pull covered nba, nhl, ncaam, fbs only; the 1:43 PM Dec 3 read holds Dec 3 games) and ESPN shows no DraftKings line. No-line board row added; no preview, card or would-be picks.
+- Chrome was not connected (two tries), so Action Network, the sharp report and expert sources were not read.
+- Overlay repo dec04p/repo (ahead scoreboard copied to scoreboard.json.gz, Dec 3 rankings, news, injuries, team stats, standings) fed adapt_college.py, mk_parsed.py and news_build_local.py (ROOT pointed at the overlay).
+- Season files: mk_y.py + fill_y.py + append.py 2026-12-02 (11 lined, 65 box). Backtest +21 docs for Dec 2 (source "backtest Dec 4"); out_W.json 488 docs.
+- post_dec04p.py = post_dec01p.py with Odds API wording (credit pause ended Dec 2), Dec 3 as_of and a Chrome-not-connected note. Lineups merged into the game doc. validate.py on a private copy: 0 FAIL.
+- A101: FG Spread Move 1+ trigger is the line move; its under 50% tickets filter is a filter, not the trigger, so the rule posts card picks without splits (filter passes when splits are missing, as since Dec 2).
+
+## Dec 4 run (Run All Cards subagent, 11:35 AM read, dec04)
+- Only AP Top 25 game today: HARV at #23 WVU, 5:00 PM. Still no line at the game day read: The Odds API (open_1443, now_1739, now_1831 list only PROV-SJU among NCAAW games), ESPN DraftKings (scoreboard and core odds read in Chrome: count 0) and Action Network (open and current N/A, sharp report empty). No card, would-be or preview picks. A101: no rule fired, so none posted and none held for splits.
+- Experts (Chrome): Action Network NCAAW picks none, CBS Sports WBB scoreboard only, Covers /picks/ncaaw does not load, VSiN and ESPN none. experts.py: 0 picks.
+- Season files: mk_y.py + fill_y.py + append.py 2026-12-03 (15 lined, 60 box). Backtest +17 docs for Dec 3 (source "backtest Dec 4"); out_W.json 505 docs.
+- post_dec04.py = post_dec04p.py with game day no-line text, line_history and pick_history merged from the hub game doc (preview entries kept), preview false, as_of Dec 4, Chrome read note. Stray "WV" location note dropped by hand. WVU is on a back to back (beat MSM 85-37 Dec 3).
+- Hub game doc was at version 2 (the 10:39 AM props task added line_note and props_note); written as version 3 with both notes kept (line_note updated). Lineups merged (season/lineups_build.py). validate.py on a private copy: 0 FAIL for ncaaw.
+- Standings not rewritten (hub doc keeps all 32 conferences).

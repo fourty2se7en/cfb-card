@@ -314,3 +314,14 @@ season-cards SKILL.md:
 - Pipeline: w/setup02.py, w/run02.sh (fix02.py with no preview to compare, patch02.py card pick write-ups), news_build_local02.py, w/move_why02.json (web searches found no news behind the ORL-DAL 3 point spread flip or the DEN-PHI, SAC-PHX and IND-ATL total moves), lineups_build on vhub, w/lu_merge02.py. Validator 0 FAIL.
 - Card picks (FG Model Total With Line Move, Strong, turned on last night): IND-ATL Under 230.5 -110, ORL-DAL Under 220.5 -106, SAC-PHX Under 225.5 -110. 39 would-be (33 rule fits plus 6 expert consensus).
 - Hub: 3 card picks and runs log written. Ledger only (pending_hub): 11 game docs (27 to 39 KB each), 39 would-be picks, 54 expert docs, standings (hub version 14), 19 backtest docs (Nov 30 and Dec 1).
+
+## 25. Dec 4 game day run (Run All Cards subagent, Fri Dec 4 about 11:35 AM to 12:30 PM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/dec04)
+
+- Inputs: Odds API median of books (open_1413 picks and prices, now_1831 moves; now_periods_1831 gives 1H, Q1 and team totals) through w/adapt_fix04.py; every opener sign matched its moneyline. ESPN Dec 4 injuries (Embiid, LeBron James and Castle off the report; Caleb Martin DAL day-to-day). Sportradar ATL 49.5, DAL 25.8.
+- Season files: Dec 3 appended (w/fill_fix.py), its an_odds splits filled from the Action Network final consensus (publicbetting API date=20261203). ratings 12/03 from the repo rescaled x1.0196 / pace x0.974. matchup_raw: repo file plus the dec02 2025-26 OPP row, Trail Blazers mapped to Blazers.
+- Chrome (own tab, closed): publicbetting API (book 15 splits, book 30 open), sharp report via the market select, AN experts from game pages (__NEXT_DATA__ game.experts, custom = player props skipped), CBS, Covers (matchup pages: game picks without prices), VSiN (Zachary Cohen 76ers ML; Makinen trend systems not taken), Pickswise. ESPN betting page had no NBA picks.
+- /tmp/hub/meta/nba.json was the pre nightly copy; run used a private unpack (dec04/hub) with Points · Under Solid on.
+- Pipeline: w/setup04.py, w/run04.sh (fix04.py, PV empty: the Dec 4 preview stopped with no docs), w/move_why04.json, news_build_local02.py on newsin/, lineups_build on vhub, w/lu_merge04.py, experts.py with REPO=xrepo (B: experts.py load_lines sorts now_periods_*.csv after now_*.csv and loses the full game lines), w/apply_experts04.py. Validator 0 NBA FAIL.
+- NBA_1H_FAV: first half lines present (h1 in today_inp.json) but the rule only follows a FAV_ML fit; none today.
+- No card game picks (only FG Model Total With Line Move Strong is on; SAS-DAL Under 225 is Solid). 9 would-be including FG Expert Consensus PHI -1 Strong (off).
+- Hub: 9 picks, 18 experts, 8 backtest (Dec 2 and Dec 3), runs log. Ledger only (pending_hub): 2 game docs, standings.

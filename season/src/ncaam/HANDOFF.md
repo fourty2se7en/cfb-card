@@ -134,3 +134,15 @@
 - Pipeline: tools/pipeline.sh (extras, newrules, post_nov11, enrich, news_build_local), gen30.py, fin.py, then new tools: apply_experts.py (experts.py patches), finalize.py (lineups from season/lineups_build.py, line source text), fixgame.py (game doc picks.side pointed at a would be pick dropped by the opposing picks rule on UTM@EKU and BELL@MORE; now the kept card pick), short.py (hub short forms), standings.py (ESPN standings + AP Week 5), mkledger2.py.
 - Experts (experts.py): CBS 124, Action Network 6 named, Covers 2, VSiN 1 (Burke ND +7.5); 3 FG Expert Consensus would be picks (NEB -7.5, ULM@LAM Under 162.5, ND +5.5 Solid).
 - Validator 0 FAIL on vhub. Hub: 74 card picks and 63 game docs (short form), runs doc. Ledger only: 250 would be picks, 133 experts, 52 Dec 1 finals, 191 backtest, standings.
+
+## Dec 4 run (Run All Cards subagent, about 11:35 AM to 12:40 PM Phoenix; folder /home/claude/season/ncaam/dec04)
+- No regrade, no tier changes (Dec 4 nightly applied by the main chat). Tiers from /tmp/hub/meta/ncaam.json; Dec 3 nightly switches used: FG Spread Move 0.5 to 1 Lean, FG Total Drop 2+ Outside 4.5 to 6.5 Under Lean, FG Efficiency Spread 3+ Lean on.
+- Inputs: adapt_college.py on Odds API median of books (credit pause over), now_1831 vs open_1413, 1H lines from now_periods_1831 (scripts/inputs.py). 21 games on the slate, 18 lined (JVCU@PV, AUGC@LUC, WTBG@UNI non D1, no line). No sign flips; largest Odds API move SHSU@RICE total 158 to 156.
+- Season files: Dec 3 appended (open board rebuilt with adapt_college for 2026-12-03, mky.py, append.py): games_M/box_M 1440 rows. Backtest Dec 2 (187) and Dec 3 (73) docs, ledger only.
+- post_nov11.py needs data/raw/t_<date>.txt (copy of espn_board.txt) and data/raw/lineups_m_<date>.txt (scripts/lineups.py <YYYYMMDD>) before it runs.
+- Action Network in Chrome about 11:45 AM: public betting page data (book 15, open book 30), 19 games; spread splits posted on all lined games. ML and total ticket percentages read 90%+ on one side in most games (as posted). Sharp report: FAMU@NORF only.
+- NCAAM_1H_UNDER fires again with 1H lines: 5 fits (CONN@ILL, MSM@NIA, QUIN@IONA, MRMK@SIE, BRAD@UNT), all would be (Lean tier off).
+- Experts: CBS 36, Action Network 9 named (ncaab/picks page data initialExpertsResponse; Action CBB Model skipped), VSiN 2 (Burke), Covers 0 (computer picks only). 2 FG Expert Consensus would be picks (ILL -4.5 Solid, RID@CAN Under 139.5 Lean).
+- Bug fixed in season/experts/experts.py load_lines: it took the last now_*.csv.gz, which is now_periods_*, so consensus found no full game lines. Work copy skips _periods_ files (src/experts/experts.py).
+- Write ups: srcfix.py replaced leftover "DraftKings" opener wording with Odds API median wording; openers string drops the DraftKings piece.
+- Validator 0 FAIL for NCAAM on vhub. Hub (short form): 28 card picks, 58 would be picks, 18 game docs, runs doc. Ledger only: 47 experts, 128 Dec 2 expert grades, 63 Dec 2 finals, 260 backtest, standings.

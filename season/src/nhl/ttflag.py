@@ -20,5 +20,5 @@ for g, L in games.items():
         flags[g] = f"Team total contradiction: {ag[0][2]['pick']} and {ag[1][2]['pick']} (lines add to {s:g}) vs {rl}: they cannot all win together; all picks stay"
         for x in ag + hit: x[2]['tt_contradiction'] = True; json.dump(x[2], open(x[1], 'w'), indent=1)
 for g, m in flags.items():
-    f = H + f'sports_nhl_games__2026-11-15_{g}.json'; d = json.load(open(f)); d['flags'] = (d.get('flags') or []) + [m]; json.dump(d, open(f, 'w'), indent=1)
+    f = H + f'sports_nhl_games__2026-12-04_{g}.json'; d = json.load(open(f)); d['flags'] = (d.get('flags') or []) + [m]; json.dump(d, open(f, 'w'), indent=1)
 print('tt flags', sorted(flags))
