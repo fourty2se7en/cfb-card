@@ -1,0 +1,17 @@
+ANA: Granlund 28g 8-25-33 57sh s2:17 s3:9 s4:4 p18 g8 a16 pp15 | Gauthier 28g 24-9-33 117sh s2:25 s3:22 s4:18 p19 g14 a9 pp18 | Sennecke 25g 14-17-31 59sh s2:18 s3:10 s4:5 p18 g11 a11 pp13 | LaCombe 29g 1-28-29 26sh s2:7 s3:1 s4:0 p21 g1 a20 pp17
+BUF: Thompson 28g 17-15-32 102sh s2:22 s3:18 s4:14 p20 g13 a13 pp9 | Quinn 28g 14-12-26 84sh s2:24 s3:17 s4:11 p17 g12 a9 pp9 | Benson 26g 6-18-24 63sh s2:19 s3:12 s4:6 p17 g6 a14 pp4 | Dahlin 25g 6-14-20 62sh s2:20 s3:12 s4:6 p15 g6 a12 pp9
+CHI: Kantserov 29g 15-7-22 48sh s2:15 s3:8 s4:5 p15 g11 a6 pp7 | Rinzel 28g 2-17-19 42sh s2:12 s3:4 s4:2 p12 g2 a11 pp9 | Kane 22g 2-16-18 47sh s2:14 s3:8 s4:4 p14 g2 a13 pp9 | Bedard 15g 7-11-18 44sh s2:13 s3:9 s4:5 p13 g7 a10 pp6 | Nazar 27g 12-5-17 52sh s2:16 s3:9 s4:3 p12 g9 a5 pp8
+NYI: Schaefer 28g 9-17-26 91sh s2:22 s3:14 s4:10 p17 g6 a12 pp7 | Horvat 28g 9-14-23 81sh s2:26 s3:16 s4:8 p18 g8 a12 pp7 | Holmstrom 28g 11-11-22 46sh s2:15 s3:7 s4:1 p15 g8 a10 pp3 | Schenn 28g 7-13-20 40sh s2:12 s3:5 s4:1 p15 g7 a11 pp4
+SEA: Montour 25g 5-14-19 47sh s2:16 s3:8 s4:1 p14 g5 a11 pp3 | Catton 24g 8-11-19 33sh s2:8 s3:4 s4:3 p13 g6 a9 pp4 | Eberle 26g 10-8-18 55sh s2:15 s3:9 s4:4 p17 g10 a8 pp8 | Kakko 26g 6-12-18 32sh s2:9 s3:3 s4:0 p14 g5 a10 pp3 | McMann 24g 3-4-7 56sh s2:15 s3:11 s4:4 p7 g3 a4 pp2 | Dunn 26g 5-10-15 53sh s2:15 s3:7 s4:5 p12 g5 a8 pp5
+SJS: Celebrini 29g 14-24-38 116sh s2:27 s3:19 s4:17 p20 g13 a16 pp14 | Smith 31g 9-12-21 70sh s2:21 s3:15 s4:5 p15 g7 a11 pp8 | Stenberg 31g 9-12-21 49sh s2:15 s3:5 s4:3 p16 g9 a11 pp10 | Orlov 31g 3-15-18 33sh s2:8 s3:1 s4:0 p11 g3 a9 pp10 | Toffoli 31g 7-10-17 60sh s2:17 s3:9 s4:3 p13 g7 a10 pp8
+STL: Thomas 28g 6-22-28 37sh s2:14 s3:3 s4:1 p16 g6 a15 pp7 | Holloway 28g 9-13-22 66sh s2:19 s3:11 s4:5 p15 g6 a11 pp4 | Neighbours 28g 6-16-22 45sh s2:12 s3:7 s4:4 p13 g5 a9 pp8 | Snuggerud 25g 14-7-21 56sh s2:17 s3:11 s4:3 p14 g12 a7 pp6 | McTavish 28g 9-6-15 63sh s2:15 s3:12 s4:8 p12 g8 a6 pp3 | Broberg 28g 8-12-20 58sh s2:14 s3:9 s4:5 p14 g8 a10 pp8
+VAN: Boeser 30g 8-21-29 52sh s2:13 s3:9 s4:1 p21 g8 a16 pp15 | Pettersson 24g 6-17-23 30sh s2:8 s3:4 s4:0 p17 g6 a13 pp9 | Hronek 30g 2-17-19 45sh s2:11 s3:4 s4:2 p16 g2 a15 pp9 | Lekkerimäki 30g 7-12-19 50sh s2:14 s3:6 s4:2 p15 g6 a11 pp9 | DeBrusk 28g 9-7-16 67sh s2:19 s3:12 s4:7 p12 g7 a6 pp7 | Karlsson 30g 6-6-12 54sh s2:17 s3:7 s4:3 p10 g5 a5 pp1
+GOALIES (season: GS W-L-OT GAA SV%)
+ANA Dostal 14 4-8-1 3.97 .856; Brossoit 8 5-2-1 3.28 .870; Husso 7 3-5-0 3.55 .854
+BUF Luukkonen 16 9-5-3 3.17 .887; Ellis 8 3-3-1 3.18 .877; Lyon 4 0-3-1 3.10 .897
+CHI Knight 23 10-12-1 3.31 .891; Soderblom 4 0-3-1 4.67 .842; Commesso 2 2-0-0 2.41 .912
+NYI Sorokin 20 12-6-2 2.48 .915; Varlamov 8 2-3-3 2.83 .893
+SEA Daccord 13 6-6-1 3.43 .886; Grubauer 12 6-5-1 3.02 .894; Kokko 1 1-0-0 3.75 .870
+SJS Askarov 19 7-11-1 3.29 .888; Nedeljkovic 12 5-6-1 4.01 .870
+STL Hofer 20 11-7-2 2.39 .917; Binnington 8 3-4-1 4.67 .851
+VAN Meriläinen 19 4-12-2 3.61 .884; Lankinen 9 1-9-0 5.17 .825; Tolopilo 2 1-1-0 4.95 .875
