@@ -4563,3 +4563,9 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-04T21:13:00Z,props_open,nhl,event_odds,200,2,17962
 2026-12-04T21:13:00Z,props_open,fbs,event_odds,200,3,17959
 2026-12-04T21:13:00Z,props_open,fbs,event_odds,200,2,17957
+2026-12-04T22:13:00Z,close,ncaam,odds,200,3,17954
+2026-12-04T22:13:00Z,close,ncaam,event_odds,200,4,17950
+2026-12-04T22:13:00Z,close,ncaam,event_odds,200,4,17946
+2026-12-04T22:13:00Z,close,ncaam,event_odds,200,4,17942
+2026-12-04T22:13:00Z,close,fbs,odds,200,3,17939
+2026-12-04T22:13:00Z,close,fbs,event_odds,200,4,17935
