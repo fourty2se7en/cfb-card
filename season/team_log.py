@@ -11,7 +11,7 @@ import gzip, json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SPORTS = ['nba', 'nhl', 'nfl', 'ncaam', 'ncaaw', 'fbs']
+SPORTS = ['nba', 'nhl', 'nfl', 'ncaam', 'fbs']
 
 
 def nm(s):

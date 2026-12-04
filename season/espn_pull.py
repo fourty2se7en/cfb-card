@@ -14,7 +14,7 @@ import requests
 
 PHX = dt.timezone(dt.timedelta(hours=-7))
 SP = {'nba': ('basketball/nba', ''), 'nhl': ('hockey/nhl', ''), 'nfl': ('football/nfl', ''), 'fbs': ('football/college-football', '80'),
-      'ncaam': ('basketball/mens-college-basketball', '50'), 'ncaaw': ('basketball/womens-college-basketball', '50')}
+      'ncaam': ('basketball/mens-college-basketball', '50')}
 S = requests.Session(); S.headers['User-Agent'] = 'season-cards-data/1.0'
 BASE = Path(__file__).resolve().parent / 'data' / 'espn'
 

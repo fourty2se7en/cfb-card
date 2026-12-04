@@ -54,7 +54,7 @@ ALL = __import__('os').environ.get('ALL') == '1'   # ALL=1: write every game, ev
 def main():
     hub, out = sys.argv[1], Path(sys.argv[2])
     today = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else dt.datetime.now(PHX).strftime('%Y-%m-%d')
-    sports = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4] else ['nba', 'nhl', 'nfl', 'ncaam', 'ncaaw', 'fbs']
+    sports = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4] else ['nba', 'nhl', 'nfl', 'ncaam', 'fbs']
     d0 = dt.date.fromisoformat(today); report = {}
     for sp in sports:
         names = learned(hub, sp); have = {Path(f).stem for f in glob.glob(f'{hub}/sports/{sp}/games/*.json')}
@@ -101,7 +101,7 @@ def main():
 
 
 def bundle(src, dst):
-    for sp in ['nba', 'nhl', 'nfl', 'ncaam', 'ncaaw', 'fbs']:
+    for sp in ['nba', 'nhl', 'nfl', 'ncaam', 'fbs']:
         gs = [json.load(open(f)) for f in sorted(glob.glob(f'{src}/{sp}/*.json'))]
         Path(dst, 'sched').mkdir(parents=True, exist_ok=True)
         json.dump(dict(sport=sp, at=dt.datetime.now(PHX).strftime('%Y-%m-%d %H:%M Phoenix'), games=gs), open(Path(dst, 'sched', f'{sp}.json'), 'w'), ensure_ascii=False, separators=(',', ':'))

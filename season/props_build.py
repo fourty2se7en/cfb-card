@@ -508,11 +508,11 @@ def ncaa(sport):
 
 if __name__ == '__main__':
     HOLD_QB.update(json.loads(sys.argv[4]) if len(sys.argv) > 4 else {})
-    for fn in (nba, nhl, fbs, nfl, lambda: ncaa('ncaam'), lambda: ncaa('ncaaw')):
+    for fn in (nba, nhl, fbs, nfl, lambda: ncaa('ncaam')):
         try: fn()
         except Exception as e:
             import traceback; traceback.print_exc(); out['skipped'][getattr(fn, '__name__', 'ncaa')].append(f'builder error: {e}')
-    for s in ('nba', 'nhl', 'fbs', 'nfl', 'ncaam', 'ncaaw'):
+    for s in ('nba', 'nhl', 'fbs', 'nfl', 'ncaam'):
         for d in out[s]:
             try:
                 w = writeup(d, None, d.get('matchup'))
@@ -529,7 +529,7 @@ if __name__ == '__main__':
             if isinstance(d.get(k), str):
                 for a, b in NFLMAP.items(): d[k] = re.sub(rf'(?<![A-Z]){a}(?![A-Z])', b, d[k])
     json.dump(out, open(OUT, 'w'), indent=1, default=str)
-    for s in ('nba', 'nhl', 'fbs', 'nfl', 'ncaam', 'ncaaw'):
+    for s in ('nba', 'nhl', 'fbs', 'nfl', 'ncaam'):
         c = collections.Counter((d['tier'], d['shadow']) for d in out[s])
         print(s, len(out[s]), 'card', sum(1 for d in out[s] if not d['shadow']), dict(c))
     for s, v in out['skipped'].items(): print('skipped', s, len(v), v[:10])

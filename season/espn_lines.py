@@ -19,7 +19,7 @@ DATA = ROOT / 'odds' / 'data'
 PHX = dt.timezone(dt.timedelta(hours=-7))
 COLS = ['snap', 'kind', 'sport', 'event_id', 'commence', 'away', 'home', 'book', 'market', 'outcome', 'point', 'price', 'player', 'book_update']
 SP = {'nba': ('basketball/nba', ''), 'nhl': ('hockey/nhl', ''), 'nfl': ('football/nfl', ''), 'fbs': ('football/college-football', '80'),
-      'ncaam': ('basketball/mens-college-basketball', '50'), 'ncaaw': ('basketball/womens-college-basketball', '50')}
+      'ncaam': ('basketball/mens-college-basketball', '50')}
 CLOSE_MIN = 75
 
 

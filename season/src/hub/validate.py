@@ -17,7 +17,7 @@ Checks
 import json, glob, os, sys, re, math, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 DL, TODAY = sys.argv[1], sys.argv[2]
-SPORTS = ['nba', 'nhl', 'nfl', 'ncaam', 'ncaaw', 'fbs']
+SPORTS = ['nba', 'nhl', 'nfl', 'ncaam', 'fbs']
 fails, warns = [], []
 def load(path):
     out = []

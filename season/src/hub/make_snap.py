@@ -13,7 +13,7 @@ def one(path, did):
     f = os.path.join(src, path, did + '.json')
     if not os.path.exists(f): return None
     d = json.load(open(f)); return d.get('data', d) if isinstance(d, dict) and set(d.keys()) <= {'data', 'id', 'version'} else d
-for sp in ['nba', 'nhl', 'nfl', 'ncaam', 'ncaaw', 'fbs', 'fcs']:
+for sp in ['nba', 'nhl', 'nfl', 'ncaam', 'fbs', 'fcs']:
     J = dict(at=at, picks=coll(f'sports/{sp}/picks'), bg=coll(f'sports/{sp}/picks_bg') if sp == 'nfl' else [],
              games=coll(f'sports/{sp}/games'), bt=coll(f'sports/{sp}/backtest'), pv=coll(f'sports/{sp}/preview'), meta=one('meta', sp), std=one('standings', sp))
     p = os.path.join(out, sp + '.json'); json.dump(J, open(p, 'w'), separators=(',', ':'))

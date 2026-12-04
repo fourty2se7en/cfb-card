@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT / 'season'))
 import ledger as LG  # noqa: E402
 
 PHX = dt.timezone(dt.timedelta(hours=-7))
-SPORTS = ['nba', 'nhl', 'nfl', 'ncaam', 'ncaaw', 'fbs']
+SPORTS = ['nba', 'nhl', 'nfl', 'ncaam', 'fbs']   # NCAAW deleted Dec 4 (Trina)
 CLOSE_KEYS = ('close_line', 'close_price', 'clv', 'clv_unit', 'close_result', 'close_source', 'close_at')
 
 

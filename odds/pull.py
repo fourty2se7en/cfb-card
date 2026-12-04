@@ -47,8 +47,7 @@ SPORTS = {   # Nov 12 (Trina, A27): every game prop market at the close for ever
                   props='player_points,player_shots_on_goal,player_goals,player_total_saves'),
     'ncaam': dict(key='basketball_ncaab',      periods='h2h_h1,spreads_h1,totals_h1,team_totals',
                   props='player_points,player_rebounds,player_assists,player_threes'),
-    'ncaaw': dict(key='basketball_wncaab',     periods='h2h_h1,spreads_h1,totals_h1,team_totals',
-                  props='player_points,player_rebounds,player_assists,player_threes'),
+    # 'ncaaw' removed Dec 4 2026 (Trina: women's basketball deleted)
     'nfl':   dict(key='americanfootball_nfl',  periods='h2h_h1,spreads_h1,totals_h1,h2h_q1,spreads_q1,totals_q1,team_totals',
                   props='player_pass_yds,player_rush_yds,player_reception_yds,player_receptions,player_pass_tds'),
     'fbs':   dict(key='americanfootball_ncaaf', periods='h2h_h1,spreads_h1,totals_h1,team_totals',

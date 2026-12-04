@@ -559,7 +559,7 @@ def nhl_teams(day):
 
 # ---------------------------------------------------------------- main
 def run(mode, sports, day):
-    ALL = ['nba', 'nhl', 'ncaam', 'ncaaw', 'nfl', 'fbs']
+    ALL = ['nba', 'nhl', 'ncaam', 'nfl', 'fbs']
     sports = [s for s in (sports or ALL) if s in ALL]
     t0 = time.time()
     def step(name, f, *a):

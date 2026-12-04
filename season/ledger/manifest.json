@@ -1,7 +1,7 @@
 {
  "collections": {
-  "meta": 7,
-  "runs": 402,
+  "meta": 6,
+  "runs": 338,
   "sports/fbs/backtest": 669,
   "sports/fbs/experts": 730,
   "sports/fbs/games": 274,
@@ -17,9 +17,6 @@
   "sports/ncaam/games": 1154,
   "sports/ncaam/picks": 5034,
   "sports/ncaam/preview": 258,
-  "sports/ncaaw/backtest": 505,
-  "sports/ncaaw/games": 262,
-  "sports/ncaaw/picks": 351,
   "sports/nfl/backtest": 1796,
   "sports/nfl/experts": 261,
   "sports/nfl/games": 72,
@@ -32,11 +29,11 @@
   "sports/nhl/inputs": 162,
   "sports/nhl/picks": 1864,
   "sports/nhl/preview": 29,
-  "standings": 7
+  "standings": 6
  },
  "packed_at": "2026-11-19 14:47 Phoenix",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-04 11:56 Phoenix",
+ "updated_at": "2026-12-04 12:05 Phoenix",
  "pending_hub_file": "season/ledger/updates/2026-12-04.json"
 }

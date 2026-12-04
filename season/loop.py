@@ -36,7 +36,7 @@ def sports_today(day):
     """Sports whose saved ESPN slate for the Phoenix day has a game not yet started (season/espn_pull.py slate)."""
     import gzip
     out = []
-    for sp in ('nba', 'nhl', 'ncaam', 'ncaaw', 'nfl', 'fbs'):
+    for sp in ('nba', 'nhl', 'ncaam', 'nfl', 'fbs'):
         f = ROOT / 'season' / 'data' / 'espn' / sp / day / 'scoreboard.json.gz'
         try: ev = json.load(gzip.open(f)).get('events', []) if f.exists() else []
         except Exception: ev = []

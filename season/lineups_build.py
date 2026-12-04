@@ -106,7 +106,7 @@ def tags_bb(v, th):
 
 def main():
     hub, out, day = sys.argv[1], Path(sys.argv[2]), sys.argv[3]
-    sports = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4] else ['nba', 'nhl', 'ncaam', 'ncaaw']
+    sports = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4] else ['nba', 'nhl', 'ncaam']
     goalies = json.loads(os.environ.get('NHL_GOALIES', '{}'))   # {"CHI": "Spencer Knight", ...} projected starters for today
     rep = {}
     SK = {}
