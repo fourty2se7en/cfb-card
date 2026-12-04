@@ -1,0 +1,5 @@
+ESPN box scores 2026-27 totals, built Dec 04 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ATL|0.091,0.059,0.095,0.089|CJ McCollum(14g),Asa Newell(5g)
+DAL|0.014,0.019,0.014,0.015|Sergio de Larrea(4g),Tobi Lawal(8g)
+PHI|0.158,0.165,0.131,0.154|Jaylen Brown(16g),Dean Wade(15g)
+SAS|0.000,0.000,0.000,0.000|
