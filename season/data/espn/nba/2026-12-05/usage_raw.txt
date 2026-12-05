@@ -1,0 +1,5 @@
+ESPN box scores 2026-27 totals, built Dec 05 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+BOS|0.000,0.000,0.000,0.000|
+DET|0.173,0.108,0.229,0.109|Jalen Duren(2g),Cade Cunningham(15g),Ebuka Okorie(5g),Taurean Prince(3g)
+MEM|0.200,0.212,0.220,0.212|Cameron Boozer(16g),Jerami Grant(15g),GG Jackson(12g),Scotty Pippen Jr.(5g)
+POR|0.208,0.188,0.197,0.192|Damian Lillard(18g),Robert Williams III(16g),Yang Hansen(11g),Vit Krejci(7g)

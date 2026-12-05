@@ -1,0 +1,230 @@
+Buffalo|Jason Wright|pass|185/2,60/0,140/1,170/1,171/0,134/2,127/1,358/2,48/1,152/1,88/1
+Buffalo|Elijah Holmes|pass|189/3,61/0
+Buffalo|Chance Morrow|rec|48/3,170/2,31/0,58/1,90/0,17/0,27/0,39/0,199/2,14/1,17/1,36/0
+Buffalo|Dwayne Early Jr.|rec|18/0,10/0,30/0,77/0,33/0,24/0,80/0,5/0,11/0,3/0
+Buffalo|Clint Walker|rec|41/0,5/0,7/0,29/0,28/0,45/2,40/1,30/0,60/0
+Buffalo|Jaylen Andrews|rec|28/0,11/0,12/0,26/0,28/0,24/0,18/0,41/0,-1/0,64/0,15/0
+Buffalo|Patrick Clacks III|rec|15/0,7/0,-4/0,59/1,21/0,5/0,28/0,0/0,13/0
+Buffalo|Trevor Wilson|rec|14/0,32/0,6/0
+Buffalo|Terrance Shelton Jr.|rec|11/0,0/0,21/1
+Buffalo|Jasaiah Gathings|rec|14/0,4/0,3/0,10/0
+Buffalo|Messiah Burch|rush|74/0,16/0,10/0,146/0,106/1,137/1,172/0,184/3,56/0,209/2,200/2,130/1
+Buffalo|Terrance Shelton Jr.|rush|46/0,29/0,41/0,92/1,81/1,10/0
+Buffalo|Nino Hill|rush|20/0,64/2,40/0,24/0,22/0,32/0
+Buffalo|Jason Wright|rush|3/0,3/0,95/1,-11/0,20/1,13/0,35/0,4/2,1/0,2/1,15/0
+Buffalo|James McNeil Jr.|rush|17/0,8/0,80/1,15/0
+Buffalo|Elijah Holmes|rush|17/0,6/0
+Georgia|Gunner Stockton|pass|202/3,234/5,147/1,171/1,295/3,249/1,272/2,101/0,186/4,252/1,281/1,233/4
+Georgia|Ryan Puglisi|pass|109/1,19/0,63/1,6/0,55/0,34/0,94/1
+Georgia|Talyn Taylor|rec|28/1,31/1,110/1,7/0,43/0,64/0,3/0,140/3,63/0,48/0,66/1
+Georgia|Craig Dandridge|rec|36/0,56/0,74/1,5/0,6/0,45/0,88/0,39/0,85/0,33/1,37/1
+Georgia|Jaden Reddell|rec|38/1,7/0,17/0,53/0,15/0,25/0,22/0,85/0,46/0
+Georgia|Lawson Luckie|rec|4/0,59/1,5/0,43/0,32/0,41/1,13/0,11/0,26/0,16/0,15/1
+Georgia|Sacovie White-Helton|rec|34/0,70/1,27/0,4/0,2/0,37/0,4/0,15/0
+Georgia|Isiah Canion|rec|22/0,6/0,63/1,52/0,28/0
+Georgia|London Humphreys|rec|11/1,12/0,19/0,43/1,35/1,16/0,9/0,23/1
+Georgia|Dwight Phillips Jr.|rec|4/0,7/0,75/1,6/0,22/0,6/0,7/0,2/0,11/0
+Georgia|Chauncey Bowens|rec|32/0,45/1,13/0,24/0,18/0
+Georgia|Elyiss Williams|rec|36/1,14/0,1/0,20/1,17/0,9/0
+Georgia|Landon Roldan|rec|17/0,6/0,57/1,18/0,-1/0
+Georgia|Jeremy Bell|rec|54/1,19/0,6/0
+Georgia|Ethan Barbour|rec|10/0,7/1,5/0,3/0,10/0,5/0,3/1,-4/0,23/0,14/0
+Georgia|Tyler J. Williams|rec|27/0,6/0,17/0
+Georgia|Thomas Blackshear|rec|15/0,33/0
+Georgia|Nate Frazier|rec|5/0,16/0,10/0,15/0
+Georgia|Ryan Mosley|rec|5/0,21/0
+Georgia|Kaiden Prothro|rec|16/1,6/0
+Georgia|CJ Wiley|rec|6/0,15/0
+Georgia|Dwight Phillips Jr.|rush|25/0,4/0,20/0,84/1,27/0,120/0,68/1,67/0,66/0,66/0,32/0,55/0
+Georgia|Nate Frazier|rush|72/3,55/1,75/1,9/0,19/0,67/1,107/0,72/3,94/2,8/0
+Georgia|Bo Walker|rush|35/0,14/0,3/0,11/0,71/0,69/0,27/1,42/0,3/0,4/0,76/1
+Georgia|Gunner Stockton|rush|3/0,97/0,0/0,22/0,12/1,26/0,45/0,28/1,6/1,1/0,16/1
+Georgia|Chauncey Bowens|rush|24/0,4/0,39/3,26/2,31/1,5/1,4/0
+Georgia|Nick Peal|rush|5/0,41/0,9/0,6/0,18/0,1/1,37/0
+Georgia|Jae Lamar|rush|15/1,11/0,72/1
+Georgia|Ryan Puglisi|rush|79/1,6/0
+Georgia|Jaden Reddell|rush|29/0,8/0,1/1,18/0
+Georgia|Craig Dandridge|rush|6/0,4/1,22/0,-3/0,10/1
+Georgia|Talyn Taylor|rush|31/0,6/0
+Georgia|Hezekiah Millender|rush|22/0,5/0
+Georgia|Landon Roldan|rush|4/0,9/1,9/0,5/0
+Georgia|Sacovie White-Helton|rush|8/0,2/0,14/0
+Indiana|Josh Hoover|pass|231/4,145/4,273/2,201/1,251/4,263/2,296/1,81/0,119/1,121/1,284/3
+Indiana|Grant Wilson|pass|54/2,7/0,13/0,156/1,305/2,119/1
+Indiana|Charlie Becker|rec|64/2,81/3,127/1,98/0,107/2,52/0,165/0,32/0,149/1,75/1,167/1,129/2
+Indiana|Nick Marsh|rec|17/1,71/1,81/0,52/1,120/1,187/2,57/1,25/0,59/1,80/0,42/1,55/1
+Indiana|Shazz Preston|rec|10/0,39/1,32/0,18/0,24/0,6/0,48/0,71/0,4/0,18/0
+Indiana|Tyler Morris|rec|35/0,14/0,5/0,2/0,26/0,3/0,14/0,22/0,5/0,46/0
+Indiana|Davion Chandler|rec|42/1,3/1,24/1,20/0,7/1,3/0,32/0
+Indiana|Brock Schott|rec|25/0,8/0,21/0,40/1,11/0,16/0
+Indiana|Turbo Richard|rec|38/0,5/0,4/0,2/0,0/0
+Indiana|Trevor Gibbs|rec|21/0,2/0,10/0,5/0
+Indiana|Lee Beebe Jr.|rec|2/0,2/0,3/0,6/0,7/0
+Indiana|Lee Beebe Jr.|rush|33/0,112/0,50/2,203/1,122/1,31/0,24/0,56/0,84/0,71/0,94/0,44/0
+Indiana|Turbo Richard|rush|58/2,108/1,149/1,68/0,204/1,10/0,46/1,68/0,34/0,38/1
+Indiana|Khobie Martin|rush|7/0,82/1,39/0
+Indiana|Josh Hoover|rush|18/0,2/0,1/1,-3/0,24/0,3/0,7/1,2/0,17/0,9/0
+Indiana|Grant Wilson|rush|43/1,6/0,-4/0,26/0,-6/0,5/1
+Indiana|Jayreon Campbell|rush|36/0,7/0,7/0
+Indiana|Sean Cuono|rush|16/0,29/0,1/0
+Indiana|Lebron Bond|rush|23/0
+Indiana|Charlie Becker|rush|22/1
+Miami|Darian Mensah|pass|401/5,252/3,220/3,338/3,227/1,326/3,387/4,274/3,269/3,382/1,241/0,431/5
+Miami|Luke Nickel|pass|27/0,144/3,33/0
+Miami|Dereon Coleman|pass|30/0
+Miami|Malachi Toney|rec|234/3,96/1,114/1,120/1,40/0,154/2,194/3,75/2
+Miami|Cooper Barkate|rec|67/1,16/1,13/0,47/1,98/1,28/0,32/0,71/0,75/2,134/0,72/0,113/2
+Miami|Daylyn Upshaw|rec|30/1,7/0,22/0,31/1,39/0,91/0,31/0,12/0,27/0,56/0,60/0,173/0
+Miami|Vandrevius Jacobs|rec|38/1,43/0,19/0,50/0,39/0,44/0,60/0,101/2
+Miami|Elija Lofton|rec|14/0,9/0,39/1,38/0,34/0,26/1,28/0,48/0,113/1,39/0
+Miami|Javian Mallory|rec|6/0,26/0,25/0,7/0,79/1,4/0
+Miami|Somourian Wingo|rec|27/0,59/1,28/0,28/0,2/0
+Miami|Mark Fletcher Jr.|rec|10/0,16/0,16/0,43/1,6/0,20/0,17/0,4/0
+Miami|Joshua Moore|rec|36/0,55/1,16/1
+Miami|Vance Spafford|rec|53/1,18/0,7/0,11/0
+Miami|Girard Pringle Jr.|rec|35/0,10/0,-2/0,10/0,8/0,14/0
+Miami|Gavin Mueller|rec|4/0,6/0,3/1,9/0,16/0
+Miami|Mark Fletcher Jr.|rush|40/0,105/2,85/1,77/2,66/1,41/1,43/2,57/0,23/1,63/3,52/0
+Miami|Javian Mallory|rush|31/0,142/2,23/0,30/1,63/0,108/2,47/2,51/0,14/0,71/2,44/0,7/1
+Miami|Jordan Lyle|rush|16/0,42/0,31/0,9/0,2/0,54/0,13/0,35/0
+Miami|Darian Mensah|rush|5/0,21/0,5/0,21/1,27/1,6/0,-12/0,36/0,28/0,7/0,24/0,-4/0
+Miami|Chris Wheatley-Humphrey|rush|104/1,12/0
+Miami|Girard Pringle Jr.|rush|9/0,17/1,12/0,38/0,6/0,4/0,0/0,0/0,12/0,15/0
+Miami|CharMar Brown|rush|37/1,25/0,35/0
+Miami|Malachi Toney|rush|19/0,31/0,11/0
+Miami|Jack Whitehouse|rush|57/0
+Miami|Dereon Coleman|rush|25/0
+Miami|Terrell Walden II|rush|25/0
+North Texas|Tayven Jackson|pass|192/0,233/2,492/3,270/1,332/4,349/5,305/3,404/4,303/1,125/0
+North Texas|Chris Jimerson Jr.|pass|0/0,55/1,70/1,124/0
+North Texas|James Tyre|pass|63/0,122/1
+North Texas|Chaston Ditta|pass|23/0,28/0,75/1,33/0
+North Texas|Justin Stevenson|rec|47/0,43/0,122/0,69/1,50/2,122/2,209/2,119/1,117/0,39/0,93/0
+North Texas|Max Reese|rec|9/0,16/1,15/0,70/0,101/1,39/1,85/0,72/0,50/1,73/0
+North Texas|Baron Tipton|rec|13/0,58/0,17/1,9/0,93/1,10/0,8/1,52/0,63/0,38/0
+North Texas|Jahiem White|rec|36/0,34/1,56/1,17/0,12/0,37/0,58/0,27/0,31/0,3/0,44/0
+North Texas|Corri Milliner|rec|66/0,65/0,80/1,65/0,49/0
+North Texas|Kyle Koch|rec|58/1,37/0,48/1,55/1,28/1,78/2,4/0
+North Texas|Josiah Martin|rec|26/0,24/0,73/0,38/0,21/0,4/0,13/0
+North Texas|Dalton Carnes|rec|6/0,66/0,31/1,19/0,32/0,18/0
+North Texas|Brec Long|rec|14/0,25/0,21/0,27/0,0/0,21/0
+North Texas|TJ Chukwurah|rec|14/0,41/0,9/0,28/1,9/0
+North Texas|Grayson O'Bara|rec|52/0,36/0
+North Texas|Jahiem White|rush|61/1,124/1,45/1,133/4,219/1,105/1,174/2,186/2,139/3,32/0,148/0,53/0
+North Texas|Brendon Haygood|rush|28/0,36/1,50/1,35/0,15/0,7/0,45/1,26/0,103/2,106/1
+North Texas|Chris Jimerson Jr.|rush|11/0,4/0,41/0,1/0,34/0,33/1,20/1
+North Texas|James Tyre|rush|31/0,78/1
+North Texas|Tayven Jackson|rush|22/0,15/1,18/0,0/1,8/0,-8/0,41/0,2/2,10/0
+North Texas|Josiah Martin|rush|15/0,6/0,8/0,-5/0,5/0,13/0,4/0
+North Texas|Nick Osho|rush|14/0,1/0,26/0
+North Texas|Keenan Jackson Jr.|rush|25/0,11/0
+North Texas|Adarion Nettles|rush|24/0,-1/0
+Texas|Arch Manning|pass|305/4,195/1,161/2,201/0,260/3,173/1,212/1,220/3,297/3,174/1,287/2,143/1
+Texas|KJ Lacey|pass|55/0,8/0,0/0,45/0
+Texas|Ryan Wingo|rec|121/1,22/1,22/0,74/0,57/1,49/0,111/1,14/0,53/0,68/0,68/0,37/0
+Texas|Emmett Mosley V|rec|37/0,65/0,28/0,43/0,43/0,76/0,29/0,98/1,85/0,37/0,106/1,17/0
+Texas|Cam Coleman|rec|70/2,49/0,59/2,30/0,110/1,18/1,12/0,61/1,16/0,37/1
+Texas|Jermaine Bishop Jr.|rec|25/0,22/0,34/0,15/1,24/0,14/0,17/0,60/1,41/0,28/0,7/0
+Texas|Raleek Brown|rec|11/0,1/0,10/0,8/0,-2/0,26/1,48/1,8/1,52/0,8/0
+Texas|Emaree Winston|rec|25/0,39/0,6/0,0/0,9/0,6/0,21/1,15/0
+Texas|Hollywood Smothers|rec|28/1,15/0,11/0,19/0,6/0
+Texas|Sterling Berkhalter|rec|26/0,8/0,35/0
+Texas|Michael Masunas|rec|37/0,15/0,13/0
+Texas|Derrek Cooper|rec|6/0,7/0,24/1,6/0
+Texas|Nick Townsend|rec|9/0,18/0,4/0
+Texas|Michael Terry III|rec|3/0,14/0,9/0
+Texas|Spencer Shannon|rec|11/0,4/0,9/0
+Texas|Raleek Brown|rush|34/2,54/0,41/0,67/2,22/0,47/1,157/0,30/0,85/1,35/0,13/0,23/0
+Texas|Hollywood Smothers|rush|70/0,74/2,54/0,39/0,52/0,-6/0
+Texas|Michael Terry III|rush|8/0,39/0,41/1,16/0,14/0,20/0,32/1,50/0
+Texas|Arch Manning|rush|6/0,24/0,53/0,-1/0,20/0,6/0,2/2,10/0,-29/0,35/1,16/1,28/0
+Texas|Derrek Cooper|rush|6/0,44/1,7/0,41/0,5/0,2/0,9/0,26/1,2/0
+Texas|James Simon|rush|19/1,0/0,5/0,24/0
+Toledo|John Alan Richter|pass|196/2,252/3,429/4,284/3,201/1,203/0,288/1,391/3,60/1,197/1,191/1,211/2
+Toledo|Khamoni Robinson|pass|21/0
+Toledo|Adjatay Dabbs|rec|101/2,34/1,88/0,62/1,82/0,35/0,66/1,124/2,144/0,37/1,53/1
+Toledo|Bryson Hammer|rec|49/0,37/0,67/0,133/2,12/0,69/0,107/0,17/0,4/0,15/0,60/1
+Toledo|Daryl Barnett Jr.|rec|28/0,20/0,47/1,35/0,34/1,28/0,7/0,41/1,9/0,39/0,65/0
+Toledo|Terrell Crosby Jr.|rec|22/0,95/0,69/0,36/0,7/0,26/0,18/0
+Toledo|Sam Lee|rec|38/0,14/0,26/0,39/0,47/0,58/0
+Toledo|Rico Bond|rec|135/1,34/0,9/0,14/0,-1/0
+Toledo|Connor Walendzak|rec|18/0,4/1,9/1,13/0,15/0,12/0,4/0,41/1,44/0,1/0
+Toledo|CJ Miller|rec|15/1,18/0,19/0,2/0,13/0,2/0,30/0,14/0
+Toledo|Cooper Rusk|rec|40/1,50/0
+Toledo|Jacob Newell|rec|36/1,0/0,16/0,6/0
+Toledo|Anthony Simpson|rec|10/0,18/1
+Toledo|Peyton Strickland|rec|28/0
+Toledo|CJ Miller|rush|22/0,56/1,33/1,39/0,196/2,32/0,48/2,183/1,135/0,83/0,35/0,109/2
+Toledo|Connor Walendzak|rush|76/1,34/1,62/2,61/1,103/1,50/1,38/0,117/1,66/0,80/0
+Toledo|Autavius Ison|rush|-2/0,33/1,12/0,89/0,43/0,17/0,104/1,27/1,101/1,21/0,14/0,27/0
+Toledo|Khamoni Robinson|rush|49/1,7/0,13/0,-5/0
+Toledo|Noah Sanders|rush|26/0,16/0
+Toledo|Corey Smith|rush|30/0
+UCLA|Ty Dieffenbach|pass|43/1,264/0,198/1,178/1,303/3,232/2,188/0,196/1
+UCLA|Nico Iamaleava|pass|184/0,151/0,276/3,209/1,162/0
+UCLA|Madden Iamaleava|pass|0/0,21/0,0/0
+UCLA|Semaj Morgan|rec|13/0,73/0,72/2,16/0,55/0,84/0,70/0,32/0,54/0,56/1,37/0,132/1
+UCLA|Aidan Mizell|rec|83/1,62/0,13/0,17/0,150/2,176/1,36/0,18/0
+UCLA|Brian Rowe Jr.|rec|28/0,63/0,65/0,7/0,22/0,24/0,74/1,43/0,26/0,27/0
+UCLA|Wayne Knight|rec|30/0,23/0,35/0,12/1,6/0,21/1,28/0,2/0,38/0,12/0
+UCLA|Landon Ellis|rec|20/0,22/1,26/0,57/0,2/0,9/0,12/0,12/0
+UCLA|Leland Smith|rec|59/0,20/0,13/0,22/0
+UCLA|Brayden Loftin|rec|27/0,31/0,8/0,22/0,3/0,5/0,12/0,1/1
+UCLA|Jalen Saint Paul|rec|11/0,45/0,52/0
+UCLA|Mikey Matthews|rec|88/0
+UCLA|Anthony Woods|rec|1/0,-1/0,14/0,13/0,17/0,5/0,6/0,5/0
+UCLA|Noah Fox-Flores|rec|11/0,9/0,27/1,7/0
+UCLA|Josh Phifer|rec|12/0,6/0,6/0,16/0
+UCLA|Jaivian Thomas|rec|4/0,9/0,11/0,5/0,-3/0
+UCLA|Wayne Knight|rush|71/3,97/3,177/2,100/1,103/1,23/1,56/1,53/0,109/1,56/0,30/0,15/0
+UCLA|Anthony Woods|rush|118/2,30/0,80/1,41/1,39/0,39/1,112/1,36/0,29/0,16/0,14/0,17/0
+UCLA|Jaivian Thomas|rush|41/0,32/1,58/1,24/1,8/0,37/0,41/1,29/0,1/0,17/0,30/0,20/0
+UCLA|Nico Iamaleava|rush|29/1,57/0,55/0,2/0,1/0
+UCLA|Troy Leigber|rush|83/1,21/0
+UCLA|Brian Rowe Jr.|rush|20/0,18/0
+UCLA|Ty Dieffenbach|rush|-15/0,-12/0,17/0,8/1,27/0,28/0,-11/0,-8/0
+UCLA|Aidan Mizell|rush|33/0
+UCLA|Anthony Sacca|rush|27/0
+UTSA|Owen McCown|pass|275/3,214/1,70/0,303/3,148/0,209/0,359/3,173/0,265/3,85/0,112/0,353/2
+UTSA|Mekhi Anderson|rec|42/0,83/1,9/0,51/1,25/0,24/0,68/1,15/0,117/2,15/0,58/0
+UTSA|David Amador II|rec|18/0,26/0,11/0,44/1,48/0,70/0,71/0,47/0,18/0,30/0,45/0,51/0
+UTSA|AJ Wilson|rec|42/1,83/0,8/0,62/0,5/0,35/0,25/0,16/0,30/0,153/2
+UTSA|DJ Allen Jr.|rec|116/1,24/0,15/0,87/1,27/0,56/0,22/0,48/0
+UTSA|Brandon Young Jr.|rec|7/1,1/1,2/0,6/0,34/0,36/1,22/0,23/0,9/0,56/0,27/0
+UTSA|Will Henderson III|rec|10/0,21/0,0/0,3/0,12/0,24/0,8/0,4/0,24/0,-15/0,5/0,31/0
+UTSA|Miles Campbell|rec|10/0,4/0,38/0,21/0,25/0
+UTSA|Isaiah Butler-Tanner|rec|14/0,12/0,1/0,13/0,12/0,33/1,5/0
+UTSA|A'Marion Peterson|rec|2/0,7/0,23/0,53/1,4/0
+UTSA|TJ West|rec|27/0,14/0,14/0,16/0,17/0
+UTSA|Jamel Hardy Jr.|rec|3/0,4/0,7/0,19/0,2/0
+UTSA|Brandon High Jr.|rec|20/0,2/0,10/0,1/0
+UTSA|Ty Rupe|rec|27/0
+UTSA|Will Henderson III|rush|101/1,80/0,38/0,89/1,90/1,86/0,78/1,102/1,18/0,70/0,93/0,105/0
+UTSA|A'Marion Peterson|rush|96/1,4/1,12/0,60/2,22/0,92/3,17/1,51/2,77/1,179/4,79/1
+UTSA|Brandon High Jr.|rush|45/0,47/1,16/0,76/1,29/0,18/0,8/0,50/1,20/0,16/0,31/0,23/1
+UTSA|Owen McCown|rush|5/0,8/0,7/0,17/0,0/0,52/0,7/0,20/1,8/0,-20/0,4/0,17/0
+UTSA|Mekhi Anderson|rush|23/0,30/0,1/0,24/0,-6/0,2/0,19/0
+Wake Forest|Gio Lopez|pass|350/3,225/1,312/3,225/1,265/2,303/3,267/4,229/1,201/1,324/2,216/2
+Wake Forest|Steele Pizzella|pass|6/0,57/0,22/0,432/3,48/0
+Wake Forest|Carlos Hernandez|rec|165/1,88/0,69/1,194/1,87/0,117/1,136/1,89/2,94/1,145/0,86/0
+Wake Forest|Jack Foley|rec|118/1,54/1,156/1,45/1,22/0,162/0,42/0,66/1,22/1
+Wake Forest|Antonio Meeks|rec|93/1,32/0,9/0,21/0,29/0,3/0,80/0,49/0,29/0,70/1
+Wake Forest|Kam Shanks|rec|55/1,39/0,17/0,51/0,79/0,21/0,49/1,41/0,12/0
+Wake Forest|Drayden Dickmann|rec|4/0,22/0,14/0,5/0,18/0,7/0,47/0,89/1,-1/0
+Wake Forest|Deuce Lawrence|rec|-3/0,12/0,14/0,8/0,6/0,12/0,8/0,81/0,26/0
+Wake Forest|Dominick Barry|rec|6/0,8/0,102/3,5/0,6/0,14/1
+Wake Forest|Kamrean Johnson|rec|8/0,25/1,17/0,3/0,5/0,6/0,12/0
+Wake Forest|Devin Goldston|rec|51/0,14/0,9/0
+Wake Forest|Jamar Searcy|rec|19/0,36/0,2/0
+Wake Forest|Bryce Kania|rec|15/0,38/1
+Wake Forest|Will Loerzel|rec|16/0,15/0,9/1
+Wake Forest|Ty Clark III|rec|13/0,3/0,9/0
+Wake Forest|Ty Clark III|rush|105/0,36/1,3/0,91/2,23/0,17/0,53/1,48/3,40/1,77/1,98/2
+Wake Forest|Deuce Lawrence|rush|52/1,45/0,27/0,64/0,47/1,46/1,26/0,17/0,3/0,30/1,105/1,82/0
+Wake Forest|Gio Lopez|rush|39/0,58/2,-8/0,15/0,88/3,10/1,51/0,64/0,34/2,18/2,39/1
+Wake Forest|Jamar Searcy|rush|9/0,8/0,14/1,28/0,61/1,78/1,9/1,44/1,42/0,29/0
+Wake Forest|Steele Pizzella|rush|-7/0,21/1,15/0,23/0,63/1,58/1,-2/0,2/0
+Wake Forest|Kyndall McCaleb|rush|39/1,42/0,22/0
+Wake Forest|Drayden Dickmann|rush|44/0,0/0,16/0,6/1
+Wake Forest|KD Daniels|rush|7/0,3/0,4/0,1/0,24/0,10/0,6/0
+Wake Forest|Ryan Henley|rush|13/0,1/1,15/0
