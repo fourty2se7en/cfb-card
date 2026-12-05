@@ -15,7 +15,7 @@
   "sports/ncaam/backtest": 3389,
   "sports/ncaam/experts": 449,
   "sports/ncaam/games": 1211,
-  "sports/ncaam/picks": 5291,
+  "sports/ncaam/picks": 5298,
   "sports/ncaam/preview": 258,
   "sports/nfl/backtest": 1796,
   "sports/nfl/experts": 284,
@@ -34,6 +34,6 @@
  "packed_at": "2026-11-19 14:47 Phoenix",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-05 13:59 Phoenix",
+ "updated_at": "2026-12-05 15:31 Phoenix",
  "pending_hub_file": "season/ledger/updates/2026-12-05.json"
 }
