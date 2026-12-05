@@ -4753,3 +4753,6 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-05T19:13:00Z,close,ncaam,event_odds,200,4,17237
 2026-12-05T19:13:00Z,close,ncaam,event_odds,200,4,17233
 2026-12-05T19:13:00Z,close,ncaam,event_odds,200,4,17229
+2026-12-05T19:43:00Z,close,nhl,odds,200,3,17226
+2026-12-05T19:43:00Z,close,nhl,event_odds,200,6,17220
+2026-12-05T19:43:00Z,close,ncaam,odds,200,3,17217
