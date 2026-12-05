@@ -1,0 +1,98 @@
+[
+ {
+  "id": 2026020464,
+  "away": "DET",
+  "home": "BOS",
+  "start": "2026-12-05T18:00:00Z",
+  "venue": "TD Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020465,
+  "away": "FLA",
+  "home": "MTL",
+  "start": "2026-12-05T18:00:00Z",
+  "venue": "Centre Bell",
+  "neutral": false
+ },
+ {
+  "id": 2026020466,
+  "away": "CBJ",
+  "home": "NSH",
+  "start": "2026-12-05T19:00:00Z",
+  "venue": "Bridgestone Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020467,
+  "away": "NJD",
+  "home": "PIT",
+  "start": "2026-12-05T20:00:00Z",
+  "venue": "PPG Paints Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020468,
+  "away": "WSH",
+  "home": "CGY",
+  "start": "2026-12-05T20:30:00Z",
+  "venue": "Scotiabank Saddledome",
+  "neutral": false
+ },
+ {
+  "id": 2026020469,
+  "away": "TBL",
+  "home": "OTT",
+  "start": "2026-12-06T00:00:00Z",
+  "venue": "Canadian Tire Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020470,
+  "away": "COL",
+  "home": "NYR",
+  "start": "2026-12-06T00:00:00Z",
+  "venue": "Madison Square Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020471,
+  "away": "TOR",
+  "home": "CAR",
+  "start": "2026-12-06T00:00:00Z",
+  "venue": "Lenovo Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020472,
+  "away": "WPG",
+  "home": "VGK",
+  "start": "2026-12-06T00:00:00Z",
+  "venue": "T-Mobile Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020473,
+  "away": "PHI",
+  "home": "MIN",
+  "start": "2026-12-06T01:00:00Z",
+  "venue": "Grand Casino Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020474,
+  "away": "UTA",
+  "home": "LAK",
+  "start": "2026-12-06T03:00:00Z",
+  "venue": "Crypto.com Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020475,
+  "away": "DAL",
+  "home": "VAN",
+  "start": "2026-12-06T03:00:00Z",
+  "venue": "Rogers Arena",
+  "neutral": false
+ }
+]
