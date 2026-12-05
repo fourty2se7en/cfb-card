@@ -755,69 +755,69 @@ Baylor,Big 12,totalYards,4872
 Baylor,Big 12,totalYardsOpponent,4388
 Baylor,Big 12,turnovers,13
 Baylor,Big 12,turnoversOpponent,20
-Boise State,Pac-12,firstDowns,298
-Boise State,Pac-12,firstDownsOpponent,220
+Boise State,Pac-12,firstDowns,323
+Boise State,Pac-12,firstDownsOpponent,235
 Boise State,Pac-12,fourthDownConversions,19
-Boise State,Pac-12,fourthDownConversionsOpponent,11
+Boise State,Pac-12,fourthDownConversionsOpponent,12
 Boise State,Pac-12,fourthDowns,25
-Boise State,Pac-12,fourthDownsOpponent,26
+Boise State,Pac-12,fourthDownsOpponent,29
 Boise State,Pac-12,fumblesLost,6
 Boise State,Pac-12,fumblesLostOpponent,2
 Boise State,Pac-12,fumblesRecovered,2
 Boise State,Pac-12,fumblesRecoveredOpponent,6
-Boise State,Pac-12,games,12
-Boise State,Pac-12,interceptions,4
-Boise State,Pac-12,interceptionsOpponent,10
+Boise State,Pac-12,games,13
+Boise State,Pac-12,interceptions,5
+Boise State,Pac-12,interceptionsOpponent,11
 Boise State,Pac-12,interceptionTDs,2
 Boise State,Pac-12,interceptionTDsOpponent,1
 Boise State,Pac-12,interceptionYards,130
-Boise State,Pac-12,interceptionYardsOpponent,35
-Boise State,Pac-12,kickReturns,14
-Boise State,Pac-12,kickReturnsOpponent,22
+Boise State,Pac-12,interceptionYardsOpponent,44
+Boise State,Pac-12,kickReturns,15
+Boise State,Pac-12,kickReturnsOpponent,26
 Boise State,Pac-12,kickReturnTDs,0
 Boise State,Pac-12,kickReturnTDsOpponent,0
-Boise State,Pac-12,kickReturnYards,281
-Boise State,Pac-12,kickReturnYardsOpponent,459
-Boise State,Pac-12,netPassingYards,3151
-Boise State,Pac-12,netPassingYardsOpponent,3274
-Boise State,Pac-12,passAttempts,350
-Boise State,Pac-12,passAttemptsOpponent,410
-Boise State,Pac-12,passCompletions,239
-Boise State,Pac-12,passCompletionsOpponent,241
-Boise State,Pac-12,passesIntercepted,10
-Boise State,Pac-12,passesInterceptedOpponent,4
+Boise State,Pac-12,kickReturnYards,299
+Boise State,Pac-12,kickReturnYardsOpponent,535
+Boise State,Pac-12,netPassingYards,3334
+Boise State,Pac-12,netPassingYardsOpponent,3408
+Boise State,Pac-12,passAttempts,379
+Boise State,Pac-12,passAttemptsOpponent,435
+Boise State,Pac-12,passCompletions,254
+Boise State,Pac-12,passCompletionsOpponent,251
+Boise State,Pac-12,passesIntercepted,11
+Boise State,Pac-12,passesInterceptedOpponent,5
 Boise State,Pac-12,passingTDs,28
 Boise State,Pac-12,passingTDsOpponent,25
-Boise State,Pac-12,penalties,63
-Boise State,Pac-12,penaltiesOpponent,64
-Boise State,Pac-12,penaltyYards,590
-Boise State,Pac-12,penaltyYardsOpponent,609
-Boise State,Pac-12,possessionTime,24867
-Boise State,Pac-12,possessionTimeOpponent,18333
+Boise State,Pac-12,penalties,65
+Boise State,Pac-12,penaltiesOpponent,70
+Boise State,Pac-12,penaltyYards,607
+Boise State,Pac-12,penaltyYardsOpponent,660
+Boise State,Pac-12,possessionTime,27075
+Boise State,Pac-12,possessionTimeOpponent,19725
 Boise State,Pac-12,puntReturns,15
-Boise State,Pac-12,puntReturnsOpponent,4
+Boise State,Pac-12,puntReturnsOpponent,5
 Boise State,Pac-12,puntReturnTDs,1
 Boise State,Pac-12,puntReturnTDsOpponent,0
 Boise State,Pac-12,puntReturnYards,116
-Boise State,Pac-12,puntReturnYardsOpponent,41
-Boise State,Pac-12,rushingAttempts,481
-Boise State,Pac-12,rushingAttemptsOpponent,329
-Boise State,Pac-12,rushingTDs,30
-Boise State,Pac-12,rushingTDsOpponent,14
-Boise State,Pac-12,rushingYards,2605
-Boise State,Pac-12,rushingYardsOpponent,1474
-Boise State,Pac-12,sacks,23
-Boise State,Pac-12,sacksOpponent,8
-Boise State,Pac-12,tacklesForLoss,63
-Boise State,Pac-12,tacklesForLossOpponent,33
-Boise State,Pac-12,thirdDownConversions,78
-Boise State,Pac-12,thirdDownConversionsOpponent,55
-Boise State,Pac-12,thirdDowns,150
-Boise State,Pac-12,thirdDownsOpponent,148
-Boise State,Pac-12,totalYards,5756
-Boise State,Pac-12,totalYardsOpponent,4748
-Boise State,Pac-12,turnovers,10
-Boise State,Pac-12,turnoversOpponent,12
+Boise State,Pac-12,puntReturnYardsOpponent,68
+Boise State,Pac-12,rushingAttempts,527
+Boise State,Pac-12,rushingAttemptsOpponent,362
+Boise State,Pac-12,rushingTDs,33
+Boise State,Pac-12,rushingTDsOpponent,16
+Boise State,Pac-12,rushingYards,2783
+Boise State,Pac-12,rushingYardsOpponent,1626
+Boise State,Pac-12,sacks,25
+Boise State,Pac-12,sacksOpponent,9
+Boise State,Pac-12,tacklesForLoss,72
+Boise State,Pac-12,tacklesForLossOpponent,36
+Boise State,Pac-12,thirdDownConversions,86
+Boise State,Pac-12,thirdDownConversionsOpponent,59
+Boise State,Pac-12,thirdDowns,164
+Boise State,Pac-12,thirdDownsOpponent,161
+Boise State,Pac-12,totalYards,6117
+Boise State,Pac-12,totalYardsOpponent,5034
+Boise State,Pac-12,turnovers,11
+Boise State,Pac-12,turnoversOpponent,13
 Boston College,ACC,firstDowns,216
 Boston College,ACC,firstDownsOpponent,264
 Boston College,ACC,fourthDownConversions,8
@@ -2204,69 +2204,69 @@ Georgia,SEC,totalYards,5577
 Georgia,SEC,totalYardsOpponent,3105
 Georgia,SEC,turnovers,10
 Georgia,SEC,turnoversOpponent,20
-Georgia Southern,Sun Belt,firstDowns,262
-Georgia Southern,Sun Belt,firstDownsOpponent,209
-Georgia Southern,Sun Belt,fourthDownConversions,10
+Georgia Southern,Sun Belt,firstDowns,284
+Georgia Southern,Sun Belt,firstDownsOpponent,227
+Georgia Southern,Sun Belt,fourthDownConversions,11
 Georgia Southern,Sun Belt,fourthDownConversionsOpponent,12
-Georgia Southern,Sun Belt,fourthDowns,15
-Georgia Southern,Sun Belt,fourthDownsOpponent,20
+Georgia Southern,Sun Belt,fourthDowns,16
+Georgia Southern,Sun Belt,fourthDownsOpponent,23
 Georgia Southern,Sun Belt,fumblesLost,7
 Georgia Southern,Sun Belt,fumblesLostOpponent,13
 Georgia Southern,Sun Belt,fumblesRecovered,12
 Georgia Southern,Sun Belt,fumblesRecoveredOpponent,7
-Georgia Southern,Sun Belt,games,12
-Georgia Southern,Sun Belt,interceptions,4
-Georgia Southern,Sun Belt,interceptionsOpponent,8
-Georgia Southern,Sun Belt,interceptionTDs,1
+Georgia Southern,Sun Belt,games,13
+Georgia Southern,Sun Belt,interceptions,5
+Georgia Southern,Sun Belt,interceptionsOpponent,10
+Georgia Southern,Sun Belt,interceptionTDs,2
 Georgia Southern,Sun Belt,interceptionTDsOpponent,0
-Georgia Southern,Sun Belt,interceptionYards,83
-Georgia Southern,Sun Belt,interceptionYardsOpponent,28
-Georgia Southern,Sun Belt,kickReturns,15
-Georgia Southern,Sun Belt,kickReturnsOpponent,19
+Georgia Southern,Sun Belt,interceptionYards,130
+Georgia Southern,Sun Belt,interceptionYardsOpponent,41
+Georgia Southern,Sun Belt,kickReturns,16
+Georgia Southern,Sun Belt,kickReturnsOpponent,21
 Georgia Southern,Sun Belt,kickReturnTDs,0
 Georgia Southern,Sun Belt,kickReturnTDsOpponent,0
-Georgia Southern,Sun Belt,kickReturnYards,267
-Georgia Southern,Sun Belt,kickReturnYardsOpponent,424
-Georgia Southern,Sun Belt,netPassingYards,3301
-Georgia Southern,Sun Belt,netPassingYardsOpponent,2197
-Georgia Southern,Sun Belt,passAttempts,439
-Georgia Southern,Sun Belt,passAttemptsOpponent,321
-Georgia Southern,Sun Belt,passCompletions,309
-Georgia Southern,Sun Belt,passCompletionsOpponent,190
-Georgia Southern,Sun Belt,passesIntercepted,8
-Georgia Southern,Sun Belt,passesInterceptedOpponent,4
-Georgia Southern,Sun Belt,passingTDs,24
-Georgia Southern,Sun Belt,passingTDsOpponent,15
-Georgia Southern,Sun Belt,penalties,92
-Georgia Southern,Sun Belt,penaltiesOpponent,85
-Georgia Southern,Sun Belt,penaltyYards,867
-Georgia Southern,Sun Belt,penaltyYardsOpponent,798
-Georgia Southern,Sun Belt,possessionTime,23374
-Georgia Southern,Sun Belt,possessionTimeOpponent,19826
-Georgia Southern,Sun Belt,puntReturns,23
+Georgia Southern,Sun Belt,kickReturnYards,282
+Georgia Southern,Sun Belt,kickReturnYardsOpponent,462
+Georgia Southern,Sun Belt,netPassingYards,3639
+Georgia Southern,Sun Belt,netPassingYardsOpponent,2463
+Georgia Southern,Sun Belt,passAttempts,475
+Georgia Southern,Sun Belt,passAttemptsOpponent,356
+Georgia Southern,Sun Belt,passCompletions,332
+Georgia Southern,Sun Belt,passCompletionsOpponent,212
+Georgia Southern,Sun Belt,passesIntercepted,10
+Georgia Southern,Sun Belt,passesInterceptedOpponent,5
+Georgia Southern,Sun Belt,passingTDs,27
+Georgia Southern,Sun Belt,passingTDsOpponent,17
+Georgia Southern,Sun Belt,penalties,103
+Georgia Southern,Sun Belt,penaltiesOpponent,91
+Georgia Southern,Sun Belt,penaltyYards,953
+Georgia Southern,Sun Belt,penaltyYardsOpponent,842
+Georgia Southern,Sun Belt,possessionTime,25228
+Georgia Southern,Sun Belt,possessionTimeOpponent,21290
+Georgia Southern,Sun Belt,puntReturns,25
 Georgia Southern,Sun Belt,puntReturnsOpponent,12
 Georgia Southern,Sun Belt,puntReturnTDs,0
 Georgia Southern,Sun Belt,puntReturnTDsOpponent,2
-Georgia Southern,Sun Belt,puntReturnYards,150
+Georgia Southern,Sun Belt,puntReturnYards,153
 Georgia Southern,Sun Belt,puntReturnYardsOpponent,209
-Georgia Southern,Sun Belt,rushingAttempts,360
-Georgia Southern,Sun Belt,rushingAttemptsOpponent,410
-Georgia Southern,Sun Belt,rushingTDs,18
+Georgia Southern,Sun Belt,rushingAttempts,384
+Georgia Southern,Sun Belt,rushingAttemptsOpponent,439
+Georgia Southern,Sun Belt,rushingTDs,19
 Georgia Southern,Sun Belt,rushingTDsOpponent,7
-Georgia Southern,Sun Belt,rushingYards,1648
-Georgia Southern,Sun Belt,rushingYardsOpponent,1355
-Georgia Southern,Sun Belt,sacks,41
-Georgia Southern,Sun Belt,sacksOpponent,13
-Georgia Southern,Sun Belt,tacklesForLoss,79
-Georgia Southern,Sun Belt,tacklesForLossOpponent,59
-Georgia Southern,Sun Belt,thirdDownConversions,70
-Georgia Southern,Sun Belt,thirdDownConversionsOpponent,47
-Georgia Southern,Sun Belt,thirdDowns,164
-Georgia Southern,Sun Belt,thirdDownsOpponent,151
-Georgia Southern,Sun Belt,totalYards,4949
-Georgia Southern,Sun Belt,totalYardsOpponent,3552
-Georgia Southern,Sun Belt,turnovers,11
-Georgia Southern,Sun Belt,turnoversOpponent,21
+Georgia Southern,Sun Belt,rushingYards,1828
+Georgia Southern,Sun Belt,rushingYardsOpponent,1443
+Georgia Southern,Sun Belt,sacks,44
+Georgia Southern,Sun Belt,sacksOpponent,14
+Georgia Southern,Sun Belt,tacklesForLoss,83
+Georgia Southern,Sun Belt,tacklesForLossOpponent,61
+Georgia Southern,Sun Belt,thirdDownConversions,76
+Georgia Southern,Sun Belt,thirdDownConversionsOpponent,51
+Georgia Southern,Sun Belt,thirdDowns,177
+Georgia Southern,Sun Belt,thirdDownsOpponent,163
+Georgia Southern,Sun Belt,totalYards,5467
+Georgia Southern,Sun Belt,totalYardsOpponent,3906
+Georgia Southern,Sun Belt,turnovers,12
+Georgia Southern,Sun Belt,turnoversOpponent,23
 Georgia State,Sun Belt,firstDowns,258
 Georgia State,Sun Belt,firstDownsOpponent,220
 Georgia State,Sun Belt,fourthDownConversions,15
@@ -2771,68 +2771,68 @@ Iowa State,Big 12,totalYards,4833
 Iowa State,Big 12,totalYardsOpponent,4784
 Iowa State,Big 12,turnovers,13
 Iowa State,Big 12,turnoversOpponent,14
-Jacksonville State,Conference USA,firstDowns,247
-Jacksonville State,Conference USA,firstDownsOpponent,226
-Jacksonville State,Conference USA,fourthDownConversions,12
+Jacksonville State,Conference USA,firstDowns,271
+Jacksonville State,Conference USA,firstDownsOpponent,240
+Jacksonville State,Conference USA,fourthDownConversions,13
 Jacksonville State,Conference USA,fourthDownConversionsOpponent,10
-Jacksonville State,Conference USA,fourthDowns,22
-Jacksonville State,Conference USA,fourthDownsOpponent,20
-Jacksonville State,Conference USA,fumblesLost,8
+Jacksonville State,Conference USA,fourthDowns,23
+Jacksonville State,Conference USA,fourthDownsOpponent,22
+Jacksonville State,Conference USA,fumblesLost,9
 Jacksonville State,Conference USA,fumblesLostOpponent,3
 Jacksonville State,Conference USA,fumblesRecovered,3
-Jacksonville State,Conference USA,fumblesRecoveredOpponent,8
-Jacksonville State,Conference USA,games,12
+Jacksonville State,Conference USA,fumblesRecoveredOpponent,9
+Jacksonville State,Conference USA,games,13
 Jacksonville State,Conference USA,interceptions,9
 Jacksonville State,Conference USA,interceptionsOpponent,9
 Jacksonville State,Conference USA,interceptionTDs,1
 Jacksonville State,Conference USA,interceptionTDsOpponent,0
 Jacksonville State,Conference USA,interceptionYards,87
 Jacksonville State,Conference USA,interceptionYardsOpponent,128
-Jacksonville State,Conference USA,kickReturns,17
-Jacksonville State,Conference USA,kickReturnsOpponent,22
+Jacksonville State,Conference USA,kickReturns,18
+Jacksonville State,Conference USA,kickReturnsOpponent,24
 Jacksonville State,Conference USA,kickReturnTDs,1
 Jacksonville State,Conference USA,kickReturnTDsOpponent,1
-Jacksonville State,Conference USA,kickReturnYards,369
-Jacksonville State,Conference USA,kickReturnYardsOpponent,542
-Jacksonville State,Conference USA,netPassingYards,2747
-Jacksonville State,Conference USA,netPassingYardsOpponent,2190
-Jacksonville State,Conference USA,passAttempts,329
-Jacksonville State,Conference USA,passAttemptsOpponent,349
-Jacksonville State,Conference USA,passCompletions,223
-Jacksonville State,Conference USA,passCompletionsOpponent,228
+Jacksonville State,Conference USA,kickReturnYards,397
+Jacksonville State,Conference USA,kickReturnYardsOpponent,578
+Jacksonville State,Conference USA,netPassingYards,2939
+Jacksonville State,Conference USA,netPassingYardsOpponent,2302
+Jacksonville State,Conference USA,passAttempts,362
+Jacksonville State,Conference USA,passAttemptsOpponent,367
+Jacksonville State,Conference USA,passCompletions,247
+Jacksonville State,Conference USA,passCompletionsOpponent,237
 Jacksonville State,Conference USA,passesIntercepted,9
 Jacksonville State,Conference USA,passesInterceptedOpponent,9
 Jacksonville State,Conference USA,passingTDs,19
 Jacksonville State,Conference USA,passingTDsOpponent,12
-Jacksonville State,Conference USA,penalties,76
-Jacksonville State,Conference USA,penaltiesOpponent,100
-Jacksonville State,Conference USA,penaltyYards,666
-Jacksonville State,Conference USA,penaltyYardsOpponent,829
-Jacksonville State,Conference USA,possessionTime,20422
-Jacksonville State,Conference USA,possessionTimeOpponent,22778
+Jacksonville State,Conference USA,penalties,82
+Jacksonville State,Conference USA,penaltiesOpponent,105
+Jacksonville State,Conference USA,penaltyYards,706
+Jacksonville State,Conference USA,penaltyYardsOpponent,858
+Jacksonville State,Conference USA,possessionTime,22550
+Jacksonville State,Conference USA,possessionTimeOpponent,24250
 Jacksonville State,Conference USA,puntReturns,20
 Jacksonville State,Conference USA,puntReturnsOpponent,10
 Jacksonville State,Conference USA,puntReturnTDs,1
 Jacksonville State,Conference USA,puntReturnTDsOpponent,0
 Jacksonville State,Conference USA,puntReturnYards,222
 Jacksonville State,Conference USA,puntReturnYardsOpponent,55
-Jacksonville State,Conference USA,rushingAttempts,404
-Jacksonville State,Conference USA,rushingAttemptsOpponent,432
-Jacksonville State,Conference USA,rushingTDs,19
-Jacksonville State,Conference USA,rushingTDsOpponent,14
-Jacksonville State,Conference USA,rushingYards,1885
-Jacksonville State,Conference USA,rushingYardsOpponent,1756
-Jacksonville State,Conference USA,sacks,27
-Jacksonville State,Conference USA,sacksOpponent,14
-Jacksonville State,Conference USA,tacklesForLoss,72
-Jacksonville State,Conference USA,tacklesForLossOpponent,50
-Jacksonville State,Conference USA,thirdDownConversions,59
-Jacksonville State,Conference USA,thirdDownConversionsOpponent,67
-Jacksonville State,Conference USA,thirdDowns,137
-Jacksonville State,Conference USA,thirdDownsOpponent,161
-Jacksonville State,Conference USA,totalYards,4632
-Jacksonville State,Conference USA,totalYardsOpponent,3946
-Jacksonville State,Conference USA,turnovers,17
+Jacksonville State,Conference USA,rushingAttempts,440
+Jacksonville State,Conference USA,rushingAttemptsOpponent,461
+Jacksonville State,Conference USA,rushingTDs,21
+Jacksonville State,Conference USA,rushingTDsOpponent,16
+Jacksonville State,Conference USA,rushingYards,2020
+Jacksonville State,Conference USA,rushingYardsOpponent,1917
+Jacksonville State,Conference USA,sacks,28
+Jacksonville State,Conference USA,sacksOpponent,16
+Jacksonville State,Conference USA,tacklesForLoss,74
+Jacksonville State,Conference USA,tacklesForLossOpponent,56
+Jacksonville State,Conference USA,thirdDownConversions,66
+Jacksonville State,Conference USA,thirdDownConversionsOpponent,71
+Jacksonville State,Conference USA,thirdDowns,149
+Jacksonville State,Conference USA,thirdDownsOpponent,170
+Jacksonville State,Conference USA,totalYards,4959
+Jacksonville State,Conference USA,totalYardsOpponent,4219
+Jacksonville State,Conference USA,turnovers,18
 Jacksonville State,Conference USA,turnoversOpponent,12
 James Madison,Sun Belt,firstDowns,270
 James Madison,Sun Belt,firstDownsOpponent,229
@@ -3212,69 +3212,69 @@ Kentucky,SEC,totalYards,4418
 Kentucky,SEC,totalYardsOpponent,4364
 Kentucky,SEC,turnovers,13
 Kentucky,SEC,turnoversOpponent,19
-Liberty,Conference USA,firstDowns,277
-Liberty,Conference USA,firstDownsOpponent,199
+Liberty,Conference USA,firstDowns,291
+Liberty,Conference USA,firstDownsOpponent,223
 Liberty,Conference USA,fourthDownConversions,6
-Liberty,Conference USA,fourthDownConversionsOpponent,10
-Liberty,Conference USA,fourthDowns,14
-Liberty,Conference USA,fourthDownsOpponent,27
+Liberty,Conference USA,fourthDownConversionsOpponent,11
+Liberty,Conference USA,fourthDowns,16
+Liberty,Conference USA,fourthDownsOpponent,28
 Liberty,Conference USA,fumblesLost,9
-Liberty,Conference USA,fumblesLostOpponent,6
-Liberty,Conference USA,fumblesRecovered,6
+Liberty,Conference USA,fumblesLostOpponent,7
+Liberty,Conference USA,fumblesRecovered,7
 Liberty,Conference USA,fumblesRecoveredOpponent,9
-Liberty,Conference USA,games,12
+Liberty,Conference USA,games,13
 Liberty,Conference USA,interceptions,1
 Liberty,Conference USA,interceptionsOpponent,10
 Liberty,Conference USA,interceptionTDs,0
 Liberty,Conference USA,interceptionTDsOpponent,0
 Liberty,Conference USA,interceptionYards,60
 Liberty,Conference USA,interceptionYardsOpponent,0
-Liberty,Conference USA,kickReturns,21
-Liberty,Conference USA,kickReturnsOpponent,27
+Liberty,Conference USA,kickReturns,23
+Liberty,Conference USA,kickReturnsOpponent,28
 Liberty,Conference USA,kickReturnTDs,0
 Liberty,Conference USA,kickReturnTDsOpponent,0
-Liberty,Conference USA,kickReturnYards,449
-Liberty,Conference USA,kickReturnYardsOpponent,486
-Liberty,Conference USA,netPassingYards,2611
-Liberty,Conference USA,netPassingYardsOpponent,2409
-Liberty,Conference USA,passAttempts,269
-Liberty,Conference USA,passAttemptsOpponent,398
-Liberty,Conference USA,passCompletions,173
-Liberty,Conference USA,passCompletionsOpponent,227
+Liberty,Conference USA,kickReturnYards,485
+Liberty,Conference USA,kickReturnYardsOpponent,514
+Liberty,Conference USA,netPassingYards,2723
+Liberty,Conference USA,netPassingYardsOpponent,2601
+Liberty,Conference USA,passAttempts,287
+Liberty,Conference USA,passAttemptsOpponent,431
+Liberty,Conference USA,passCompletions,182
+Liberty,Conference USA,passCompletionsOpponent,251
 Liberty,Conference USA,passesIntercepted,10
 Liberty,Conference USA,passesInterceptedOpponent,1
 Liberty,Conference USA,passingTDs,19
 Liberty,Conference USA,passingTDsOpponent,13
-Liberty,Conference USA,penalties,99
-Liberty,Conference USA,penaltiesOpponent,85
-Liberty,Conference USA,penaltyYards,869
-Liberty,Conference USA,penaltyYardsOpponent,718
-Liberty,Conference USA,possessionTime,24494
-Liberty,Conference USA,possessionTimeOpponent,18706
+Liberty,Conference USA,penalties,104
+Liberty,Conference USA,penaltiesOpponent,91
+Liberty,Conference USA,penaltyYards,898
+Liberty,Conference USA,penaltyYardsOpponent,758
+Liberty,Conference USA,possessionTime,25966
+Liberty,Conference USA,possessionTimeOpponent,20834
 Liberty,Conference USA,puntReturns,13
 Liberty,Conference USA,puntReturnsOpponent,5
 Liberty,Conference USA,puntReturnTDs,0
 Liberty,Conference USA,puntReturnTDsOpponent,0
 Liberty,Conference USA,puntReturnYards,58
 Liberty,Conference USA,puntReturnYardsOpponent,37
-Liberty,Conference USA,rushingAttempts,503
-Liberty,Conference USA,rushingAttemptsOpponent,328
-Liberty,Conference USA,rushingTDs,35
-Liberty,Conference USA,rushingTDsOpponent,8
-Liberty,Conference USA,rushingYards,2748
-Liberty,Conference USA,rushingYardsOpponent,1131
-Liberty,Conference USA,sacks,27
-Liberty,Conference USA,sacksOpponent,18
-Liberty,Conference USA,tacklesForLoss,67
-Liberty,Conference USA,tacklesForLossOpponent,48
-Liberty,Conference USA,thirdDownConversions,69
-Liberty,Conference USA,thirdDownConversionsOpponent,54
-Liberty,Conference USA,thirdDowns,139
-Liberty,Conference USA,thirdDownsOpponent,156
-Liberty,Conference USA,totalYards,5359
-Liberty,Conference USA,totalYardsOpponent,3540
+Liberty,Conference USA,rushingAttempts,532
+Liberty,Conference USA,rushingAttemptsOpponent,364
+Liberty,Conference USA,rushingTDs,37
+Liberty,Conference USA,rushingTDsOpponent,10
+Liberty,Conference USA,rushingYards,2909
+Liberty,Conference USA,rushingYardsOpponent,1266
+Liberty,Conference USA,sacks,29
+Liberty,Conference USA,sacksOpponent,19
+Liberty,Conference USA,tacklesForLoss,73
+Liberty,Conference USA,tacklesForLossOpponent,50
+Liberty,Conference USA,thirdDownConversions,73
+Liberty,Conference USA,thirdDownConversionsOpponent,61
+Liberty,Conference USA,thirdDowns,148
+Liberty,Conference USA,thirdDownsOpponent,168
+Liberty,Conference USA,totalYards,5632
+Liberty,Conference USA,totalYardsOpponent,3867
 Liberty,Conference USA,turnovers,10
-Liberty,Conference USA,turnoversOpponent,16
+Liberty,Conference USA,turnoversOpponent,17
 Louisiana,Sun Belt,firstDowns,247
 Louisiana,Sun Belt,firstDownsOpponent,224
 Louisiana,Sun Belt,fourthDownConversions,9
@@ -3338,69 +3338,69 @@ Louisiana,Sun Belt,totalYards,4559
 Louisiana,Sun Belt,totalYardsOpponent,4219
 Louisiana,Sun Belt,turnovers,13
 Louisiana,Sun Belt,turnoversOpponent,24
-Louisiana Tech,Sun Belt,firstDowns,247
-Louisiana Tech,Sun Belt,firstDownsOpponent,223
+Louisiana Tech,Sun Belt,firstDowns,265
+Louisiana Tech,Sun Belt,firstDownsOpponent,245
 Louisiana Tech,Sun Belt,fourthDownConversions,9
-Louisiana Tech,Sun Belt,fourthDownConversionsOpponent,10
-Louisiana Tech,Sun Belt,fourthDowns,19
-Louisiana Tech,Sun Belt,fourthDownsOpponent,23
+Louisiana Tech,Sun Belt,fourthDownConversionsOpponent,11
+Louisiana Tech,Sun Belt,fourthDowns,22
+Louisiana Tech,Sun Belt,fourthDownsOpponent,24
 Louisiana Tech,Sun Belt,fumblesLost,11
 Louisiana Tech,Sun Belt,fumblesLostOpponent,12
 Louisiana Tech,Sun Belt,fumblesRecovered,12
 Louisiana Tech,Sun Belt,fumblesRecoveredOpponent,11
-Louisiana Tech,Sun Belt,games,12
-Louisiana Tech,Sun Belt,interceptions,5
-Louisiana Tech,Sun Belt,interceptionsOpponent,17
+Louisiana Tech,Sun Belt,games,13
+Louisiana Tech,Sun Belt,interceptions,7
+Louisiana Tech,Sun Belt,interceptionsOpponent,18
 Louisiana Tech,Sun Belt,interceptionTDs,3
-Louisiana Tech,Sun Belt,interceptionTDsOpponent,1
-Louisiana Tech,Sun Belt,interceptionYards,375
-Louisiana Tech,Sun Belt,interceptionYardsOpponent,63
-Louisiana Tech,Sun Belt,kickReturns,28
-Louisiana Tech,Sun Belt,kickReturnsOpponent,11
+Louisiana Tech,Sun Belt,interceptionTDsOpponent,2
+Louisiana Tech,Sun Belt,interceptionYards,388
+Louisiana Tech,Sun Belt,interceptionYardsOpponent,110
+Louisiana Tech,Sun Belt,kickReturns,30
+Louisiana Tech,Sun Belt,kickReturnsOpponent,12
 Louisiana Tech,Sun Belt,kickReturnTDs,0
 Louisiana Tech,Sun Belt,kickReturnTDsOpponent,0
-Louisiana Tech,Sun Belt,kickReturnYards,535
-Louisiana Tech,Sun Belt,kickReturnYardsOpponent,225
-Louisiana Tech,Sun Belt,netPassingYards,3064
-Louisiana Tech,Sun Belt,netPassingYardsOpponent,2450
-Louisiana Tech,Sun Belt,passAttempts,349
-Louisiana Tech,Sun Belt,passAttemptsOpponent,357
-Louisiana Tech,Sun Belt,passCompletions,246
-Louisiana Tech,Sun Belt,passCompletionsOpponent,208
-Louisiana Tech,Sun Belt,passesIntercepted,17
-Louisiana Tech,Sun Belt,passesInterceptedOpponent,5
-Louisiana Tech,Sun Belt,passingTDs,29
-Louisiana Tech,Sun Belt,passingTDsOpponent,12
-Louisiana Tech,Sun Belt,penalties,82
-Louisiana Tech,Sun Belt,penaltiesOpponent,95
-Louisiana Tech,Sun Belt,penaltyYards,761
-Louisiana Tech,Sun Belt,penaltyYardsOpponent,848
-Louisiana Tech,Sun Belt,possessionTime,22279
-Louisiana Tech,Sun Belt,possessionTimeOpponent,21061
+Louisiana Tech,Sun Belt,kickReturnYards,573
+Louisiana Tech,Sun Belt,kickReturnYardsOpponent,240
+Louisiana Tech,Sun Belt,netPassingYards,3330
+Louisiana Tech,Sun Belt,netPassingYardsOpponent,2788
+Louisiana Tech,Sun Belt,passAttempts,384
+Louisiana Tech,Sun Belt,passAttemptsOpponent,393
+Louisiana Tech,Sun Belt,passCompletions,268
+Louisiana Tech,Sun Belt,passCompletionsOpponent,231
+Louisiana Tech,Sun Belt,passesIntercepted,18
+Louisiana Tech,Sun Belt,passesInterceptedOpponent,7
+Louisiana Tech,Sun Belt,passingTDs,31
+Louisiana Tech,Sun Belt,passingTDsOpponent,15
+Louisiana Tech,Sun Belt,penalties,88
+Louisiana Tech,Sun Belt,penaltiesOpponent,106
+Louisiana Tech,Sun Belt,penaltyYards,805
+Louisiana Tech,Sun Belt,penaltyYardsOpponent,934
+Louisiana Tech,Sun Belt,possessionTime,23743
+Louisiana Tech,Sun Belt,possessionTimeOpponent,22915
 Louisiana Tech,Sun Belt,puntReturns,22
-Louisiana Tech,Sun Belt,puntReturnsOpponent,16
+Louisiana Tech,Sun Belt,puntReturnsOpponent,18
 Louisiana Tech,Sun Belt,puntReturnTDs,1
 Louisiana Tech,Sun Belt,puntReturnTDsOpponent,0
 Louisiana Tech,Sun Belt,puntReturnYards,290
-Louisiana Tech,Sun Belt,puntReturnYardsOpponent,85
-Louisiana Tech,Sun Belt,rushingAttempts,440
-Louisiana Tech,Sun Belt,rushingAttemptsOpponent,428
+Louisiana Tech,Sun Belt,puntReturnYardsOpponent,88
+Louisiana Tech,Sun Belt,rushingAttempts,469
+Louisiana Tech,Sun Belt,rushingAttemptsOpponent,452
 Louisiana Tech,Sun Belt,rushingTDs,23
-Louisiana Tech,Sun Belt,rushingTDsOpponent,17
-Louisiana Tech,Sun Belt,rushingYards,1672
-Louisiana Tech,Sun Belt,rushingYardsOpponent,1540
-Louisiana Tech,Sun Belt,sacks,31
-Louisiana Tech,Sun Belt,sacksOpponent,36
-Louisiana Tech,Sun Belt,tacklesForLoss,97
-Louisiana Tech,Sun Belt,tacklesForLossOpponent,76
-Louisiana Tech,Sun Belt,thirdDownConversions,65
-Louisiana Tech,Sun Belt,thirdDownConversionsOpponent,56
-Louisiana Tech,Sun Belt,thirdDowns,156
-Louisiana Tech,Sun Belt,thirdDownsOpponent,165
-Louisiana Tech,Sun Belt,totalYards,4736
-Louisiana Tech,Sun Belt,totalYardsOpponent,3990
-Louisiana Tech,Sun Belt,turnovers,16
-Louisiana Tech,Sun Belt,turnoversOpponent,29
+Louisiana Tech,Sun Belt,rushingTDsOpponent,18
+Louisiana Tech,Sun Belt,rushingYards,1760
+Louisiana Tech,Sun Belt,rushingYardsOpponent,1720
+Louisiana Tech,Sun Belt,sacks,32
+Louisiana Tech,Sun Belt,sacksOpponent,39
+Louisiana Tech,Sun Belt,tacklesForLoss,99
+Louisiana Tech,Sun Belt,tacklesForLossOpponent,80
+Louisiana Tech,Sun Belt,thirdDownConversions,69
+Louisiana Tech,Sun Belt,thirdDownConversionsOpponent,62
+Louisiana Tech,Sun Belt,thirdDowns,168
+Louisiana Tech,Sun Belt,thirdDownsOpponent,178
+Louisiana Tech,Sun Belt,totalYards,5090
+Louisiana Tech,Sun Belt,totalYardsOpponent,4508
+Louisiana Tech,Sun Belt,turnovers,18
+Louisiana Tech,Sun Belt,turnoversOpponent,30
 Louisville,ACC,firstDowns,265
 Louisville,ACC,firstDownsOpponent,240
 Louisville,ACC,fourthDownConversions,1
@@ -4598,69 +4598,69 @@ Nevada,Mountain West,totalYards,3758
 Nevada,Mountain West,totalYardsOpponent,3792
 Nevada,Mountain West,turnovers,20
 Nevada,Mountain West,turnoversOpponent,7
-New Mexico,Mountain West,firstDowns,232
-New Mexico,Mountain West,firstDownsOpponent,170
-New Mexico,Mountain West,fourthDownConversions,18
-New Mexico,Mountain West,fourthDownConversionsOpponent,10
-New Mexico,Mountain West,fourthDowns,27
-New Mexico,Mountain West,fourthDownsOpponent,21
+New Mexico,Mountain West,firstDowns,249
+New Mexico,Mountain West,firstDownsOpponent,187
+New Mexico,Mountain West,fourthDownConversions,21
+New Mexico,Mountain West,fourthDownConversionsOpponent,13
+New Mexico,Mountain West,fourthDowns,31
+New Mexico,Mountain West,fourthDownsOpponent,25
 New Mexico,Mountain West,fumblesLost,3
 New Mexico,Mountain West,fumblesLostOpponent,11
 New Mexico,Mountain West,fumblesRecovered,11
 New Mexico,Mountain West,fumblesRecoveredOpponent,3
-New Mexico,Mountain West,games,12
-New Mexico,Mountain West,interceptions,9
-New Mexico,Mountain West,interceptionsOpponent,19
+New Mexico,Mountain West,games,13
+New Mexico,Mountain West,interceptions,10
+New Mexico,Mountain West,interceptionsOpponent,20
 New Mexico,Mountain West,interceptionTDs,2
 New Mexico,Mountain West,interceptionTDsOpponent,1
-New Mexico,Mountain West,interceptionYards,289
+New Mexico,Mountain West,interceptionYards,294
 New Mexico,Mountain West,interceptionYardsOpponent,158
-New Mexico,Mountain West,kickReturns,10
-New Mexico,Mountain West,kickReturnsOpponent,11
+New Mexico,Mountain West,kickReturns,13
+New Mexico,Mountain West,kickReturnsOpponent,12
 New Mexico,Mountain West,kickReturnTDs,0
 New Mexico,Mountain West,kickReturnTDsOpponent,0
-New Mexico,Mountain West,kickReturnYards,244
-New Mexico,Mountain West,kickReturnYardsOpponent,192
-New Mexico,Mountain West,netPassingYards,1929
-New Mexico,Mountain West,netPassingYardsOpponent,2100
-New Mexico,Mountain West,passAttempts,246
-New Mexico,Mountain West,passAttemptsOpponent,332
-New Mexico,Mountain West,passCompletions,148
-New Mexico,Mountain West,passCompletionsOpponent,179
-New Mexico,Mountain West,passesIntercepted,19
-New Mexico,Mountain West,passesInterceptedOpponent,9
-New Mexico,Mountain West,passingTDs,14
-New Mexico,Mountain West,passingTDsOpponent,10
-New Mexico,Mountain West,penalties,76
-New Mexico,Mountain West,penaltiesOpponent,76
-New Mexico,Mountain West,penaltyYards,638
-New Mexico,Mountain West,penaltyYardsOpponent,624
-New Mexico,Mountain West,possessionTime,24118
-New Mexico,Mountain West,possessionTimeOpponent,19082
-New Mexico,Mountain West,puntReturns,30
-New Mexico,Mountain West,puntReturnsOpponent,12
+New Mexico,Mountain West,kickReturnYards,314
+New Mexico,Mountain West,kickReturnYardsOpponent,218
+New Mexico,Mountain West,netPassingYards,2169
+New Mexico,Mountain West,netPassingYardsOpponent,2314
+New Mexico,Mountain West,passAttempts,291
+New Mexico,Mountain West,passAttemptsOpponent,368
+New Mexico,Mountain West,passCompletions,172
+New Mexico,Mountain West,passCompletionsOpponent,195
+New Mexico,Mountain West,passesIntercepted,20
+New Mexico,Mountain West,passesInterceptedOpponent,10
+New Mexico,Mountain West,passingTDs,15
+New Mexico,Mountain West,passingTDsOpponent,11
+New Mexico,Mountain West,penalties,82
+New Mexico,Mountain West,penaltiesOpponent,87
+New Mexico,Mountain West,penaltyYards,708
+New Mexico,Mountain West,penaltyYardsOpponent,688
+New Mexico,Mountain West,possessionTime,25974
+New Mexico,Mountain West,possessionTimeOpponent,20826
+New Mexico,Mountain West,puntReturns,32
+New Mexico,Mountain West,puntReturnsOpponent,14
 New Mexico,Mountain West,puntReturnTDs,0
 New Mexico,Mountain West,puntReturnTDsOpponent,0
-New Mexico,Mountain West,puntReturnYards,396
-New Mexico,Mountain West,puntReturnYardsOpponent,93
-New Mexico,Mountain West,rushingAttempts,520
-New Mexico,Mountain West,rushingAttemptsOpponent,370
-New Mexico,Mountain West,rushingTDs,34
-New Mexico,Mountain West,rushingTDsOpponent,6
-New Mexico,Mountain West,rushingYards,2502
-New Mexico,Mountain West,rushingYardsOpponent,970
-New Mexico,Mountain West,sacks,32
-New Mexico,Mountain West,sacksOpponent,25
-New Mexico,Mountain West,tacklesForLoss,102
-New Mexico,Mountain West,tacklesForLossOpponent,65
-New Mexico,Mountain West,thirdDownConversions,64
-New Mexico,Mountain West,thirdDownConversionsOpponent,51
-New Mexico,Mountain West,thirdDowns,157
-New Mexico,Mountain West,thirdDownsOpponent,163
-New Mexico,Mountain West,totalYards,4431
-New Mexico,Mountain West,totalYardsOpponent,3070
-New Mexico,Mountain West,turnovers,12
-New Mexico,Mountain West,turnoversOpponent,30
+New Mexico,Mountain West,puntReturnYards,432
+New Mexico,Mountain West,puntReturnYardsOpponent,111
+New Mexico,Mountain West,rushingAttempts,550
+New Mexico,Mountain West,rushingAttemptsOpponent,403
+New Mexico,Mountain West,rushingTDs,36
+New Mexico,Mountain West,rushingTDsOpponent,8
+New Mexico,Mountain West,rushingYards,2552
+New Mexico,Mountain West,rushingYardsOpponent,1127
+New Mexico,Mountain West,sacks,35
+New Mexico,Mountain West,sacksOpponent,26
+New Mexico,Mountain West,tacklesForLoss,109
+New Mexico,Mountain West,tacklesForLossOpponent,71
+New Mexico,Mountain West,thirdDownConversions,67
+New Mexico,Mountain West,thirdDownConversionsOpponent,52
+New Mexico,Mountain West,thirdDowns,174
+New Mexico,Mountain West,thirdDownsOpponent,178
+New Mexico,Mountain West,totalYards,4721
+New Mexico,Mountain West,totalYardsOpponent,3441
+New Mexico,Mountain West,turnovers,13
+New Mexico,Mountain West,turnoversOpponent,31
 New Mexico State,Conference USA,firstDowns,218
 New Mexico State,Conference USA,firstDownsOpponent,225
 New Mexico State,Conference USA,fourthDownConversions,10
@@ -4787,69 +4787,69 @@ North Carolina,ACC,totalYards,4528
 North Carolina,ACC,totalYardsOpponent,4421
 North Carolina,ACC,turnovers,17
 North Carolina,ACC,turnoversOpponent,14
-North Dakota State,Mountain West,firstDowns,217
-North Dakota State,Mountain West,firstDownsOpponent,188
-North Dakota State,Mountain West,fourthDownConversions,14
-North Dakota State,Mountain West,fourthDownConversionsOpponent,7
-North Dakota State,Mountain West,fourthDowns,23
-North Dakota State,Mountain West,fourthDownsOpponent,16
+North Dakota State,Mountain West,firstDowns,234
+North Dakota State,Mountain West,firstDownsOpponent,205
+North Dakota State,Mountain West,fourthDownConversions,17
+North Dakota State,Mountain West,fourthDownConversionsOpponent,10
+North Dakota State,Mountain West,fourthDowns,27
+North Dakota State,Mountain West,fourthDownsOpponent,20
 North Dakota State,Mountain West,fumblesLost,2
 North Dakota State,Mountain West,fumblesLostOpponent,4
 North Dakota State,Mountain West,fumblesRecovered,4
 North Dakota State,Mountain West,fumblesRecoveredOpponent,2
-North Dakota State,Mountain West,games,12
-North Dakota State,Mountain West,interceptions,10
-North Dakota State,Mountain West,interceptionsOpponent,21
+North Dakota State,Mountain West,games,13
+North Dakota State,Mountain West,interceptions,11
+North Dakota State,Mountain West,interceptionsOpponent,22
 North Dakota State,Mountain West,interceptionTDs,3
 North Dakota State,Mountain West,interceptionTDsOpponent,3
 North Dakota State,Mountain West,interceptionYards,279
-North Dakota State,Mountain West,interceptionYardsOpponent,220
-North Dakota State,Mountain West,kickReturns,23
-North Dakota State,Mountain West,kickReturnsOpponent,9
+North Dakota State,Mountain West,interceptionYardsOpponent,225
+North Dakota State,Mountain West,kickReturns,24
+North Dakota State,Mountain West,kickReturnsOpponent,12
 North Dakota State,Mountain West,kickReturnTDs,0
 North Dakota State,Mountain West,kickReturnTDsOpponent,0
-North Dakota State,Mountain West,kickReturnYards,475
-North Dakota State,Mountain West,kickReturnYardsOpponent,222
-North Dakota State,Mountain West,netPassingYards,2352
-North Dakota State,Mountain West,netPassingYardsOpponent,1917
-North Dakota State,Mountain West,passAttempts,305
-North Dakota State,Mountain West,passAttemptsOpponent,329
-North Dakota State,Mountain West,passCompletions,192
-North Dakota State,Mountain West,passCompletionsOpponent,188
-North Dakota State,Mountain West,passesIntercepted,21
-North Dakota State,Mountain West,passesInterceptedOpponent,10
-North Dakota State,Mountain West,passingTDs,19
-North Dakota State,Mountain West,passingTDsOpponent,9
-North Dakota State,Mountain West,penalties,80
-North Dakota State,Mountain West,penaltiesOpponent,77
-North Dakota State,Mountain West,penaltyYards,686
-North Dakota State,Mountain West,penaltyYardsOpponent,677
-North Dakota State,Mountain West,possessionTime,22903
-North Dakota State,Mountain West,possessionTimeOpponent,20297
-North Dakota State,Mountain West,puntReturns,20
-North Dakota State,Mountain West,puntReturnsOpponent,20
+North Dakota State,Mountain West,kickReturnYards,501
+North Dakota State,Mountain West,kickReturnYardsOpponent,292
+North Dakota State,Mountain West,netPassingYards,2566
+North Dakota State,Mountain West,netPassingYardsOpponent,2157
+North Dakota State,Mountain West,passAttempts,341
+North Dakota State,Mountain West,passAttemptsOpponent,374
+North Dakota State,Mountain West,passCompletions,208
+North Dakota State,Mountain West,passCompletionsOpponent,212
+North Dakota State,Mountain West,passesIntercepted,22
+North Dakota State,Mountain West,passesInterceptedOpponent,11
+North Dakota State,Mountain West,passingTDs,20
+North Dakota State,Mountain West,passingTDsOpponent,10
+North Dakota State,Mountain West,penalties,91
+North Dakota State,Mountain West,penaltiesOpponent,83
+North Dakota State,Mountain West,penaltyYards,750
+North Dakota State,Mountain West,penaltyYardsOpponent,747
+North Dakota State,Mountain West,possessionTime,24647
+North Dakota State,Mountain West,possessionTimeOpponent,22153
+North Dakota State,Mountain West,puntReturns,22
+North Dakota State,Mountain West,puntReturnsOpponent,22
 North Dakota State,Mountain West,puntReturnTDs,0
 North Dakota State,Mountain West,puntReturnTDsOpponent,0
-North Dakota State,Mountain West,puntReturnYards,189
-North Dakota State,Mountain West,puntReturnYardsOpponent,223
-North Dakota State,Mountain West,rushingAttempts,464
-North Dakota State,Mountain West,rushingAttemptsOpponent,403
-North Dakota State,Mountain West,rushingTDs,17
-North Dakota State,Mountain West,rushingTDsOpponent,10
-North Dakota State,Mountain West,rushingYards,1820
-North Dakota State,Mountain West,rushingYardsOpponent,1403
-North Dakota State,Mountain West,sacks,28
-North Dakota State,Mountain West,sacksOpponent,14
-North Dakota State,Mountain West,tacklesForLoss,74
-North Dakota State,Mountain West,tacklesForLossOpponent,71
-North Dakota State,Mountain West,thirdDownConversions,65
-North Dakota State,Mountain West,thirdDownConversionsOpponent,59
-North Dakota State,Mountain West,thirdDowns,162
-North Dakota State,Mountain West,thirdDownsOpponent,166
-North Dakota State,Mountain West,totalYards,4172
-North Dakota State,Mountain West,totalYardsOpponent,3320
-North Dakota State,Mountain West,turnovers,12
-North Dakota State,Mountain West,turnoversOpponent,25
+North Dakota State,Mountain West,puntReturnYards,207
+North Dakota State,Mountain West,puntReturnYardsOpponent,259
+North Dakota State,Mountain West,rushingAttempts,497
+North Dakota State,Mountain West,rushingAttemptsOpponent,433
+North Dakota State,Mountain West,rushingTDs,19
+North Dakota State,Mountain West,rushingTDsOpponent,12
+North Dakota State,Mountain West,rushingYards,1977
+North Dakota State,Mountain West,rushingYardsOpponent,1453
+North Dakota State,Mountain West,sacks,29
+North Dakota State,Mountain West,sacksOpponent,17
+North Dakota State,Mountain West,tacklesForLoss,80
+North Dakota State,Mountain West,tacklesForLossOpponent,78
+North Dakota State,Mountain West,thirdDownConversions,66
+North Dakota State,Mountain West,thirdDownConversionsOpponent,62
+North Dakota State,Mountain West,thirdDowns,177
+North Dakota State,Mountain West,thirdDownsOpponent,183
+North Dakota State,Mountain West,totalYards,4543
+North Dakota State,Mountain West,totalYardsOpponent,3610
+North Dakota State,Mountain West,turnovers,13
+North Dakota State,Mountain West,turnoversOpponent,26
 Northern Illinois,Mountain West,firstDowns,220
 Northern Illinois,Mountain West,firstDownsOpponent,258
 Northern Illinois,Mountain West,fourthDownConversions,11
@@ -6047,69 +6047,69 @@ Sam Houston,Conference USA,totalYards,3633
 Sam Houston,Conference USA,totalYardsOpponent,4286
 Sam Houston,Conference USA,turnovers,13
 Sam Houston,Conference USA,turnoversOpponent,15
-San Diego State,Pac-12,firstDowns,203
-San Diego State,Pac-12,firstDownsOpponent,270
-San Diego State,Pac-12,fourthDownConversions,8
+San Diego State,Pac-12,firstDowns,218
+San Diego State,Pac-12,firstDownsOpponent,295
+San Diego State,Pac-12,fourthDownConversions,9
 San Diego State,Pac-12,fourthDownConversionsOpponent,14
-San Diego State,Pac-12,fourthDowns,18
+San Diego State,Pac-12,fourthDowns,21
 San Diego State,Pac-12,fourthDownsOpponent,30
 San Diego State,Pac-12,fumblesLost,4
 San Diego State,Pac-12,fumblesLostOpponent,6
 San Diego State,Pac-12,fumblesRecovered,6
 San Diego State,Pac-12,fumblesRecoveredOpponent,4
-San Diego State,Pac-12,games,12
-San Diego State,Pac-12,interceptions,12
-San Diego State,Pac-12,interceptionsOpponent,9
+San Diego State,Pac-12,games,13
+San Diego State,Pac-12,interceptions,13
+San Diego State,Pac-12,interceptionsOpponent,10
 San Diego State,Pac-12,interceptionTDs,1
 San Diego State,Pac-12,interceptionTDsOpponent,2
-San Diego State,Pac-12,interceptionYards,88
+San Diego State,Pac-12,interceptionYards,97
 San Diego State,Pac-12,interceptionYardsOpponent,223
-San Diego State,Pac-12,kickReturns,39
-San Diego State,Pac-12,kickReturnsOpponent,14
+San Diego State,Pac-12,kickReturns,43
+San Diego State,Pac-12,kickReturnsOpponent,15
 San Diego State,Pac-12,kickReturnTDs,3
 San Diego State,Pac-12,kickReturnTDsOpponent,0
-San Diego State,Pac-12,kickReturnYards,1021
-San Diego State,Pac-12,kickReturnYardsOpponent,284
-San Diego State,Pac-12,netPassingYards,2052
-San Diego State,Pac-12,netPassingYardsOpponent,3054
-San Diego State,Pac-12,passAttempts,334
-San Diego State,Pac-12,passAttemptsOpponent,389
-San Diego State,Pac-12,passCompletions,179
-San Diego State,Pac-12,passCompletionsOpponent,256
-San Diego State,Pac-12,passesIntercepted,9
-San Diego State,Pac-12,passesInterceptedOpponent,12
+San Diego State,Pac-12,kickReturnYards,1097
+San Diego State,Pac-12,kickReturnYardsOpponent,302
+San Diego State,Pac-12,netPassingYards,2186
+San Diego State,Pac-12,netPassingYardsOpponent,3237
+San Diego State,Pac-12,passAttempts,359
+San Diego State,Pac-12,passAttemptsOpponent,418
+San Diego State,Pac-12,passCompletions,189
+San Diego State,Pac-12,passCompletionsOpponent,271
+San Diego State,Pac-12,passesIntercepted,10
+San Diego State,Pac-12,passesInterceptedOpponent,13
 San Diego State,Pac-12,passingTDs,15
 San Diego State,Pac-12,passingTDsOpponent,20
-San Diego State,Pac-12,penalties,65
-San Diego State,Pac-12,penaltiesOpponent,69
-San Diego State,Pac-12,penaltyYards,554
-San Diego State,Pac-12,penaltyYardsOpponent,564
-San Diego State,Pac-12,possessionTime,18358
-San Diego State,Pac-12,possessionTimeOpponent,24842
-San Diego State,Pac-12,puntReturns,19
+San Diego State,Pac-12,penalties,71
+San Diego State,Pac-12,penaltiesOpponent,71
+San Diego State,Pac-12,penaltyYards,605
+San Diego State,Pac-12,penaltyYardsOpponent,581
+San Diego State,Pac-12,possessionTime,19750
+San Diego State,Pac-12,possessionTimeOpponent,27050
+San Diego State,Pac-12,puntReturns,20
 San Diego State,Pac-12,puntReturnsOpponent,26
 San Diego State,Pac-12,puntReturnTDs,0
 San Diego State,Pac-12,puntReturnTDsOpponent,0
-San Diego State,Pac-12,puntReturnYards,135
+San Diego State,Pac-12,puntReturnYards,162
 San Diego State,Pac-12,puntReturnYardsOpponent,265
-San Diego State,Pac-12,rushingAttempts,421
-San Diego State,Pac-12,rushingAttemptsOpponent,506
-San Diego State,Pac-12,rushingTDs,17
-San Diego State,Pac-12,rushingTDsOpponent,24
-San Diego State,Pac-12,rushingYards,1907
-San Diego State,Pac-12,rushingYardsOpponent,1991
-San Diego State,Pac-12,sacks,25
-San Diego State,Pac-12,sacksOpponent,10
-San Diego State,Pac-12,tacklesForLoss,55
-San Diego State,Pac-12,tacklesForLossOpponent,54
-San Diego State,Pac-12,thirdDownConversions,60
-San Diego State,Pac-12,thirdDownConversionsOpponent,80
-San Diego State,Pac-12,thirdDowns,162
-San Diego State,Pac-12,thirdDownsOpponent,175
-San Diego State,Pac-12,totalYards,3959
-San Diego State,Pac-12,totalYardsOpponent,5045
-San Diego State,Pac-12,turnovers,16
-San Diego State,Pac-12,turnoversOpponent,15
+San Diego State,Pac-12,rushingAttempts,454
+San Diego State,Pac-12,rushingAttemptsOpponent,552
+San Diego State,Pac-12,rushingTDs,19
+San Diego State,Pac-12,rushingTDsOpponent,27
+San Diego State,Pac-12,rushingYards,2059
+San Diego State,Pac-12,rushingYardsOpponent,2169
+San Diego State,Pac-12,sacks,26
+San Diego State,Pac-12,sacksOpponent,12
+San Diego State,Pac-12,tacklesForLoss,58
+San Diego State,Pac-12,tacklesForLossOpponent,63
+San Diego State,Pac-12,thirdDownConversions,64
+San Diego State,Pac-12,thirdDownConversionsOpponent,88
+San Diego State,Pac-12,thirdDowns,175
+San Diego State,Pac-12,thirdDownsOpponent,189
+San Diego State,Pac-12,totalYards,4245
+San Diego State,Pac-12,totalYardsOpponent,5406
+San Diego State,Pac-12,turnovers,17
+San Diego State,Pac-12,turnoversOpponent,16
 San José State,Mountain West,firstDowns,218
 San José State,Mountain West,firstDownsOpponent,259
 San José State,Mountain West,fourthDownConversions,9
@@ -6992,69 +6992,69 @@ Texas State,Pac-12,totalYards,6144
 Texas State,Pac-12,totalYardsOpponent,4674
 Texas State,Pac-12,turnovers,17
 Texas State,Pac-12,turnoversOpponent,12
-Texas Tech,Big 12,firstDowns,257
-Texas Tech,Big 12,firstDownsOpponent,233
-Texas Tech,Big 12,fourthDownConversions,11
-Texas Tech,Big 12,fourthDownConversionsOpponent,10
-Texas Tech,Big 12,fourthDowns,17
-Texas Tech,Big 12,fourthDownsOpponent,32
+Texas Tech,Big 12,firstDowns,274
+Texas Tech,Big 12,firstDownsOpponent,261
+Texas Tech,Big 12,fourthDownConversions,13
+Texas Tech,Big 12,fourthDownConversionsOpponent,12
+Texas Tech,Big 12,fourthDowns,19
+Texas Tech,Big 12,fourthDownsOpponent,36
 Texas Tech,Big 12,fumblesLost,9
 Texas Tech,Big 12,fumblesLostOpponent,3
 Texas Tech,Big 12,fumblesRecovered,3
 Texas Tech,Big 12,fumblesRecoveredOpponent,9
-Texas Tech,Big 12,games,12
+Texas Tech,Big 12,games,13
 Texas Tech,Big 12,interceptions,9
-Texas Tech,Big 12,interceptionsOpponent,15
-Texas Tech,Big 12,interceptionTDs,5
+Texas Tech,Big 12,interceptionsOpponent,16
+Texas Tech,Big 12,interceptionTDs,6
 Texas Tech,Big 12,interceptionTDsOpponent,0
-Texas Tech,Big 12,interceptionYards,207
+Texas Tech,Big 12,interceptionYards,234
 Texas Tech,Big 12,interceptionYardsOpponent,45
-Texas Tech,Big 12,kickReturns,21
+Texas Tech,Big 12,kickReturns,23
 Texas Tech,Big 12,kickReturnsOpponent,13
 Texas Tech,Big 12,kickReturnTDs,1
 Texas Tech,Big 12,kickReturnTDsOpponent,1
-Texas Tech,Big 12,kickReturnYards,555
+Texas Tech,Big 12,kickReturnYards,598
 Texas Tech,Big 12,kickReturnYardsOpponent,264
-Texas Tech,Big 12,netPassingYards,2923
-Texas Tech,Big 12,netPassingYardsOpponent,3333
-Texas Tech,Big 12,passAttempts,332
-Texas Tech,Big 12,passAttemptsOpponent,477
-Texas Tech,Big 12,passCompletions,216
-Texas Tech,Big 12,passCompletionsOpponent,304
-Texas Tech,Big 12,passesIntercepted,15
+Texas Tech,Big 12,netPassingYards,3129
+Texas Tech,Big 12,netPassingYardsOpponent,3734
+Texas Tech,Big 12,passAttempts,365
+Texas Tech,Big 12,passAttemptsOpponent,517
+Texas Tech,Big 12,passCompletions,233
+Texas Tech,Big 12,passCompletionsOpponent,327
+Texas Tech,Big 12,passesIntercepted,16
 Texas Tech,Big 12,passesInterceptedOpponent,9
-Texas Tech,Big 12,passingTDs,23
-Texas Tech,Big 12,passingTDsOpponent,23
-Texas Tech,Big 12,penalties,77
-Texas Tech,Big 12,penaltiesOpponent,69
-Texas Tech,Big 12,penaltyYards,659
-Texas Tech,Big 12,penaltyYardsOpponent,613
-Texas Tech,Big 12,possessionTime,20306
-Texas Tech,Big 12,possessionTimeOpponent,22894
+Texas Tech,Big 12,passingTDs,26
+Texas Tech,Big 12,passingTDsOpponent,27
+Texas Tech,Big 12,penalties,83
+Texas Tech,Big 12,penaltiesOpponent,73
+Texas Tech,Big 12,penaltyYards,709
+Texas Tech,Big 12,penaltyYardsOpponent,633
+Texas Tech,Big 12,possessionTime,22011
+Texas Tech,Big 12,possessionTimeOpponent,24789
 Texas Tech,Big 12,puntReturns,27
-Texas Tech,Big 12,puntReturnsOpponent,6
+Texas Tech,Big 12,puntReturnsOpponent,7
 Texas Tech,Big 12,puntReturnTDs,1
 Texas Tech,Big 12,puntReturnTDsOpponent,0
 Texas Tech,Big 12,puntReturnYards,296
-Texas Tech,Big 12,puntReturnYardsOpponent,99
-Texas Tech,Big 12,rushingAttempts,476
-Texas Tech,Big 12,rushingAttemptsOpponent,410
+Texas Tech,Big 12,puntReturnYardsOpponent,103
+Texas Tech,Big 12,rushingAttempts,511
+Texas Tech,Big 12,rushingAttemptsOpponent,451
 Texas Tech,Big 12,rushingTDs,26
-Texas Tech,Big 12,rushingTDsOpponent,10
-Texas Tech,Big 12,rushingYards,2425
-Texas Tech,Big 12,rushingYardsOpponent,1483
-Texas Tech,Big 12,sacks,37
-Texas Tech,Big 12,sacksOpponent,21
-Texas Tech,Big 12,tacklesForLoss,78
-Texas Tech,Big 12,tacklesForLossOpponent,71
-Texas Tech,Big 12,thirdDownConversions,58
-Texas Tech,Big 12,thirdDownConversionsOpponent,72
-Texas Tech,Big 12,thirdDowns,151
-Texas Tech,Big 12,thirdDownsOpponent,193
-Texas Tech,Big 12,totalYards,5348
-Texas Tech,Big 12,totalYardsOpponent,4816
+Texas Tech,Big 12,rushingTDsOpponent,11
+Texas Tech,Big 12,rushingYards,2564
+Texas Tech,Big 12,rushingYardsOpponent,1605
+Texas Tech,Big 12,sacks,44
+Texas Tech,Big 12,sacksOpponent,24
+Texas Tech,Big 12,tacklesForLoss,86
+Texas Tech,Big 12,tacklesForLossOpponent,76
+Texas Tech,Big 12,thirdDownConversions,65
+Texas Tech,Big 12,thirdDownConversionsOpponent,78
+Texas Tech,Big 12,thirdDowns,169
+Texas Tech,Big 12,thirdDownsOpponent,208
+Texas Tech,Big 12,totalYards,5693
+Texas Tech,Big 12,totalYardsOpponent,5339
 Texas Tech,Big 12,turnovers,18
-Texas Tech,Big 12,turnoversOpponent,18
+Texas Tech,Big 12,turnoversOpponent,19
 Toledo,Mid-American,firstDowns,253
 Toledo,Mid-American,firstDownsOpponent,201
 Toledo,Mid-American,fourthDownConversions,8
@@ -7748,68 +7748,68 @@ USC,Big Ten,totalYards,5055
 USC,Big Ten,totalYardsOpponent,4160
 USC,Big Ten,turnovers,13
 USC,Big Ten,turnoversOpponent,16
-Utah,Big 12,firstDowns,293
-Utah,Big 12,firstDownsOpponent,213
-Utah,Big 12,fourthDownConversions,6
-Utah,Big 12,fourthDownConversionsOpponent,6
-Utah,Big 12,fourthDowns,16
-Utah,Big 12,fourthDownsOpponent,22
+Utah,Big 12,firstDowns,321
+Utah,Big 12,firstDownsOpponent,230
+Utah,Big 12,fourthDownConversions,8
+Utah,Big 12,fourthDownConversionsOpponent,8
+Utah,Big 12,fourthDowns,20
+Utah,Big 12,fourthDownsOpponent,24
 Utah,Big 12,fumblesLost,7
 Utah,Big 12,fumblesLostOpponent,3
 Utah,Big 12,fumblesRecovered,4
 Utah,Big 12,fumblesRecoveredOpponent,7
-Utah,Big 12,games,12
-Utah,Big 12,interceptions,9
+Utah,Big 12,games,13
+Utah,Big 12,interceptions,10
 Utah,Big 12,interceptionsOpponent,16
 Utah,Big 12,interceptionTDs,1
-Utah,Big 12,interceptionTDsOpponent,1
+Utah,Big 12,interceptionTDsOpponent,2
 Utah,Big 12,interceptionYards,253
-Utah,Big 12,interceptionYardsOpponent,113
+Utah,Big 12,interceptionYardsOpponent,140
 Utah,Big 12,kickReturns,10
-Utah,Big 12,kickReturnsOpponent,11
+Utah,Big 12,kickReturnsOpponent,13
 Utah,Big 12,kickReturnTDs,0
 Utah,Big 12,kickReturnTDsOpponent,0
 Utah,Big 12,kickReturnYards,152
-Utah,Big 12,kickReturnYardsOpponent,227
-Utah,Big 12,netPassingYards,3176
-Utah,Big 12,netPassingYardsOpponent,2819
-Utah,Big 12,passAttempts,359
-Utah,Big 12,passAttemptsOpponent,419
-Utah,Big 12,passCompletions,235
-Utah,Big 12,passCompletionsOpponent,219
+Utah,Big 12,kickReturnYardsOpponent,270
+Utah,Big 12,netPassingYards,3577
+Utah,Big 12,netPassingYardsOpponent,3025
+Utah,Big 12,passAttempts,399
+Utah,Big 12,passAttemptsOpponent,452
+Utah,Big 12,passCompletions,258
+Utah,Big 12,passCompletionsOpponent,236
 Utah,Big 12,passesIntercepted,16
-Utah,Big 12,passesInterceptedOpponent,9
-Utah,Big 12,passingTDs,31
-Utah,Big 12,passingTDsOpponent,12
-Utah,Big 12,penalties,72
-Utah,Big 12,penaltiesOpponent,83
-Utah,Big 12,penaltyYards,603
-Utah,Big 12,penaltyYardsOpponent,701
-Utah,Big 12,possessionTime,23073
-Utah,Big 12,possessionTimeOpponent,20127
-Utah,Big 12,puntReturns,23
+Utah,Big 12,passesInterceptedOpponent,10
+Utah,Big 12,passingTDs,35
+Utah,Big 12,passingTDsOpponent,15
+Utah,Big 12,penalties,76
+Utah,Big 12,penaltiesOpponent,89
+Utah,Big 12,penaltyYards,623
+Utah,Big 12,penaltyYardsOpponent,751
+Utah,Big 12,possessionTime,24968
+Utah,Big 12,possessionTimeOpponent,21832
+Utah,Big 12,puntReturns,24
 Utah,Big 12,puntReturnsOpponent,6
 Utah,Big 12,puntReturnTDs,1
 Utah,Big 12,puntReturnTDsOpponent,0
-Utah,Big 12,puntReturnYards,257
+Utah,Big 12,puntReturnYards,261
 Utah,Big 12,puntReturnYardsOpponent,-1
-Utah,Big 12,rushingAttempts,465
-Utah,Big 12,rushingAttemptsOpponent,363
-Utah,Big 12,rushingTDs,29
+Utah,Big 12,rushingAttempts,506
+Utah,Big 12,rushingAttemptsOpponent,398
+Utah,Big 12,rushingTDs,30
 Utah,Big 12,rushingTDsOpponent,15
-Utah,Big 12,rushingYards,2490
-Utah,Big 12,rushingYardsOpponent,1333
-Utah,Big 12,sacks,26
-Utah,Big 12,sacksOpponent,20
-Utah,Big 12,tacklesForLoss,57
-Utah,Big 12,tacklesForLossOpponent,70
-Utah,Big 12,thirdDownConversions,80
-Utah,Big 12,thirdDownConversionsOpponent,63
-Utah,Big 12,thirdDowns,151
-Utah,Big 12,thirdDownsOpponent,170
-Utah,Big 12,totalYards,5666
-Utah,Big 12,totalYardsOpponent,4152
-Utah,Big 12,turnovers,16
+Utah,Big 12,rushingYards,2612
+Utah,Big 12,rushingYardsOpponent,1472
+Utah,Big 12,sacks,29
+Utah,Big 12,sacksOpponent,27
+Utah,Big 12,tacklesForLoss,62
+Utah,Big 12,tacklesForLossOpponent,78
+Utah,Big 12,thirdDownConversions,86
+Utah,Big 12,thirdDownConversionsOpponent,70
+Utah,Big 12,thirdDowns,166
+Utah,Big 12,thirdDownsOpponent,188
+Utah,Big 12,totalYards,6189
+Utah,Big 12,totalYardsOpponent,4497
+Utah,Big 12,turnovers,17
 Utah,Big 12,turnoversOpponent,19
 Utah State,Pac-12,firstDowns,215
 Utah State,Pac-12,firstDownsOpponent,238
