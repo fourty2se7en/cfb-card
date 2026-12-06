@@ -8,7 +8,7 @@ Inputs (same folder):
   an_raw.txt an_sharp.txt  Action Network public betting and sharp report
   injuries.json players_raw.txt signals.json
 """
-import json, copy, math, re, sys, ast, unicodedata
+import os, json, copy, math, re, sys, ast, unicodedata
 from pathlib import Path
 import numpy as np, pandas as pd
 import rules as RU
@@ -160,6 +160,15 @@ AN_PUB, AN_SH = parse_an()   # keyed by rotation number; FCS games get Action Ne
 INJ = json.load(open(D / 'injuries.json'))
 WX = pd.read_csv(R / 'weather.csv').set_index('game_id') if (R / 'weather.csv').exists() else pd.DataFrame()
 V = pd.read_csv(R / 'venues.csv')
+def nvn(x): return re.sub(r'[^a-z0-9]', '', str(x).lower())
+REPO_WX = {}   # normalized venue name -> repo Open-Meteo kickoff record; today's file first, then the next 3 days
+import gzip as _gz, glob as _gl, datetime as _dt
+_today = os.environ.get('TODAY') or _dt.datetime.utcnow().strftime('%Y-%m-%d')
+_rp = next((p for p in [os.environ.get('REPO'), '/home/claude/cfb-card', str(D.parents[2])] if p and os.path.isdir(os.path.join(p, 'season', 'data', 'espn', 'fbs'))), None)
+if _rp:
+    for _f in [f for f in sorted(_gl.glob(os.path.join(_rp, 'season', 'data', 'espn', 'fbs', '*', 'weather.json.gz'))) if os.path.basename(os.path.dirname(f)) >= _today][:4]:
+        for _r in json.load(_gz.open(_f)).values():
+            REPO_WX.setdefault(nvn(_r.get('venue')), _r)
 TZ = {'America/New_York': -5, 'America/Detroit': -5, 'America/Indiana/Indianapolis': -5, 'America/Kentucky/Louisville': -5,
       'America/Chicago': -6, 'America/Denver': -7, 'America/Boise': -7, 'America/Phoenix': -7, 'America/Los_Angeles': -8,
       'Pacific/Honolulu': -10, 'America/Anchorage': -9}
@@ -309,6 +318,19 @@ for r in SL.itertuples():
     if len(WX) and r.id in WX.index:
         w = WX.loc[r.id]; g['wx'] = dict(temp=float(w.temp_f), precip=int(w.precip_pct), wind=float(w.wind_mph))
     else: g['wx'] = None
+    # Dec 6 (Trina, A110): repo Open-Meteo kickoff forecast (gusts included) wins over weather.csv; effective wind =
+    # max(sustained, 60% of the top gust). The total gets the same weather points as the NFL model: wind 10+ -1.5,
+    # 15+ -3, 20+ -5; rain chance 40%+ -1 (rain counts less than wind); 20F or colder -1.5. Domes and roofs: none.
+    rw = REPO_WX.get(nvn(VNAME.get(int(r.venueId), '').split(',')[0])) if r.venueId == r.venueId else None
+    if rw and not rw.get('indoor') and rw.get('temp_f') is not None:
+        g['wx'] = dict(temp=float(rw['temp_f']), precip=int(rw.get('rain_pct') or 0),
+                       wind=float(max(rw.get('wind_mph') or 0, 0.6 * (rw.get('gust_mph') or 0))), gust=rw.get('gust_mph'), src='Open-Meteo (repo)')
+    elif rw and rw.get('indoor'): g['wx'] = None
+    wx_ = g['wx']; g['wx_adj'] = 0.0
+    if wx_:
+        g['wx_adj'] = -(5.0 if wx_['wind'] >= 20 else 3.0 if wx_['wind'] >= 15 else 1.5 if wx_['wind'] >= 10 else 0.0) \
+                      - (1.0 if wx_['precip'] >= 40 else 0.0) - (1.5 if wx_['temp'] <= 20 else 0.0)
+        if g.get('our_total') is not None and g['wx_adj']: g['our_total'] = round(g['our_total'] + g['wx_adj'], 1)
     # ---------- signals ----------
     # Scored signals (rest, last season, Action Network, line moves, recent scoring) come from rules.py,
     # the same code the end-of-week re-check runs on every game played. Below them, model.py adds
