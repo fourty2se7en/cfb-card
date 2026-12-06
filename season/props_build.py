@@ -528,6 +528,25 @@ if __name__ == '__main__':
         for k in ('game', 'game_id', 'id', 'doc_id', 'pick_id'):
             if isinstance(d.get(k), str):
                 for a, b in NFLMAP.items(): d[k] = re.sub(rf'(?<![A-Z]){a}(?![A-Z])', b, d[k])
+    # Dec 6 (B214): hold card props that go against today's card game total in the same game (an Over prop against a card
+    # Under, or an Under prop against a card Over): they become would-be picks with a conflict reason.
+    for s in ('nba', 'nhl', 'fbs', 'nfl', 'ncaam'):
+        tot = {}
+        for f in glob.glob(f'{HUB}/sports/{s}/picks/{DATE}_*total*.json'):
+            try: g = json.load(open(f))
+            except Exception: continue
+            if g.get('shadow') or g.get('result') not in (None, '', 'pending'): continue
+            mk = (g.get('market') or '').lower()
+            if mk and 'total' not in mk: continue
+            if any(x in mk for x in ('1st', 'first', 'team', 'half', 'period')): continue
+            side = g.get('side') or ('Over' if 'over' in (g.get('pick') or '').lower() else 'Under' if 'under' in (g.get('pick') or '').lower() else None)
+            if side in ('Over', 'Under'): tot[g.get('game_id')] = (side, g.get('pick') or side, g.get('rule_label') or g.get('rule'), g.get('tier'))
+        for d in out[s]:
+            gt = tot.get(d.get('game_id'))
+            if not gt or d.get('shadow') or d.get('side') not in ('Over', 'Under') or d.get('side') == gt[0]: continue
+            d['shadow'] = True; d['held'] = True
+            d['conflict'] = f"Held: a {d['side']} prop against today's card total {gt[1]} ({gt[2]} {gt[3]}); logged as a would-be pick"
+            out['held'].setdefault(s, []).append(f"{d.get('player')} {d.get('stat')} {d['side']} vs card {gt[1]}")
     json.dump(out, open(OUT, 'w'), indent=1, default=str)
     for s in ('nba', 'nhl', 'fbs', 'nfl', 'ncaam'):
         c = collections.Counter((d['tier'], d['shadow']) for d in out[s])
