@@ -1,4 +1,4 @@
-Built Dec 06 about 10:13 AM Phoenix from season_raw: 2026-27 regular season games, ESPN box scores. name|gp|min|P pts|R reb|A ast|T 3pm|team|last date|prev team|games this season
+Built Dec 06 about 3:29 PM Phoenix from season_raw: 2026-27 regular season games, ESPN box scores. name|gp|min|P pts|R reb|A ast|T 3pm|team|last date|prev team|games this season
 Ace Bailey|20|32|P17,19,9,5,15,12,7,23,18,21,7,5,19,7,16,18,8,18,26,13|R10,6,7,6,5,5,2,7,7,3,8,1,8,7,5,5,3,6,6,8|A3,0,1,2,1,0,3,2,2,1,4,4,3,1,2,1,1,3,0,4|T3,1,1,1,1,0,1,3,3,3,1,1,2,0,3,1,1,4,3,1|UTA|-|UTA|23
 Ayo Dosunmu|20|33|P9,17,15,27,19,21,26,26,18,24,8,30,6,19,23,16,27,34,6,10|R1,3,7,9,12,1,2,4,2,5,5,4,4,2,3,3,4,6,4,2|A0,4,2,3,8,6,4,1,1,0,2,5,4,2,5,4,8,6,0,2|T1,3,3,2,1,0,4,4,2,0,2,7,2,1,4,4,4,4,0,0|MIN|-|MIN|23
 Bones Hyland|20|17|P0,13,19,6,10,19,4,14,24,12,5,13,6,7,14,9,16,15,16,32|R1,1,0,1,1,2,1,2,3,1,1,2,1,0,2,1,4,4,5,2|A2,3,8,3,3,4,0,2,8,2,5,1,1,4,6,2,4,4,8,3|T0,3,3,0,2,4,1,1,5,3,0,3,1,1,4,1,4,3,3,8|MIN|-|MIN|23
