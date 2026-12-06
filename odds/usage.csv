@@ -5043,3 +5043,7 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-06T03:43:00Z,close,ncaam,event_odds,200,4,16040
 2026-12-06T04:13:00Z,close,ncaam,odds,200,3,16037
 2026-12-06T04:43:00Z,close,ncaam,odds,200,3,16034
+2026-12-06T14:13:00Z,open,nba,odds,200,3,16031
+2026-12-06T14:13:00Z,open,nhl,odds,200,3,16028
+2026-12-06T14:13:00Z,open,ncaam,odds,200,3,16025
+2026-12-06T14:13:00Z,open,nfl,odds,200,3,16022
