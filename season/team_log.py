@@ -60,6 +60,19 @@ def build(sport):
         try: J = json.load(gzip.open(f))
         except Exception: continue
         day = day_dir.name
+        # Dec 6 (Trina): NFL passing and rushing yards allowed per game, from the saved ESPN box scores
+        box = {}
+        if sport in ('nfl', 'fbs') and (day_dir / 'boxscores.json.gz').exists():
+            try:
+                for gid, B in json.load(gzip.open(day_dir / 'boxscores.json.gz')).items():
+                    for t in (B.get('teams') or []):
+                        st = {x.get('name'): x.get('displayValue') for x in (t.get('statistics') or [])}
+                        def iv(v):
+                            try: return int(str(v).replace(',', ''))
+                            except Exception: return None
+                        box[(str(gid), (t.get('team') or {}).get('abbreviation'))] = (iv(st.get('netPassingYards')), iv(st.get('rushingYards')))
+            except Exception:
+                box = {}
         for e in J.get('events', []):
             c = (e.get('competitions') or [{}])[0]
             if not ((e.get('status') or {}).get('type') or {}).get('completed'): continue
@@ -76,6 +89,9 @@ def build(sport):
                 row = {'d': day, 'o': op['team'].get('abbreviation'), 'on': op['team'].get('shortDisplayName') or op['team'].get('displayName'),
                        's': 'neutral' if neu else side, 'pf': pf, 'pa': pa}
                 if msp is not None: row['sp'] = msp
+                ob = box.get((str(e.get('id')), op['team'].get('abbreviation')))
+                if ob and ob[0] is not None: row['py'] = ob[0]
+                if ob and ob[1] is not None: row['ry'] = ob[1]
                 if tot is not None: row['t'] = tot
                 L = teams.setdefault(code, [])
                 if not any(r['d'] == day and r['o'] == row['o'] for r in L): L.append(row)
