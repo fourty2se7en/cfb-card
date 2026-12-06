@@ -1,7 +1,7 @@
 {
  "collections": {
   "meta": 6,
-  "runs": 360,
+  "runs": 361,
   "sports/fbs/backtest": 681,
   "sports/fbs/experts": 742,
   "sports/fbs/games": 275,
@@ -20,9 +20,9 @@
   "sports/nfl/backtest": 1796,
   "sports/nfl/experts": 301,
   "sports/nfl/games": 72,
-  "sports/nfl/picks": 827,
+  "sports/nfl/picks": 826,
   "sports/nfl/picks_bg": 234,
-  "sports/nfl/preview": 1179,
+  "sports/nfl/preview": 1180,
   "sports/nhl/backtest": 456,
   "sports/nhl/experts": 150,
   "sports/nhl/games": 214,
