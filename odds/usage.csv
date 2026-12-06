@@ -5228,3 +5228,6 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-06T21:43:00Z,close,nba,odds,200,3,15184
 2026-12-06T21:43:00Z,close,nhl,odds,200,3,15181
 2026-12-06T21:43:00Z,close,ncaam,odds,200,3,15178
+2026-12-06T22:13:00Z,close,nba,odds,200,3,15175
+2026-12-06T22:13:00Z,close,nba,event_odds,200,7,15168
+2026-12-06T22:13:00Z,close,nba,event_odds,200,7,15161
