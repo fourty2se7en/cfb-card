@@ -944,69 +944,69 @@ Bowling Green,Mid-American,totalYards,3318
 Bowling Green,Mid-American,totalYardsOpponent,4309
 Bowling Green,Mid-American,turnovers,14
 Bowling Green,Mid-American,turnoversOpponent,12
-Buffalo,Mid-American,firstDowns,233
-Buffalo,Mid-American,firstDownsOpponent,227
-Buffalo,Mid-American,fourthDownConversions,14
-Buffalo,Mid-American,fourthDownConversionsOpponent,9
-Buffalo,Mid-American,fourthDowns,18
-Buffalo,Mid-American,fourthDownsOpponent,23
+Buffalo,Mid-American,firstDowns,241
+Buffalo,Mid-American,firstDownsOpponent,252
+Buffalo,Mid-American,fourthDownConversions,15
+Buffalo,Mid-American,fourthDownConversionsOpponent,10
+Buffalo,Mid-American,fourthDowns,20
+Buffalo,Mid-American,fourthDownsOpponent,25
 Buffalo,Mid-American,fumblesLost,8
 Buffalo,Mid-American,fumblesLostOpponent,6
 Buffalo,Mid-American,fumblesRecovered,6
 Buffalo,Mid-American,fumblesRecoveredOpponent,8
-Buffalo,Mid-American,games,12
-Buffalo,Mid-American,interceptions,6
-Buffalo,Mid-American,interceptionsOpponent,6
+Buffalo,Mid-American,games,13
+Buffalo,Mid-American,interceptions,7
+Buffalo,Mid-American,interceptionsOpponent,7
 Buffalo,Mid-American,interceptionTDs,0
 Buffalo,Mid-American,interceptionTDsOpponent,0
 Buffalo,Mid-American,interceptionYards,2
-Buffalo,Mid-American,interceptionYardsOpponent,57
-Buffalo,Mid-American,kickReturns,16
+Buffalo,Mid-American,interceptionYardsOpponent,59
+Buffalo,Mid-American,kickReturns,18
 Buffalo,Mid-American,kickReturnsOpponent,13
 Buffalo,Mid-American,kickReturnTDs,0
 Buffalo,Mid-American,kickReturnTDsOpponent,0
-Buffalo,Mid-American,kickReturnYards,354
+Buffalo,Mid-American,kickReturnYards,413
 Buffalo,Mid-American,kickReturnYardsOpponent,208
-Buffalo,Mid-American,netPassingYards,1886
-Buffalo,Mid-American,netPassingYardsOpponent,2432
-Buffalo,Mid-American,passAttempts,337
-Buffalo,Mid-American,passAttemptsOpponent,355
-Buffalo,Mid-American,passCompletions,168
-Buffalo,Mid-American,passCompletionsOpponent,200
-Buffalo,Mid-American,passesIntercepted,6
-Buffalo,Mid-American,passesInterceptedOpponent,6
-Buffalo,Mid-American,passingTDs,15
+Buffalo,Mid-American,netPassingYards,2073
+Buffalo,Mid-American,netPassingYardsOpponent,2682
+Buffalo,Mid-American,passAttempts,365
+Buffalo,Mid-American,passAttemptsOpponent,390
+Buffalo,Mid-American,passCompletions,179
+Buffalo,Mid-American,passCompletionsOpponent,226
+Buffalo,Mid-American,passesIntercepted,7
+Buffalo,Mid-American,passesInterceptedOpponent,7
+Buffalo,Mid-American,passingTDs,16
 Buffalo,Mid-American,passingTDsOpponent,17
-Buffalo,Mid-American,penalties,54
-Buffalo,Mid-American,penaltiesOpponent,86
-Buffalo,Mid-American,penaltyYards,505
-Buffalo,Mid-American,penaltyYardsOpponent,736
-Buffalo,Mid-American,possessionTime,21778
-Buffalo,Mid-American,possessionTimeOpponent,21894
-Buffalo,Mid-American,puntReturns,13
-Buffalo,Mid-American,puntReturnsOpponent,21
+Buffalo,Mid-American,penalties,58
+Buffalo,Mid-American,penaltiesOpponent,90
+Buffalo,Mid-American,penaltyYards,540
+Buffalo,Mid-American,penaltyYardsOpponent,756
+Buffalo,Mid-American,possessionTime,23034
+Buffalo,Mid-American,possessionTimeOpponent,24238
+Buffalo,Mid-American,puntReturns,15
+Buffalo,Mid-American,puntReturnsOpponent,23
 Buffalo,Mid-American,puntReturnTDs,0
 Buffalo,Mid-American,puntReturnTDsOpponent,2
-Buffalo,Mid-American,puntReturnYards,69
-Buffalo,Mid-American,puntReturnYardsOpponent,237
-Buffalo,Mid-American,rushingAttempts,504
-Buffalo,Mid-American,rushingAttemptsOpponent,438
-Buffalo,Mid-American,rushingTDs,20
-Buffalo,Mid-American,rushingTDsOpponent,14
-Buffalo,Mid-American,rushingYards,2241
-Buffalo,Mid-American,rushingYardsOpponent,1891
-Buffalo,Mid-American,sacks,19
-Buffalo,Mid-American,sacksOpponent,24
-Buffalo,Mid-American,tacklesForLoss,57
-Buffalo,Mid-American,tacklesForLossOpponent,63
-Buffalo,Mid-American,thirdDownConversions,75
-Buffalo,Mid-American,thirdDownConversionsOpponent,60
-Buffalo,Mid-American,thirdDowns,192
-Buffalo,Mid-American,thirdDownsOpponent,168
-Buffalo,Mid-American,totalYards,4127
-Buffalo,Mid-American,totalYardsOpponent,4323
-Buffalo,Mid-American,turnovers,14
-Buffalo,Mid-American,turnoversOpponent,12
+Buffalo,Mid-American,puntReturnYards,99
+Buffalo,Mid-American,puntReturnYardsOpponent,259
+Buffalo,Mid-American,rushingAttempts,529
+Buffalo,Mid-American,rushingAttemptsOpponent,488
+Buffalo,Mid-American,rushingTDs,21
+Buffalo,Mid-American,rushingTDsOpponent,16
+Buffalo,Mid-American,rushingYards,2283
+Buffalo,Mid-American,rushingYardsOpponent,2038
+Buffalo,Mid-American,sacks,22
+Buffalo,Mid-American,sacksOpponent,28
+Buffalo,Mid-American,tacklesForLoss,67
+Buffalo,Mid-American,tacklesForLossOpponent,72
+Buffalo,Mid-American,thirdDownConversions,77
+Buffalo,Mid-American,thirdDownConversionsOpponent,68
+Buffalo,Mid-American,thirdDowns,206
+Buffalo,Mid-American,thirdDownsOpponent,185
+Buffalo,Mid-American,totalYards,4356
+Buffalo,Mid-American,totalYardsOpponent,4720
+Buffalo,Mid-American,turnovers,15
+Buffalo,Mid-American,turnoversOpponent,13
 BYU,Big 12,firstDowns,243
 BYU,Big 12,firstDownsOpponent,211
 BYU,Big 12,fourthDownConversions,10
@@ -2141,69 +2141,69 @@ Fresno State,Pac-12,totalYards,4261
 Fresno State,Pac-12,totalYardsOpponent,4923
 Fresno State,Pac-12,turnovers,10
 Fresno State,Pac-12,turnoversOpponent,16
-Georgia,SEC,firstDowns,280
-Georgia,SEC,firstDownsOpponent,186
-Georgia,SEC,fourthDownConversions,6
-Georgia,SEC,fourthDownConversionsOpponent,12
-Georgia,SEC,fourthDowns,8
-Georgia,SEC,fourthDownsOpponent,19
-Georgia,SEC,fumblesLost,6
-Georgia,SEC,fumblesLostOpponent,10
-Georgia,SEC,fumblesRecovered,10
-Georgia,SEC,fumblesRecoveredOpponent,6
-Georgia,SEC,games,12
+Georgia,SEC,firstDowns,300
+Georgia,SEC,firstDownsOpponent,202
+Georgia,SEC,fourthDownConversions,7
+Georgia,SEC,fourthDownConversionsOpponent,13
+Georgia,SEC,fourthDowns,10
+Georgia,SEC,fourthDownsOpponent,23
+Georgia,SEC,fumblesLost,7
+Georgia,SEC,fumblesLostOpponent,11
+Georgia,SEC,fumblesRecovered,11
+Georgia,SEC,fumblesRecoveredOpponent,7
+Georgia,SEC,games,13
 Georgia,SEC,interceptions,4
-Georgia,SEC,interceptionsOpponent,10
+Georgia,SEC,interceptionsOpponent,11
 Georgia,SEC,interceptionTDs,0
 Georgia,SEC,interceptionTDsOpponent,0
 Georgia,SEC,interceptionYards,186
 Georgia,SEC,interceptionYardsOpponent,13
-Georgia,SEC,kickReturns,10
-Georgia,SEC,kickReturnsOpponent,22
+Georgia,SEC,kickReturns,11
+Georgia,SEC,kickReturnsOpponent,24
 Georgia,SEC,kickReturnTDs,1
 Georgia,SEC,kickReturnTDsOpponent,0
-Georgia,SEC,kickReturnYards,287
-Georgia,SEC,kickReturnYardsOpponent,418
-Georgia,SEC,netPassingYards,3086
-Georgia,SEC,netPassingYardsOpponent,1973
-Georgia,SEC,passAttempts,321
-Georgia,SEC,passAttemptsOpponent,352
-Georgia,SEC,passCompletions,232
-Georgia,SEC,passCompletionsOpponent,208
-Georgia,SEC,passesIntercepted,10
+Georgia,SEC,kickReturnYards,295
+Georgia,SEC,kickReturnYardsOpponent,448
+Georgia,SEC,netPassingYards,3341
+Georgia,SEC,netPassingYardsOpponent,2167
+Georgia,SEC,passAttempts,346
+Georgia,SEC,passAttemptsOpponent,389
+Georgia,SEC,passCompletions,252
+Georgia,SEC,passCompletionsOpponent,228
+Georgia,SEC,passesIntercepted,11
 Georgia,SEC,passesInterceptedOpponent,4
-Georgia,SEC,passingTDs,30
-Georgia,SEC,passingTDsOpponent,11
-Georgia,SEC,penalties,55
-Georgia,SEC,penaltiesOpponent,75
-Georgia,SEC,penaltyYards,519
-Georgia,SEC,penaltyYardsOpponent,613
-Georgia,SEC,possessionTime,23372
-Georgia,SEC,possessionTimeOpponent,19814
-Georgia,SEC,puntReturns,26
+Georgia,SEC,passingTDs,31
+Georgia,SEC,passingTDsOpponent,12
+Georgia,SEC,penalties,60
+Georgia,SEC,penaltiesOpponent,81
+Georgia,SEC,penaltyYards,585
+Georgia,SEC,penaltyYardsOpponent,658
+Georgia,SEC,possessionTime,25665
+Georgia,SEC,possessionTimeOpponent,21121
+Georgia,SEC,puntReturns,27
 Georgia,SEC,puntReturnsOpponent,6
-Georgia,SEC,puntReturnTDs,0
+Georgia,SEC,puntReturnTDs,1
 Georgia,SEC,puntReturnTDsOpponent,0
-Georgia,SEC,puntReturnYards,235
+Georgia,SEC,puntReturnYards,291
 Georgia,SEC,puntReturnYardsOpponent,64
-Georgia,SEC,rushingAttempts,439
-Georgia,SEC,rushingAttemptsOpponent,376
-Georgia,SEC,rushingTDs,34
-Georgia,SEC,rushingTDsOpponent,8
-Georgia,SEC,rushingYards,2491
-Georgia,SEC,rushingYardsOpponent,1132
-Georgia,SEC,sacks,34
-Georgia,SEC,sacksOpponent,13
-Georgia,SEC,tacklesForLoss,74
-Georgia,SEC,tacklesForLossOpponent,37
-Georgia,SEC,thirdDownConversions,72
-Georgia,SEC,thirdDownConversionsOpponent,55
-Georgia,SEC,thirdDowns,133
-Georgia,SEC,thirdDownsOpponent,163
-Georgia,SEC,totalYards,5577
-Georgia,SEC,totalYardsOpponent,3105
-Georgia,SEC,turnovers,10
-Georgia,SEC,turnoversOpponent,20
+Georgia,SEC,rushingAttempts,483
+Georgia,SEC,rushingAttemptsOpponent,403
+Georgia,SEC,rushingTDs,36
+Georgia,SEC,rushingTDsOpponent,9
+Georgia,SEC,rushingYards,2633
+Georgia,SEC,rushingYardsOpponent,1227
+Georgia,SEC,sacks,37
+Georgia,SEC,sacksOpponent,14
+Georgia,SEC,tacklesForLoss,79
+Georgia,SEC,tacklesForLossOpponent,41
+Georgia,SEC,thirdDownConversions,78
+Georgia,SEC,thirdDownConversionsOpponent,60
+Georgia,SEC,thirdDowns,147
+Georgia,SEC,thirdDownsOpponent,177
+Georgia,SEC,totalYards,5974
+Georgia,SEC,totalYardsOpponent,3394
+Georgia,SEC,turnovers,11
+Georgia,SEC,turnoversOpponent,22
 Georgia Southern,Sun Belt,firstDowns,284
 Georgia Southern,Sun Belt,firstDownsOpponent,227
 Georgia Southern,Sun Belt,fourthDownConversions,11
@@ -2242,7 +2242,7 @@ Georgia Southern,Sun Belt,penaltiesOpponent,91
 Georgia Southern,Sun Belt,penaltyYards,953
 Georgia Southern,Sun Belt,penaltyYardsOpponent,842
 Georgia Southern,Sun Belt,possessionTime,25228
-Georgia Southern,Sun Belt,possessionTimeOpponent,21290
+Georgia Southern,Sun Belt,possessionTimeOpponent,21572
 Georgia Southern,Sun Belt,puntReturns,25
 Georgia Southern,Sun Belt,puntReturnsOpponent,12
 Georgia Southern,Sun Belt,puntReturnTDs,0
@@ -2582,19 +2582,19 @@ Illinois,Big Ten,totalYards,4447
 Illinois,Big Ten,totalYardsOpponent,4479
 Illinois,Big Ten,turnovers,15
 Illinois,Big Ten,turnoversOpponent,9
-Indiana,Big Ten,firstDowns,233
-Indiana,Big Ten,firstDownsOpponent,197
-Indiana,Big Ten,fourthDownConversions,9
-Indiana,Big Ten,fourthDownConversionsOpponent,13
-Indiana,Big Ten,fourthDowns,16
-Indiana,Big Ten,fourthDownsOpponent,28
-Indiana,Big Ten,fumblesLost,4
-Indiana,Big Ten,fumblesLostOpponent,2
-Indiana,Big Ten,fumblesRecovered,2
-Indiana,Big Ten,fumblesRecoveredOpponent,4
-Indiana,Big Ten,games,12
+Indiana,Big Ten,firstDowns,250
+Indiana,Big Ten,firstDownsOpponent,210
+Indiana,Big Ten,fourthDownConversions,10
+Indiana,Big Ten,fourthDownConversionsOpponent,15
+Indiana,Big Ten,fourthDowns,17
+Indiana,Big Ten,fourthDownsOpponent,32
+Indiana,Big Ten,fumblesLost,5
+Indiana,Big Ten,fumblesLostOpponent,3
+Indiana,Big Ten,fumblesRecovered,3
+Indiana,Big Ten,fumblesRecoveredOpponent,5
+Indiana,Big Ten,games,13
 Indiana,Big Ten,interceptions,3
-Indiana,Big Ten,interceptionsOpponent,13
+Indiana,Big Ten,interceptionsOpponent,14
 Indiana,Big Ten,interceptionTDs,1
 Indiana,Big Ten,interceptionTDsOpponent,0
 Indiana,Big Ten,interceptionYards,173
@@ -2605,46 +2605,46 @@ Indiana,Big Ten,kickReturnTDs,0
 Indiana,Big Ten,kickReturnTDsOpponent,0
 Indiana,Big Ten,kickReturnYards,317
 Indiana,Big Ten,kickReturnYardsOpponent,114
-Indiana,Big Ten,netPassingYards,2929
-Indiana,Big Ten,netPassingYardsOpponent,2393
-Indiana,Big Ten,passAttempts,309
-Indiana,Big Ten,passAttemptsOpponent,390
-Indiana,Big Ten,passCompletions,187
-Indiana,Big Ten,passCompletionsOpponent,236
-Indiana,Big Ten,passesIntercepted,13
+Indiana,Big Ten,netPassingYards,3044
+Indiana,Big Ten,netPassingYardsOpponent,2562
+Indiana,Big Ten,passAttempts,322
+Indiana,Big Ten,passAttemptsOpponent,434
+Indiana,Big Ten,passCompletions,195
+Indiana,Big Ten,passCompletionsOpponent,259
+Indiana,Big Ten,passesIntercepted,14
 Indiana,Big Ten,passesInterceptedOpponent,3
-Indiana,Big Ten,passingTDs,29
-Indiana,Big Ten,passingTDsOpponent,9
-Indiana,Big Ten,penalties,54
-Indiana,Big Ten,penaltiesOpponent,68
-Indiana,Big Ten,penaltyYards,463
-Indiana,Big Ten,penaltyYardsOpponent,549
-Indiana,Big Ten,possessionTime,20877
-Indiana,Big Ten,possessionTimeOpponent,22323
-Indiana,Big Ten,puntReturns,9
-Indiana,Big Ten,puntReturnsOpponent,13
+Indiana,Big Ten,passingTDs,31
+Indiana,Big Ten,passingTDsOpponent,10
+Indiana,Big Ten,penalties,57
+Indiana,Big Ten,penaltiesOpponent,80
+Indiana,Big Ten,penaltyYards,478
+Indiana,Big Ten,penaltyYardsOpponent,660
+Indiana,Big Ten,possessionTime,22907
+Indiana,Big Ten,possessionTimeOpponent,23893
+Indiana,Big Ten,puntReturns,10
+Indiana,Big Ten,puntReturnsOpponent,15
 Indiana,Big Ten,puntReturnTDs,0
 Indiana,Big Ten,puntReturnTDsOpponent,0
-Indiana,Big Ten,puntReturnYards,85
-Indiana,Big Ten,puntReturnYardsOpponent,101
-Indiana,Big Ten,rushingAttempts,418
-Indiana,Big Ten,rushingAttemptsOpponent,391
-Indiana,Big Ten,rushingTDs,17
-Indiana,Big Ten,rushingTDsOpponent,8
-Indiana,Big Ten,rushingYards,2108
-Indiana,Big Ten,rushingYardsOpponent,1106
-Indiana,Big Ten,sacks,38
-Indiana,Big Ten,sacksOpponent,19
-Indiana,Big Ten,tacklesForLoss,96
-Indiana,Big Ten,tacklesForLossOpponent,47
-Indiana,Big Ten,thirdDownConversions,55
-Indiana,Big Ten,thirdDownConversionsOpponent,56
-Indiana,Big Ten,thirdDowns,143
-Indiana,Big Ten,thirdDownsOpponent,179
-Indiana,Big Ten,totalYards,5037
-Indiana,Big Ten,totalYardsOpponent,3499
-Indiana,Big Ten,turnovers,7
-Indiana,Big Ten,turnoversOpponent,15
+Indiana,Big Ten,puntReturnYards,107
+Indiana,Big Ten,puntReturnYardsOpponent,117
+Indiana,Big Ten,rushingAttempts,467
+Indiana,Big Ten,rushingAttemptsOpponent,411
+Indiana,Big Ten,rushingTDs,18
+Indiana,Big Ten,rushingTDsOpponent,9
+Indiana,Big Ten,rushingYards,2296
+Indiana,Big Ten,rushingYardsOpponent,1226
+Indiana,Big Ten,sacks,40
+Indiana,Big Ten,sacksOpponent,22
+Indiana,Big Ten,tacklesForLoss,101
+Indiana,Big Ten,tacklesForLossOpponent,52
+Indiana,Big Ten,thirdDownConversions,57
+Indiana,Big Ten,thirdDownConversionsOpponent,59
+Indiana,Big Ten,thirdDowns,154
+Indiana,Big Ten,thirdDownsOpponent,194
+Indiana,Big Ten,totalYards,5340
+Indiana,Big Ten,totalYardsOpponent,3788
+Indiana,Big Ten,turnovers,8
+Indiana,Big Ten,turnoversOpponent,17
 Iowa,Big Ten,firstDowns,243
 Iowa,Big Ten,firstDownsOpponent,182
 Iowa,Big Ten,fourthDownConversions,7
@@ -3375,7 +3375,7 @@ Louisiana Tech,Sun Belt,penalties,88
 Louisiana Tech,Sun Belt,penaltiesOpponent,106
 Louisiana Tech,Sun Belt,penaltyYards,805
 Louisiana Tech,Sun Belt,penaltyYardsOpponent,934
-Louisiana Tech,Sun Belt,possessionTime,23743
+Louisiana Tech,Sun Belt,possessionTime,24025
 Louisiana Tech,Sun Belt,possessionTimeOpponent,22915
 Louisiana Tech,Sun Belt,puntReturns,22
 Louisiana Tech,Sun Belt,puntReturnsOpponent,18
@@ -3779,69 +3779,69 @@ Memphis,American Athletic,totalYards,6145
 Memphis,American Athletic,totalYardsOpponent,4787
 Memphis,American Athletic,turnovers,19
 Memphis,American Athletic,turnoversOpponent,21
-Miami,ACC,firstDowns,321
-Miami,ACC,firstDownsOpponent,201
-Miami,ACC,fourthDownConversions,8
-Miami,ACC,fourthDownConversionsOpponent,10
-Miami,ACC,fourthDowns,16
-Miami,ACC,fourthDownsOpponent,22
+Miami,ACC,firstDowns,344
+Miami,ACC,firstDownsOpponent,223
+Miami,ACC,fourthDownConversions,11
+Miami,ACC,fourthDownConversionsOpponent,12
+Miami,ACC,fourthDowns,21
+Miami,ACC,fourthDownsOpponent,24
 Miami,ACC,fumblesLost,4
 Miami,ACC,fumblesLostOpponent,6
 Miami,ACC,fumblesRecovered,6
 Miami,ACC,fumblesRecoveredOpponent,3
-Miami,ACC,games,12
+Miami,ACC,games,13
 Miami,ACC,interceptions,5
-Miami,ACC,interceptionsOpponent,7
+Miami,ACC,interceptionsOpponent,8
 Miami,ACC,interceptionTDs,1
 Miami,ACC,interceptionTDsOpponent,0
-Miami,ACC,interceptionYards,72
+Miami,ACC,interceptionYards,87
 Miami,ACC,interceptionYardsOpponent,38
 Miami,ACC,kickReturns,18
-Miami,ACC,kickReturnsOpponent,7
+Miami,ACC,kickReturnsOpponent,8
 Miami,ACC,kickReturnTDs,0
 Miami,ACC,kickReturnTDsOpponent,0
 Miami,ACC,kickReturnYards,324
-Miami,ACC,kickReturnYardsOpponent,170
-Miami,ACC,netPassingYards,3989
-Miami,ACC,netPassingYardsOpponent,2773
-Miami,ACC,passAttempts,420
-Miami,ACC,passAttemptsOpponent,424
-Miami,ACC,passCompletions,316
-Miami,ACC,passCompletionsOpponent,265
-Miami,ACC,passesIntercepted,7
+Miami,ACC,kickReturnYardsOpponent,187
+Miami,ACC,netPassingYards,4211
+Miami,ACC,netPassingYardsOpponent,2979
+Miami,ACC,passAttempts,452
+Miami,ACC,passAttemptsOpponent,443
+Miami,ACC,passCompletions,344
+Miami,ACC,passCompletionsOpponent,278
+Miami,ACC,passesIntercepted,8
 Miami,ACC,passesInterceptedOpponent,5
-Miami,ACC,passingTDs,37
-Miami,ACC,passingTDsOpponent,18
-Miami,ACC,penalties,77
-Miami,ACC,penaltiesOpponent,75
-Miami,ACC,penaltyYards,652
-Miami,ACC,penaltyYardsOpponent,601
-Miami,ACC,possessionTime,24368
-Miami,ACC,possessionTimeOpponent,18832
+Miami,ACC,passingTDs,39
+Miami,ACC,passingTDsOpponent,20
+Miami,ACC,penalties,80
+Miami,ACC,penaltiesOpponent,79
+Miami,ACC,penaltyYards,687
+Miami,ACC,penaltyYardsOpponent,631
+Miami,ACC,possessionTime,26355
+Miami,ACC,possessionTimeOpponent,20445
 Miami,ACC,puntReturns,14
-Miami,ACC,puntReturnsOpponent,9
+Miami,ACC,puntReturnsOpponent,10
 Miami,ACC,puntReturnTDs,0
 Miami,ACC,puntReturnTDsOpponent,0
 Miami,ACC,puntReturnYards,133
-Miami,ACC,puntReturnYardsOpponent,96
-Miami,ACC,rushingAttempts,424
-Miami,ACC,rushingAttemptsOpponent,304
-Miami,ACC,rushingTDs,29
-Miami,ACC,rushingTDsOpponent,9
-Miami,ACC,rushingYards,2128
-Miami,ACC,rushingYardsOpponent,823
-Miami,ACC,sacks,31
-Miami,ACC,sacksOpponent,15
-Miami,ACC,tacklesForLoss,63
-Miami,ACC,tacklesForLossOpponent,36
-Miami,ACC,thirdDownConversions,76
-Miami,ACC,thirdDownConversionsOpponent,60
-Miami,ACC,thirdDowns,141
-Miami,ACC,thirdDownsOpponent,161
-Miami,ACC,totalYards,6117
-Miami,ACC,totalYardsOpponent,3596
+Miami,ACC,puntReturnYardsOpponent,140
+Miami,ACC,rushingAttempts,458
+Miami,ACC,rushingAttemptsOpponent,340
+Miami,ACC,rushingTDs,31
+Miami,ACC,rushingTDsOpponent,11
+Miami,ACC,rushingYards,2256
+Miami,ACC,rushingYardsOpponent,959
+Miami,ACC,sacks,33
+Miami,ACC,sacksOpponent,16
+Miami,ACC,tacklesForLoss,70
+Miami,ACC,tacklesForLossOpponent,40
+Miami,ACC,thirdDownConversions,82
+Miami,ACC,thirdDownConversionsOpponent,67
+Miami,ACC,thirdDowns,154
+Miami,ACC,thirdDownsOpponent,172
+Miami,ACC,totalYards,6467
+Miami,ACC,totalYardsOpponent,3938
 Miami,ACC,turnovers,9
-Miami,ACC,turnoversOpponent,13
+Miami,ACC,turnoversOpponent,14
 Miami (OH),Mid-American,firstDowns,234
 Miami (OH),Mid-American,firstDownsOpponent,235
 Miami (OH),Mid-American,fourthDownConversions,12
@@ -4913,69 +4913,69 @@ Northern Illinois,Mountain West,totalYards,4049
 Northern Illinois,Mountain West,totalYardsOpponent,4951
 Northern Illinois,Mountain West,turnovers,22
 Northern Illinois,Mountain West,turnoversOpponent,14
-North Texas,American Athletic,firstDowns,299
-North Texas,American Athletic,firstDownsOpponent,231
+North Texas,American Athletic,firstDowns,315
+North Texas,American Athletic,firstDownsOpponent,252
 North Texas,American Athletic,fourthDownConversions,13
-North Texas,American Athletic,fourthDownConversionsOpponent,16
+North Texas,American Athletic,fourthDownConversionsOpponent,17
 North Texas,American Athletic,fourthDowns,27
-North Texas,American Athletic,fourthDownsOpponent,29
-North Texas,American Athletic,fumblesLost,6
-North Texas,American Athletic,fumblesLostOpponent,10
-North Texas,American Athletic,fumblesRecovered,10
-North Texas,American Athletic,fumblesRecoveredOpponent,6
-North Texas,American Athletic,games,12
+North Texas,American Athletic,fourthDownsOpponent,30
+North Texas,American Athletic,fumblesLost,7
+North Texas,American Athletic,fumblesLostOpponent,11
+North Texas,American Athletic,fumblesRecovered,11
+North Texas,American Athletic,fumblesRecoveredOpponent,7
+North Texas,American Athletic,games,13
 North Texas,American Athletic,interceptions,8
-North Texas,American Athletic,interceptionsOpponent,9
+North Texas,American Athletic,interceptionsOpponent,10
 North Texas,American Athletic,interceptionTDs,1
 North Texas,American Athletic,interceptionTDsOpponent,1
 North Texas,American Athletic,interceptionYards,155
 North Texas,American Athletic,interceptionYardsOpponent,64
-North Texas,American Athletic,kickReturns,11
+North Texas,American Athletic,kickReturns,12
 North Texas,American Athletic,kickReturnsOpponent,27
 North Texas,American Athletic,kickReturnTDs,0
 North Texas,American Athletic,kickReturnTDsOpponent,0
-North Texas,American Athletic,kickReturnYards,153
+North Texas,American Athletic,kickReturnYards,172
 North Texas,American Athletic,kickReturnYardsOpponent,575
-North Texas,American Athletic,netPassingYards,3589
-North Texas,American Athletic,netPassingYardsOpponent,2546
-North Texas,American Athletic,passAttempts,386
-North Texas,American Athletic,passAttemptsOpponent,320
-North Texas,American Athletic,passCompletions,266
-North Texas,American Athletic,passCompletionsOpponent,199
-North Texas,American Athletic,passesIntercepted,9
+North Texas,American Athletic,netPassingYards,3738
+North Texas,American Athletic,netPassingYardsOpponent,2783
+North Texas,American Athletic,passAttempts,403
+North Texas,American Athletic,passAttemptsOpponent,356
+North Texas,American Athletic,passCompletions,276
+North Texas,American Athletic,passCompletionsOpponent,223
+North Texas,American Athletic,passesIntercepted,10
 North Texas,American Athletic,passesInterceptedOpponent,8
-North Texas,American Athletic,passingTDs,27
-North Texas,American Athletic,passingTDsOpponent,25
-North Texas,American Athletic,penalties,105
-North Texas,American Athletic,penaltiesOpponent,69
-North Texas,American Athletic,penaltyYards,849
-North Texas,American Athletic,penaltyYardsOpponent,638
-North Texas,American Athletic,possessionTime,23422
-North Texas,American Athletic,possessionTimeOpponent,19778
-North Texas,American Athletic,puntReturns,14
-North Texas,American Athletic,puntReturnsOpponent,7
+North Texas,American Athletic,passingTDs,29
+North Texas,American Athletic,passingTDsOpponent,29
+North Texas,American Athletic,penalties,117
+North Texas,American Athletic,penaltiesOpponent,75
+North Texas,American Athletic,penaltyYards,948
+North Texas,American Athletic,penaltyYardsOpponent,688
+North Texas,American Athletic,possessionTime,25116
+North Texas,American Athletic,possessionTimeOpponent,21684
+North Texas,American Athletic,puntReturns,15
+North Texas,American Athletic,puntReturnsOpponent,9
 North Texas,American Athletic,puntReturnTDs,1
 North Texas,American Athletic,puntReturnTDsOpponent,0
-North Texas,American Athletic,puntReturnYards,218
-North Texas,American Athletic,puntReturnYardsOpponent,119
-North Texas,American Athletic,rushingAttempts,477
-North Texas,American Athletic,rushingAttemptsOpponent,455
-North Texas,American Athletic,rushingTDs,30
-North Texas,American Athletic,rushingTDsOpponent,20
-North Texas,American Athletic,rushingYards,2351
-North Texas,American Athletic,rushingYardsOpponent,2026
-North Texas,American Athletic,sacks,26
-North Texas,American Athletic,sacksOpponent,14
-North Texas,American Athletic,tacklesForLoss,73
-North Texas,American Athletic,tacklesForLossOpponent,51
-North Texas,American Athletic,thirdDownConversions,78
-North Texas,American Athletic,thirdDownConversionsOpponent,57
-North Texas,American Athletic,thirdDowns,165
-North Texas,American Athletic,thirdDownsOpponent,157
-North Texas,American Athletic,totalYards,5940
-North Texas,American Athletic,totalYardsOpponent,4572
-North Texas,American Athletic,turnovers,14
-North Texas,American Athletic,turnoversOpponent,19
+North Texas,American Athletic,puntReturnYards,238
+North Texas,American Athletic,puntReturnYardsOpponent,133
+North Texas,American Athletic,rushingAttempts,516
+North Texas,American Athletic,rushingAttemptsOpponent,492
+North Texas,American Athletic,rushingTDs,32
+North Texas,American Athletic,rushingTDsOpponent,21
+North Texas,American Athletic,rushingYards,2543
+North Texas,American Athletic,rushingYardsOpponent,2078
+North Texas,American Athletic,sacks,33
+North Texas,American Athletic,sacksOpponent,16
+North Texas,American Athletic,tacklesForLoss,84
+North Texas,American Athletic,tacklesForLossOpponent,55
+North Texas,American Athletic,thirdDownConversions,81
+North Texas,American Athletic,thirdDownConversionsOpponent,64
+North Texas,American Athletic,thirdDowns,176
+North Texas,American Athletic,thirdDownsOpponent,175
+North Texas,American Athletic,totalYards,6281
+North Texas,American Athletic,totalYardsOpponent,4861
+North Texas,American Athletic,turnovers,15
+North Texas,American Athletic,turnoversOpponent,21
 Northwestern,Big Ten,firstDowns,255
 Northwestern,Big Ten,firstDownsOpponent,241
 Northwestern,Big Ten,fourthDownConversions,8
@@ -6803,69 +6803,69 @@ Tennessee,SEC,totalYards,4559
 Tennessee,SEC,totalYardsOpponent,3314
 Tennessee,SEC,turnovers,15
 Tennessee,SEC,turnoversOpponent,22
-Texas,SEC,firstDowns,237
-Texas,SEC,firstDownsOpponent,207
-Texas,SEC,fourthDownConversions,10
-Texas,SEC,fourthDownConversionsOpponent,13
-Texas,SEC,fourthDowns,16
-Texas,SEC,fourthDownsOpponent,27
-Texas,SEC,fumblesLost,7
-Texas,SEC,fumblesLostOpponent,6
-Texas,SEC,fumblesRecovered,6
-Texas,SEC,fumblesRecoveredOpponent,7
-Texas,SEC,games,12
-Texas,SEC,interceptions,11
+Texas,SEC,firstDowns,253
+Texas,SEC,firstDownsOpponent,227
+Texas,SEC,fourthDownConversions,11
+Texas,SEC,fourthDownConversionsOpponent,14
+Texas,SEC,fourthDowns,20
+Texas,SEC,fourthDownsOpponent,29
+Texas,SEC,fumblesLost,8
+Texas,SEC,fumblesLostOpponent,7
+Texas,SEC,fumblesRecovered,7
+Texas,SEC,fumblesRecoveredOpponent,8
+Texas,SEC,games,13
+Texas,SEC,interceptions,12
 Texas,SEC,interceptionsOpponent,11
 Texas,SEC,interceptionTDs,1
 Texas,SEC,interceptionTDsOpponent,1
 Texas,SEC,interceptionYards,50
 Texas,SEC,interceptionYardsOpponent,77
-Texas,SEC,kickReturns,11
-Texas,SEC,kickReturnsOpponent,21
+Texas,SEC,kickReturns,13
+Texas,SEC,kickReturnsOpponent,22
 Texas,SEC,kickReturnTDs,0
 Texas,SEC,kickReturnTDsOpponent,0
-Texas,SEC,kickReturnYards,188
-Texas,SEC,kickReturnYardsOpponent,371
-Texas,SEC,netPassingYards,2739
-Texas,SEC,netPassingYardsOpponent,2316
-Texas,SEC,passAttempts,362
-Texas,SEC,passAttemptsOpponent,408
-Texas,SEC,passCompletions,238
-Texas,SEC,passCompletionsOpponent,242
+Texas,SEC,kickReturnYards,218
+Texas,SEC,kickReturnYardsOpponent,379
+Texas,SEC,netPassingYards,2933
+Texas,SEC,netPassingYardsOpponent,2571
+Texas,SEC,passAttempts,399
+Texas,SEC,passAttemptsOpponent,433
+Texas,SEC,passCompletions,258
+Texas,SEC,passCompletionsOpponent,262
 Texas,SEC,passesIntercepted,11
-Texas,SEC,passesInterceptedOpponent,11
-Texas,SEC,passingTDs,22
-Texas,SEC,passingTDsOpponent,10
-Texas,SEC,penalties,77
-Texas,SEC,penaltiesOpponent,81
-Texas,SEC,penaltyYards,718
-Texas,SEC,penaltyYardsOpponent,702
-Texas,SEC,possessionTime,21768
-Texas,SEC,possessionTimeOpponent,21432
+Texas,SEC,passesInterceptedOpponent,12
+Texas,SEC,passingTDs,23
+Texas,SEC,passingTDsOpponent,11
+Texas,SEC,penalties,83
+Texas,SEC,penaltiesOpponent,86
+Texas,SEC,penaltyYards,763
+Texas,SEC,penaltyYardsOpponent,768
+Texas,SEC,possessionTime,23075
+Texas,SEC,possessionTimeOpponent,23725
 Texas,SEC,puntReturns,21
-Texas,SEC,puntReturnsOpponent,12
+Texas,SEC,puntReturnsOpponent,13
 Texas,SEC,puntReturnTDs,1
-Texas,SEC,puntReturnTDsOpponent,2
+Texas,SEC,puntReturnTDsOpponent,3
 Texas,SEC,puntReturnYards,230
-Texas,SEC,puntReturnYardsOpponent,111
-Texas,SEC,rushingAttempts,424
-Texas,SEC,rushingAttemptsOpponent,400
-Texas,SEC,rushingTDs,17
-Texas,SEC,rushingTDsOpponent,5
-Texas,SEC,rushingYards,1492
-Texas,SEC,rushingYardsOpponent,1168
-Texas,SEC,sacks,35
-Texas,SEC,sacksOpponent,34
-Texas,SEC,tacklesForLoss,79
-Texas,SEC,tacklesForLossOpponent,92
-Texas,SEC,thirdDownConversions,69
-Texas,SEC,thirdDownConversionsOpponent,59
-Texas,SEC,thirdDowns,169
-Texas,SEC,thirdDownsOpponent,182
-Texas,SEC,totalYards,4231
-Texas,SEC,totalYardsOpponent,3484
-Texas,SEC,turnovers,18
-Texas,SEC,turnoversOpponent,17
+Texas,SEC,puntReturnYardsOpponent,167
+Texas,SEC,rushingAttempts,451
+Texas,SEC,rushingAttemptsOpponent,444
+Texas,SEC,rushingTDs,18
+Texas,SEC,rushingTDsOpponent,7
+Texas,SEC,rushingYards,1587
+Texas,SEC,rushingYardsOpponent,1310
+Texas,SEC,sacks,36
+Texas,SEC,sacksOpponent,37
+Texas,SEC,tacklesForLoss,83
+Texas,SEC,tacklesForLossOpponent,97
+Texas,SEC,thirdDownConversions,74
+Texas,SEC,thirdDownConversionsOpponent,65
+Texas,SEC,thirdDowns,183
+Texas,SEC,thirdDownsOpponent,196
+Texas,SEC,totalYards,4520
+Texas,SEC,totalYardsOpponent,3881
+Texas,SEC,turnovers,20
+Texas,SEC,turnoversOpponent,18
 Texas A&M,SEC,firstDowns,217
 Texas A&M,SEC,firstDownsOpponent,201
 Texas A&M,SEC,fourthDownConversions,9
@@ -7055,69 +7055,69 @@ Texas Tech,Big 12,totalYards,5693
 Texas Tech,Big 12,totalYardsOpponent,5339
 Texas Tech,Big 12,turnovers,18
 Texas Tech,Big 12,turnoversOpponent,19
-Toledo,Mid-American,firstDowns,253
-Toledo,Mid-American,firstDownsOpponent,201
-Toledo,Mid-American,fourthDownConversions,8
-Toledo,Mid-American,fourthDownConversionsOpponent,15
-Toledo,Mid-American,fourthDowns,23
-Toledo,Mid-American,fourthDownsOpponent,29
+Toledo,Mid-American,firstDowns,278
+Toledo,Mid-American,firstDownsOpponent,209
+Toledo,Mid-American,fourthDownConversions,9
+Toledo,Mid-American,fourthDownConversionsOpponent,16
+Toledo,Mid-American,fourthDowns,25
+Toledo,Mid-American,fourthDownsOpponent,31
 Toledo,Mid-American,fumblesLost,8
 Toledo,Mid-American,fumblesLostOpponent,8
 Toledo,Mid-American,fumblesRecovered,8
 Toledo,Mid-American,fumblesRecoveredOpponent,8
-Toledo,Mid-American,games,12
-Toledo,Mid-American,interceptions,4
-Toledo,Mid-American,interceptionsOpponent,7
+Toledo,Mid-American,games,13
+Toledo,Mid-American,interceptions,5
+Toledo,Mid-American,interceptionsOpponent,8
 Toledo,Mid-American,interceptionTDs,2
 Toledo,Mid-American,interceptionTDsOpponent,1
-Toledo,Mid-American,interceptionYards,157
+Toledo,Mid-American,interceptionYards,159
 Toledo,Mid-American,interceptionYardsOpponent,25
 Toledo,Mid-American,kickReturns,22
-Toledo,Mid-American,kickReturnsOpponent,33
+Toledo,Mid-American,kickReturnsOpponent,35
 Toledo,Mid-American,kickReturnTDs,0
 Toledo,Mid-American,kickReturnTDsOpponent,1
 Toledo,Mid-American,kickReturnYards,378
-Toledo,Mid-American,kickReturnYardsOpponent,789
-Toledo,Mid-American,netPassingYards,2964
-Toledo,Mid-American,netPassingYardsOpponent,2392
-Toledo,Mid-American,passAttempts,360
-Toledo,Mid-American,passAttemptsOpponent,387
-Toledo,Mid-American,passCompletions,230
-Toledo,Mid-American,passCompletionsOpponent,208
-Toledo,Mid-American,passesIntercepted,7
-Toledo,Mid-American,passesInterceptedOpponent,4
+Toledo,Mid-American,kickReturnYardsOpponent,848
+Toledo,Mid-American,netPassingYards,3214
+Toledo,Mid-American,netPassingYardsOpponent,2579
+Toledo,Mid-American,passAttempts,395
+Toledo,Mid-American,passAttemptsOpponent,415
+Toledo,Mid-American,passCompletions,256
+Toledo,Mid-American,passCompletionsOpponent,219
+Toledo,Mid-American,passesIntercepted,8
+Toledo,Mid-American,passesInterceptedOpponent,5
 Toledo,Mid-American,passingTDs,23
-Toledo,Mid-American,passingTDsOpponent,14
-Toledo,Mid-American,penalties,96
-Toledo,Mid-American,penaltiesOpponent,58
-Toledo,Mid-American,penaltyYards,833
-Toledo,Mid-American,penaltyYardsOpponent,472
-Toledo,Mid-American,possessionTime,21604
-Toledo,Mid-American,possessionTimeOpponent,21596
-Toledo,Mid-American,puntReturns,14
-Toledo,Mid-American,puntReturnsOpponent,11
+Toledo,Mid-American,passingTDsOpponent,15
+Toledo,Mid-American,penalties,100
+Toledo,Mid-American,penaltiesOpponent,62
+Toledo,Mid-American,penaltyYards,853
+Toledo,Mid-American,penaltyYardsOpponent,507
+Toledo,Mid-American,possessionTime,23948
+Toledo,Mid-American,possessionTimeOpponent,22852
+Toledo,Mid-American,puntReturns,16
+Toledo,Mid-American,puntReturnsOpponent,13
 Toledo,Mid-American,puntReturnTDs,1
 Toledo,Mid-American,puntReturnTDsOpponent,0
-Toledo,Mid-American,puntReturnYards,163
-Toledo,Mid-American,puntReturnYardsOpponent,80
-Toledo,Mid-American,rushingAttempts,473
-Toledo,Mid-American,rushingAttemptsOpponent,413
-Toledo,Mid-American,rushingTDs,23
-Toledo,Mid-American,rushingTDsOpponent,13
-Toledo,Mid-American,rushingYards,2297
-Toledo,Mid-American,rushingYardsOpponent,1271
-Toledo,Mid-American,sacks,34
-Toledo,Mid-American,sacksOpponent,17
-Toledo,Mid-American,tacklesForLoss,85
-Toledo,Mid-American,tacklesForLossOpponent,60
-Toledo,Mid-American,thirdDownConversions,70
-Toledo,Mid-American,thirdDownConversionsOpponent,56
-Toledo,Mid-American,thirdDowns,163
-Toledo,Mid-American,thirdDownsOpponent,179
-Toledo,Mid-American,totalYards,5261
-Toledo,Mid-American,totalYardsOpponent,3663
-Toledo,Mid-American,turnovers,12
-Toledo,Mid-American,turnoversOpponent,15
+Toledo,Mid-American,puntReturnYards,185
+Toledo,Mid-American,puntReturnYardsOpponent,110
+Toledo,Mid-American,rushingAttempts,523
+Toledo,Mid-American,rushingAttemptsOpponent,438
+Toledo,Mid-American,rushingTDs,25
+Toledo,Mid-American,rushingTDsOpponent,14
+Toledo,Mid-American,rushingYards,2444
+Toledo,Mid-American,rushingYardsOpponent,1313
+Toledo,Mid-American,sacks,38
+Toledo,Mid-American,sacksOpponent,20
+Toledo,Mid-American,tacklesForLoss,94
+Toledo,Mid-American,tacklesForLossOpponent,70
+Toledo,Mid-American,thirdDownConversions,78
+Toledo,Mid-American,thirdDownConversionsOpponent,58
+Toledo,Mid-American,thirdDowns,180
+Toledo,Mid-American,thirdDownsOpponent,193
+Toledo,Mid-American,totalYards,5658
+Toledo,Mid-American,totalYardsOpponent,3892
+Toledo,Mid-American,turnovers,13
+Toledo,Mid-American,turnoversOpponent,16
 Troy,Sun Belt,firstDowns,214
 Troy,Sun Belt,firstDownsOpponent,228
 Troy,Sun Belt,fourthDownConversions,17
@@ -7433,18 +7433,18 @@ UCF,Big 12,totalYards,4315
 UCF,Big 12,totalYardsOpponent,4555
 UCF,Big 12,turnovers,14
 UCF,Big 12,turnoversOpponent,18
-UCLA,Big Ten,firstDowns,235
-UCLA,Big Ten,firstDownsOpponent,186
-UCLA,Big Ten,fourthDownConversions,6
-UCLA,Big Ten,fourthDownConversionsOpponent,10
-UCLA,Big Ten,fourthDowns,16
-UCLA,Big Ten,fourthDownsOpponent,22
-UCLA,Big Ten,fumblesLost,10
-UCLA,Big Ten,fumblesLostOpponent,11
-UCLA,Big Ten,fumblesRecovered,11
-UCLA,Big Ten,fumblesRecoveredOpponent,10
-UCLA,Big Ten,games,12
-UCLA,Big Ten,interceptions,12
+UCLA,Big Ten,firstDowns,248
+UCLA,Big Ten,firstDownsOpponent,203
+UCLA,Big Ten,fourthDownConversions,8
+UCLA,Big Ten,fourthDownConversionsOpponent,11
+UCLA,Big Ten,fourthDowns,20
+UCLA,Big Ten,fourthDownsOpponent,23
+UCLA,Big Ten,fumblesLost,11
+UCLA,Big Ten,fumblesLostOpponent,12
+UCLA,Big Ten,fumblesRecovered,12
+UCLA,Big Ten,fumblesRecoveredOpponent,11
+UCLA,Big Ten,games,13
+UCLA,Big Ten,interceptions,13
 UCLA,Big Ten,interceptionsOpponent,21
 UCLA,Big Ten,interceptionTDs,3
 UCLA,Big Ten,interceptionTDsOpponent,0
@@ -7456,46 +7456,46 @@ UCLA,Big Ten,kickReturnTDs,0
 UCLA,Big Ten,kickReturnTDsOpponent,0
 UCLA,Big Ten,kickReturnYards,314
 UCLA,Big Ten,kickReturnYardsOpponent,226
-UCLA,Big Ten,netPassingYards,2606
-UCLA,Big Ten,netPassingYardsOpponent,2075
-UCLA,Big Ten,passAttempts,329
-UCLA,Big Ten,passAttemptsOpponent,356
-UCLA,Big Ten,passCompletions,193
-UCLA,Big Ten,passCompletionsOpponent,177
+UCLA,Big Ten,netPassingYards,2775
+UCLA,Big Ten,netPassingYardsOpponent,2190
+UCLA,Big Ten,passAttempts,373
+UCLA,Big Ten,passAttemptsOpponent,369
+UCLA,Big Ten,passCompletions,216
+UCLA,Big Ten,passCompletionsOpponent,185
 UCLA,Big Ten,passesIntercepted,21
-UCLA,Big Ten,passesInterceptedOpponent,12
-UCLA,Big Ten,passingTDs,14
-UCLA,Big Ten,passingTDsOpponent,14
-UCLA,Big Ten,penalties,86
-UCLA,Big Ten,penaltiesOpponent,66
-UCLA,Big Ten,penaltyYards,779
-UCLA,Big Ten,penaltyYardsOpponent,604
-UCLA,Big Ten,possessionTime,22647
-UCLA,Big Ten,possessionTimeOpponent,20553
-UCLA,Big Ten,puntReturns,20
-UCLA,Big Ten,puntReturnsOpponent,21
+UCLA,Big Ten,passesInterceptedOpponent,13
+UCLA,Big Ten,passingTDs,15
+UCLA,Big Ten,passingTDsOpponent,16
+UCLA,Big Ten,penalties,98
+UCLA,Big Ten,penaltiesOpponent,69
+UCLA,Big Ten,penaltyYards,890
+UCLA,Big Ten,penaltyYardsOpponent,619
+UCLA,Big Ten,possessionTime,24217
+UCLA,Big Ten,possessionTimeOpponent,22583
+UCLA,Big Ten,puntReturns,22
+UCLA,Big Ten,puntReturnsOpponent,22
 UCLA,Big Ten,puntReturnTDs,0
 UCLA,Big Ten,puntReturnTDsOpponent,0
-UCLA,Big Ten,puntReturnYards,162
-UCLA,Big Ten,puntReturnYardsOpponent,171
-UCLA,Big Ten,rushingAttempts,463
-UCLA,Big Ten,rushingAttemptsOpponent,410
-UCLA,Big Ten,rushingTDs,26
-UCLA,Big Ten,rushingTDsOpponent,10
-UCLA,Big Ten,rushingYards,2181
-UCLA,Big Ten,rushingYardsOpponent,1203
-UCLA,Big Ten,sacks,25
-UCLA,Big Ten,sacksOpponent,18
-UCLA,Big Ten,tacklesForLoss,69
-UCLA,Big Ten,tacklesForLossOpponent,51
-UCLA,Big Ten,thirdDownConversions,73
-UCLA,Big Ten,thirdDownConversionsOpponent,54
-UCLA,Big Ten,thirdDowns,166
-UCLA,Big Ten,thirdDownsOpponent,166
-UCLA,Big Ten,totalYards,4787
-UCLA,Big Ten,totalYardsOpponent,3278
-UCLA,Big Ten,turnovers,22
-UCLA,Big Ten,turnoversOpponent,32
+UCLA,Big Ten,puntReturnYards,178
+UCLA,Big Ten,puntReturnYardsOpponent,193
+UCLA,Big Ten,rushingAttempts,483
+UCLA,Big Ten,rushingAttemptsOpponent,459
+UCLA,Big Ten,rushingTDs,27
+UCLA,Big Ten,rushingTDsOpponent,11
+UCLA,Big Ten,rushingYards,2301
+UCLA,Big Ten,rushingYardsOpponent,1391
+UCLA,Big Ten,sacks,28
+UCLA,Big Ten,sacksOpponent,20
+UCLA,Big Ten,tacklesForLoss,74
+UCLA,Big Ten,tacklesForLossOpponent,56
+UCLA,Big Ten,thirdDownConversions,76
+UCLA,Big Ten,thirdDownConversionsOpponent,56
+UCLA,Big Ten,thirdDowns,181
+UCLA,Big Ten,thirdDownsOpponent,177
+UCLA,Big Ten,totalYards,5076
+UCLA,Big Ten,totalYardsOpponent,3581
+UCLA,Big Ten,turnovers,24
+UCLA,Big Ten,turnoversOpponent,33
 UConn,FBS Independents,firstDowns,264
 UConn,FBS Independents,firstDownsOpponent,254
 UConn,FBS Independents,fourthDownConversions,9
@@ -7937,69 +7937,69 @@ UTEP,Mountain West,totalYards,3304
 UTEP,Mountain West,totalYardsOpponent,4971
 UTEP,Mountain West,turnovers,20
 UTEP,Mountain West,turnoversOpponent,16
-UTSA,American Athletic,firstDowns,240
-UTSA,American Athletic,firstDownsOpponent,237
-UTSA,American Athletic,fourthDownConversions,16
+UTSA,American Athletic,firstDowns,261
+UTSA,American Athletic,firstDownsOpponent,253
+UTSA,American Athletic,fourthDownConversions,17
 UTSA,American Athletic,fourthDownConversionsOpponent,17
-UTSA,American Athletic,fourthDowns,21
+UTSA,American Athletic,fourthDowns,22
 UTSA,American Athletic,fourthDownsOpponent,32
-UTSA,American Athletic,fumblesLost,6
-UTSA,American Athletic,fumblesLostOpponent,9
-UTSA,American Athletic,fumblesRecovered,9
-UTSA,American Athletic,fumblesRecoveredOpponent,6
-UTSA,American Athletic,games,12
-UTSA,American Athletic,interceptions,7
+UTSA,American Athletic,fumblesLost,7
+UTSA,American Athletic,fumblesLostOpponent,10
+UTSA,American Athletic,fumblesRecovered,10
+UTSA,American Athletic,fumblesRecoveredOpponent,7
+UTSA,American Athletic,games,13
+UTSA,American Athletic,interceptions,8
 UTSA,American Athletic,interceptionsOpponent,8
 UTSA,American Athletic,interceptionTDs,2
 UTSA,American Athletic,interceptionTDsOpponent,1
 UTSA,American Athletic,interceptionYards,85
 UTSA,American Athletic,interceptionYardsOpponent,60
 UTSA,American Athletic,kickReturns,20
-UTSA,American Athletic,kickReturnsOpponent,23
+UTSA,American Athletic,kickReturnsOpponent,24
 UTSA,American Athletic,kickReturnTDs,1
 UTSA,American Athletic,kickReturnTDsOpponent,1
 UTSA,American Athletic,kickReturnYards,471
-UTSA,American Athletic,kickReturnYardsOpponent,395
-UTSA,American Athletic,netPassingYards,2655
-UTSA,American Athletic,netPassingYardsOpponent,2420
-UTSA,American Athletic,passAttempts,363
-UTSA,American Athletic,passAttemptsOpponent,363
-UTSA,American Athletic,passCompletions,242
-UTSA,American Athletic,passCompletionsOpponent,202
+UTSA,American Athletic,kickReturnYardsOpponent,414
+UTSA,American Athletic,netPassingYards,2892
+UTSA,American Athletic,netPassingYardsOpponent,2569
+UTSA,American Athletic,passAttempts,399
+UTSA,American Athletic,passAttemptsOpponent,380
+UTSA,American Athletic,passCompletions,266
+UTSA,American Athletic,passCompletionsOpponent,212
 UTSA,American Athletic,passesIntercepted,8
-UTSA,American Athletic,passesInterceptedOpponent,7
-UTSA,American Athletic,passingTDs,16
-UTSA,American Athletic,passingTDsOpponent,17
-UTSA,American Athletic,penalties,97
-UTSA,American Athletic,penaltiesOpponent,102
-UTSA,American Athletic,penaltyYards,955
-UTSA,American Athletic,penaltyYardsOpponent,798
-UTSA,American Athletic,possessionTime,21901
-UTSA,American Athletic,possessionTimeOpponent,21299
-UTSA,American Athletic,puntReturns,21
-UTSA,American Athletic,puntReturnsOpponent,18
+UTSA,American Athletic,passesInterceptedOpponent,8
+UTSA,American Athletic,passingTDs,20
+UTSA,American Athletic,passingTDsOpponent,19
+UTSA,American Athletic,penalties,103
+UTSA,American Athletic,penaltiesOpponent,114
+UTSA,American Athletic,penaltyYards,1005
+UTSA,American Athletic,penaltyYardsOpponent,897
+UTSA,American Athletic,possessionTime,23807
+UTSA,American Athletic,possessionTimeOpponent,22993
+UTSA,American Athletic,puntReturns,23
+UTSA,American Athletic,puntReturnsOpponent,19
 UTSA,American Athletic,puntReturnTDs,0
 UTSA,American Athletic,puntReturnTDsOpponent,0
-UTSA,American Athletic,puntReturnYards,143
-UTSA,American Athletic,puntReturnYardsOpponent,110
-UTSA,American Athletic,rushingAttempts,448
-UTSA,American Athletic,rushingAttemptsOpponent,466
-UTSA,American Athletic,rushingTDs,27
-UTSA,American Athletic,rushingTDsOpponent,21
-UTSA,American Athletic,rushingYards,2230
-UTSA,American Athletic,rushingYardsOpponent,2080
-UTSA,American Athletic,sacks,18
-UTSA,American Athletic,sacksOpponent,20
-UTSA,American Athletic,tacklesForLoss,73
-UTSA,American Athletic,tacklesForLossOpponent,69
-UTSA,American Athletic,thirdDownConversions,72
-UTSA,American Athletic,thirdDownConversionsOpponent,65
-UTSA,American Athletic,thirdDowns,176
-UTSA,American Athletic,thirdDownsOpponent,174
-UTSA,American Athletic,totalYards,4885
-UTSA,American Athletic,totalYardsOpponent,4500
-UTSA,American Athletic,turnovers,13
-UTSA,American Athletic,turnoversOpponent,17
+UTSA,American Athletic,puntReturnYards,157
+UTSA,American Athletic,puntReturnYardsOpponent,130
+UTSA,American Athletic,rushingAttempts,485
+UTSA,American Athletic,rushingAttemptsOpponent,505
+UTSA,American Athletic,rushingTDs,28
+UTSA,American Athletic,rushingTDsOpponent,23
+UTSA,American Athletic,rushingYards,2282
+UTSA,American Athletic,rushingYardsOpponent,2272
+UTSA,American Athletic,sacks,20
+UTSA,American Athletic,sacksOpponent,27
+UTSA,American Athletic,tacklesForLoss,77
+UTSA,American Athletic,tacklesForLossOpponent,80
+UTSA,American Athletic,thirdDownConversions,79
+UTSA,American Athletic,thirdDownConversionsOpponent,68
+UTSA,American Athletic,thirdDowns,194
+UTSA,American Athletic,thirdDownsOpponent,185
+UTSA,American Athletic,totalYards,5174
+UTSA,American Athletic,totalYardsOpponent,4841
+UTSA,American Athletic,turnovers,15
+UTSA,American Athletic,turnoversOpponent,18
 Vanderbilt,SEC,firstDowns,204
 Vanderbilt,SEC,firstDownsOpponent,243
 Vanderbilt,SEC,fourthDownConversions,16
@@ -8189,68 +8189,68 @@ Virginia Tech,ACC,totalYards,4716
 Virginia Tech,ACC,totalYardsOpponent,4237
 Virginia Tech,ACC,turnovers,18
 Virginia Tech,ACC,turnoversOpponent,9
-Wake Forest,ACC,firstDowns,284
-Wake Forest,ACC,firstDownsOpponent,229
-Wake Forest,ACC,fourthDownConversions,12
-Wake Forest,ACC,fourthDownConversionsOpponent,11
-Wake Forest,ACC,fourthDowns,17
-Wake Forest,ACC,fourthDownsOpponent,30
+Wake Forest,ACC,firstDowns,306
+Wake Forest,ACC,firstDownsOpponent,252
+Wake Forest,ACC,fourthDownConversions,14
+Wake Forest,ACC,fourthDownConversionsOpponent,14
+Wake Forest,ACC,fourthDowns,19
+Wake Forest,ACC,fourthDownsOpponent,35
 Wake Forest,ACC,fumblesLost,5
 Wake Forest,ACC,fumblesLostOpponent,8
 Wake Forest,ACC,fumblesRecovered,8
 Wake Forest,ACC,fumblesRecoveredOpponent,5
-Wake Forest,ACC,games,12
-Wake Forest,ACC,interceptions,1
+Wake Forest,ACC,games,13
+Wake Forest,ACC,interceptions,2
 Wake Forest,ACC,interceptionsOpponent,7
 Wake Forest,ACC,interceptionTDs,1
 Wake Forest,ACC,interceptionTDsOpponent,0
 Wake Forest,ACC,interceptionYards,129
-Wake Forest,ACC,interceptionYardsOpponent,0
-Wake Forest,ACC,kickReturns,10
+Wake Forest,ACC,interceptionYardsOpponent,15
+Wake Forest,ACC,kickReturns,11
 Wake Forest,ACC,kickReturnsOpponent,22
 Wake Forest,ACC,kickReturnTDs,1
 Wake Forest,ACC,kickReturnTDsOpponent,0
-Wake Forest,ACC,kickReturnYards,244
+Wake Forest,ACC,kickReturnYards,261
 Wake Forest,ACC,kickReturnYardsOpponent,339
-Wake Forest,ACC,netPassingYards,3621
-Wake Forest,ACC,netPassingYardsOpponent,2493
-Wake Forest,ACC,passAttempts,345
-Wake Forest,ACC,passAttemptsOpponent,425
-Wake Forest,ACC,passCompletions,235
-Wake Forest,ACC,passCompletionsOpponent,297
+Wake Forest,ACC,netPassingYards,3827
+Wake Forest,ACC,netPassingYardsOpponent,2715
+Wake Forest,ACC,passAttempts,364
+Wake Forest,ACC,passAttemptsOpponent,457
+Wake Forest,ACC,passCompletions,248
+Wake Forest,ACC,passCompletionsOpponent,325
 Wake Forest,ACC,passesIntercepted,7
-Wake Forest,ACC,passesInterceptedOpponent,1
-Wake Forest,ACC,passingTDs,27
-Wake Forest,ACC,passingTDsOpponent,12
-Wake Forest,ACC,penalties,104
-Wake Forest,ACC,penaltiesOpponent,71
-Wake Forest,ACC,penaltyYards,962
-Wake Forest,ACC,penaltyYardsOpponent,571
-Wake Forest,ACC,possessionTime,21356
-Wake Forest,ACC,possessionTimeOpponent,21844
-Wake Forest,ACC,puntReturns,18
+Wake Forest,ACC,passesInterceptedOpponent,2
+Wake Forest,ACC,passingTDs,29
+Wake Forest,ACC,passingTDsOpponent,14
+Wake Forest,ACC,penalties,108
+Wake Forest,ACC,penaltiesOpponent,74
+Wake Forest,ACC,penaltyYards,992
+Wake Forest,ACC,penaltyYardsOpponent,606
+Wake Forest,ACC,possessionTime,22969
+Wake Forest,ACC,possessionTimeOpponent,23831
+Wake Forest,ACC,puntReturns,19
 Wake Forest,ACC,puntReturnsOpponent,3
 Wake Forest,ACC,puntReturnTDs,1
 Wake Forest,ACC,puntReturnTDsOpponent,0
-Wake Forest,ACC,puntReturnYards,326
+Wake Forest,ACC,puntReturnYards,370
 Wake Forest,ACC,puntReturnYardsOpponent,4
-Wake Forest,ACC,rushingAttempts,451
-Wake Forest,ACC,rushingAttemptsOpponent,384
-Wake Forest,ACC,rushingTDs,38
-Wake Forest,ACC,rushingTDsOpponent,11
-Wake Forest,ACC,rushingYards,2274
-Wake Forest,ACC,rushingYardsOpponent,1191
-Wake Forest,ACC,sacks,27
-Wake Forest,ACC,sacksOpponent,17
-Wake Forest,ACC,tacklesForLoss,73
-Wake Forest,ACC,tacklesForLossOpponent,44
-Wake Forest,ACC,thirdDownConversions,76
-Wake Forest,ACC,thirdDownConversionsOpponent,58
-Wake Forest,ACC,thirdDowns,145
-Wake Forest,ACC,thirdDownsOpponent,168
-Wake Forest,ACC,totalYards,5895
-Wake Forest,ACC,totalYardsOpponent,3684
-Wake Forest,ACC,turnovers,6
+Wake Forest,ACC,rushingAttempts,487
+Wake Forest,ACC,rushingAttemptsOpponent,418
+Wake Forest,ACC,rushingTDs,40
+Wake Forest,ACC,rushingTDsOpponent,13
+Wake Forest,ACC,rushingYards,2410
+Wake Forest,ACC,rushingYardsOpponent,1319
+Wake Forest,ACC,sacks,28
+Wake Forest,ACC,sacksOpponent,19
+Wake Forest,ACC,tacklesForLoss,77
+Wake Forest,ACC,tacklesForLossOpponent,51
+Wake Forest,ACC,thirdDownConversions,83
+Wake Forest,ACC,thirdDownConversionsOpponent,64
+Wake Forest,ACC,thirdDowns,156
+Wake Forest,ACC,thirdDownsOpponent,181
+Wake Forest,ACC,totalYards,6237
+Wake Forest,ACC,totalYardsOpponent,4034
+Wake Forest,ACC,turnovers,7
 Wake Forest,ACC,turnoversOpponent,15
 Washington,Big Ten,firstDowns,236
 Washington,Big Ten,firstDownsOpponent,231
@@ -8756,69 +8756,69 @@ Abilene Christian,UAC,totalYards,4422
 Abilene Christian,UAC,totalYardsOpponent,4461
 Abilene Christian,UAC,turnovers,19
 Abilene Christian,UAC,turnoversOpponent,13
-Alabama A&M,SWAC,firstDowns,281
-Alabama A&M,SWAC,firstDownsOpponent,203
+Alabama A&M,SWAC,firstDowns,302
+Alabama A&M,SWAC,firstDownsOpponent,230
 Alabama A&M,SWAC,fourthDownConversions,3
-Alabama A&M,SWAC,fourthDownConversionsOpponent,13
+Alabama A&M,SWAC,fourthDownConversionsOpponent,15
 Alabama A&M,SWAC,fourthDowns,6
-Alabama A&M,SWAC,fourthDownsOpponent,23
-Alabama A&M,SWAC,fumblesLost,5
-Alabama A&M,SWAC,fumblesLostOpponent,11
-Alabama A&M,SWAC,fumblesRecovered,11
-Alabama A&M,SWAC,fumblesRecoveredOpponent,5
-Alabama A&M,SWAC,games,12
+Alabama A&M,SWAC,fourthDownsOpponent,25
+Alabama A&M,SWAC,fumblesLost,6
+Alabama A&M,SWAC,fumblesLostOpponent,12
+Alabama A&M,SWAC,fumblesRecovered,12
+Alabama A&M,SWAC,fumblesRecoveredOpponent,6
+Alabama A&M,SWAC,games,13
 Alabama A&M,SWAC,interceptions,8
-Alabama A&M,SWAC,interceptionsOpponent,10
+Alabama A&M,SWAC,interceptionsOpponent,13
 Alabama A&M,SWAC,interceptionTDs,0
 Alabama A&M,SWAC,interceptionTDsOpponent,0
-Alabama A&M,SWAC,interceptionYards,80
+Alabama A&M,SWAC,interceptionYards,96
 Alabama A&M,SWAC,interceptionYardsOpponent,77
-Alabama A&M,SWAC,kickReturns,27
-Alabama A&M,SWAC,kickReturnsOpponent,60
+Alabama A&M,SWAC,kickReturns,29
+Alabama A&M,SWAC,kickReturnsOpponent,63
 Alabama A&M,SWAC,kickReturnTDs,0
 Alabama A&M,SWAC,kickReturnTDsOpponent,1
-Alabama A&M,SWAC,kickReturnYards,565
-Alabama A&M,SWAC,kickReturnYardsOpponent,1433
-Alabama A&M,SWAC,netPassingYards,3053
-Alabama A&M,SWAC,netPassingYardsOpponent,1936
-Alabama A&M,SWAC,passAttempts,388
-Alabama A&M,SWAC,passAttemptsOpponent,333
-Alabama A&M,SWAC,passCompletions,234
-Alabama A&M,SWAC,passCompletionsOpponent,174
-Alabama A&M,SWAC,passesIntercepted,10
+Alabama A&M,SWAC,kickReturnYards,586
+Alabama A&M,SWAC,kickReturnYardsOpponent,1492
+Alabama A&M,SWAC,netPassingYards,3256
+Alabama A&M,SWAC,netPassingYardsOpponent,2214
+Alabama A&M,SWAC,passAttempts,417
+Alabama A&M,SWAC,passAttemptsOpponent,369
+Alabama A&M,SWAC,passCompletions,252
+Alabama A&M,SWAC,passCompletionsOpponent,200
+Alabama A&M,SWAC,passesIntercepted,13
 Alabama A&M,SWAC,passesInterceptedOpponent,8
-Alabama A&M,SWAC,passingTDs,27
-Alabama A&M,SWAC,passingTDsOpponent,11
-Alabama A&M,SWAC,penalties,90
-Alabama A&M,SWAC,penaltiesOpponent,91
-Alabama A&M,SWAC,penaltyYards,868
-Alabama A&M,SWAC,penaltyYardsOpponent,876
-Alabama A&M,SWAC,possessionTime,21232
-Alabama A&M,SWAC,possessionTimeOpponent,22159
-Alabama A&M,SWAC,puntReturns,17
-Alabama A&M,SWAC,puntReturnsOpponent,15
+Alabama A&M,SWAC,passingTDs,32
+Alabama A&M,SWAC,passingTDsOpponent,15
+Alabama A&M,SWAC,penalties,98
+Alabama A&M,SWAC,penaltiesOpponent,105
+Alabama A&M,SWAC,penaltyYards,938
+Alabama A&M,SWAC,penaltyYardsOpponent,1009
+Alabama A&M,SWAC,possessionTime,22738
+Alabama A&M,SWAC,possessionTimeOpponent,24253
+Alabama A&M,SWAC,puntReturns,19
+Alabama A&M,SWAC,puntReturnsOpponent,17
 Alabama A&M,SWAC,puntReturnTDs,0
 Alabama A&M,SWAC,puntReturnTDsOpponent,0
-Alabama A&M,SWAC,puntReturnYards,150
-Alabama A&M,SWAC,puntReturnYardsOpponent,112
-Alabama A&M,SWAC,rushingAttempts,400
-Alabama A&M,SWAC,rushingAttemptsOpponent,446
-Alabama A&M,SWAC,rushingTDs,29
-Alabama A&M,SWAC,rushingTDsOpponent,17
-Alabama A&M,SWAC,rushingYards,2421
-Alabama A&M,SWAC,rushingYardsOpponent,1570
+Alabama A&M,SWAC,puntReturnYards,147
+Alabama A&M,SWAC,puntReturnYardsOpponent,126
+Alabama A&M,SWAC,rushingAttempts,435
+Alabama A&M,SWAC,rushingAttemptsOpponent,494
+Alabama A&M,SWAC,rushingTDs,32
+Alabama A&M,SWAC,rushingTDsOpponent,20
+Alabama A&M,SWAC,rushingYards,2647
+Alabama A&M,SWAC,rushingYardsOpponent,1886
 Alabama A&M,SWAC,sacks,28
 Alabama A&M,SWAC,sacksOpponent,10
-Alabama A&M,SWAC,tacklesForLoss,84
-Alabama A&M,SWAC,tacklesForLossOpponent,49
-Alabama A&M,SWAC,thirdDownConversions,63
-Alabama A&M,SWAC,thirdDownConversionsOpponent,55
-Alabama A&M,SWAC,thirdDowns,137
-Alabama A&M,SWAC,thirdDownsOpponent,170
-Alabama A&M,SWAC,totalYards,5474
-Alabama A&M,SWAC,totalYardsOpponent,3506
-Alabama A&M,SWAC,turnovers,13
-Alabama A&M,SWAC,turnoversOpponent,21
+Alabama A&M,SWAC,tacklesForLoss,90
+Alabama A&M,SWAC,tacklesForLossOpponent,53
+Alabama A&M,SWAC,thirdDownConversions,68
+Alabama A&M,SWAC,thirdDownConversionsOpponent,59
+Alabama A&M,SWAC,thirdDowns,149
+Alabama A&M,SWAC,thirdDownsOpponent,182
+Alabama A&M,SWAC,totalYards,5903
+Alabama A&M,SWAC,totalYardsOpponent,4100
+Alabama A&M,SWAC,turnovers,14
+Alabama A&M,SWAC,turnoversOpponent,25
 Alabama State,SWAC,firstDowns,199
 Alabama State,SWAC,firstDownsOpponent,208
 Alabama State,SWAC,fourthDownConversions,5
@@ -9008,68 +9008,68 @@ Arkansas-Pine Bluff,SWAC,totalYards,4279
 Arkansas-Pine Bluff,SWAC,totalYardsOpponent,4488
 Arkansas-Pine Bluff,SWAC,turnovers,12
 Arkansas-Pine Bluff,SWAC,turnoversOpponent,16
-Austin Peay,UAC,firstDowns,237
-Austin Peay,UAC,firstDownsOpponent,242
+Austin Peay,UAC,firstDowns,251
+Austin Peay,UAC,firstDownsOpponent,268
 Austin Peay,UAC,fourthDownConversions,15
-Austin Peay,UAC,fourthDownConversionsOpponent,18
+Austin Peay,UAC,fourthDownConversionsOpponent,20
 Austin Peay,UAC,fourthDowns,20
-Austin Peay,UAC,fourthDownsOpponent,33
+Austin Peay,UAC,fourthDownsOpponent,37
 Austin Peay,UAC,fumblesLost,4
 Austin Peay,UAC,fumblesLostOpponent,5
 Austin Peay,UAC,fumblesRecovered,5
 Austin Peay,UAC,fumblesRecoveredOpponent,4
-Austin Peay,UAC,games,13
-Austin Peay,UAC,interceptions,5
+Austin Peay,UAC,games,14
+Austin Peay,UAC,interceptions,6
 Austin Peay,UAC,interceptionsOpponent,13
 Austin Peay,UAC,interceptionTDs,3
 Austin Peay,UAC,interceptionTDsOpponent,0
 Austin Peay,UAC,interceptionYards,176
-Austin Peay,UAC,interceptionYardsOpponent,32
-Austin Peay,UAC,kickReturns,20
-Austin Peay,UAC,kickReturnsOpponent,33
-Austin Peay,UAC,kickReturnTDs,1
+Austin Peay,UAC,interceptionYardsOpponent,43
+Austin Peay,UAC,kickReturns,25
+Austin Peay,UAC,kickReturnsOpponent,34
+Austin Peay,UAC,kickReturnTDs,2
 Austin Peay,UAC,kickReturnTDsOpponent,0
-Austin Peay,UAC,kickReturnYards,470
-Austin Peay,UAC,kickReturnYardsOpponent,562
-Austin Peay,UAC,netPassingYards,2947
-Austin Peay,UAC,netPassingYardsOpponent,3125
-Austin Peay,UAC,passAttempts,332
-Austin Peay,UAC,passAttemptsOpponent,445
-Austin Peay,UAC,passCompletions,202
-Austin Peay,UAC,passCompletionsOpponent,274
+Austin Peay,UAC,kickReturnYards,659
+Austin Peay,UAC,kickReturnYardsOpponent,571
+Austin Peay,UAC,netPassingYards,3153
+Austin Peay,UAC,netPassingYardsOpponent,3469
+Austin Peay,UAC,passAttempts,355
+Austin Peay,UAC,passAttemptsOpponent,480
+Austin Peay,UAC,passCompletions,218
+Austin Peay,UAC,passCompletionsOpponent,300
 Austin Peay,UAC,passesIntercepted,13
-Austin Peay,UAC,passesInterceptedOpponent,5
-Austin Peay,UAC,passingTDs,19
-Austin Peay,UAC,passingTDsOpponent,23
-Austin Peay,UAC,penalties,81
-Austin Peay,UAC,penaltiesOpponent,71
-Austin Peay,UAC,penaltyYards,704
-Austin Peay,UAC,penaltyYardsOpponent,616
-Austin Peay,UAC,possessionTime,22106
-Austin Peay,UAC,possessionTimeOpponent,24694
+Austin Peay,UAC,passesInterceptedOpponent,6
+Austin Peay,UAC,passingTDs,22
+Austin Peay,UAC,passingTDsOpponent,24
+Austin Peay,UAC,penalties,84
+Austin Peay,UAC,penaltiesOpponent,76
+Austin Peay,UAC,penaltyYards,734
+Austin Peay,UAC,penaltyYardsOpponent,643
+Austin Peay,UAC,possessionTime,23386
+Austin Peay,UAC,possessionTimeOpponent,27014
 Austin Peay,UAC,puntReturns,21
-Austin Peay,UAC,puntReturnsOpponent,13
+Austin Peay,UAC,puntReturnsOpponent,15
 Austin Peay,UAC,puntReturnTDs,2
 Austin Peay,UAC,puntReturnTDsOpponent,1
 Austin Peay,UAC,puntReturnYards,387
-Austin Peay,UAC,puntReturnYardsOpponent,71
-Austin Peay,UAC,rushingAttempts,433
-Austin Peay,UAC,rushingAttemptsOpponent,438
-Austin Peay,UAC,rushingTDs,32
-Austin Peay,UAC,rushingTDsOpponent,10
-Austin Peay,UAC,rushingYards,2188
-Austin Peay,UAC,rushingYardsOpponent,1471
-Austin Peay,UAC,sacks,33
+Austin Peay,UAC,puntReturnYardsOpponent,78
+Austin Peay,UAC,rushingAttempts,455
+Austin Peay,UAC,rushingAttemptsOpponent,480
+Austin Peay,UAC,rushingTDs,34
+Austin Peay,UAC,rushingTDsOpponent,14
+Austin Peay,UAC,rushingYards,2345
+Austin Peay,UAC,rushingYardsOpponent,1623
+Austin Peay,UAC,sacks,35
 Austin Peay,UAC,sacksOpponent,29
-Austin Peay,UAC,tacklesForLoss,80
-Austin Peay,UAC,tacklesForLossOpponent,77
-Austin Peay,UAC,thirdDownConversions,51
-Austin Peay,UAC,thirdDownConversionsOpponent,71
-Austin Peay,UAC,thirdDowns,148
-Austin Peay,UAC,thirdDownsOpponent,193
-Austin Peay,UAC,totalYards,5135
-Austin Peay,UAC,totalYardsOpponent,4596
-Austin Peay,UAC,turnovers,9
+Austin Peay,UAC,tacklesForLoss,87
+Austin Peay,UAC,tacklesForLossOpponent,79
+Austin Peay,UAC,thirdDownConversions,57
+Austin Peay,UAC,thirdDownConversionsOpponent,81
+Austin Peay,UAC,thirdDowns,157
+Austin Peay,UAC,thirdDownsOpponent,209
+Austin Peay,UAC,totalYards,5498
+Austin Peay,UAC,totalYardsOpponent,5092
+Austin Peay,UAC,turnovers,10
 Austin Peay,UAC,turnoversOpponent,18
 Bethune-Cookman,SWAC,firstDowns,221
 Bethune-Cookman,SWAC,firstDownsOpponent,226
@@ -11213,69 +11213,69 @@ Hampton,Coastal Athletic,totalYards,3231
 Hampton,Coastal Athletic,totalYardsOpponent,5241
 Hampton,Coastal Athletic,turnovers,18
 Hampton,Coastal Athletic,turnoversOpponent,16
-Harvard,Ivy,firstDowns,250
-Harvard,Ivy,firstDownsOpponent,192
-Harvard,Ivy,fourthDownConversions,12
-Harvard,Ivy,fourthDownConversionsOpponent,17
-Harvard,Ivy,fourthDowns,21
-Harvard,Ivy,fourthDownsOpponent,33
+Harvard,Ivy,firstDowns,270
+Harvard,Ivy,firstDownsOpponent,215
+Harvard,Ivy,fourthDownConversions,14
+Harvard,Ivy,fourthDownConversionsOpponent,18
+Harvard,Ivy,fourthDowns,26
+Harvard,Ivy,fourthDownsOpponent,35
 Harvard,Ivy,fumblesLost,4
 Harvard,Ivy,fumblesLostOpponent,5
 Harvard,Ivy,fumblesRecovered,5
 Harvard,Ivy,fumblesRecoveredOpponent,4
-Harvard,Ivy,games,11
-Harvard,Ivy,interceptions,14
-Harvard,Ivy,interceptionsOpponent,18
+Harvard,Ivy,games,12
+Harvard,Ivy,interceptions,16
+Harvard,Ivy,interceptionsOpponent,19
 Harvard,Ivy,interceptionTDs,1
 Harvard,Ivy,interceptionTDsOpponent,1
-Harvard,Ivy,interceptionYards,153
-Harvard,Ivy,interceptionYardsOpponent,93
-Harvard,Ivy,kickReturns,18
-Harvard,Ivy,kickReturnsOpponent,17
+Harvard,Ivy,interceptionYards,165
+Harvard,Ivy,interceptionYardsOpponent,181
+Harvard,Ivy,kickReturns,21
+Harvard,Ivy,kickReturnsOpponent,20
 Harvard,Ivy,kickReturnTDs,0
 Harvard,Ivy,kickReturnTDsOpponent,0
-Harvard,Ivy,kickReturnYards,174
-Harvard,Ivy,kickReturnYardsOpponent,311
-Harvard,Ivy,netPassingYards,2449
-Harvard,Ivy,netPassingYardsOpponent,1676
-Harvard,Ivy,passAttempts,332
-Harvard,Ivy,passAttemptsOpponent,330
-Harvard,Ivy,passCompletions,224
-Harvard,Ivy,passCompletionsOpponent,185
-Harvard,Ivy,passesIntercepted,18
-Harvard,Ivy,passesInterceptedOpponent,14
+Harvard,Ivy,kickReturnYards,232
+Harvard,Ivy,kickReturnYardsOpponent,367
+Harvard,Ivy,netPassingYards,2611
+Harvard,Ivy,netPassingYardsOpponent,1929
+Harvard,Ivy,passAttempts,363
+Harvard,Ivy,passAttemptsOpponent,352
+Harvard,Ivy,passCompletions,240
+Harvard,Ivy,passCompletionsOpponent,198
+Harvard,Ivy,passesIntercepted,19
+Harvard,Ivy,passesInterceptedOpponent,16
 Harvard,Ivy,passingTDs,21
-Harvard,Ivy,passingTDsOpponent,11
-Harvard,Ivy,penalties,43
-Harvard,Ivy,penaltiesOpponent,36
-Harvard,Ivy,penaltyYards,398
-Harvard,Ivy,penaltyYardsOpponent,354
-Harvard,Ivy,possessionTime,20207
-Harvard,Ivy,possessionTimeOpponent,19393
-Harvard,Ivy,puntReturns,7
-Harvard,Ivy,puntReturnsOpponent,13
-Harvard,Ivy,puntReturnTDs,0
+Harvard,Ivy,passingTDsOpponent,13
+Harvard,Ivy,penalties,45
+Harvard,Ivy,penaltiesOpponent,41
+Harvard,Ivy,penaltyYards,418
+Harvard,Ivy,penaltyYardsOpponent,419
+Harvard,Ivy,possessionTime,21965
+Harvard,Ivy,possessionTimeOpponent,21235
+Harvard,Ivy,puntReturns,8
+Harvard,Ivy,puntReturnsOpponent,16
+Harvard,Ivy,puntReturnTDs,1
 Harvard,Ivy,puntReturnTDsOpponent,1
-Harvard,Ivy,puntReturnYards,69
-Harvard,Ivy,puntReturnYardsOpponent,116
-Harvard,Ivy,rushingAttempts,408
-Harvard,Ivy,rushingAttemptsOpponent,402
-Harvard,Ivy,rushingTDs,16
-Harvard,Ivy,rushingTDsOpponent,8
-Harvard,Ivy,rushingYards,1825
-Harvard,Ivy,rushingYardsOpponent,1496
-Harvard,Ivy,sacks,17
-Harvard,Ivy,sacksOpponent,17
-Harvard,Ivy,tacklesForLoss,41
-Harvard,Ivy,tacklesForLossOpponent,54
-Harvard,Ivy,thirdDownConversions,67
-Harvard,Ivy,thirdDownConversionsOpponent,62
-Harvard,Ivy,thirdDowns,143
-Harvard,Ivy,thirdDownsOpponent,157
-Harvard,Ivy,totalYards,4274
-Harvard,Ivy,totalYardsOpponent,3172
-Harvard,Ivy,turnovers,18
-Harvard,Ivy,turnoversOpponent,23
+Harvard,Ivy,puntReturnYards,79
+Harvard,Ivy,puntReturnYardsOpponent,166
+Harvard,Ivy,rushingAttempts,451
+Harvard,Ivy,rushingAttemptsOpponent,448
+Harvard,Ivy,rushingTDs,17
+Harvard,Ivy,rushingTDsOpponent,12
+Harvard,Ivy,rushingYards,1962
+Harvard,Ivy,rushingYardsOpponent,1748
+Harvard,Ivy,sacks,19
+Harvard,Ivy,sacksOpponent,18
+Harvard,Ivy,tacklesForLoss,43
+Harvard,Ivy,tacklesForLossOpponent,63
+Harvard,Ivy,thirdDownConversions,71
+Harvard,Ivy,thirdDownConversionsOpponent,70
+Harvard,Ivy,thirdDowns,159
+Harvard,Ivy,thirdDownsOpponent,170
+Harvard,Ivy,totalYards,4573
+Harvard,Ivy,totalYardsOpponent,3677
+Harvard,Ivy,turnovers,20
+Harvard,Ivy,turnoversOpponent,24
 Holy Cross,Patriot,firstDowns,219
 Holy Cross,Patriot,firstDownsOpponent,235
 Holy Cross,Patriot,fourthDownConversions,9
@@ -11906,131 +11906,131 @@ Lafayette,Patriot,totalYards,3673
 Lafayette,Patriot,totalYardsOpponent,4437
 Lafayette,Patriot,turnovers,16
 Lafayette,Patriot,turnoversOpponent,10
-Lamar,Southland,firstDowns,239
-Lamar,Southland,firstDownsOpponent,207
-Lamar,Southland,fourthDownConversions,10
+Lamar,Southland,firstDowns,265
+Lamar,Southland,firstDownsOpponent,221
+Lamar,Southland,fourthDownConversions,12
 Lamar,Southland,fourthDownConversionsOpponent,13
-Lamar,Southland,fourthDowns,16
+Lamar,Southland,fourthDowns,20
 Lamar,Southland,fourthDownsOpponent,27
 Lamar,Southland,fumblesLost,8
 Lamar,Southland,fumblesLostOpponent,12
 Lamar,Southland,fumblesRecovered,12
 Lamar,Southland,fumblesRecoveredOpponent,8
-Lamar,Southland,games,12
+Lamar,Southland,games,13
 Lamar,Southland,interceptions,6
-Lamar,Southland,interceptionsOpponent,10
+Lamar,Southland,interceptionsOpponent,11
 Lamar,Southland,interceptionTDs,2
 Lamar,Southland,interceptionTDsOpponent,1
-Lamar,Southland,interceptionYards,172
+Lamar,Southland,interceptionYards,183
 Lamar,Southland,interceptionYardsOpponent,32
-Lamar,Southland,kickReturns,32
-Lamar,Southland,kickReturnsOpponent,43
+Lamar,Southland,kickReturns,33
+Lamar,Southland,kickReturnsOpponent,48
 Lamar,Southland,kickReturnTDs,2
-Lamar,Southland,kickReturnTDsOpponent,0
-Lamar,Southland,kickReturnYards,667
-Lamar,Southland,kickReturnYardsOpponent,751
-Lamar,Southland,netPassingYards,2556
-Lamar,Southland,netPassingYardsOpponent,2544
-Lamar,Southland,passAttempts,334
-Lamar,Southland,passAttemptsOpponent,378
-Lamar,Southland,passCompletions,199
-Lamar,Southland,passCompletionsOpponent,214
-Lamar,Southland,passesIntercepted,10
+Lamar,Southland,kickReturnTDsOpponent,1
+Lamar,Southland,kickReturnYards,676
+Lamar,Southland,kickReturnYardsOpponent,940
+Lamar,Southland,netPassingYards,2900
+Lamar,Southland,netPassingYardsOpponent,2750
+Lamar,Southland,passAttempts,369
+Lamar,Southland,passAttemptsOpponent,401
+Lamar,Southland,passCompletions,225
+Lamar,Southland,passCompletionsOpponent,230
+Lamar,Southland,passesIntercepted,11
 Lamar,Southland,passesInterceptedOpponent,6
-Lamar,Southland,passingTDs,23
-Lamar,Southland,passingTDsOpponent,13
-Lamar,Southland,penalties,85
-Lamar,Southland,penaltiesOpponent,73
-Lamar,Southland,penaltyYards,661
-Lamar,Southland,penaltyYardsOpponent,607
-Lamar,Southland,possessionTime,23326
-Lamar,Southland,possessionTimeOpponent,19874
-Lamar,Southland,puntReturns,25
+Lamar,Southland,passingTDs,24
+Lamar,Southland,passingTDsOpponent,16
+Lamar,Southland,penalties,90
+Lamar,Southland,penaltiesOpponent,76
+Lamar,Southland,penaltyYards,688
+Lamar,Southland,penaltyYardsOpponent,637
+Lamar,Southland,possessionTime,25646
+Lamar,Southland,possessionTimeOpponent,21154
+Lamar,Southland,puntReturns,27
 Lamar,Southland,puntReturnsOpponent,11
 Lamar,Southland,puntReturnTDs,0
 Lamar,Southland,puntReturnTDsOpponent,0
-Lamar,Southland,puntReturnYards,185
+Lamar,Southland,puntReturnYards,192
 Lamar,Southland,puntReturnYardsOpponent,140
-Lamar,Southland,rushingAttempts,450
-Lamar,Southland,rushingAttemptsOpponent,369
-Lamar,Southland,rushingTDs,25
-Lamar,Southland,rushingTDsOpponent,19
-Lamar,Southland,rushingYards,2040
-Lamar,Southland,rushingYardsOpponent,1513
+Lamar,Southland,rushingAttempts,492
+Lamar,Southland,rushingAttemptsOpponent,391
+Lamar,Southland,rushingTDs,29
+Lamar,Southland,rushingTDsOpponent,21
+Lamar,Southland,rushingYards,2192
+Lamar,Southland,rushingYardsOpponent,1670
 Lamar,Southland,sacks,29
-Lamar,Southland,sacksOpponent,17
-Lamar,Southland,tacklesForLoss,70
-Lamar,Southland,tacklesForLossOpponent,57
-Lamar,Southland,thirdDownConversions,73
-Lamar,Southland,thirdDownConversionsOpponent,40
-Lamar,Southland,thirdDowns,160
-Lamar,Southland,thirdDownsOpponent,149
-Lamar,Southland,totalYards,4596
-Lamar,Southland,totalYardsOpponent,4057
+Lamar,Southland,sacksOpponent,19
+Lamar,Southland,tacklesForLoss,72
+Lamar,Southland,tacklesForLossOpponent,64
+Lamar,Southland,thirdDownConversions,83
+Lamar,Southland,thirdDownConversionsOpponent,46
+Lamar,Southland,thirdDowns,176
+Lamar,Southland,thirdDownsOpponent,158
+Lamar,Southland,totalYards,5092
+Lamar,Southland,totalYardsOpponent,4420
 Lamar,Southland,turnovers,14
-Lamar,Southland,turnoversOpponent,22
-Lehigh,Patriot,firstDowns,258
-Lehigh,Patriot,firstDownsOpponent,250
+Lamar,Southland,turnoversOpponent,23
+Lehigh,Patriot,firstDowns,274
+Lehigh,Patriot,firstDownsOpponent,276
 Lehigh,Patriot,fourthDownConversions,12
 Lehigh,Patriot,fourthDownConversionsOpponent,19
-Lehigh,Patriot,fourthDowns,15
+Lehigh,Patriot,fourthDowns,16
 Lehigh,Patriot,fourthDownsOpponent,28
-Lehigh,Patriot,fumblesLost,4
+Lehigh,Patriot,fumblesLost,5
 Lehigh,Patriot,fumblesLostOpponent,6
 Lehigh,Patriot,fumblesRecovered,6
-Lehigh,Patriot,fumblesRecoveredOpponent,4
-Lehigh,Patriot,games,13
-Lehigh,Patriot,interceptions,3
+Lehigh,Patriot,fumblesRecoveredOpponent,5
+Lehigh,Patriot,games,14
+Lehigh,Patriot,interceptions,4
 Lehigh,Patriot,interceptionsOpponent,13
 Lehigh,Patriot,interceptionTDs,0
 Lehigh,Patriot,interceptionTDsOpponent,0
 Lehigh,Patriot,interceptionYards,113
 Lehigh,Patriot,interceptionYardsOpponent,19
-Lehigh,Patriot,kickReturns,21
-Lehigh,Patriot,kickReturnsOpponent,35
+Lehigh,Patriot,kickReturns,22
+Lehigh,Patriot,kickReturnsOpponent,37
 Lehigh,Patriot,kickReturnTDs,0
 Lehigh,Patriot,kickReturnTDsOpponent,0
-Lehigh,Patriot,kickReturnYards,371
-Lehigh,Patriot,kickReturnYardsOpponent,550
-Lehigh,Patriot,netPassingYards,1927
-Lehigh,Patriot,netPassingYardsOpponent,2976
-Lehigh,Patriot,passAttempts,245
-Lehigh,Patriot,passAttemptsOpponent,441
-Lehigh,Patriot,passCompletions,142
-Lehigh,Patriot,passCompletionsOpponent,264
+Lehigh,Patriot,kickReturnYards,372
+Lehigh,Patriot,kickReturnYardsOpponent,587
+Lehigh,Patriot,netPassingYards,2043
+Lehigh,Patriot,netPassingYardsOpponent,3257
+Lehigh,Patriot,passAttempts,271
+Lehigh,Patriot,passAttemptsOpponent,469
+Lehigh,Patriot,passCompletions,152
+Lehigh,Patriot,passCompletionsOpponent,286
 Lehigh,Patriot,passesIntercepted,13
-Lehigh,Patriot,passesInterceptedOpponent,3
-Lehigh,Patriot,passingTDs,20
-Lehigh,Patriot,passingTDsOpponent,13
-Lehigh,Patriot,penalties,65
-Lehigh,Patriot,penaltiesOpponent,60
-Lehigh,Patriot,penaltyYards,585
-Lehigh,Patriot,penaltyYardsOpponent,620
-Lehigh,Patriot,possessionTime,24986
-Lehigh,Patriot,possessionTimeOpponent,21814
+Lehigh,Patriot,passesInterceptedOpponent,4
+Lehigh,Patriot,passingTDs,21
+Lehigh,Patriot,passingTDsOpponent,15
+Lehigh,Patriot,penalties,69
+Lehigh,Patriot,penaltiesOpponent,64
+Lehigh,Patriot,penaltyYards,630
+Lehigh,Patriot,penaltyYardsOpponent,662
+Lehigh,Patriot,possessionTime,26794
+Lehigh,Patriot,possessionTimeOpponent,23606
 Lehigh,Patriot,puntReturns,28
-Lehigh,Patriot,puntReturnsOpponent,17
+Lehigh,Patriot,puntReturnsOpponent,19
 Lehigh,Patriot,puntReturnTDs,0
-Lehigh,Patriot,puntReturnTDsOpponent,0
+Lehigh,Patriot,puntReturnTDsOpponent,1
 Lehigh,Patriot,puntReturnYards,251
-Lehigh,Patriot,puntReturnYardsOpponent,98
-Lehigh,Patriot,rushingAttempts,572
-Lehigh,Patriot,rushingAttemptsOpponent,400
+Lehigh,Patriot,puntReturnYardsOpponent,159
+Lehigh,Patriot,rushingAttempts,609
+Lehigh,Patriot,rushingAttemptsOpponent,440
 Lehigh,Patriot,rushingTDs,30
-Lehigh,Patriot,rushingTDsOpponent,19
-Lehigh,Patriot,rushingYards,3100
-Lehigh,Patriot,rushingYardsOpponent,1463
-Lehigh,Patriot,sacks,23
-Lehigh,Patriot,sacksOpponent,12
-Lehigh,Patriot,tacklesForLoss,62
-Lehigh,Patriot,tacklesForLossOpponent,40
-Lehigh,Patriot,thirdDownConversions,77
-Lehigh,Patriot,thirdDownConversionsOpponent,69
-Lehigh,Patriot,thirdDowns,166
-Lehigh,Patriot,thirdDownsOpponent,173
-Lehigh,Patriot,totalYards,5027
-Lehigh,Patriot,totalYardsOpponent,4439
-Lehigh,Patriot,turnovers,7
+Lehigh,Patriot,rushingTDsOpponent,22
+Lehigh,Patriot,rushingYards,3265
+Lehigh,Patriot,rushingYardsOpponent,1624
+Lehigh,Patriot,sacks,24
+Lehigh,Patriot,sacksOpponent,13
+Lehigh,Patriot,tacklesForLoss,66
+Lehigh,Patriot,tacklesForLossOpponent,46
+Lehigh,Patriot,thirdDownConversions,80
+Lehigh,Patriot,thirdDownConversionsOpponent,78
+Lehigh,Patriot,thirdDowns,179
+Lehigh,Patriot,thirdDownsOpponent,187
+Lehigh,Patriot,totalYards,5308
+Lehigh,Patriot,totalYardsOpponent,4881
+Lehigh,Patriot,turnovers,9
 Lehigh,Patriot,turnoversOpponent,19
 Lindenwood,OVC,firstDowns,195
 Lindenwood,OVC,firstDownsOpponent,232
@@ -12347,69 +12347,69 @@ McNeese,Southland,totalYards,3987
 McNeese,Southland,totalYardsOpponent,4844
 McNeese,Southland,turnovers,19
 McNeese,Southland,turnoversOpponent,20
-Mercer,Southern,firstDowns,221
-Mercer,Southern,firstDownsOpponent,206
+Mercer,Southern,firstDowns,248
+Mercer,Southern,firstDownsOpponent,221
 Mercer,Southern,fourthDownConversions,11
-Mercer,Southern,fourthDownConversionsOpponent,8
+Mercer,Southern,fourthDownConversionsOpponent,10
 Mercer,Southern,fourthDowns,16
-Mercer,Southern,fourthDownsOpponent,16
+Mercer,Southern,fourthDownsOpponent,20
 Mercer,Southern,fumblesLost,4
-Mercer,Southern,fumblesLostOpponent,7
-Mercer,Southern,fumblesRecovered,7
+Mercer,Southern,fumblesLostOpponent,8
+Mercer,Southern,fumblesRecovered,8
 Mercer,Southern,fumblesRecoveredOpponent,5
-Mercer,Southern,games,12
+Mercer,Southern,games,13
 Mercer,Southern,interceptions,9
-Mercer,Southern,interceptionsOpponent,15
-Mercer,Southern,interceptionTDs,2
+Mercer,Southern,interceptionsOpponent,16
+Mercer,Southern,interceptionTDs,3
 Mercer,Southern,interceptionTDsOpponent,0
-Mercer,Southern,interceptionYards,206
+Mercer,Southern,interceptionYards,254
 Mercer,Southern,interceptionYardsOpponent,36
-Mercer,Southern,kickReturns,25
+Mercer,Southern,kickReturns,26
 Mercer,Southern,kickReturnsOpponent,15
 Mercer,Southern,kickReturnTDs,0
 Mercer,Southern,kickReturnTDsOpponent,0
-Mercer,Southern,kickReturnYards,445
+Mercer,Southern,kickReturnYards,491
 Mercer,Southern,kickReturnYardsOpponent,331
-Mercer,Southern,netPassingYards,1937
-Mercer,Southern,netPassingYardsOpponent,2166
-Mercer,Southern,passAttempts,263
-Mercer,Southern,passAttemptsOpponent,333
-Mercer,Southern,passCompletions,168
-Mercer,Southern,passCompletionsOpponent,198
-Mercer,Southern,passesIntercepted,15
+Mercer,Southern,netPassingYards,2247
+Mercer,Southern,netPassingYardsOpponent,2332
+Mercer,Southern,passAttempts,287
+Mercer,Southern,passAttemptsOpponent,372
+Mercer,Southern,passCompletions,186
+Mercer,Southern,passCompletionsOpponent,214
+Mercer,Southern,passesIntercepted,16
 Mercer,Southern,passesInterceptedOpponent,9
-Mercer,Southern,passingTDs,18
+Mercer,Southern,passingTDs,22
 Mercer,Southern,passingTDsOpponent,10
-Mercer,Southern,penalties,100
-Mercer,Southern,penaltiesOpponent,60
-Mercer,Southern,penaltyYards,862
-Mercer,Southern,penaltyYardsOpponent,512
-Mercer,Southern,possessionTime,21169
-Mercer,Southern,possessionTimeOpponent,21765
-Mercer,Southern,puntReturns,19
-Mercer,Southern,puntReturnsOpponent,20
+Mercer,Southern,penalties,105
+Mercer,Southern,penaltiesOpponent,62
+Mercer,Southern,penaltyYards,897
+Mercer,Southern,penaltyYardsOpponent,532
+Mercer,Southern,possessionTime,23023
+Mercer,Southern,possessionTimeOpponent,23253
+Mercer,Southern,puntReturns,20
+Mercer,Southern,puntReturnsOpponent,21
 Mercer,Southern,puntReturnTDs,0
 Mercer,Southern,puntReturnTDsOpponent,0
-Mercer,Southern,puntReturnYards,243
-Mercer,Southern,puntReturnYardsOpponent,158
-Mercer,Southern,rushingAttempts,489
-Mercer,Southern,rushingAttemptsOpponent,456
-Mercer,Southern,rushingTDs,22
-Mercer,Southern,rushingTDsOpponent,15
-Mercer,Southern,rushingYards,2957
-Mercer,Southern,rushingYardsOpponent,1777
-Mercer,Southern,sacks,29
-Mercer,Southern,sacksOpponent,23
-Mercer,Southern,tacklesForLoss,84
-Mercer,Southern,tacklesForLossOpponent,60
-Mercer,Southern,thirdDownConversions,49
-Mercer,Southern,thirdDownConversionsOpponent,53
-Mercer,Southern,thirdDowns,155
-Mercer,Southern,thirdDownsOpponent,172
-Mercer,Southern,totalYards,4894
-Mercer,Southern,totalYardsOpponent,3943
+Mercer,Southern,puntReturnYards,247
+Mercer,Southern,puntReturnYardsOpponent,160
+Mercer,Southern,rushingAttempts,531
+Mercer,Southern,rushingAttemptsOpponent,485
+Mercer,Southern,rushingTDs,24
+Mercer,Southern,rushingTDsOpponent,17
+Mercer,Southern,rushingYards,3220
+Mercer,Southern,rushingYardsOpponent,1889
+Mercer,Southern,sacks,31
+Mercer,Southern,sacksOpponent,26
+Mercer,Southern,tacklesForLoss,89
+Mercer,Southern,tacklesForLossOpponent,68
+Mercer,Southern,thirdDownConversions,56
+Mercer,Southern,thirdDownConversionsOpponent,57
+Mercer,Southern,thirdDowns,167
+Mercer,Southern,thirdDownsOpponent,187
+Mercer,Southern,totalYards,5467
+Mercer,Southern,totalYardsOpponent,4221
 Mercer,Southern,turnovers,13
-Mercer,Southern,turnoversOpponent,22
+Mercer,Southern,turnoversOpponent,24
 Mercyhurst,NEC,firstDowns,195
 Mercyhurst,NEC,firstDownsOpponent,255
 Mercyhurst,NEC,fourthDownConversions,8
@@ -12662,132 +12662,132 @@ Monmouth,Coastal Athletic,totalYards,5694
 Monmouth,Coastal Athletic,totalYardsOpponent,4948
 Monmouth,Coastal Athletic,turnovers,12
 Monmouth,Coastal Athletic,turnoversOpponent,13
-Montana,Big Sky,firstDowns,292
-Montana,Big Sky,firstDownsOpponent,319
-Montana,Big Sky,fourthDownConversions,13
+Montana,Big Sky,firstDowns,312
+Montana,Big Sky,firstDownsOpponent,348
+Montana,Big Sky,fourthDownConversions,14
 Montana,Big Sky,fourthDownConversionsOpponent,16
-Montana,Big Sky,fourthDowns,23
-Montana,Big Sky,fourthDownsOpponent,33
+Montana,Big Sky,fourthDowns,26
+Montana,Big Sky,fourthDownsOpponent,34
 Montana,Big Sky,fumblesLost,6
 Montana,Big Sky,fumblesLostOpponent,11
 Montana,Big Sky,fumblesRecovered,11
 Montana,Big Sky,fumblesRecoveredOpponent,5
-Montana,Big Sky,games,13
+Montana,Big Sky,games,14
 Montana,Big Sky,interceptions,8
 Montana,Big Sky,interceptionsOpponent,8
 Montana,Big Sky,interceptionTDs,1
 Montana,Big Sky,interceptionTDsOpponent,0
 Montana,Big Sky,interceptionYards,107
 Montana,Big Sky,interceptionYardsOpponent,9
-Montana,Big Sky,kickReturns,27
+Montana,Big Sky,kickReturns,29
 Montana,Big Sky,kickReturnsOpponent,32
 Montana,Big Sky,kickReturnTDs,2
 Montana,Big Sky,kickReturnTDsOpponent,1
-Montana,Big Sky,kickReturnYards,657
+Montana,Big Sky,kickReturnYards,679
 Montana,Big Sky,kickReturnYardsOpponent,797
-Montana,Big Sky,netPassingYards,3887
-Montana,Big Sky,netPassingYardsOpponent,3874
-Montana,Big Sky,passAttempts,463
-Montana,Big Sky,passAttemptsOpponent,520
-Montana,Big Sky,passCompletions,319
-Montana,Big Sky,passCompletionsOpponent,305
+Montana,Big Sky,netPassingYards,4138
+Montana,Big Sky,netPassingYardsOpponent,4112
+Montana,Big Sky,passAttempts,510
+Montana,Big Sky,passAttemptsOpponent,550
+Montana,Big Sky,passCompletions,348
+Montana,Big Sky,passCompletionsOpponent,320
 Montana,Big Sky,passesIntercepted,8
 Montana,Big Sky,passesInterceptedOpponent,8
-Montana,Big Sky,passingTDs,35
-Montana,Big Sky,passingTDsOpponent,28
-Montana,Big Sky,penalties,79
-Montana,Big Sky,penaltiesOpponent,86
-Montana,Big Sky,penaltyYards,760
-Montana,Big Sky,penaltyYardsOpponent,729
-Montana,Big Sky,possessionTime,22412
-Montana,Big Sky,possessionTimeOpponent,24388
-Montana,Big Sky,puntReturns,21
-Montana,Big Sky,puntReturnsOpponent,18
+Montana,Big Sky,passingTDs,36
+Montana,Big Sky,passingTDsOpponent,32
+Montana,Big Sky,penalties,88
+Montana,Big Sky,penaltiesOpponent,87
+Montana,Big Sky,penaltyYards,859
+Montana,Big Sky,penaltyYardsOpponent,737
+Montana,Big Sky,possessionTime,24187
+Montana,Big Sky,possessionTimeOpponent,26213
+Montana,Big Sky,puntReturns,23
+Montana,Big Sky,puntReturnsOpponent,20
 Montana,Big Sky,puntReturnTDs,0
-Montana,Big Sky,puntReturnTDsOpponent,0
-Montana,Big Sky,puntReturnYards,239
-Montana,Big Sky,puntReturnYardsOpponent,105
-Montana,Big Sky,rushingAttempts,409
-Montana,Big Sky,rushingAttemptsOpponent,435
-Montana,Big Sky,rushingTDs,29
-Montana,Big Sky,rushingTDsOpponent,23
-Montana,Big Sky,rushingYards,2305
-Montana,Big Sky,rushingYardsOpponent,1844
+Montana,Big Sky,puntReturnTDsOpponent,1
+Montana,Big Sky,puntReturnYards,255
+Montana,Big Sky,puntReturnYardsOpponent,144
+Montana,Big Sky,rushingAttempts,434
+Montana,Big Sky,rushingAttemptsOpponent,476
+Montana,Big Sky,rushingTDs,30
+Montana,Big Sky,rushingTDsOpponent,25
+Montana,Big Sky,rushingYards,2383
+Montana,Big Sky,rushingYardsOpponent,2041
 Montana,Big Sky,sacks,27
-Montana,Big Sky,sacksOpponent,14
-Montana,Big Sky,tacklesForLoss,66
-Montana,Big Sky,tacklesForLossOpponent,58
-Montana,Big Sky,thirdDownConversions,70
-Montana,Big Sky,thirdDownConversionsOpponent,84
-Montana,Big Sky,thirdDowns,158
-Montana,Big Sky,thirdDownsOpponent,192
-Montana,Big Sky,totalYards,6192
-Montana,Big Sky,totalYardsOpponent,5718
+Montana,Big Sky,sacksOpponent,16
+Montana,Big Sky,tacklesForLoss,67
+Montana,Big Sky,tacklesForLossOpponent,64
+Montana,Big Sky,thirdDownConversions,77
+Montana,Big Sky,thirdDownConversionsOpponent,91
+Montana,Big Sky,thirdDowns,174
+Montana,Big Sky,thirdDownsOpponent,203
+Montana,Big Sky,totalYards,6521
+Montana,Big Sky,totalYardsOpponent,6153
 Montana,Big Sky,turnovers,14
 Montana,Big Sky,turnoversOpponent,19
-Montana State,Big Sky,firstDowns,291
-Montana State,Big Sky,firstDownsOpponent,257
-Montana State,Big Sky,fourthDownConversions,9
-Montana State,Big Sky,fourthDownConversionsOpponent,11
-Montana State,Big Sky,fourthDowns,14
-Montana State,Big Sky,fourthDownsOpponent,27
+Montana State,Big Sky,firstDowns,314
+Montana State,Big Sky,firstDownsOpponent,277
+Montana State,Big Sky,fourthDownConversions,10
+Montana State,Big Sky,fourthDownConversionsOpponent,13
+Montana State,Big Sky,fourthDowns,16
+Montana State,Big Sky,fourthDownsOpponent,32
 Montana State,Big Sky,fumblesLost,4
 Montana State,Big Sky,fumblesLostOpponent,6
 Montana State,Big Sky,fumblesRecovered,6
 Montana State,Big Sky,fumblesRecoveredOpponent,4
-Montana State,Big Sky,games,12
-Montana State,Big Sky,interceptions,3
-Montana State,Big Sky,interceptionsOpponent,14
+Montana State,Big Sky,games,13
+Montana State,Big Sky,interceptions,4
+Montana State,Big Sky,interceptionsOpponent,16
 Montana State,Big Sky,interceptionTDs,2
 Montana State,Big Sky,interceptionTDsOpponent,0
-Montana State,Big Sky,interceptionYards,190
-Montana State,Big Sky,interceptionYardsOpponent,22
-Montana State,Big Sky,kickReturns,23
-Montana State,Big Sky,kickReturnsOpponent,27
+Montana State,Big Sky,interceptionYards,278
+Montana State,Big Sky,interceptionYardsOpponent,34
+Montana State,Big Sky,kickReturns,26
+Montana State,Big Sky,kickReturnsOpponent,30
 Montana State,Big Sky,kickReturnTDs,2
 Montana State,Big Sky,kickReturnTDsOpponent,1
-Montana State,Big Sky,kickReturnYards,721
-Montana State,Big Sky,kickReturnYardsOpponent,645
-Montana State,Big Sky,netPassingYards,2866
-Montana State,Big Sky,netPassingYardsOpponent,2866
-Montana State,Big Sky,passAttempts,340
-Montana State,Big Sky,passAttemptsOpponent,449
-Montana State,Big Sky,passCompletions,244
-Montana State,Big Sky,passCompletionsOpponent,278
-Montana State,Big Sky,passesIntercepted,14
-Montana State,Big Sky,passesInterceptedOpponent,3
-Montana State,Big Sky,passingTDs,23
+Montana State,Big Sky,kickReturnYards,777
+Montana State,Big Sky,kickReturnYardsOpponent,703
+Montana State,Big Sky,netPassingYards,3119
+Montana State,Big Sky,netPassingYardsOpponent,3028
+Montana State,Big Sky,passAttempts,362
+Montana State,Big Sky,passAttemptsOpponent,480
+Montana State,Big Sky,passCompletions,257
+Montana State,Big Sky,passCompletionsOpponent,294
+Montana State,Big Sky,passesIntercepted,16
+Montana State,Big Sky,passesInterceptedOpponent,4
+Montana State,Big Sky,passingTDs,25
 Montana State,Big Sky,passingTDsOpponent,15
-Montana State,Big Sky,penalties,59
-Montana State,Big Sky,penaltiesOpponent,58
-Montana State,Big Sky,penaltyYards,552
-Montana State,Big Sky,penaltyYardsOpponent,425
-Montana State,Big Sky,possessionTime,20941
-Montana State,Big Sky,possessionTimeOpponent,22259
-Montana State,Big Sky,puntReturns,24
-Montana State,Big Sky,puntReturnsOpponent,12
+Montana State,Big Sky,penalties,64
+Montana State,Big Sky,penaltiesOpponent,60
+Montana State,Big Sky,penaltyYards,617
+Montana State,Big Sky,penaltyYardsOpponent,445
+Montana State,Big Sky,possessionTime,22783
+Montana State,Big Sky,possessionTimeOpponent,24017
+Montana State,Big Sky,puntReturns,27
+Montana State,Big Sky,puntReturnsOpponent,13
 Montana State,Big Sky,puntReturnTDs,1
-Montana State,Big Sky,puntReturnTDsOpponent,0
-Montana State,Big Sky,puntReturnYards,316
-Montana State,Big Sky,puntReturnYardsOpponent,92
-Montana State,Big Sky,rushingAttempts,435
-Montana State,Big Sky,rushingAttemptsOpponent,383
-Montana State,Big Sky,rushingTDs,35
-Montana State,Big Sky,rushingTDsOpponent,11
-Montana State,Big Sky,rushingYards,2610
-Montana State,Big Sky,rushingYardsOpponent,1372
-Montana State,Big Sky,sacks,24
-Montana State,Big Sky,sacksOpponent,13
-Montana State,Big Sky,tacklesForLoss,52
-Montana State,Big Sky,tacklesForLossOpponent,42
-Montana State,Big Sky,thirdDownConversions,71
-Montana State,Big Sky,thirdDownConversionsOpponent,64
-Montana State,Big Sky,thirdDowns,136
-Montana State,Big Sky,thirdDownsOpponent,166
-Montana State,Big Sky,totalYards,5476
-Montana State,Big Sky,totalYardsOpponent,4238
-Montana State,Big Sky,turnovers,7
-Montana State,Big Sky,turnoversOpponent,20
+Montana State,Big Sky,puntReturnTDsOpponent,1
+Montana State,Big Sky,puntReturnYards,366
+Montana State,Big Sky,puntReturnYardsOpponent,102
+Montana State,Big Sky,rushingAttempts,481
+Montana State,Big Sky,rushingAttemptsOpponent,426
+Montana State,Big Sky,rushingTDs,39
+Montana State,Big Sky,rushingTDsOpponent,12
+Montana State,Big Sky,rushingYards,2862
+Montana State,Big Sky,rushingYardsOpponent,1509
+Montana State,Big Sky,sacks,25
+Montana State,Big Sky,sacksOpponent,15
+Montana State,Big Sky,tacklesForLoss,61
+Montana State,Big Sky,tacklesForLossOpponent,44
+Montana State,Big Sky,thirdDownConversions,79
+Montana State,Big Sky,thirdDownConversionsOpponent,68
+Montana State,Big Sky,thirdDowns,149
+Montana State,Big Sky,thirdDownsOpponent,182
+Montana State,Big Sky,totalYards,5981
+Montana State,Big Sky,totalYardsOpponent,4537
+Montana State,Big Sky,turnovers,8
+Montana State,Big Sky,turnoversOpponent,22
 Morehead State,Pioneer,firstDowns,224
 Morehead State,Pioneer,firstDownsOpponent,255
 Morehead State,Pioneer,fourthDownConversions,3
@@ -13418,130 +13418,130 @@ North Carolina Central,MEAC,totalYards,4209
 North Carolina Central,MEAC,totalYardsOpponent,3985
 North Carolina Central,MEAC,turnovers,15
 North Carolina Central,MEAC,turnoversOpponent,23
-North Dakota,MVFC,firstDowns,300
-North Dakota,MVFC,firstDownsOpponent,234
-North Dakota,MVFC,fourthDownConversions,20
+North Dakota,MVFC,firstDowns,315
+North Dakota,MVFC,firstDownsOpponent,261
+North Dakota,MVFC,fourthDownConversions,22
 North Dakota,MVFC,fourthDownConversionsOpponent,13
-North Dakota,MVFC,fourthDowns,32
+North Dakota,MVFC,fourthDowns,36
 North Dakota,MVFC,fourthDownsOpponent,24
-North Dakota,MVFC,fumblesLost,12
+North Dakota,MVFC,fumblesLost,13
 North Dakota,MVFC,fumblesLostOpponent,9
 North Dakota,MVFC,fumblesRecovered,9
-North Dakota,MVFC,fumblesRecoveredOpponent,12
-North Dakota,MVFC,games,13
-North Dakota,MVFC,interceptions,9
+North Dakota,MVFC,fumblesRecoveredOpponent,13
+North Dakota,MVFC,games,14
+North Dakota,MVFC,interceptions,10
 North Dakota,MVFC,interceptionsOpponent,7
 North Dakota,MVFC,interceptionTDs,1
-North Dakota,MVFC,interceptionTDsOpponent,1
+North Dakota,MVFC,interceptionTDsOpponent,2
 North Dakota,MVFC,interceptionYards,34
-North Dakota,MVFC,interceptionYardsOpponent,154
+North Dakota,MVFC,interceptionYardsOpponent,202
 North Dakota,MVFC,kickReturns,28
-North Dakota,MVFC,kickReturnsOpponent,35
+North Dakota,MVFC,kickReturnsOpponent,36
 North Dakota,MVFC,kickReturnTDs,1
 North Dakota,MVFC,kickReturnTDsOpponent,0
 North Dakota,MVFC,kickReturnYards,778
-North Dakota,MVFC,kickReturnYardsOpponent,729
-North Dakota,MVFC,netPassingYards,3207
-North Dakota,MVFC,netPassingYardsOpponent,2873
-North Dakota,MVFC,passAttempts,411
-North Dakota,MVFC,passAttemptsOpponent,421
-North Dakota,MVFC,passCompletions,257
-North Dakota,MVFC,passCompletionsOpponent,244
+North Dakota,MVFC,kickReturnYardsOpponent,775
+North Dakota,MVFC,netPassingYards,3373
+North Dakota,MVFC,netPassingYardsOpponent,3183
+North Dakota,MVFC,passAttempts,450
+North Dakota,MVFC,passAttemptsOpponent,445
+North Dakota,MVFC,passCompletions,273
+North Dakota,MVFC,passCompletionsOpponent,262
 North Dakota,MVFC,passesIntercepted,7
-North Dakota,MVFC,passesInterceptedOpponent,9
+North Dakota,MVFC,passesInterceptedOpponent,10
 North Dakota,MVFC,passingTDs,34
-North Dakota,MVFC,passingTDsOpponent,25
-North Dakota,MVFC,penalties,74
-North Dakota,MVFC,penaltiesOpponent,90
-North Dakota,MVFC,penaltyYards,643
-North Dakota,MVFC,penaltyYardsOpponent,753
-North Dakota,MVFC,possessionTime,23690
-North Dakota,MVFC,possessionTimeOpponent,23110
-North Dakota,MVFC,puntReturns,24
-North Dakota,MVFC,puntReturnsOpponent,14
+North Dakota,MVFC,passingTDsOpponent,29
+North Dakota,MVFC,penalties,76
+North Dakota,MVFC,penaltiesOpponent,95
+North Dakota,MVFC,penaltyYards,663
+North Dakota,MVFC,penaltyYardsOpponent,788
+North Dakota,MVFC,possessionTime,25178
+North Dakota,MVFC,possessionTimeOpponent,24964
+North Dakota,MVFC,puntReturns,25
+North Dakota,MVFC,puntReturnsOpponent,15
 North Dakota,MVFC,puntReturnTDs,1
 North Dakota,MVFC,puntReturnTDsOpponent,1
-North Dakota,MVFC,puntReturnYards,210
-North Dakota,MVFC,puntReturnYardsOpponent,89
-North Dakota,MVFC,rushingAttempts,509
-North Dakota,MVFC,rushingAttemptsOpponent,432
-North Dakota,MVFC,rushingTDs,25
-North Dakota,MVFC,rushingTDsOpponent,17
-North Dakota,MVFC,rushingYards,2553
-North Dakota,MVFC,rushingYardsOpponent,1568
-North Dakota,MVFC,sacks,32
-North Dakota,MVFC,sacksOpponent,21
-North Dakota,MVFC,tacklesForLoss,80
-North Dakota,MVFC,tacklesForLossOpponent,55
-North Dakota,MVFC,thirdDownConversions,65
-North Dakota,MVFC,thirdDownConversionsOpponent,69
-North Dakota,MVFC,thirdDowns,165
-North Dakota,MVFC,thirdDownsOpponent,183
-North Dakota,MVFC,totalYards,5760
-North Dakota,MVFC,totalYardsOpponent,4441
-North Dakota,MVFC,turnovers,21
+North Dakota,MVFC,puntReturnYards,212
+North Dakota,MVFC,puntReturnYardsOpponent,93
+North Dakota,MVFC,rushingAttempts,538
+North Dakota,MVFC,rushingAttemptsOpponent,474
+North Dakota,MVFC,rushingTDs,27
+North Dakota,MVFC,rushingTDsOpponent,19
+North Dakota,MVFC,rushingYards,2665
+North Dakota,MVFC,rushingYardsOpponent,1831
+North Dakota,MVFC,sacks,35
+North Dakota,MVFC,sacksOpponent,23
+North Dakota,MVFC,tacklesForLoss,88
+North Dakota,MVFC,tacklesForLossOpponent,60
+North Dakota,MVFC,thirdDownConversions,69
+North Dakota,MVFC,thirdDownConversionsOpponent,76
+North Dakota,MVFC,thirdDowns,180
+North Dakota,MVFC,thirdDownsOpponent,195
+North Dakota,MVFC,totalYards,6038
+North Dakota,MVFC,totalYardsOpponent,5014
+North Dakota,MVFC,turnovers,23
 North Dakota,MVFC,turnoversOpponent,16
-Northern Arizona,Big Sky,firstDowns,275
-Northern Arizona,Big Sky,firstDownsOpponent,292
-Northern Arizona,Big Sky,fourthDownConversions,15
+Northern Arizona,Big Sky,firstDowns,297
+Northern Arizona,Big Sky,firstDownsOpponent,316
+Northern Arizona,Big Sky,fourthDownConversions,17
 Northern Arizona,Big Sky,fourthDownConversionsOpponent,13
-Northern Arizona,Big Sky,fourthDowns,27
+Northern Arizona,Big Sky,fourthDowns,30
 Northern Arizona,Big Sky,fourthDownsOpponent,25
 Northern Arizona,Big Sky,fumblesLost,5
 Northern Arizona,Big Sky,fumblesLostOpponent,9
 Northern Arizona,Big Sky,fumblesRecovered,9
 Northern Arizona,Big Sky,fumblesRecoveredOpponent,5
-Northern Arizona,Big Sky,games,13
+Northern Arizona,Big Sky,games,14
 Northern Arizona,Big Sky,interceptions,7
 Northern Arizona,Big Sky,interceptionsOpponent,14
 Northern Arizona,Big Sky,interceptionTDs,1
 Northern Arizona,Big Sky,interceptionTDsOpponent,1
 Northern Arizona,Big Sky,interceptionYards,126
 Northern Arizona,Big Sky,interceptionYardsOpponent,73
-Northern Arizona,Big Sky,kickReturns,29
-Northern Arizona,Big Sky,kickReturnsOpponent,6
+Northern Arizona,Big Sky,kickReturns,34
+Northern Arizona,Big Sky,kickReturnsOpponent,7
 Northern Arizona,Big Sky,kickReturnTDs,3
 Northern Arizona,Big Sky,kickReturnTDsOpponent,0
-Northern Arizona,Big Sky,kickReturnYards,782
-Northern Arizona,Big Sky,kickReturnYardsOpponent,111
-Northern Arizona,Big Sky,netPassingYards,3298
-Northern Arizona,Big Sky,netPassingYardsOpponent,3140
-Northern Arizona,Big Sky,passAttempts,400
-Northern Arizona,Big Sky,passAttemptsOpponent,447
-Northern Arizona,Big Sky,passCompletions,265
-Northern Arizona,Big Sky,passCompletionsOpponent,291
+Northern Arizona,Big Sky,kickReturnYards,893
+Northern Arizona,Big Sky,kickReturnYardsOpponent,135
+Northern Arizona,Big Sky,netPassingYards,3545
+Northern Arizona,Big Sky,netPassingYardsOpponent,3324
+Northern Arizona,Big Sky,passAttempts,430
+Northern Arizona,Big Sky,passAttemptsOpponent,470
+Northern Arizona,Big Sky,passCompletions,282
+Northern Arizona,Big Sky,passCompletionsOpponent,307
 Northern Arizona,Big Sky,passesIntercepted,14
 Northern Arizona,Big Sky,passesInterceptedOpponent,7
-Northern Arizona,Big Sky,passingTDs,21
-Northern Arizona,Big Sky,passingTDsOpponent,20
-Northern Arizona,Big Sky,penalties,74
-Northern Arizona,Big Sky,penaltiesOpponent,67
-Northern Arizona,Big Sky,penaltyYards,683
-Northern Arizona,Big Sky,penaltyYardsOpponent,571
-Northern Arizona,Big Sky,possessionTime,24049
-Northern Arizona,Big Sky,possessionTimeOpponent,22751
+Northern Arizona,Big Sky,passingTDs,23
+Northern Arizona,Big Sky,passingTDsOpponent,21
+Northern Arizona,Big Sky,penalties,82
+Northern Arizona,Big Sky,penaltiesOpponent,73
+Northern Arizona,Big Sky,penaltyYards,733
+Northern Arizona,Big Sky,penaltyYardsOpponent,646
+Northern Arizona,Big Sky,possessionTime,25790
+Northern Arizona,Big Sky,possessionTimeOpponent,24610
 Northern Arizona,Big Sky,puntReturns,14
 Northern Arizona,Big Sky,puntReturnsOpponent,12
 Northern Arizona,Big Sky,puntReturnTDs,0
 Northern Arizona,Big Sky,puntReturnTDsOpponent,0
 Northern Arizona,Big Sky,puntReturnYards,237
 Northern Arizona,Big Sky,puntReturnYardsOpponent,73
-Northern Arizona,Big Sky,rushingAttempts,435
-Northern Arizona,Big Sky,rushingAttemptsOpponent,431
-Northern Arizona,Big Sky,rushingTDs,31
-Northern Arizona,Big Sky,rushingTDsOpponent,22
-Northern Arizona,Big Sky,rushingYards,2242
-Northern Arizona,Big Sky,rushingYardsOpponent,2136
-Northern Arizona,Big Sky,sacks,23
-Northern Arizona,Big Sky,sacksOpponent,15
-Northern Arizona,Big Sky,tacklesForLoss,51
-Northern Arizona,Big Sky,tacklesForLossOpponent,57
-Northern Arizona,Big Sky,thirdDownConversions,64
-Northern Arizona,Big Sky,thirdDownConversionsOpponent,76
-Northern Arizona,Big Sky,thirdDowns,155
-Northern Arizona,Big Sky,thirdDownsOpponent,169
-Northern Arizona,Big Sky,totalYards,5540
-Northern Arizona,Big Sky,totalYardsOpponent,5276
+Northern Arizona,Big Sky,rushingAttempts,464
+Northern Arizona,Big Sky,rushingAttemptsOpponent,472
+Northern Arizona,Big Sky,rushingTDs,33
+Northern Arizona,Big Sky,rushingTDsOpponent,26
+Northern Arizona,Big Sky,rushingYards,2349
+Northern Arizona,Big Sky,rushingYardsOpponent,2329
+Northern Arizona,Big Sky,sacks,25
+Northern Arizona,Big Sky,sacksOpponent,18
+Northern Arizona,Big Sky,tacklesForLoss,60
+Northern Arizona,Big Sky,tacklesForLossOpponent,61
+Northern Arizona,Big Sky,thirdDownConversions,67
+Northern Arizona,Big Sky,thirdDownConversionsOpponent,83
+Northern Arizona,Big Sky,thirdDowns,165
+Northern Arizona,Big Sky,thirdDownsOpponent,180
+Northern Arizona,Big Sky,totalYards,5894
+Northern Arizona,Big Sky,totalYardsOpponent,5653
 Northern Arizona,Big Sky,turnovers,12
 Northern Arizona,Big Sky,turnoversOpponent,23
 Northern Colorado,Big Sky,firstDowns,251
@@ -13859,69 +13859,69 @@ Portland State,Big Sky,totalYards,4046
 Portland State,Big Sky,totalYardsOpponent,6030
 Portland State,Big Sky,turnovers,17
 Portland State,Big Sky,turnoversOpponent,17
-Prairie View A&M,SWAC,firstDowns,222
-Prairie View A&M,SWAC,firstDownsOpponent,241
-Prairie View A&M,SWAC,fourthDownConversions,9
+Prairie View A&M,SWAC,firstDowns,249
+Prairie View A&M,SWAC,firstDownsOpponent,262
+Prairie View A&M,SWAC,fourthDownConversions,11
 Prairie View A&M,SWAC,fourthDownConversionsOpponent,7
-Prairie View A&M,SWAC,fourthDowns,16
+Prairie View A&M,SWAC,fourthDowns,18
 Prairie View A&M,SWAC,fourthDownsOpponent,19
-Prairie View A&M,SWAC,fumblesLost,6
-Prairie View A&M,SWAC,fumblesLostOpponent,7
-Prairie View A&M,SWAC,fumblesRecovered,7
-Prairie View A&M,SWAC,fumblesRecoveredOpponent,6
-Prairie View A&M,SWAC,games,12
-Prairie View A&M,SWAC,interceptions,7
+Prairie View A&M,SWAC,fumblesLost,7
+Prairie View A&M,SWAC,fumblesLostOpponent,8
+Prairie View A&M,SWAC,fumblesRecovered,8
+Prairie View A&M,SWAC,fumblesRecoveredOpponent,7
+Prairie View A&M,SWAC,games,13
+Prairie View A&M,SWAC,interceptions,10
 Prairie View A&M,SWAC,interceptionsOpponent,8
 Prairie View A&M,SWAC,interceptionTDs,0
 Prairie View A&M,SWAC,interceptionTDsOpponent,1
 Prairie View A&M,SWAC,interceptionYards,68
-Prairie View A&M,SWAC,interceptionYardsOpponent,79
-Prairie View A&M,SWAC,kickReturns,29
-Prairie View A&M,SWAC,kickReturnsOpponent,35
+Prairie View A&M,SWAC,interceptionYardsOpponent,95
+Prairie View A&M,SWAC,kickReturns,32
+Prairie View A&M,SWAC,kickReturnsOpponent,37
 Prairie View A&M,SWAC,kickReturnTDs,1
 Prairie View A&M,SWAC,kickReturnTDsOpponent,0
-Prairie View A&M,SWAC,kickReturnYards,536
-Prairie View A&M,SWAC,kickReturnYardsOpponent,647
-Prairie View A&M,SWAC,netPassingYards,2270
-Prairie View A&M,SWAC,netPassingYardsOpponent,2579
-Prairie View A&M,SWAC,passAttempts,351
-Prairie View A&M,SWAC,passAttemptsOpponent,369
-Prairie View A&M,SWAC,passCompletions,238
-Prairie View A&M,SWAC,passCompletionsOpponent,206
+Prairie View A&M,SWAC,kickReturnYards,595
+Prairie View A&M,SWAC,kickReturnYardsOpponent,668
+Prairie View A&M,SWAC,netPassingYards,2548
+Prairie View A&M,SWAC,netPassingYardsOpponent,2782
+Prairie View A&M,SWAC,passAttempts,387
+Prairie View A&M,SWAC,passAttemptsOpponent,398
+Prairie View A&M,SWAC,passCompletions,264
+Prairie View A&M,SWAC,passCompletionsOpponent,224
 Prairie View A&M,SWAC,passesIntercepted,8
-Prairie View A&M,SWAC,passesInterceptedOpponent,7
-Prairie View A&M,SWAC,passingTDs,17
-Prairie View A&M,SWAC,passingTDsOpponent,22
-Prairie View A&M,SWAC,penalties,91
-Prairie View A&M,SWAC,penaltiesOpponent,93
-Prairie View A&M,SWAC,penaltyYards,841
-Prairie View A&M,SWAC,penaltyYardsOpponent,711
-Prairie View A&M,SWAC,possessionTime,21391
-Prairie View A&M,SWAC,possessionTimeOpponent,21686
-Prairie View A&M,SWAC,puntReturns,10
-Prairie View A&M,SWAC,puntReturnsOpponent,15
+Prairie View A&M,SWAC,passesInterceptedOpponent,10
+Prairie View A&M,SWAC,passingTDs,21
+Prairie View A&M,SWAC,passingTDsOpponent,27
+Prairie View A&M,SWAC,penalties,105
+Prairie View A&M,SWAC,penaltiesOpponent,101
+Prairie View A&M,SWAC,penaltyYards,974
+Prairie View A&M,SWAC,penaltyYardsOpponent,781
+Prairie View A&M,SWAC,possessionTime,23485
+Prairie View A&M,SWAC,possessionTimeOpponent,23192
+Prairie View A&M,SWAC,puntReturns,12
+Prairie View A&M,SWAC,puntReturnsOpponent,17
 Prairie View A&M,SWAC,puntReturnTDs,0
 Prairie View A&M,SWAC,puntReturnTDsOpponent,0
-Prairie View A&M,SWAC,puntReturnYards,177
-Prairie View A&M,SWAC,puntReturnYardsOpponent,50
-Prairie View A&M,SWAC,rushingAttempts,429
-Prairie View A&M,SWAC,rushingAttemptsOpponent,418
-Prairie View A&M,SWAC,rushingTDs,20
-Prairie View A&M,SWAC,rushingTDsOpponent,15
-Prairie View A&M,SWAC,rushingYards,1844
-Prairie View A&M,SWAC,rushingYardsOpponent,1778
+Prairie View A&M,SWAC,puntReturnYards,191
+Prairie View A&M,SWAC,puntReturnYardsOpponent,47
+Prairie View A&M,SWAC,rushingAttempts,477
+Prairie View A&M,SWAC,rushingAttemptsOpponent,453
+Prairie View A&M,SWAC,rushingTDs,23
+Prairie View A&M,SWAC,rushingTDsOpponent,18
+Prairie View A&M,SWAC,rushingYards,2160
+Prairie View A&M,SWAC,rushingYardsOpponent,2004
 Prairie View A&M,SWAC,sacks,18
 Prairie View A&M,SWAC,sacksOpponent,21
-Prairie View A&M,SWAC,tacklesForLoss,62
-Prairie View A&M,SWAC,tacklesForLossOpponent,86
-Prairie View A&M,SWAC,thirdDownConversions,71
-Prairie View A&M,SWAC,thirdDownConversionsOpponent,71
-Prairie View A&M,SWAC,thirdDowns,170
-Prairie View A&M,SWAC,thirdDownsOpponent,165
-Prairie View A&M,SWAC,totalYards,4114
-Prairie View A&M,SWAC,totalYardsOpponent,4357
-Prairie View A&M,SWAC,turnovers,13
-Prairie View A&M,SWAC,turnoversOpponent,15
+Prairie View A&M,SWAC,tacklesForLoss,66
+Prairie View A&M,SWAC,tacklesForLossOpponent,92
+Prairie View A&M,SWAC,thirdDownConversions,75
+Prairie View A&M,SWAC,thirdDownConversionsOpponent,76
+Prairie View A&M,SWAC,thirdDowns,182
+Prairie View A&M,SWAC,thirdDownsOpponent,177
+Prairie View A&M,SWAC,totalYards,4708
+Prairie View A&M,SWAC,totalYardsOpponent,4786
+Prairie View A&M,SWAC,turnovers,17
+Prairie View A&M,SWAC,turnoversOpponent,16
 Presbyterian,Pioneer,firstDowns,231
 Presbyterian,Pioneer,firstDownsOpponent,231
 Presbyterian,Pioneer,fourthDownConversions,13
@@ -14552,132 +14552,132 @@ South Carolina State,MEAC,totalYards,5210
 South Carolina State,MEAC,totalYardsOpponent,3154
 South Carolina State,MEAC,turnovers,12
 South Carolina State,MEAC,turnoversOpponent,17
-South Dakota,MVFC,firstDowns,235
-South Dakota,MVFC,firstDownsOpponent,247
+South Dakota,MVFC,firstDowns,259
+South Dakota,MVFC,firstDownsOpponent,269
 South Dakota,MVFC,fourthDownConversions,8
-South Dakota,MVFC,fourthDownConversionsOpponent,11
+South Dakota,MVFC,fourthDownConversionsOpponent,13
 South Dakota,MVFC,fourthDowns,9
-South Dakota,MVFC,fourthDownsOpponent,23
+South Dakota,MVFC,fourthDownsOpponent,26
 South Dakota,MVFC,fumblesLost,4
 South Dakota,MVFC,fumblesLostOpponent,10
 South Dakota,MVFC,fumblesRecovered,10
 South Dakota,MVFC,fumblesRecoveredOpponent,4
-South Dakota,MVFC,games,12
+South Dakota,MVFC,games,13
 South Dakota,MVFC,interceptions,7
 South Dakota,MVFC,interceptionsOpponent,6
 South Dakota,MVFC,interceptionTDs,0
 South Dakota,MVFC,interceptionTDsOpponent,0
 South Dakota,MVFC,interceptionYards,74
 South Dakota,MVFC,interceptionYardsOpponent,45
-South Dakota,MVFC,kickReturns,24
-South Dakota,MVFC,kickReturnsOpponent,29
+South Dakota,MVFC,kickReturns,25
+South Dakota,MVFC,kickReturnsOpponent,34
 South Dakota,MVFC,kickReturnTDs,0
 South Dakota,MVFC,kickReturnTDsOpponent,0
-South Dakota,MVFC,kickReturnYards,404
-South Dakota,MVFC,kickReturnYardsOpponent,545
-South Dakota,MVFC,netPassingYards,2735
-South Dakota,MVFC,netPassingYardsOpponent,2520
-South Dakota,MVFC,passAttempts,306
-South Dakota,MVFC,passAttemptsOpponent,407
-South Dakota,MVFC,passCompletions,203
-South Dakota,MVFC,passCompletionsOpponent,231
+South Dakota,MVFC,kickReturnYards,428
+South Dakota,MVFC,kickReturnYardsOpponent,656
+South Dakota,MVFC,netPassingYards,2919
+South Dakota,MVFC,netPassingYardsOpponent,2767
+South Dakota,MVFC,passAttempts,329
+South Dakota,MVFC,passAttemptsOpponent,437
+South Dakota,MVFC,passCompletions,219
+South Dakota,MVFC,passCompletionsOpponent,248
 South Dakota,MVFC,passesIntercepted,6
 South Dakota,MVFC,passesInterceptedOpponent,7
-South Dakota,MVFC,passingTDs,34
-South Dakota,MVFC,passingTDsOpponent,18
-South Dakota,MVFC,penalties,69
-South Dakota,MVFC,penaltiesOpponent,61
-South Dakota,MVFC,penaltyYards,656
-South Dakota,MVFC,penaltyYardsOpponent,533
-South Dakota,MVFC,possessionTime,21627
-South Dakota,MVFC,possessionTimeOpponent,21573
+South Dakota,MVFC,passingTDs,35
+South Dakota,MVFC,passingTDsOpponent,20
+South Dakota,MVFC,penalties,75
+South Dakota,MVFC,penaltiesOpponent,69
+South Dakota,MVFC,penaltyYards,731
+South Dakota,MVFC,penaltyYardsOpponent,583
+South Dakota,MVFC,possessionTime,23486
+South Dakota,MVFC,possessionTimeOpponent,23314
 South Dakota,MVFC,puntReturns,12
 South Dakota,MVFC,puntReturnsOpponent,13
 South Dakota,MVFC,puntReturnTDs,0
 South Dakota,MVFC,puntReturnTDsOpponent,0
 South Dakota,MVFC,puntReturnYards,55
 South Dakota,MVFC,puntReturnYardsOpponent,141
-South Dakota,MVFC,rushingAttempts,425
-South Dakota,MVFC,rushingAttemptsOpponent,425
-South Dakota,MVFC,rushingTDs,21
-South Dakota,MVFC,rushingTDsOpponent,17
-South Dakota,MVFC,rushingYards,1948
-South Dakota,MVFC,rushingYardsOpponent,1933
-South Dakota,MVFC,sacks,16
-South Dakota,MVFC,sacksOpponent,26
-South Dakota,MVFC,tacklesForLoss,45
-South Dakota,MVFC,tacklesForLossOpponent,75
-South Dakota,MVFC,thirdDownConversions,59
-South Dakota,MVFC,thirdDownConversionsOpponent,65
-South Dakota,MVFC,thirdDowns,141
-South Dakota,MVFC,thirdDownsOpponent,167
-South Dakota,MVFC,totalYards,4683
-South Dakota,MVFC,totalYardsOpponent,4453
+South Dakota,MVFC,rushingAttempts,466
+South Dakota,MVFC,rushingAttemptsOpponent,454
+South Dakota,MVFC,rushingTDs,25
+South Dakota,MVFC,rushingTDsOpponent,19
+South Dakota,MVFC,rushingYards,2141
+South Dakota,MVFC,rushingYardsOpponent,2040
+South Dakota,MVFC,sacks,19
+South Dakota,MVFC,sacksOpponent,28
+South Dakota,MVFC,tacklesForLoss,49
+South Dakota,MVFC,tacklesForLossOpponent,84
+South Dakota,MVFC,thirdDownConversions,66
+South Dakota,MVFC,thirdDownConversionsOpponent,68
+South Dakota,MVFC,thirdDowns,152
+South Dakota,MVFC,thirdDownsOpponent,177
+South Dakota,MVFC,totalYards,5060
+South Dakota,MVFC,totalYardsOpponent,4807
 South Dakota,MVFC,turnovers,11
 South Dakota,MVFC,turnoversOpponent,16
-South Dakota State,MVFC,firstDowns,307
-South Dakota State,MVFC,firstDownsOpponent,190
-South Dakota State,MVFC,fourthDownConversions,16
+South Dakota State,MVFC,firstDowns,327
+South Dakota State,MVFC,firstDownsOpponent,216
+South Dakota State,MVFC,fourthDownConversions,17
 South Dakota State,MVFC,fourthDownConversionsOpponent,10
-South Dakota State,MVFC,fourthDowns,20
-South Dakota State,MVFC,fourthDownsOpponent,24
+South Dakota State,MVFC,fourthDowns,21
+South Dakota State,MVFC,fourthDownsOpponent,26
 South Dakota State,MVFC,fumblesLost,5
-South Dakota State,MVFC,fumblesLostOpponent,10
-South Dakota State,MVFC,fumblesRecovered,10
+South Dakota State,MVFC,fumblesLostOpponent,11
+South Dakota State,MVFC,fumblesRecovered,11
 South Dakota State,MVFC,fumblesRecoveredOpponent,5
-South Dakota State,MVFC,games,12
+South Dakota State,MVFC,games,13
 South Dakota State,MVFC,interceptions,4
-South Dakota State,MVFC,interceptionsOpponent,3
+South Dakota State,MVFC,interceptionsOpponent,5
 South Dakota State,MVFC,interceptionTDs,1
 South Dakota State,MVFC,interceptionTDsOpponent,0
-South Dakota State,MVFC,interceptionYards,40
+South Dakota State,MVFC,interceptionYards,61
 South Dakota State,MVFC,interceptionYardsOpponent,24
-South Dakota State,MVFC,kickReturns,18
-South Dakota State,MVFC,kickReturnsOpponent,20
+South Dakota State,MVFC,kickReturns,20
+South Dakota State,MVFC,kickReturnsOpponent,23
 South Dakota State,MVFC,kickReturnTDs,0
 South Dakota State,MVFC,kickReturnTDsOpponent,0
-South Dakota State,MVFC,kickReturnYards,360
-South Dakota State,MVFC,kickReturnYardsOpponent,301
-South Dakota State,MVFC,netPassingYards,2829
-South Dakota State,MVFC,netPassingYardsOpponent,2259
-South Dakota State,MVFC,passAttempts,337
-South Dakota State,MVFC,passAttemptsOpponent,374
-South Dakota State,MVFC,passCompletions,196
-South Dakota State,MVFC,passCompletionsOpponent,219
-South Dakota State,MVFC,passesIntercepted,3
+South Dakota State,MVFC,kickReturnYards,404
+South Dakota State,MVFC,kickReturnYardsOpponent,342
+South Dakota State,MVFC,netPassingYards,3034
+South Dakota State,MVFC,netPassingYardsOpponent,2590
+South Dakota State,MVFC,passAttempts,361
+South Dakota State,MVFC,passAttemptsOpponent,423
+South Dakota State,MVFC,passCompletions,209
+South Dakota State,MVFC,passCompletionsOpponent,246
+South Dakota State,MVFC,passesIntercepted,5
 South Dakota State,MVFC,passesInterceptedOpponent,4
-South Dakota State,MVFC,passingTDs,20
-South Dakota State,MVFC,passingTDsOpponent,13
-South Dakota State,MVFC,penalties,81
-South Dakota State,MVFC,penaltiesOpponent,63
-South Dakota State,MVFC,penaltyYards,736
-South Dakota State,MVFC,penaltyYardsOpponent,515
-South Dakota State,MVFC,possessionTime,23017
-South Dakota State,MVFC,possessionTimeOpponent,20091
+South Dakota State,MVFC,passingTDs,22
+South Dakota State,MVFC,passingTDsOpponent,15
+South Dakota State,MVFC,penalties,86
+South Dakota State,MVFC,penaltiesOpponent,67
+South Dakota State,MVFC,penaltyYards,785
+South Dakota State,MVFC,penaltyYardsOpponent,559
+South Dakota State,MVFC,possessionTime,24671
+South Dakota State,MVFC,possessionTimeOpponent,22037
 South Dakota State,MVFC,puntReturns,22
 South Dakota State,MVFC,puntReturnsOpponent,10
 South Dakota State,MVFC,puntReturnTDs,1
 South Dakota State,MVFC,puntReturnTDsOpponent,0
 South Dakota State,MVFC,puntReturnYards,250
 South Dakota State,MVFC,puntReturnYardsOpponent,96
-South Dakota State,MVFC,rushingAttempts,495
-South Dakota State,MVFC,rushingAttemptsOpponent,373
-South Dakota State,MVFC,rushingTDs,38
-South Dakota State,MVFC,rushingTDsOpponent,11
-South Dakota State,MVFC,rushingYards,3040
-South Dakota State,MVFC,rushingYardsOpponent,1182
-South Dakota State,MVFC,sacks,23
-South Dakota State,MVFC,sacksOpponent,13
-South Dakota State,MVFC,tacklesForLoss,66
-South Dakota State,MVFC,tacklesForLossOpponent,34
-South Dakota State,MVFC,thirdDownConversions,64
-South Dakota State,MVFC,thirdDownConversionsOpponent,53
-South Dakota State,MVFC,thirdDowns,149
-South Dakota State,MVFC,thirdDownsOpponent,165
-South Dakota State,MVFC,totalYards,5869
-South Dakota State,MVFC,totalYardsOpponent,3441
+South Dakota State,MVFC,rushingAttempts,533
+South Dakota State,MVFC,rushingAttemptsOpponent,407
+South Dakota State,MVFC,rushingTDs,44
+South Dakota State,MVFC,rushingTDsOpponent,12
+South Dakota State,MVFC,rushingYards,3359
+South Dakota State,MVFC,rushingYardsOpponent,1277
+South Dakota State,MVFC,sacks,29
+South Dakota State,MVFC,sacksOpponent,14
+South Dakota State,MVFC,tacklesForLoss,74
+South Dakota State,MVFC,tacklesForLossOpponent,36
+South Dakota State,MVFC,thirdDownConversions,71
+South Dakota State,MVFC,thirdDownConversionsOpponent,59
+South Dakota State,MVFC,thirdDowns,162
+South Dakota State,MVFC,thirdDownsOpponent,178
+South Dakota State,MVFC,totalYards,6393
+South Dakota State,MVFC,totalYardsOpponent,3867
 South Dakota State,MVFC,turnovers,9
-South Dakota State,MVFC,turnoversOpponent,13
+South Dakota State,MVFC,turnoversOpponent,16
 Southeast Missouri State,OVC,firstDowns,234
 Southeast Missouri State,OVC,firstDownsOpponent,222
 Southeast Missouri State,OVC,fourthDownConversions,11
@@ -14930,69 +14930,69 @@ Southern Utah,Big Sky,totalYards,5151
 Southern Utah,Big Sky,totalYardsOpponent,5105
 Southern Utah,Big Sky,turnovers,15
 Southern Utah,Big Sky,turnoversOpponent,23
-Stephen F. Austin,Southland,firstDowns,281
-Stephen F. Austin,Southland,firstDownsOpponent,209
+Stephen F. Austin,Southland,firstDowns,307
+Stephen F. Austin,Southland,firstDownsOpponent,225
 Stephen F. Austin,Southland,fourthDownConversions,11
 Stephen F. Austin,Southland,fourthDownConversionsOpponent,11
 Stephen F. Austin,Southland,fourthDowns,16
-Stephen F. Austin,Southland,fourthDownsOpponent,27
+Stephen F. Austin,Southland,fourthDownsOpponent,28
 Stephen F. Austin,Southland,fumblesLost,12
-Stephen F. Austin,Southland,fumblesLostOpponent,6
-Stephen F. Austin,Southland,fumblesRecovered,6
+Stephen F. Austin,Southland,fumblesLostOpponent,7
+Stephen F. Austin,Southland,fumblesRecovered,7
 Stephen F. Austin,Southland,fumblesRecoveredOpponent,11
-Stephen F. Austin,Southland,games,12
+Stephen F. Austin,Southland,games,13
 Stephen F. Austin,Southland,interceptions,9
-Stephen F. Austin,Southland,interceptionsOpponent,15
+Stephen F. Austin,Southland,interceptionsOpponent,16
 Stephen F. Austin,Southland,interceptionTDs,3
 Stephen F. Austin,Southland,interceptionTDsOpponent,0
 Stephen F. Austin,Southland,interceptionYards,183
 Stephen F. Austin,Southland,interceptionYardsOpponent,93
-Stephen F. Austin,Southland,kickReturns,18
-Stephen F. Austin,Southland,kickReturnsOpponent,25
+Stephen F. Austin,Southland,kickReturns,20
+Stephen F. Austin,Southland,kickReturnsOpponent,26
 Stephen F. Austin,Southland,kickReturnTDs,0
 Stephen F. Austin,Southland,kickReturnTDsOpponent,0
-Stephen F. Austin,Southland,kickReturnYards,345
-Stephen F. Austin,Southland,kickReturnYardsOpponent,423
-Stephen F. Austin,Southland,netPassingYards,3312
-Stephen F. Austin,Southland,netPassingYardsOpponent,2591
-Stephen F. Austin,Southland,passAttempts,358
-Stephen F. Austin,Southland,passAttemptsOpponent,426
-Stephen F. Austin,Southland,passCompletions,244
-Stephen F. Austin,Southland,passCompletionsOpponent,217
-Stephen F. Austin,Southland,passesIntercepted,15
+Stephen F. Austin,Southland,kickReturnYards,382
+Stephen F. Austin,Southland,kickReturnYardsOpponent,424
+Stephen F. Austin,Southland,netPassingYards,3593
+Stephen F. Austin,Southland,netPassingYardsOpponent,2707
+Stephen F. Austin,Southland,passAttempts,386
+Stephen F. Austin,Southland,passAttemptsOpponent,452
+Stephen F. Austin,Southland,passCompletions,266
+Stephen F. Austin,Southland,passCompletionsOpponent,227
+Stephen F. Austin,Southland,passesIntercepted,16
 Stephen F. Austin,Southland,passesInterceptedOpponent,9
-Stephen F. Austin,Southland,passingTDs,35
-Stephen F. Austin,Southland,passingTDsOpponent,13
-Stephen F. Austin,Southland,penalties,89
-Stephen F. Austin,Southland,penaltiesOpponent,83
-Stephen F. Austin,Southland,penaltyYards,762
-Stephen F. Austin,Southland,penaltyYardsOpponent,777
-Stephen F. Austin,Southland,possessionTime,21978
-Stephen F. Austin,Southland,possessionTimeOpponent,21222
-Stephen F. Austin,Southland,puntReturns,26
+Stephen F. Austin,Southland,passingTDs,37
+Stephen F. Austin,Southland,passingTDsOpponent,14
+Stephen F. Austin,Southland,penalties,93
+Stephen F. Austin,Southland,penaltiesOpponent,87
+Stephen F. Austin,Southland,penaltyYards,804
+Stephen F. Austin,Southland,penaltyYardsOpponent,822
+Stephen F. Austin,Southland,possessionTime,23770
+Stephen F. Austin,Southland,possessionTimeOpponent,23030
+Stephen F. Austin,Southland,puntReturns,28
 Stephen F. Austin,Southland,puntReturnsOpponent,5
-Stephen F. Austin,Southland,puntReturnTDs,3
+Stephen F. Austin,Southland,puntReturnTDs,4
 Stephen F. Austin,Southland,puntReturnTDsOpponent,0
-Stephen F. Austin,Southland,puntReturnYards,341
+Stephen F. Austin,Southland,puntReturnYards,402
 Stephen F. Austin,Southland,puntReturnYardsOpponent,18
-Stephen F. Austin,Southland,rushingAttempts,455
-Stephen F. Austin,Southland,rushingAttemptsOpponent,392
-Stephen F. Austin,Southland,rushingTDs,26
+Stephen F. Austin,Southland,rushingAttempts,495
+Stephen F. Austin,Southland,rushingAttemptsOpponent,429
+Stephen F. Austin,Southland,rushingTDs,29
 Stephen F. Austin,Southland,rushingTDsOpponent,8
-Stephen F. Austin,Southland,rushingYards,2598
-Stephen F. Austin,Southland,rushingYardsOpponent,1211
-Stephen F. Austin,Southland,sacks,42
-Stephen F. Austin,Southland,sacksOpponent,15
-Stephen F. Austin,Southland,tacklesForLoss,99
-Stephen F. Austin,Southland,tacklesForLossOpponent,57
-Stephen F. Austin,Southland,thirdDownConversions,68
-Stephen F. Austin,Southland,thirdDownConversionsOpponent,46
-Stephen F. Austin,Southland,thirdDowns,149
-Stephen F. Austin,Southland,thirdDownsOpponent,177
-Stephen F. Austin,Southland,totalYards,5910
-Stephen F. Austin,Southland,totalYardsOpponent,3802
+Stephen F. Austin,Southland,rushingYards,2759
+Stephen F. Austin,Southland,rushingYardsOpponent,1376
+Stephen F. Austin,Southland,sacks,43
+Stephen F. Austin,Southland,sacksOpponent,16
+Stephen F. Austin,Southland,tacklesForLoss,105
+Stephen F. Austin,Southland,tacklesForLossOpponent,61
+Stephen F. Austin,Southland,thirdDownConversions,77
+Stephen F. Austin,Southland,thirdDownConversionsOpponent,49
+Stephen F. Austin,Southland,thirdDowns,163
+Stephen F. Austin,Southland,thirdDownsOpponent,190
+Stephen F. Austin,Southland,totalYards,6352
+Stephen F. Austin,Southland,totalYardsOpponent,4083
 Stephen F. Austin,Southland,turnovers,21
-Stephen F. Austin,Southland,turnoversOpponent,21
+Stephen F. Austin,Southland,turnoversOpponent,23
 Stetson,Pioneer,firstDowns,200
 Stetson,Pioneer,firstDownsOpponent,276
 Stetson,Pioneer,fourthDownConversions,10
@@ -15245,17 +15245,17 @@ St. Thomas (MN),Pioneer,totalYards,5061
 St. Thomas (MN),Pioneer,totalYardsOpponent,4260
 St. Thomas (MN),Pioneer,turnovers,18
 St. Thomas (MN),Pioneer,turnoversOpponent,23
-Tarleton State,UAC,firstDowns,278
-Tarleton State,UAC,firstDownsOpponent,259
+Tarleton State,UAC,firstDowns,307
+Tarleton State,UAC,firstDownsOpponent,279
 Tarleton State,UAC,fourthDownConversions,11
-Tarleton State,UAC,fourthDownConversionsOpponent,19
-Tarleton State,UAC,fourthDowns,21
-Tarleton State,UAC,fourthDownsOpponent,28
+Tarleton State,UAC,fourthDownConversionsOpponent,20
+Tarleton State,UAC,fourthDowns,22
+Tarleton State,UAC,fourthDownsOpponent,31
 Tarleton State,UAC,fumblesLost,4
 Tarleton State,UAC,fumblesLostOpponent,11
 Tarleton State,UAC,fumblesRecovered,11
 Tarleton State,UAC,fumblesRecoveredOpponent,3
-Tarleton State,UAC,games,12
+Tarleton State,UAC,games,13
 Tarleton State,UAC,interceptions,6
 Tarleton State,UAC,interceptionsOpponent,7
 Tarleton State,UAC,interceptionTDs,0
@@ -15263,49 +15263,49 @@ Tarleton State,UAC,interceptionTDsOpponent,0
 Tarleton State,UAC,interceptionYards,51
 Tarleton State,UAC,interceptionYardsOpponent,8
 Tarleton State,UAC,kickReturns,28
-Tarleton State,UAC,kickReturnsOpponent,33
+Tarleton State,UAC,kickReturnsOpponent,35
 Tarleton State,UAC,kickReturnTDs,1
 Tarleton State,UAC,kickReturnTDsOpponent,0
 Tarleton State,UAC,kickReturnYards,554
-Tarleton State,UAC,kickReturnYardsOpponent,531
-Tarleton State,UAC,netPassingYards,3501
-Tarleton State,UAC,netPassingYardsOpponent,3153
-Tarleton State,UAC,passAttempts,362
-Tarleton State,UAC,passAttemptsOpponent,430
-Tarleton State,UAC,passCompletions,231
-Tarleton State,UAC,passCompletionsOpponent,268
+Tarleton State,UAC,kickReturnYardsOpponent,553
+Tarleton State,UAC,netPassingYards,3739
+Tarleton State,UAC,netPassingYardsOpponent,3404
+Tarleton State,UAC,passAttempts,392
+Tarleton State,UAC,passAttemptsOpponent,477
+Tarleton State,UAC,passCompletions,246
+Tarleton State,UAC,passCompletionsOpponent,297
 Tarleton State,UAC,passesIntercepted,7
 Tarleton State,UAC,passesInterceptedOpponent,6
-Tarleton State,UAC,passingTDs,34
-Tarleton State,UAC,passingTDsOpponent,14
-Tarleton State,UAC,penalties,68
-Tarleton State,UAC,penaltiesOpponent,71
-Tarleton State,UAC,penaltyYards,658
-Tarleton State,UAC,penaltyYardsOpponent,598
-Tarleton State,UAC,possessionTime,19721
-Tarleton State,UAC,possessionTimeOpponent,23479
-Tarleton State,UAC,puntReturns,4
-Tarleton State,UAC,puntReturnsOpponent,6
-Tarleton State,UAC,puntReturnTDs,0
+Tarleton State,UAC,passingTDs,38
+Tarleton State,UAC,passingTDsOpponent,15
+Tarleton State,UAC,penalties,69
+Tarleton State,UAC,penaltiesOpponent,80
+Tarleton State,UAC,penaltyYards,666
+Tarleton State,UAC,penaltyYardsOpponent,697
+Tarleton State,UAC,possessionTime,21546
+Tarleton State,UAC,possessionTimeOpponent,25254
+Tarleton State,UAC,puntReturns,6
+Tarleton State,UAC,puntReturnsOpponent,8
+Tarleton State,UAC,puntReturnTDs,1
 Tarleton State,UAC,puntReturnTDsOpponent,0
-Tarleton State,UAC,puntReturnYards,26
-Tarleton State,UAC,puntReturnYardsOpponent,22
-Tarleton State,UAC,rushingAttempts,395
-Tarleton State,UAC,rushingAttemptsOpponent,424
-Tarleton State,UAC,rushingTDs,27
-Tarleton State,UAC,rushingTDsOpponent,19
-Tarleton State,UAC,rushingYards,2659
-Tarleton State,UAC,rushingYardsOpponent,1742
-Tarleton State,UAC,sacks,18
+Tarleton State,UAC,puntReturnYards,65
+Tarleton State,UAC,puntReturnYardsOpponent,38
+Tarleton State,UAC,rushingAttempts,436
+Tarleton State,UAC,rushingAttemptsOpponent,449
+Tarleton State,UAC,rushingTDs,29
+Tarleton State,UAC,rushingTDsOpponent,20
+Tarleton State,UAC,rushingYards,2856
+Tarleton State,UAC,rushingYardsOpponent,1820
+Tarleton State,UAC,sacks,20
 Tarleton State,UAC,sacksOpponent,14
-Tarleton State,UAC,tacklesForLoss,69
-Tarleton State,UAC,tacklesForLossOpponent,45
-Tarleton State,UAC,thirdDownConversions,60
-Tarleton State,UAC,thirdDownConversionsOpponent,66
-Tarleton State,UAC,thirdDowns,134
-Tarleton State,UAC,thirdDownsOpponent,174
-Tarleton State,UAC,totalYards,6160
-Tarleton State,UAC,totalYardsOpponent,4895
+Tarleton State,UAC,tacklesForLoss,75
+Tarleton State,UAC,tacklesForLossOpponent,46
+Tarleton State,UAC,thirdDownConversions,67
+Tarleton State,UAC,thirdDownConversionsOpponent,73
+Tarleton State,UAC,thirdDowns,145
+Tarleton State,UAC,thirdDownsOpponent,190
+Tarleton State,UAC,totalYards,6595
+Tarleton State,UAC,totalYardsOpponent,5224
 Tarleton State,UAC,turnovers,10
 Tarleton State,UAC,turnoversOpponent,18
 Tennessee State,OVC,firstDowns,194
@@ -15371,68 +15371,68 @@ Tennessee State,OVC,totalYards,3450
 Tennessee State,OVC,totalYardsOpponent,4642
 Tennessee State,OVC,turnovers,20
 Tennessee State,OVC,turnoversOpponent,16
-Tennessee Tech,Southern,firstDowns,274
-Tennessee Tech,Southern,firstDownsOpponent,236
+Tennessee Tech,Southern,firstDowns,303
+Tennessee Tech,Southern,firstDownsOpponent,258
 Tennessee Tech,Southern,fourthDownConversions,9
-Tennessee Tech,Southern,fourthDownConversionsOpponent,5
+Tennessee Tech,Southern,fourthDownConversionsOpponent,6
 Tennessee Tech,Southern,fourthDowns,16
-Tennessee Tech,Southern,fourthDownsOpponent,22
-Tennessee Tech,Southern,fumblesLost,8
+Tennessee Tech,Southern,fourthDownsOpponent,23
+Tennessee Tech,Southern,fumblesLost,9
 Tennessee Tech,Southern,fumblesLostOpponent,9
 Tennessee Tech,Southern,fumblesRecovered,9
-Tennessee Tech,Southern,fumblesRecoveredOpponent,7
-Tennessee Tech,Southern,games,13
-Tennessee Tech,Southern,interceptions,6
+Tennessee Tech,Southern,fumblesRecoveredOpponent,8
+Tennessee Tech,Southern,games,14
+Tennessee Tech,Southern,interceptions,7
 Tennessee Tech,Southern,interceptionsOpponent,9
 Tennessee Tech,Southern,interceptionTDs,1
 Tennessee Tech,Southern,interceptionTDsOpponent,1
 Tennessee Tech,Southern,interceptionYards,49
 Tennessee Tech,Southern,interceptionYardsOpponent,145
-Tennessee Tech,Southern,kickReturns,28
-Tennessee Tech,Southern,kickReturnsOpponent,25
+Tennessee Tech,Southern,kickReturns,30
+Tennessee Tech,Southern,kickReturnsOpponent,27
 Tennessee Tech,Southern,kickReturnTDs,1
 Tennessee Tech,Southern,kickReturnTDsOpponent,0
-Tennessee Tech,Southern,kickReturnYards,800
-Tennessee Tech,Southern,kickReturnYardsOpponent,468
-Tennessee Tech,Southern,netPassingYards,3543
-Tennessee Tech,Southern,netPassingYardsOpponent,1969
-Tennessee Tech,Southern,passAttempts,469
-Tennessee Tech,Southern,passAttemptsOpponent,340
-Tennessee Tech,Southern,passCompletions,322
-Tennessee Tech,Southern,passCompletionsOpponent,182
+Tennessee Tech,Southern,kickReturnYards,830
+Tennessee Tech,Southern,kickReturnYardsOpponent,495
+Tennessee Tech,Southern,netPassingYards,3889
+Tennessee Tech,Southern,netPassingYardsOpponent,2189
+Tennessee Tech,Southern,passAttempts,506
+Tennessee Tech,Southern,passAttemptsOpponent,366
+Tennessee Tech,Southern,passCompletions,350
+Tennessee Tech,Southern,passCompletionsOpponent,202
 Tennessee Tech,Southern,passesIntercepted,9
-Tennessee Tech,Southern,passesInterceptedOpponent,6
-Tennessee Tech,Southern,passingTDs,33
-Tennessee Tech,Southern,passingTDsOpponent,11
-Tennessee Tech,Southern,penalties,101
-Tennessee Tech,Southern,penaltiesOpponent,68
-Tennessee Tech,Southern,penaltyYards,981
-Tennessee Tech,Southern,penaltyYardsOpponent,581
-Tennessee Tech,Southern,possessionTime,26071
-Tennessee Tech,Southern,possessionTimeOpponent,20729
-Tennessee Tech,Southern,puntReturns,21
-Tennessee Tech,Southern,puntReturnsOpponent,16
+Tennessee Tech,Southern,passesInterceptedOpponent,7
+Tennessee Tech,Southern,passingTDs,38
+Tennessee Tech,Southern,passingTDsOpponent,14
+Tennessee Tech,Southern,penalties,106
+Tennessee Tech,Southern,penaltiesOpponent,78
+Tennessee Tech,Southern,penaltyYards,1036
+Tennessee Tech,Southern,penaltyYardsOpponent,680
+Tennessee Tech,Southern,possessionTime,27942
+Tennessee Tech,Southern,possessionTimeOpponent,22458
+Tennessee Tech,Southern,puntReturns,22
+Tennessee Tech,Southern,puntReturnsOpponent,17
 Tennessee Tech,Southern,puntReturnTDs,1
 Tennessee Tech,Southern,puntReturnTDsOpponent,0
-Tennessee Tech,Southern,puntReturnYards,293
-Tennessee Tech,Southern,puntReturnYardsOpponent,124
-Tennessee Tech,Southern,rushingAttempts,378
-Tennessee Tech,Southern,rushingAttemptsOpponent,447
+Tennessee Tech,Southern,puntReturnYards,301
+Tennessee Tech,Southern,puntReturnYardsOpponent,129
+Tennessee Tech,Southern,rushingAttempts,402
+Tennessee Tech,Southern,rushingAttemptsOpponent,479
 Tennessee Tech,Southern,rushingTDs,18
-Tennessee Tech,Southern,rushingTDsOpponent,20
-Tennessee Tech,Southern,rushingYards,1542
-Tennessee Tech,Southern,rushingYardsOpponent,2263
-Tennessee Tech,Southern,sacks,23
-Tennessee Tech,Southern,sacksOpponent,19
-Tennessee Tech,Southern,tacklesForLoss,65
-Tennessee Tech,Southern,tacklesForLossOpponent,63
-Tennessee Tech,Southern,thirdDownConversions,70
-Tennessee Tech,Southern,thirdDownConversionsOpponent,64
-Tennessee Tech,Southern,thirdDowns,154
-Tennessee Tech,Southern,thirdDownsOpponent,168
-Tennessee Tech,Southern,totalYards,5085
-Tennessee Tech,Southern,totalYardsOpponent,4232
-Tennessee Tech,Southern,turnovers,14
+Tennessee Tech,Southern,rushingTDsOpponent,22
+Tennessee Tech,Southern,rushingYards,1637
+Tennessee Tech,Southern,rushingYardsOpponent,2490
+Tennessee Tech,Southern,sacks,24
+Tennessee Tech,Southern,sacksOpponent,21
+Tennessee Tech,Southern,tacklesForLoss,70
+Tennessee Tech,Southern,tacklesForLossOpponent,67
+Tennessee Tech,Southern,thirdDownConversions,75
+Tennessee Tech,Southern,thirdDownConversionsOpponent,67
+Tennessee Tech,Southern,thirdDowns,161
+Tennessee Tech,Southern,thirdDownsOpponent,175
+Tennessee Tech,Southern,totalYards,5526
+Tennessee Tech,Southern,totalYardsOpponent,4679
+Tennessee Tech,Southern,turnovers,16
 Tennessee Tech,Southern,turnoversOpponent,18
 Texas Southern,SWAC,firstDowns,191
 Texas Southern,SWAC,firstDownsOpponent,243
@@ -16190,68 +16190,68 @@ Wagner,NEC,totalYards,3430
 Wagner,NEC,totalYardsOpponent,4170
 Wagner,NEC,turnovers,21
 Wagner,NEC,turnoversOpponent,15
-Weber State,Big Sky,firstDowns,284
-Weber State,Big Sky,firstDownsOpponent,300
+Weber State,Big Sky,firstDowns,310
+Weber State,Big Sky,firstDownsOpponent,320
 Weber State,Big Sky,fourthDownConversions,13
-Weber State,Big Sky,fourthDownConversionsOpponent,23
-Weber State,Big Sky,fourthDowns,24
-Weber State,Big Sky,fourthDownsOpponent,41
-Weber State,Big Sky,fumblesLost,9
+Weber State,Big Sky,fourthDownConversionsOpponent,24
+Weber State,Big Sky,fourthDowns,26
+Weber State,Big Sky,fourthDownsOpponent,42
+Weber State,Big Sky,fumblesLost,10
 Weber State,Big Sky,fumblesLostOpponent,7
 Weber State,Big Sky,fumblesRecovered,7
-Weber State,Big Sky,fumblesRecoveredOpponent,9
-Weber State,Big Sky,games,13
-Weber State,Big Sky,interceptions,16
+Weber State,Big Sky,fumblesRecoveredOpponent,10
+Weber State,Big Sky,games,14
+Weber State,Big Sky,interceptions,18
 Weber State,Big Sky,interceptionsOpponent,11
 Weber State,Big Sky,interceptionTDs,0
 Weber State,Big Sky,interceptionTDsOpponent,1
 Weber State,Big Sky,interceptionYards,304
-Weber State,Big Sky,interceptionYardsOpponent,197
-Weber State,Big Sky,kickReturns,22
-Weber State,Big Sky,kickReturnsOpponent,30
+Weber State,Big Sky,interceptionYardsOpponent,218
+Weber State,Big Sky,kickReturns,25
+Weber State,Big Sky,kickReturnsOpponent,32
 Weber State,Big Sky,kickReturnTDs,1
 Weber State,Big Sky,kickReturnTDsOpponent,1
-Weber State,Big Sky,kickReturnYards,650
-Weber State,Big Sky,kickReturnYardsOpponent,684
-Weber State,Big Sky,netPassingYards,3411
-Weber State,Big Sky,netPassingYardsOpponent,3246
-Weber State,Big Sky,passAttempts,462
-Weber State,Big Sky,passAttemptsOpponent,459
-Weber State,Big Sky,passCompletions,245
-Weber State,Big Sky,passCompletionsOpponent,267
+Weber State,Big Sky,kickReturnYards,691
+Weber State,Big Sky,kickReturnYardsOpponent,728
+Weber State,Big Sky,netPassingYards,3742
+Weber State,Big Sky,netPassingYardsOpponent,3451
+Weber State,Big Sky,passAttempts,511
+Weber State,Big Sky,passAttemptsOpponent,483
+Weber State,Big Sky,passCompletions,272
+Weber State,Big Sky,passCompletionsOpponent,280
 Weber State,Big Sky,passesIntercepted,11
-Weber State,Big Sky,passesInterceptedOpponent,16
-Weber State,Big Sky,passingTDs,32
-Weber State,Big Sky,passingTDsOpponent,26
-Weber State,Big Sky,penalties,58
-Weber State,Big Sky,penaltiesOpponent,63
-Weber State,Big Sky,penaltyYards,570
-Weber State,Big Sky,penaltyYardsOpponent,588
-Weber State,Big Sky,possessionTime,20831
-Weber State,Big Sky,possessionTimeOpponent,25969
+Weber State,Big Sky,passesInterceptedOpponent,18
+Weber State,Big Sky,passingTDs,34
+Weber State,Big Sky,passingTDsOpponent,28
+Weber State,Big Sky,penalties,62
+Weber State,Big Sky,penaltiesOpponent,68
+Weber State,Big Sky,penaltyYards,614
+Weber State,Big Sky,penaltyYardsOpponent,637
+Weber State,Big Sky,possessionTime,22777
+Weber State,Big Sky,possessionTimeOpponent,27623
 Weber State,Big Sky,puntReturns,21
 Weber State,Big Sky,puntReturnsOpponent,9
 Weber State,Big Sky,puntReturnTDs,2
 Weber State,Big Sky,puntReturnTDsOpponent,0
 Weber State,Big Sky,puntReturnYards,239
 Weber State,Big Sky,puntReturnYardsOpponent,106
-Weber State,Big Sky,rushingAttempts,424
-Weber State,Big Sky,rushingAttemptsOpponent,526
-Weber State,Big Sky,rushingTDs,23
-Weber State,Big Sky,rushingTDsOpponent,22
-Weber State,Big Sky,rushingYards,2273
-Weber State,Big Sky,rushingYardsOpponent,2454
-Weber State,Big Sky,sacks,29
-Weber State,Big Sky,sacksOpponent,20
-Weber State,Big Sky,tacklesForLoss,71
-Weber State,Big Sky,tacklesForLossOpponent,63
-Weber State,Big Sky,thirdDownConversions,71
-Weber State,Big Sky,thirdDownConversionsOpponent,78
-Weber State,Big Sky,thirdDowns,168
-Weber State,Big Sky,thirdDownsOpponent,198
-Weber State,Big Sky,totalYards,5684
-Weber State,Big Sky,totalYardsOpponent,5700
-Weber State,Big Sky,turnovers,25
+Weber State,Big Sky,rushingAttempts,458
+Weber State,Big Sky,rushingAttemptsOpponent,564
+Weber State,Big Sky,rushingTDs,24
+Weber State,Big Sky,rushingTDsOpponent,28
+Weber State,Big Sky,rushingYards,2368
+Weber State,Big Sky,rushingYardsOpponent,2773
+Weber State,Big Sky,sacks,30
+Weber State,Big Sky,sacksOpponent,26
+Weber State,Big Sky,tacklesForLoss,73
+Weber State,Big Sky,tacklesForLossOpponent,71
+Weber State,Big Sky,thirdDownConversions,77
+Weber State,Big Sky,thirdDownConversionsOpponent,85
+Weber State,Big Sky,thirdDowns,181
+Weber State,Big Sky,thirdDownsOpponent,211
+Weber State,Big Sky,totalYards,6110
+Weber State,Big Sky,totalYardsOpponent,6224
+Weber State,Big Sky,turnovers,28
 Weber State,Big Sky,turnoversOpponent,18
 Western Carolina,Southern,firstDowns,260
 Western Carolina,Southern,firstDownsOpponent,269
@@ -16694,66 +16694,66 @@ Yale,Ivy,totalYards,3908
 Yale,Ivy,totalYardsOpponent,2999
 Yale,Ivy,turnovers,11
 Yale,Ivy,turnoversOpponent,12
-Youngstown State,MVFC,firstDowns,274
-Youngstown State,MVFC,firstDownsOpponent,242
-Youngstown State,MVFC,fourthDownConversions,13
+Youngstown State,MVFC,firstDowns,296
+Youngstown State,MVFC,firstDownsOpponent,271
+Youngstown State,MVFC,fourthDownConversions,14
 Youngstown State,MVFC,fourthDownConversionsOpponent,12
-Youngstown State,MVFC,fourthDowns,18
+Youngstown State,MVFC,fourthDowns,19
 Youngstown State,MVFC,fourthDownsOpponent,18
 Youngstown State,MVFC,fumblesLost,2
-Youngstown State,MVFC,fumblesLostOpponent,4
-Youngstown State,MVFC,fumblesRecovered,4
+Youngstown State,MVFC,fumblesLostOpponent,5
+Youngstown State,MVFC,fumblesRecovered,5
 Youngstown State,MVFC,fumblesRecoveredOpponent,2
-Youngstown State,MVFC,games,11
+Youngstown State,MVFC,games,12
 Youngstown State,MVFC,interceptions,5
-Youngstown State,MVFC,interceptionsOpponent,7
+Youngstown State,MVFC,interceptionsOpponent,8
 Youngstown State,MVFC,interceptionTDs,0
 Youngstown State,MVFC,interceptionTDsOpponent,0
 Youngstown State,MVFC,interceptionYards,65
 Youngstown State,MVFC,interceptionYardsOpponent,11
-Youngstown State,MVFC,kickReturns,15
-Youngstown State,MVFC,kickReturnsOpponent,24
+Youngstown State,MVFC,kickReturns,17
+Youngstown State,MVFC,kickReturnsOpponent,26
 Youngstown State,MVFC,kickReturnTDs,1
 Youngstown State,MVFC,kickReturnTDsOpponent,0
-Youngstown State,MVFC,kickReturnYards,328
-Youngstown State,MVFC,kickReturnYardsOpponent,332
-Youngstown State,MVFC,netPassingYards,3093
-Youngstown State,MVFC,netPassingYardsOpponent,2503
-Youngstown State,MVFC,passAttempts,338
-Youngstown State,MVFC,passAttemptsOpponent,338
-Youngstown State,MVFC,passCompletions,249
-Youngstown State,MVFC,passCompletionsOpponent,198
-Youngstown State,MVFC,passesIntercepted,7
+Youngstown State,MVFC,kickReturnYards,355
+Youngstown State,MVFC,kickReturnYardsOpponent,362
+Youngstown State,MVFC,netPassingYards,3313
+Youngstown State,MVFC,netPassingYardsOpponent,2849
+Youngstown State,MVFC,passAttempts,364
+Youngstown State,MVFC,passAttemptsOpponent,375
+Youngstown State,MVFC,passCompletions,269
+Youngstown State,MVFC,passCompletionsOpponent,226
+Youngstown State,MVFC,passesIntercepted,8
 Youngstown State,MVFC,passesInterceptedOpponent,5
-Youngstown State,MVFC,passingTDs,29
-Youngstown State,MVFC,passingTDsOpponent,17
-Youngstown State,MVFC,penalties,71
-Youngstown State,MVFC,penaltiesOpponent,72
-Youngstown State,MVFC,penaltyYards,698
-Youngstown State,MVFC,penaltyYardsOpponent,608
-Youngstown State,MVFC,possessionTime,19986
-Youngstown State,MVFC,possessionTimeOpponent,19614
-Youngstown State,MVFC,puntReturns,10
-Youngstown State,MVFC,puntReturnsOpponent,13
+Youngstown State,MVFC,passingTDs,32
+Youngstown State,MVFC,passingTDsOpponent,22
+Youngstown State,MVFC,penalties,81
+Youngstown State,MVFC,penaltiesOpponent,77
+Youngstown State,MVFC,penaltyYards,797
+Youngstown State,MVFC,penaltyYardsOpponent,663
+Youngstown State,MVFC,possessionTime,21715
+Youngstown State,MVFC,possessionTimeOpponent,21485
+Youngstown State,MVFC,puntReturns,11
+Youngstown State,MVFC,puntReturnsOpponent,14
 Youngstown State,MVFC,puntReturnTDs,0
 Youngstown State,MVFC,puntReturnTDsOpponent,0
-Youngstown State,MVFC,puntReturnYards,94
-Youngstown State,MVFC,puntReturnYardsOpponent,81
-Youngstown State,MVFC,rushingAttempts,387
-Youngstown State,MVFC,rushingAttemptsOpponent,368
-Youngstown State,MVFC,rushingTDs,30
+Youngstown State,MVFC,puntReturnYards,99
+Youngstown State,MVFC,puntReturnYardsOpponent,89
+Youngstown State,MVFC,rushingAttempts,419
+Youngstown State,MVFC,rushingAttemptsOpponent,392
+Youngstown State,MVFC,rushingTDs,32
 Youngstown State,MVFC,rushingTDsOpponent,20
-Youngstown State,MVFC,rushingYards,2088
-Youngstown State,MVFC,rushingYardsOpponent,1668
-Youngstown State,MVFC,sacks,19
-Youngstown State,MVFC,sacksOpponent,13
-Youngstown State,MVFC,tacklesForLoss,58
-Youngstown State,MVFC,tacklesForLossOpponent,34
-Youngstown State,MVFC,thirdDownConversions,70
-Youngstown State,MVFC,thirdDownConversionsOpponent,54
-Youngstown State,MVFC,thirdDowns,124
-Youngstown State,MVFC,thirdDownsOpponent,135
-Youngstown State,MVFC,totalYards,5181
-Youngstown State,MVFC,totalYardsOpponent,4171
+Youngstown State,MVFC,rushingYards,2315
+Youngstown State,MVFC,rushingYardsOpponent,1763
+Youngstown State,MVFC,sacks,21
+Youngstown State,MVFC,sacksOpponent,14
+Youngstown State,MVFC,tacklesForLoss,62
+Youngstown State,MVFC,tacklesForLossOpponent,39
+Youngstown State,MVFC,thirdDownConversions,73
+Youngstown State,MVFC,thirdDownConversionsOpponent,59
+Youngstown State,MVFC,thirdDowns,131
+Youngstown State,MVFC,thirdDownsOpponent,142
+Youngstown State,MVFC,totalYards,5628
+Youngstown State,MVFC,totalYardsOpponent,4612
 Youngstown State,MVFC,turnovers,7
-Youngstown State,MVFC,turnoversOpponent,11
+Youngstown State,MVFC,turnoversOpponent,13

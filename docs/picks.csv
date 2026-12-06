@@ -3924,4 +3924,4 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,Lehigh,Stephen F. Austin,moneyline,moneyline_dog,PASS,D,Lehigh,770.0,consensus,2026-12-05T17:15:50.393686+00:00,loss,2026-12-06T17:12:21.344958+00:00,770.0,2026-12-05T17:15:50.393686+00:00
 2026,15,Navy,Army,spread,model_gap_late,AVOID,D,Army,-1.0,consensus,2026-12-06T17:12:21.344958+00:00,,,-1.0,2026-12-06T17:12:21.344958+00:00
 2026,15,Navy,Army,moneyline,moneyline_fav,AVOID,D,Army,-122.0,consensus,2026-12-06T17:12:21.344958+00:00,,,-122.0,2026-12-06T17:12:21.344958+00:00
-2026,15,Navy,Army,total,total_model,AVOID,D,over,38.5,consensus,2026-12-06T17:12:21.344958+00:00,,,38.5,2026-12-06T17:12:21.344958+00:00
+2026,15,Navy,Army,total,total_model,AVOID,D,over,38.5,consensus,2026-12-06T17:12:21.344958+00:00,,,38.0,2026-12-06T21:39:14.549640+00:00
