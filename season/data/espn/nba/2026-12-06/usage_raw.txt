@@ -1,0 +1,15 @@
+ESPN box scores 2026-27 totals, built Dec 06 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+CLE|0.088,0.122,0.089,0.076|Evan Mobley(12g),Norchad Omier(7g)
+DEN|0.017,0.030,0.013,0.032|Spencer Jones(11g)
+HOU|0.000,0.000,0.000,0.000|
+LAC|0.007,0.016,0.004,0.000|Yanic Konan Niederhauser(5g)
+LAL|0.000,0.000,0.000,0.000|
+MIL|0.118,0.157,0.182,0.127|Myles Turner(19g),Kasparas Jakucionis(18g)
+MIN|0.193,0.117,0.224,0.280|LaMelo Ball(19g),Anthony Edwards(4g),Jaylen Clark(12g)
+NYK|0.027,0.020,0.008,0.019|Jordan Clarkson(13g)
+OKC|0.049,0.080,0.061,0.059|Chet Holmgren(3g),Jalen Williams(3g),Cason Wallace(3g),Jaylin Williams(9g)
+ORL|0.023,0.015,0.028,0.010|Paolo Banchero(2g)
+PHX|0.000,0.000,0.000,0.000|
+SAC|0.146,0.070,0.081,0.170|Zach LaVine(16g)
+UTA|0.177,0.155,0.130,0.279|Lauri Markkanen(8g),Jaren Jackson Jr.(4g),Svi Mykhailiuk(20g),Josh Green(20g)
+WAS|0.012,0.032,0.009,0.008|Justin Champagnie(4g)
