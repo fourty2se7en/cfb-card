@@ -5028,3 +5028,11 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-06T01:13:00Z,close,ncaam,event_odds,200,4,16098
 2026-12-06T01:13:00Z,close,fbs,odds,200,3,16095
 2026-12-06T01:43:00Z,close,ncaam,odds,200,3,16092
+2026-12-06T02:13:00Z,close,nba,odds,200,3,16089
+2026-12-06T02:13:00Z,close,nba,event_odds,200,7,16082
+2026-12-06T02:13:00Z,close,nhl,odds,200,3,16079
+2026-12-06T02:13:00Z,close,nhl,event_odds,200,6,16073
+2026-12-06T02:13:00Z,close,nhl,event_odds,200,6,16067
+2026-12-06T02:13:00Z,close,ncaam,odds,200,3,16064
+2026-12-06T02:13:00Z,close,ncaam,event_odds,200,4,16060
+2026-12-06T02:13:00Z,close,ncaam,event_odds,200,4,16056
