@@ -112,7 +112,14 @@ for ln in (D/'weather.txt').read_text().splitlines():
 # Nov 29 (Trina): weather comes from the repo pull (season/espn_pull.py weather, Open-Meteo at kickoff) for every outdoor game in the
 # next 3 days; a hand-made weather.txt line still wins. Effective wind = max(sustained, 60% of the top gust).
 import glob as _g, gzip as _gz, json as _js
-for _f in sorted(_g.glob(os.environ.get('NFL_WX_GLOB', str(D.parents[2] / 'season' / 'data' / 'espn' / 'nfl' / '*' / 'weather.json.gz'))))[-4:]:
+# Dec 6 fix: runs work from a copy of this folder, so find the repo by REPO env, the parent folders, or /home/claude/cfb-card.
+_repo = next((p for p in [os.environ.get('REPO'), str(D.parents[2]), '/home/claude/cfb-card'] if p and (pathlib.Path(p) / 'season' / 'data' / 'espn' / 'nfl').exists()), str(D.parents[2]))
+import datetime as _dt
+_today = os.environ.get('TODAY') or _dt.datetime.utcnow().strftime('%Y-%m-%d')   # the game day file wins: read today first, then the next 3 days
+_wxf = [f for f in sorted(_g.glob(os.environ.get('NFL_WX_GLOB', str(pathlib.Path(_repo) / 'season' / 'data' / 'espn' / 'nfl' / '*' / 'weather.json.gz'))))
+        if _today <= pathlib.Path(f).parent.name][:4]
+if not _wxf: print('WARNING: no repo weather files found; outdoor games get no weather adjustment')
+for _f in _wxf:
     for _r in _js.load(_gz.open(_f)).values():
         if _r.get('indoor') or _r.get('error') or _r.get('temp_f') is None or _r['home'] in WX: continue
         WX[_r['home']] = dict(t=_r['temp_f'], w=max(_r.get('wind_mph') or 0, 0.6*(_r.get('gust_mph') or 0)), p=_r.get('rain_pct') or 0)
