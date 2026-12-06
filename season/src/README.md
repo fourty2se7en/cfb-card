@@ -23,3 +23,7 @@ The nightly GitHub step (`season/loop.py` grade step) now does the grading and t
 Skipped (over 2 MB, data dumps): FBS `src/bt/games_2022.json`, `games_2023.json`, `games_2024.json`, `games_2025.json`
 (3.0 to 3.2 MB each, CFBD game rows for the FBS backtest; read them from the FBS artifact when a backtest needs them).
 FBS `src/hist/qbu15_school.json.txt` is listed in the artifact but not published (read failed).
+
+
+## NFL QBs tab (A108, Dec 6)
+Every NFL run, after the game docs are written: `python3 season/qb_tab.py /tmp/hub <today> <publish_dir>` writes qb/nfl.json (starting QBs, last 10 games of passing and rushing yards, today's lines from player_pass_yds and player_rush_yds). Add qb/nfl.json to the Season Cards publish. Page code: season/page/qb_box.js (already in the live index.html; season/page/qb_patch.py rebuilds it into a clean index if needed).

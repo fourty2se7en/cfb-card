@@ -24,8 +24,9 @@ def num(x):
     except Exception: return None
 
 
-# 1. passing logs from every saved box score (final games only)
+# 1. passing logs from every saved box score (final games only); rushing yards per player per game too
 logs = {}   # norm name -> list of games
+rush = {}   # (norm name, espn game id) -> (rushing yards, carries)
 seen = set()
 for f in sorted(glob.glob(f'{REPO}/season/data/espn/nfl/*/boxscores.json.gz')):
     for gid, g in json.load(gzip.open(f)).items():
@@ -37,6 +38,11 @@ for f in sorted(glob.glob(f'{REPO}/season/data/espn/nfl/*/boxscores.json.gz')):
             me = ALIAS.get(tp['team']['abbreviation'], tp['team']['abbreviation'])
             opp = next((t for t in teams if t != me), '')
             for sg in tp['statistics']:
+                if sg['name'] == 'rushing':
+                    for a in sg['athletes']:
+                        st = dict(zip(sg['keys'], a['stats']))
+                        rush[(norm(a['athlete']['displayName']), gid)] = (int(num(st.get('rushingYards')) or 0), int(num(st.get('rushingAttempts')) or 0))
+                    continue
                 if sg['name'] != 'passing': continue
                 k = sg['keys']
                 for a in sg['athletes']:
@@ -57,19 +63,19 @@ lines = {}
 for f in sorted(glob.glob(f'{REPO}/odds/data/nfl/*/props*.csv.gz')):
     rows = {}
     for x in csv.DictReader(gzip.open(f, 'rt')):
-        if x.get('market') != 'player_pass_yds' or x.get('outcome') != 'Over': continue
+        if x.get('market') not in ('player_pass_yds', 'player_rush_yds') or x.get('outcome') != 'Over': continue
         p = num(x.get('point'))
         if p is None: continue
         com = x.get('commence') or ''
         try: gday = (dt.datetime.fromisoformat(com.replace('Z', '+00:00')) - dt.timedelta(hours=7)).date().isoformat()
         except Exception: continue
-        rows.setdefault((norm(x['player']), gday), []).append(p)
+        rows.setdefault((x['market'], norm(x['player']), gday), []).append(p)
     for k, v in rows.items(): lines[k] = (statistics.median(v), f.split('/')[-2] + ' ' + os.path.basename(f).split('.')[0], len(v))
 
 
-def line_for(name, day):
+def line_for(name, day, mk='player_pass_yds'):
     """The latest read's median for that game day (reads from the game day or the days before)."""
-    return lines.get((norm(name), day))
+    return lines.get((mk, norm(name), day))
 
 
 # 3. today's starters
@@ -90,10 +96,13 @@ for f in sorted(glob.glob(f'{HUB}/sports/nfl/games/*.json')):
         ln = line_for(nm, gd)
         games = []
         for g in lg:
-            pl = line_for(nm, g['d'])
+            pl = line_for(nm, g['d']); rl = line_for(nm, g['d'], 'player_rush_yds'); ru = rush.get((norm(nm), g['gid']), (0, 0))
             games.append({**{k: g[k] for k in ('d', 'opp', 'yds', 'ca', 'td', 'int')},
-                          'line': pl[0] if pl else None})
-        gm['qbs'].append({'side': side, 'team': gm[side], 'name': nm, 'depth': qb.get('depth') or qb.get('role'),
+                          'line': pl[0] if pl else None, 'ryds': ru[0], 'car': ru[1], 'rline': rl[0] if rl else None})
+        rn = line_for(nm, gd, 'player_rush_yds')
+        gm['qbs'].append({'rline': rn[0] if rn else None,
+                          'rline_src': f'Odds API median of {rn[2]} books ({rn[1]})' if rn else 'No rushing yards line posted yet',
+                          'side': side, 'team': gm[side], 'name': nm, 'depth': qb.get('depth') or qb.get('role'),
                           'status': qb.get('status'), 'line': ln[0] if ln else None,
                           'line_src': f'Odds API median of {ln[2]} books ({ln[1]})' if ln else 'No passing yards line posted yet',
                           'games': games})
