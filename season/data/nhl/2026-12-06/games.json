@@ -1,0 +1,50 @@
+[
+ {
+  "id": 2026020476,
+  "away": "SJS",
+  "home": "PIT",
+  "start": "2026-12-06T20:00:00Z",
+  "venue": "PPG Paints Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020477,
+  "away": "NSH",
+  "home": "STL",
+  "start": "2026-12-06T22:00:00Z",
+  "venue": "Enterprise Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020478,
+  "away": "OTT",
+  "home": "MTL",
+  "start": "2026-12-07T00:00:00Z",
+  "venue": "Centre Bell",
+  "neutral": false
+ },
+ {
+  "id": 2026020479,
+  "away": "EDM",
+  "home": "CHI",
+  "start": "2026-12-07T00:00:00Z",
+  "venue": "United Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020480,
+  "away": "WPG",
+  "home": "ANA",
+  "start": "2026-12-07T01:00:00Z",
+  "venue": "Honda Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020481,
+  "away": "BUF",
+  "home": "SEA",
+  "start": "2026-12-07T01:00:00Z",
+  "venue": "Climate Pledge Arena",
+  "neutral": false
+ }
+]
