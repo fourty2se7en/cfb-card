@@ -3870,12 +3870,12 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,Wake Forest,Miami,spread,model_gap_late,AVOID,D,Wake Forest,2.5,consensus,2026-11-29T16:58:10.921695+00:00,win,2026-12-05T22:25:34.011592+00:00,3.0,2026-12-03T17:24:06.270287+00:00
 2026,14,Wake Forest,Miami,moneyline,moneyline_dog,PASS,C,Wake Forest,119.0,consensus,2026-11-29T16:58:10.921695+00:00,win,2026-12-05T22:25:34.011592+00:00,137.0,2026-12-05T22:25:34.011592+00:00
 2026,14,Wake Forest,Miami,total,total_model,AVOID,D,over,56.5,consensus,2026-11-29T16:58:10.921695+00:00,win,2026-12-05T22:25:34.011592+00:00,57.0,2026-12-03T17:24:06.270287+00:00
-2026,14,Texas,Georgia,spread,model_gap_late,AVOID,D,Texas,9.5,consensus,2026-11-29T16:58:10.921695+00:00,,,9.0,2026-12-02T05:50:14.050779+00:00
-2026,14,Texas,Georgia,moneyline,moneyline_dog,PASS,D,Texas,270.0,consensus,2026-11-29T16:58:10.921695+00:00,,,265.0,2026-12-05T22:25:34.011592+00:00
-2026,14,Texas,Georgia,total,total_model,AVOID,D,over,44.5,consensus,2026-11-29T16:58:10.921695+00:00,,,44.2,2026-12-05T22:25:34.011592+00:00
-2026,14,North Texas,UTSA,spread,model_gap_late,AVOID,D,North Texas,7.5,consensus,2026-11-29T16:58:10.921695+00:00,,,4.2,2026-12-05T22:25:34.011592+00:00
-2026,14,North Texas,UTSA,moneyline,moneyline_dog,PASS,D,North Texas,230.0,consensus,2026-11-29T16:58:10.921695+00:00,,,207.0,2026-12-05T17:15:50.393686+00:00
-2026,14,North Texas,UTSA,total,total_model,AVOID,D,over,53.5,consensus,2026-11-29T16:58:10.921695+00:00,,,58.2,2026-12-05T22:25:34.011592+00:00
+2026,14,Texas,Georgia,spread,model_gap_late,AVOID,D,Texas,9.5,consensus,2026-11-29T16:58:10.921695+00:00,loss,2026-12-06T17:12:21.344958+00:00,9.0,2026-12-02T05:50:14.050779+00:00
+2026,14,Texas,Georgia,moneyline,moneyline_dog,PASS,D,Texas,270.0,consensus,2026-11-29T16:58:10.921695+00:00,loss,2026-12-06T17:12:21.344958+00:00,265.0,2026-12-05T22:25:34.011592+00:00
+2026,14,Texas,Georgia,total,total_model,AVOID,D,over,44.5,consensus,2026-11-29T16:58:10.921695+00:00,win,2026-12-06T17:12:21.344958+00:00,44.2,2026-12-05T22:25:34.011592+00:00
+2026,14,North Texas,UTSA,spread,model_gap_late,AVOID,D,North Texas,7.5,consensus,2026-11-29T16:58:10.921695+00:00,win,2026-12-06T17:12:21.344958+00:00,4.2,2026-12-05T22:25:34.011592+00:00
+2026,14,North Texas,UTSA,moneyline,moneyline_dog,PASS,D,North Texas,230.0,consensus,2026-11-29T16:58:10.921695+00:00,loss,2026-12-06T17:12:21.344958+00:00,207.0,2026-12-05T17:15:50.393686+00:00
+2026,14,North Texas,UTSA,total,total_model,AVOID,D,over,53.5,consensus,2026-11-29T16:58:10.921695+00:00,win,2026-12-06T17:12:21.344958+00:00,58.2,2026-12-05T22:25:34.011592+00:00
 2026,14,Louisiana Tech,Georgia Southern,spread,model_gap_late,AVOID,D,Georgia Southern,-3.2,consensus,2026-11-29T21:35:17.562963+00:00,win,2026-12-05T17:15:50.393686+00:00,-3.5,2026-12-04T22:40:00.147116+00:00
 2026,14,Louisiana Tech,Georgia Southern,moneyline,moneyline_fav,AVOID,D,Georgia Southern,-166.0,consensus,2026-11-29T21:35:17.562963+00:00,win,2026-12-05T17:15:50.393686+00:00,-170.0,2026-12-04T17:03:14.792775+00:00
 2026,14,Louisiana Tech,Georgia Southern,total,total_model,AVOID,D,over,51.5,consensus,2026-11-29T21:35:17.562963+00:00,win,2026-12-05T17:15:50.393686+00:00,50.5,2026-12-04T17:03:14.792775+00:00
@@ -3894,31 +3894,34 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,Tennessee Tech,Youngstown State,spread,model_gap_late,AVOID,D,Tennessee Tech,11.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-05T22:25:34.011592+00:00,12.5,2026-12-05T17:15:50.393686+00:00
 2026,14,Tennessee Tech,Youngstown State,moneyline,moneyline_dog,PASS,D,Tennessee Tech,327.0,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-05T22:25:34.011592+00:00,334.0,2026-12-05T17:15:50.393686+00:00
 2026,14,Tennessee Tech,Youngstown State,total,total_model,AVOID,D,over,62.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-05T22:25:34.011592+00:00,62.5,2026-12-02T05:50:14.050779+00:00
-2026,14,Lehigh,Stephen F. Austin,spread,model_gap_late,AVOID,D,Stephen F. Austin,-16.5,consensus,2026-12-02T05:50:14.050779+00:00,,,-17.5,2026-12-04T22:40:00.147116+00:00
-2026,14,Lehigh,Stephen F. Austin,moneyline,moneyline_fav,AVOID,D,Stephen F. Austin,-800.0,consensus,2026-12-02T05:50:14.050779+00:00,,,-800.0,2026-12-02T05:50:14.050779+00:00
-2026,14,Lehigh,Stephen F. Austin,total,total_model,AVOID,D,over,51.5,consensus,2026-12-02T05:50:14.050779+00:00,,,50.5,2026-12-03T10:18:25.312132+00:00
-2026,14,Alabama A&M,Prairie View A&M,spread,model_gap_late,AVOID,D,Prairie View A&M,-1.5,consensus,2026-12-02T05:50:14.050779+00:00,,,-1.5,2026-12-05T22:25:34.011592+00:00
-2026,14,Alabama A&M,Prairie View A&M,total,total_model,AVOID,D,over,50.5,consensus,2026-12-02T05:50:14.050779+00:00,,,50.5,2026-12-05T22:25:34.011592+00:00
+2026,14,Lehigh,Stephen F. Austin,spread,model_gap_late,AVOID,D,Stephen F. Austin,-16.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-06T17:12:21.344958+00:00,-17.5,2026-12-04T22:40:00.147116+00:00
+2026,14,Lehigh,Stephen F. Austin,moneyline,moneyline_fav,AVOID,D,Stephen F. Austin,-800.0,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-06T17:12:21.344958+00:00,-800.0,2026-12-02T05:50:14.050779+00:00
+2026,14,Lehigh,Stephen F. Austin,total,total_model,AVOID,D,over,51.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-06T17:12:21.344958+00:00,50.5,2026-12-03T10:18:25.312132+00:00
+2026,14,Alabama A&M,Prairie View A&M,spread,model_gap_late,AVOID,D,Prairie View A&M,-1.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-06T17:12:21.344958+00:00,-1.5,2026-12-05T22:25:34.011592+00:00
+2026,14,Alabama A&M,Prairie View A&M,total,total_model,AVOID,D,over,50.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-06T17:12:21.344958+00:00,50.5,2026-12-05T22:25:34.011592+00:00
 2026,14,Austin Peay,Lamar,spread,model_gap_late,AVOID,D,Lamar,1.5,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-05T22:25:34.011592+00:00,1.5,2026-12-05T22:25:34.011592+00:00
 2026,14,Austin Peay,Lamar,total,total_model,AVOID,D,over,55.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-05T22:25:34.011592+00:00,56.5,2026-12-05T22:25:34.011592+00:00
-2026,14,Weber State,South Dakota State,spread,model_gap_late,AVOID,D,Weber State,20.5,consensus,2026-12-02T05:50:14.050779+00:00,,,20.5,2026-12-05T17:15:50.393686+00:00
-2026,14,Weber State,South Dakota State,moneyline,moneyline_dog,PASS,D,Weber State,770.0,consensus,2026-12-02T05:50:14.050779+00:00,,,800.0,2026-12-05T17:15:50.393686+00:00
-2026,14,Weber State,South Dakota State,total,total_model,AVOID,D,under,59.5,consensus,2026-12-02T05:50:14.050779+00:00,,,61.5,2026-12-05T17:15:50.393686+00:00
-2026,14,Harvard,Montana State,spread,model_gap_late,AVOID,D,Harvard,18.5,consensus,2026-12-02T05:50:14.050779+00:00,,,20.5,2026-12-05T22:25:34.011592+00:00
-2026,14,Harvard,Montana State,moneyline,moneyline_dog,PASS,D,Harvard,600.0,consensus,2026-12-02T05:50:14.050779+00:00,,,910.0,2026-12-05T17:15:50.393686+00:00
-2026,14,Harvard,Montana State,total,total_model,AVOID,D,under,56.5,consensus,2026-12-02T05:50:14.050779+00:00,,,55.5,2026-12-04T22:40:00.147116+00:00
-2026,14,Montana,Tarleton State,spread,model_gap_late,AVOID,D,Tarleton State,-6.5,consensus,2026-12-02T05:50:14.050779+00:00,,,-7.0,2026-12-05T22:25:34.011592+00:00
-2026,14,Montana,Tarleton State,moneyline,moneyline_dog,PASS,D,Montana,181.0,consensus,2026-12-02T05:50:14.050779+00:00,,,203.0,2026-12-05T22:25:34.011592+00:00
-2026,14,Montana,Tarleton State,total,total_model,AVOID,D,over,67.5,consensus,2026-12-02T05:50:14.050779+00:00,,,67.5,2026-12-02T05:50:14.050779+00:00
-2026,14,Northern Arizona,South Dakota,spread,model_gap_late,AVOID,D,Northern Arizona,9.5,consensus,2026-12-02T05:50:14.050779+00:00,,,7.5,2026-12-03T17:24:06.270287+00:00
-2026,14,Northern Arizona,South Dakota,moneyline,moneyline_dog,PASS,D,Northern Arizona,280.0,consensus,2026-12-02T05:50:14.050779+00:00,,,259.0,2026-12-05T22:25:34.011592+00:00
-2026,14,Northern Arizona,South Dakota,total,total_model,AVOID,D,under,59.5,consensus,2026-12-02T05:50:14.050779+00:00,,,60.5,2026-12-05T22:25:34.011592+00:00
-2026,14,UCLA,Indiana,spread,model_gap_late,AVOID,D,Indiana,14.0,consensus,2026-12-02T13:11:33.420494+00:00,,,0.0,2026-12-03T10:18:25.312132+00:00
-2026,14,UCLA,Indiana,moneyline,moneyline_dog,PASS,B,Indiana,480.0,consensus,2026-12-02T13:11:33.420494+00:00,,,-95.0,2026-12-03T10:18:25.312132+00:00
-2026,14,UCLA,Indiana,total,total_model,AVOID,D,over,38.2,consensus,2026-12-02T13:11:33.420494+00:00,,,40.5,2026-12-05T22:25:34.011592+00:00
-2026,14,UCLA,Indiana,moneyline,moneyline_fav,AVOID,D,Indiana,-95.0,consensus,2026-12-03T10:18:25.312132+00:00,,,-95.0,2026-12-03T10:18:25.312132+00:00
-2026,14,North Texas,UTSA,price,price_gap,LEAN,D,UTSA,-6.0,Bovada,2026-12-03T17:24:06.270287+00:00,,,-4.0,2026-12-05T22:25:34.011592+00:00
-2026,14,Northern Arizona,South Dakota,price,price_gap,LEAN,D,South Dakota,-7.5,DraftKings,2026-12-03T17:24:06.270287+00:00,,,-7.5,2026-12-03T17:24:06.270287+00:00
-2026,14,Alabama A&M,Prairie View A&M,moneyline,moneyline_fav,AVOID,D,Prairie View A&M,-137.0,consensus,2026-12-04T17:03:14.792775+00:00,,,-130.0,2026-12-05T22:25:34.011592+00:00
+2026,14,Weber State,South Dakota State,spread,model_gap_late,AVOID,D,Weber State,20.5,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,20.5,2026-12-05T17:15:50.393686+00:00
+2026,14,Weber State,South Dakota State,moneyline,moneyline_dog,PASS,D,Weber State,770.0,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,800.0,2026-12-05T17:15:50.393686+00:00
+2026,14,Weber State,South Dakota State,total,total_model,AVOID,D,under,59.5,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,61.5,2026-12-05T17:15:50.393686+00:00
+2026,14,Harvard,Montana State,spread,model_gap_late,AVOID,D,Harvard,18.5,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,20.5,2026-12-05T22:25:34.011592+00:00
+2026,14,Harvard,Montana State,moneyline,moneyline_dog,PASS,D,Harvard,600.0,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,910.0,2026-12-05T17:15:50.393686+00:00
+2026,14,Harvard,Montana State,total,total_model,AVOID,D,under,56.5,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,55.5,2026-12-04T22:40:00.147116+00:00
+2026,14,Montana,Tarleton State,spread,model_gap_late,AVOID,D,Tarleton State,-6.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-06T17:12:21.344958+00:00,-7.0,2026-12-05T22:25:34.011592+00:00
+2026,14,Montana,Tarleton State,moneyline,moneyline_dog,PASS,D,Montana,181.0,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,203.0,2026-12-05T22:25:34.011592+00:00
+2026,14,Montana,Tarleton State,total,total_model,AVOID,D,over,67.5,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,67.5,2026-12-02T05:50:14.050779+00:00
+2026,14,Northern Arizona,South Dakota,spread,model_gap_late,AVOID,D,Northern Arizona,9.5,consensus,2026-12-02T05:50:14.050779+00:00,win,2026-12-06T17:12:21.344958+00:00,7.5,2026-12-03T17:24:06.270287+00:00
+2026,14,Northern Arizona,South Dakota,moneyline,moneyline_dog,PASS,D,Northern Arizona,280.0,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,259.0,2026-12-05T22:25:34.011592+00:00
+2026,14,Northern Arizona,South Dakota,total,total_model,AVOID,D,under,59.5,consensus,2026-12-02T05:50:14.050779+00:00,loss,2026-12-06T17:12:21.344958+00:00,60.5,2026-12-05T22:25:34.011592+00:00
+2026,14,UCLA,Indiana,spread,model_gap_late,AVOID,D,Indiana,14.0,consensus,2026-12-02T13:11:33.420494+00:00,win,2026-12-06T17:12:21.344958+00:00,0.0,2026-12-03T10:18:25.312132+00:00
+2026,14,UCLA,Indiana,moneyline,moneyline_dog,PASS,B,Indiana,480.0,consensus,2026-12-02T13:11:33.420494+00:00,win,2026-12-06T17:12:21.344958+00:00,-95.0,2026-12-03T10:18:25.312132+00:00
+2026,14,UCLA,Indiana,total,total_model,AVOID,D,over,38.2,consensus,2026-12-02T13:11:33.420494+00:00,win,2026-12-06T17:12:21.344958+00:00,40.5,2026-12-05T22:25:34.011592+00:00
+2026,14,UCLA,Indiana,moneyline,moneyline_fav,AVOID,D,Indiana,-95.0,consensus,2026-12-03T10:18:25.312132+00:00,win,2026-12-06T17:12:21.344958+00:00,-95.0,2026-12-03T10:18:25.312132+00:00
+2026,14,North Texas,UTSA,price,price_gap,LEAN,D,UTSA,-6.0,Bovada,2026-12-03T17:24:06.270287+00:00,loss,2026-12-06T17:12:21.344958+00:00,-4.0,2026-12-05T22:25:34.011592+00:00
+2026,14,Northern Arizona,South Dakota,price,price_gap,LEAN,D,South Dakota,-7.5,DraftKings,2026-12-03T17:24:06.270287+00:00,loss,2026-12-06T17:12:21.344958+00:00,-7.5,2026-12-03T17:24:06.270287+00:00
+2026,14,Alabama A&M,Prairie View A&M,moneyline,moneyline_fav,AVOID,D,Prairie View A&M,-137.0,consensus,2026-12-04T17:03:14.792775+00:00,win,2026-12-06T17:12:21.344958+00:00,-130.0,2026-12-05T22:25:34.011592+00:00
 2026,14,North Dakota,Mercer,price,price_gap,LEAN,D,North Dakota,-6.5,DraftKings,2026-12-04T22:40:00.147116+00:00,loss,2026-12-05T22:25:34.011592+00:00,-6.5,2026-12-04T22:40:00.147116+00:00
-2026,14,Lehigh,Stephen F. Austin,moneyline,moneyline_dog,PASS,D,Lehigh,770.0,consensus,2026-12-05T17:15:50.393686+00:00,,,770.0,2026-12-05T17:15:50.393686+00:00
+2026,14,Lehigh,Stephen F. Austin,moneyline,moneyline_dog,PASS,D,Lehigh,770.0,consensus,2026-12-05T17:15:50.393686+00:00,loss,2026-12-06T17:12:21.344958+00:00,770.0,2026-12-05T17:15:50.393686+00:00
+2026,15,Navy,Army,spread,model_gap_late,AVOID,D,Army,-1.0,consensus,2026-12-06T17:12:21.344958+00:00,,,-1.0,2026-12-06T17:12:21.344958+00:00
+2026,15,Navy,Army,moneyline,moneyline_fav,AVOID,D,Army,-122.0,consensus,2026-12-06T17:12:21.344958+00:00,,,-122.0,2026-12-06T17:12:21.344958+00:00
+2026,15,Navy,Army,total,total_model,AVOID,D,over,38.5,consensus,2026-12-06T17:12:21.344958+00:00,,,38.5,2026-12-06T17:12:21.344958+00:00
