@@ -5266,3 +5266,12 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-07T14:13:00Z,open,nhl,odds,200,3,15033
 2026-12-07T14:13:00Z,open,ncaam,odds,200,3,15030
 2026-12-07T14:13:00Z,open,nfl,odds,200,3,15027
+2026-12-07T17:13:00Z,props_open,nba,event_odds,200,5,15022
+2026-12-07T17:13:00Z,props_open,nba,event_odds,200,5,15017
+2026-12-07T17:13:00Z,props_open,nba,event_odds,200,5,15012
+2026-12-07T17:13:00Z,props_open,nba,event_odds,200,5,15007
+2026-12-07T17:13:00Z,props_open,nhl,event_odds,200,4,15003
+2026-12-07T17:13:00Z,props_open,nhl,event_odds,200,3,15000
+2026-12-07T17:13:00Z,props_open,ncaam,event_odds,200,4,14996
+2026-12-07T17:13:04Z,close,nhl,odds,200,3,14993
+2026-12-07T17:13:04Z,close,nhl,event_odds,200,6,14987
