@@ -5246,3 +5246,10 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-06T23:43:00Z,close,nba,odds,200,3,15108
 2026-12-06T23:43:00Z,close,nhl,odds,200,3,15105
 2026-12-06T23:43:00Z,close,ncaam,odds,200,3,15102
+2026-12-07T00:13:00Z,close,nhl,odds,200,3,15099
+2026-12-07T00:13:00Z,close,nhl,event_odds,200,6,15093
+2026-12-07T00:13:00Z,close,nhl,event_odds,200,6,15087
+2026-12-07T00:13:00Z,close,ncaam,odds,200,3,15084
+2026-12-07T00:13:00Z,close,ncaam,event_odds,200,4,15080
+2026-12-07T00:13:00Z,close,nfl,odds,200,3,15077
+2026-12-07T00:13:00Z,close,nfl,event_odds,200,7,15070
