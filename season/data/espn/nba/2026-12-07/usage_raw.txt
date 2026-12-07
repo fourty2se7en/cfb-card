@@ -1,0 +1,9 @@
+ESPN box scores 2026-27 totals, built Dec 07 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+BKN|0.147,0.089,0.120,0.133|Moritz Wagner(17g),Nolan Traore(14g)
+CHA|0.001,0.000,0.000,0.000|Kon Knueppel(1g)
+CHI|0.189,0.110,0.084,0.177|Caleb Wilson(10g),Norman Powell(13g)
+GSW|0.119,0.040,0.068,0.137|Stephen Curry(10g)
+IND|0.079,0.073,0.090,0.087|Ben Sheppard(1g),Quenton Jackson(21g)
+MIA|0.000,0.000,0.000,0.000|
+NOP|0.046,0.041,0.074,0.034|Dejounte Murray(9g)
+TOR|0.161,0.174,0.121,0.102|Kawhi Leonard(2g),RJ Barrett(14g),Trayce Jackson-Davis(15g)
