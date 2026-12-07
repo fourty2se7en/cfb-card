@@ -161,12 +161,12 @@ INJ = json.load(open(D / 'injuries.json'))
 WX = pd.read_csv(R / 'weather.csv').set_index('game_id') if (R / 'weather.csv').exists() else pd.DataFrame()
 V = pd.read_csv(R / 'venues.csv')
 def nvn(x): return re.sub(r'[^a-z0-9]', '', str(x).lower())
-REPO_WX = {}   # normalized venue name -> repo Open-Meteo kickoff record; today's file first, then the next 3 days
+REPO_WX = {}   # normalized venue name -> repo Open-Meteo kickoff record; today's file first, then the next 7 days
 import gzip as _gz, glob as _gl, datetime as _dt
 _today = os.environ.get('TODAY') or _dt.datetime.utcnow().strftime('%Y-%m-%d')
 _rp = next((p for p in [os.environ.get('REPO'), '/home/claude/cfb-card', str(D.parents[2])] if p and os.path.isdir(os.path.join(p, 'season', 'data', 'espn', 'fbs'))), None)
 if _rp:
-    for _f in [f for f in sorted(_gl.glob(os.path.join(_rp, 'season', 'data', 'espn', 'fbs', '*', 'weather.json.gz'))) if os.path.basename(os.path.dirname(f)) >= _today][:4]:
+    for _f in [f for f in sorted(_gl.glob(os.path.join(_rp, 'season', 'data', 'espn', 'fbs', '*', 'weather.json.gz'))) if os.path.basename(os.path.dirname(f)) >= _today][:8]:   # Dec 7: 8 days so preview runs reach next week's games (was 4, missed Army-Navy)
         for _r in json.load(_gz.open(_f)).values():
             REPO_WX.setdefault(nvn(_r.get('venue')), _r)
 TZ = {'America/New_York': -5, 'America/Detroit': -5, 'America/Indiana/Indianapolis': -5, 'America/Kentucky/Louisville': -5,
