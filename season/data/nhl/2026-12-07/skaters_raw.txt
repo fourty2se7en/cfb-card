@@ -5,11 +5,11 @@ NYI: Schaefer 29g 9-17-26 97sh s2:23 s3:15 s4:11 p17 g6 a12 pp7 | Horvat 29g 9-1
 NYR: Fox 28g 2-28-30 43sh s2:14 s3:6 s4:3 p20 g2 a19 pp12 | Lafrenière 29g 11-16-27 65sh s2:19 s3:12 s4:6 p14 g8 a10 pp8 | Miller 29g 8-18-26 60sh s2:18 s3:8 s4:4 p17 g7 a13 pp8 | Zibanejad 29g 9-16-25 56sh s2:17 s3:9 s4:3 p17 g7 a13 pp9 | Dorofeyev 22g 6-6-12 66sh s2:18 s3:12 s4:9 p11 g6 a6 pp6 | Cuylle 29g 10-6-16 65sh s2:18 s3:12 s4:7 p10 g6 a6 pp3
 TBL: Kucherov 26g 10-23-33 76sh s2:18 s3:13 s4:6 p18 g7 a14 pp11 | Guentzel 28g 15-18-33 72sh s2:19 s3:12 s4:6 p20 g10 a14 pp11 | Hagel 22g 13-12-25 84sh s2:18 s3:17 s4:10 p14 g8 a10 pp4 | Carlson 28g 7-15-22 66sh s2:14 s3:11 s4:8 p13 g6 a9 pp7
 VAN: Boeser 32g 8-22-30 57sh s2:15 s3:10 s4:1 p22 g8 a17 pp15 | Pettersson 24g 6-17-23 30sh s2:8 s3:4 s4:0 p17 g6 a13 pp9 | Lekkerimäki 32g 10-13-23 54sh s2:16 s3:6 s4:2 p17 g8 a12 pp11 | Hronek 32g 2-20-22 47sh s2:11 s3:4 s4:2 p18 g2 a17 pp12 | DeBrusk 29g 9-8-17 68sh s2:19 s3:12 s4:7 p13 g7 a7 pp8 | Karlsson 32g 6-6-12 57sh s2:18 s3:7 s4:3 p10 g5 a5 pp1
-WSH: Hutson 27g 10-16-26 63sh s2:20 s3:14 s4:3 p17 g8 a11 pp11 | Leonard 27g 11-14-25 77sh s2:27 s3:15 s4:6 p19 g11 a12 pp10 | Tuch 27g 16-7-23 66sh s2:21 s3:12 s4:5 p15 g12 a6 pp3 | Strome 27g 7-16-23 55sh s2:14 s3:9 s4:6 p14 g5 a12 pp6 | Chychrun 24g 3-13-16 72sh s2:20 s3:12 s4:9 p12 g3 a12 pp6
+WSH: Hutson 27g 10-16-26 63sh s2:20 s3:14 s4:3 p17 g8 a11 pp11 | Leonard 27g 11-14-25 77sh s2:27 s3:15 s4:6 p19 g11 a12 pp10 | Tuch 27g 16-7-23 66sh s2:21 s3:12 s4:5 p15 g12 a6 pp3 | Strome 27g 7-16-23 54sh s2:14 s3:9 s4:5 p14 g5 a12 pp6 | Chychrun 24g 3-13-16 72sh s2:20 s3:12 s4:9 p12 g3 a12 pp6
 GOALIES (season: GS W-L-OT GAA SV%)
 CBJ Talbot 15 9-5-1 2.53 .908; Greaves 12 3-9-0 3.19 .887
 COL Blackwood 19 14-4-1 2.47 .906; Wedgewood 10 5-3-2 2.93 .896
-NJD Hellebuyck 14 12-1-0 2.33 .911; Allen 12 8-5-0 3.34 .875; Daws 4 2-2-0 2.78 .872
+NJD Hellebuyck 14 12-1-0 2.33 .911; Allen 12 8-5-0 3.34 .876; Daws 4 2-2-0 2.78 .872
 NYI Sorokin 20 12-6-2 2.48 .915; Varlamov 9 2-4-3 2.86 .895
 NYR Garand 16 8-9-1 2.50 .905; Korpisalo 7 4-2-1 2.70 .912; Shesterkin 5 3-1-0 1.79 .927; Reimer 1 0-0-0 9.00 .625
 TBL Vasilevskiy 21 13-7-1 2.44 .898; Hildeby 7 4-2-1 3.40 .864
