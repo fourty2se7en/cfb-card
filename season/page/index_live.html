@@ -788,6 +788,11 @@ window.__hubDb=async function(sport){var db=await getDb();if(!db)return null;var
 /* Nov 11 fail safe: a live read that comes back with fewer documents than the published snapshot keeps the
    snapshot's missing documents (live wins on the same id); the data check line reports it. */
 function backfill(st,key){var SD=st.snapD&&st.snapD[key],L=st[key]||[];if(!SD||SD.length<=L.length)return;var have={};L.forEach(function(o){have[o.__id]=1;});var add=SD.filter(function(o){return !have[o.__id];});if(add.length){st[key]=L.concat(add);(st.merged=st.merged||{})[key]=add.length;}}
+/* Dec 8 (Trina: missing data and games): gap/<sport>.json holds only the ledger docs the hub does not hold. It is small, so it
+   fills them in quickly, before the big snapshot loads (or when the snapshot is too big for a phone). Live wins on the same id;
+   the snapshot replaces gap copies in full when it arrives. */
+function gapfill(st,key){var G=st.gapD&&st.gapD[key];if(!G||!G.length)return;var have={};(st[key]||[]).forEach(function(o){have[o.__id]=1;});
+  var add=G.filter(function(o){return !have[o.__id];});if(add.length){st[key]=(st[key]||[]).concat(add);(st.merged=st.merged||{})[key]=((st.merged||{})[key]||0)+add.length;}}
 function subscribe(sport){
   if(S.subs[sport])return;
   var st={picks:[],bg:[],games:[],bt:[],pv:[],meta:null,std:null,got:{picks:false,meta:false,bg:sport!=='nfl',games:false,std:false,bt:false,pv:false},slow:false,err:null,timer:null,unsubs:[]};
@@ -804,11 +809,17 @@ function subscribe(sport){
   fetch('sched/'+sport+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(J){
     if(!J||!J.games)return;st.sched=J.games.map(function(o){o=thaw(o);o.__sched=true;return o;});mergeSched(st);
     if(S.sport===sport||S.view==='summary')rerender();}).catch(function(){});
+  fetch('gap/'+sport+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(J){
+    if(!J)return;function g(a,bg){return (a||[]).map(function(o){o=thaw(o);o.__gap=true;if(bg)o.__bg=true;return o;});}
+    st.gapD={picks:g(J.picks).map(closeOne),bg:g(J.bg,true).map(closeOne),games:g(J.games),bt:g(J.bt),pv:g(J.pv)};
+    if(st.snapD&&!st.live)return;   /* the snapshot already holds everything */
+    ['picks','bg','games','bt','pv'].forEach(function(k){gapfill(st,k);});mergeSched(st);if(S.sport===sport||S.view==='summary')rerender();
+  }).catch(function(){});
   fetch('snap/'+sport+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(J){
     if(!J)return;
     function ids(a,bg){return (a||[]).map(function(o){o=thaw(o);if(bg)o.__bg=true;return o;});}
     st.snapD={picks:ids(J.picks).map(closeOne),bg:ids(J.bg,true).map(closeOne),games:ids(J.games),bt:ids(J.bt),pv:ids(J.pv)};
-    if(st.live){['picks','bg','games','bt','pv'].forEach(function(k){backfill(st,k);});mergeSched(st);if(S.sport===sport||S.view==='summary')rerender();return;}
+    if(st.live){['picks','bg','games','bt','pv'].forEach(function(k){st[k]=(st[k]||[]).filter(function(o){return !o.__gap;});backfill(st,k);gapfill(st,k);});mergeSched(st);if(S.sport===sport||S.view==='summary')rerender();return;}
     st.picks=st.snapD.picks.slice();st.bg=st.snapD.bg.slice();st.games=st.snapD.games.slice();mergeSched(st);st.bt=st.snapD.bt.slice();st.pv=st.snapD.pv.slice();
     st.meta=J.meta?normMeta(sport,thaw(J.meta)):null;st.snapRules=(J.meta&&J.meta.rules)?J.meta.rules:null;st.std=J.std?thaw(J.std):null;
     Object.keys(st.got).forEach(function(k){st.got[k]=true;});st.snapAt=J.at||'';st.err=null;st.slow=false;
@@ -825,7 +836,7 @@ function subscribe(sport){
         st[key]=snap.docs.map(function(d){var o=thaw(d.data());o.__id=d.id;if(key==='bg')o.__bg=true;return (key==='picks'||key==='bg')?closeOne(o):o;});
         /* Nov 11 fail safe: if the live read comes back with fewer documents than the published snapshot,
            keep the snapshot's missing documents (live wins on the same id) and flag it in the data check. */
-        backfill(st,key);
+        backfill(st,key);gapfill(st,key);
         if(key==='picks'&&st[key].length){st.live=true;st.snapAt='';}
         if(!snap.metadata||!snap.metadata.fromCache)st.got[key]=true; else if(!st[key].length){} else st.got[key]=true;
         done();

@@ -27,3 +27,7 @@ FBS `src/hist/qbu15_school.json.txt` is listed in the artifact but not published
 
 ## NFL QBs tab (A108, Dec 6)
 Every NFL run, after the game docs are written: `python3 season/qb_tab.py /tmp/hub <today> <publish_dir>` writes qb/nfl.json (starting QBs, last 10 games of passing and rushing yards, today's lines from player_pass_yds and player_rush_yds). Add qb/nfl.json to the Season Cards publish. Page code: season/page/qb_box.js (already in the live index.html; season/page/qb_patch.py rebuilds it into a clean index if needed).
+
+
+## Gap files (Dec 8)
+Every Run All Cards publish also runs `python3 season/gap_build.py <publish dir> <today>` and publishes gap/<sport>.json with the snapshots. They hold only the ledger docs the hub does not hold (pending_hub), so the page fills them in before the big snapshot loads. Page code: season/page/index_live.html (gapfill).
