@@ -59,9 +59,19 @@ def main():
     for sp in sports:
         names = learned(hub, sp); have = {Path(f).stem for f in glob.glob(f'{hub}/sports/{sp}/games/*.json')}
         n_new = n_seen = 0; (out / sp).mkdir(parents=True, exist_ok=True)
-        for i in range(1, 8):
+        # today's game docs by ESPN team codes too, so a game doc keyed with a different code is not listed twice
+        today_pairs = set()
+        for gf in glob.glob(f'{hub}/sports/{sp}/games/{today}_*.json'):
+            try:
+                G = json.load(open(gf)); G = G.get('data', G)
+                today_pairs.add(((G.get('away') or {}).get('espn') or (G.get('away') or {}).get('code'), (G.get('home') or {}).get('espn') or (G.get('home') or {}).get('code')))
+            except Exception: pass
+        for i in range(0, 8):
             day = (d0 + dt.timedelta(days=i)).isoformat()
-            f = ROOT / 'data' / 'espn' / sp / day / 'scoreboard_ahead.json.gz'
+            # Dec 8 (Trina): today's games with no game doc (no line posted, non Division I opponent) were missing from the card;
+            # list them from today's slate as schedule rows. Tomorrow on comes from the ahead pull.
+            f = ROOT / 'data' / 'espn' / sp / day / ('scoreboard.json.gz' if i == 0 else 'scoreboard_ahead.json.gz')
+            if i == 0 and not f.exists(): f = ROOT / 'data' / 'espn' / sp / day / 'scoreboard_ahead.json.gz'
             if not f.exists(): continue
             sb = json.load(gzip.open(f, 'rt'))
             for e in sb.get('events', []):
@@ -71,11 +81,13 @@ def main():
                 if 'TBD' in ((A.get('team') or {}).get('abbreviation'), (H.get('team') or {}).get('abbreviation')): continue   # bracket games not set yet
                 t = dt.datetime.fromisoformat(e['date'].replace('Z', '+00:00')).astimezone(PHX)
                 gday = t.date().isoformat()
-                if not (today < gday <= (d0 + dt.timedelta(days=7)).isoformat()): continue
+                if not (today <= gday <= (d0 + dt.timedelta(days=7)).isoformat()): continue
+                if i == 0 and gday != today: continue
                 if sp == 'ncaaw' and not (rank(A) or rank(H)): continue
                 ac, hc = code(sp, A['team'], names), code(sp, H['team'], names)
                 did = f'{gday}_{ac}-{hc}'.replace('&', ''); n_seen += 1
-                if did in have and not ALL: continue
+                if did in have and (not ALL or gday == today): continue   # today's run docs always win
+                if gday == today and ((A.get('team') or {}).get('abbreviation'), (H.get('team') or {}).get('abbreviation')) in today_pairs: continue
                 hm = t.strftime('%I:%M %p').lstrip('0')
                 v = comp.get('venue') or {}; addr = v.get('address') or {}
 
@@ -91,7 +103,7 @@ def main():
                            venue=', '.join(x for x in [v.get('fullName'), addr.get('city'), addr.get('state')] if x) or None,
                            neutral=bool(comp.get('neutralSite')), conference_game=bool(comp.get('conferenceCompetition')),
                            picks={}, schedule_only=True,
-                           notes=['Schedule only. Lines, picks and the full game card post on game day.'],
+                           notes=['No line posted, so no picks and no game card today (often a non Division I opponent).' if gday == today else 'Schedule only. Lines, picks and the full game card post on game day.'],
                            source='ESPN scoreboard (season/espn_pull.py ahead)')
                 if sp in ('nfl', 'fbs') and (e.get('week') or {}).get('number'): doc['week'] = e['week']['number']
                 doc = {k: x for k, x in doc.items() if x is not None}

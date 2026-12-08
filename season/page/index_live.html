@@ -1542,7 +1542,7 @@ function findGame(id){var gs=gamesOf(S.sport);for(var i=0;i<gs.length;i++)if(gs[
 function fillLineups(st){var SD=st&&st.snapD&&st.snapD.games;if(!SD||!st.games)return;var m={};SD.forEach(function(g){if(g.lineups)m[g.__id]=g;});
   st.games.forEach(function(g){var o=m[g.__id];if(o&&!g.lineups){g.lineups=o.lineups;if(o.lineups_source)g.lineups_source=o.lineups_source;}});}
 function mergeSched(st){fillLineups(st);if(!st||!st.sched)return;var have={};(st.games||[]).forEach(function(g){if(!g.__sched)have[g.__id]=1;});
-  st.games=(st.games||[]).filter(function(g){return !g.__sched;}).concat(st.sched.filter(function(g){return !have[g.__id]&&String(g.date)>TODAY;}));}
+  st.games=(st.games||[]).filter(function(g){return !g.__sched;}).concat(st.sched.filter(function(g){return !have[g.__id]&&String(g.date)>=TODAY;}));}
 function gDate(g){return g.date||String(g.__id||'').slice(0,10);}
 function isFinal(g){return g.status==='final'||!!g.final;}
 /* Nov 14 (Trina): rain on football game cards (NFL and FBS). One rule, change it here.
