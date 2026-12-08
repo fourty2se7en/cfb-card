@@ -145,10 +145,11 @@ if __name__ == '__main__':
     print(f"\n## Rule records in card order (pick-time check on {used} games' morning lines)")
     for grp in ('side', 'total'):
         for i, rule in enumerate(RULES[grp]):
-            v = rule['version']; other = 'strict' if v == 'lowered' else 'lowered'
-            gr = card(G, snap, rule['id'], last3); go = card(G, snap, rule['id'], last3, other); gm = card(GM, snap, rule['id'], last3)
+            # Nov 13 split (A48): split rules have no versions; each band is its own rule (Dec 8 fix)
+            v = rule.get('version'); other = ('strict' if v == 'lowered' else 'lowered') if v else None
+            gr = card(G, snap, rule['id'], last3); go = card(G, snap, rule['id'], last3, other) if other else gr; gm = card(GM, snap, rule['id'], last3)
             s_, so = gr['season'], go['season']
-            print(f"{rule['id']:16s} {v:8s} {RU.rec_text(gr):18s} {'Q' if gr['qualifies'] else ' '} | {other} {RU.rec_text(go):18s} | morning {RU.rec_text(gm):18s} | {'on' if rule.get('on', True) else 'OFF'}")
+            print(f"{rule['id']:16s} {(v or 'single'):8s} {RU.rec_text(gr):18s} {'Q' if gr['qualifies'] else ' '} | {other or '-'} {RU.rec_text(go) if other else '':18s} | morning {RU.rec_text(gm):18s} | {'on' if rule.get('on', True) else 'OFF'}")
             state[rule['id']] = dict(version=v, current=gr, other_version=other, other=go, morning=gm)
             mc = gr['months'].get(cur_month, {'units': 0, 'n': 0})
             month_red = mc['n'] >= MONTH_MIN and mc['units'] < 0   # watch only (Nov 9 policy)
@@ -161,7 +162,7 @@ if __name__ == '__main__':
                 rule['on'] = True; rule.pop('off_by_recheck', None); changes.append(f"{rule['id']} switched on: season {RU.rec_text(gr)}" + (f", {cur_month} {RU.cell(mc)} (watch)" if mc['n'] else ''))
             if month_red: warns.append(f"Watch: {rule['id']} is red in {cur_month} on {mc['n']} picks ({RU.rec_text(mc)})")
             mo = go['months'].get(cur_month, {'units': 0, 'n': 0})
-            would = (s_['n'] >= max(OFF_MIN, POL.get('version_min', 30)) and so['n'] and so['pct'] >= s_['pct'] and so['units'] > s_['units'] and so['units'] > 0 and mo['n'] and mo['units'] > 0)
+            would = bool(other) and (s_['n'] >= max(OFF_MIN, POL.get('version_min', 30)) and so['n'] and so['pct'] >= s_['pct'] and so['units'] > s_['units'] and so['units'] > 0 and mo['n'] and mo['units'] > 0)
             if would and RECORDS_ONLY: warns.append(f"{rule['id']} will move {v} -> {other} at the next re-check: {RU.rec_text(go)} vs {RU.rec_text(gr)}")
             if not RECORDS_ONLY and would:
                 changes.append(f"{rule['id']} moved {v} -> {other}: {RU.rec_text(gr)} ({s_['pct']*100:.1f}%) -> {RU.rec_text(go)} ({so['pct']*100:.1f}%), {cur_month} {RU.rec_text(mo)}")
@@ -181,8 +182,8 @@ if __name__ == '__main__':
     for grp in ('side', 'total'):
         for rule in RULES[grp]:
             k = rule['id']; st = state[k]
-            records[k] = dict(pack(final[k]), on=bool(rule.get('on', True)), graded='card order', version=rule['version'], morning=RU.rec_text(final_m[k]), morning_q=final_m[k]['qualifies'],
-                              other_version=('strict' if rule['version'] == 'lowered' else 'lowered'), other=RU.rec_text(st['other']), through_week=int(max(weeks)))
+            records[k] = dict(pack(final[k]), on=bool(rule.get('on', True)), graded='card order', version=rule.get('version'), morning=RU.rec_text(final_m[k]), morning_q=final_m[k]['qualifies'],
+                              other_version=st['other_version'], other=(RU.rec_text(st['other']) if st['other_version'] else None), through_week=int(max(weeks)))
     for k, v in records.items(): print(f"  {k} ({v['version']}): {v['text']} | {v['months']} | last 3 wk {v['last3']} | morning {v['morning']}")
     if APPLY or RECORDS_ONLY:
         utc = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')

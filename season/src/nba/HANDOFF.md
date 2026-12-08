@@ -340,3 +340,15 @@ season-cards SKILL.md:
 - Pipeline: w/setup07.py, w/run07.sh, news_build_local07 on run/final games, w/move_why07.json (GSW-NOP total 5 point rise: Curry return reports and Green debut; BKN-CHI total 6 point drop: no news found), w/patch07.py, w/patch07b.py (card pick Why opens with the falling total; hub_picks.json), lineups_build on vhub, w/lu_merge07.py, experts.py on vhub, w/apply_experts05.py. Validator 0 NBA FAIL.
 - Card pick: BKN @ CHI Under 230.5 -110 (FG Falling Total Under Below 75% Over Tickets, Strong). 18 would-be (6 FG Expert Consensus).
 - Hub: 1 card pick, 36 experts, 7 backtest docs (Dec 6), runs. Ledger only (pending_hub): 4 game docs, 18 would-be picks, standings.
+
+## 28. Dec 8 game day run (Run All Cards subagent, Tue Dec 8 about 9:40 to 10:25 AM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/dec08)
+
+- Slate: NBA Cup semifinals BOS @ ATL (5:00 PM) and SAS @ MEM (7:30 PM). First year the semifinals are at the higher seed's home arena, not Las Vegas (ESPN venue, Atlanta News First): NEUTRAL stays empty, normal home edge.
+- Inputs: w/adapt_fix08.py on the private repo copy (open_1413 picks and prices, now_1635 moves with period lines and team totals). Every opener sign matched its moneyline. Season files: Dec 7 (4 games) appended with w/fill_fix08.py, splits from the Dec 7 Action Network read (w/fill_splits08.py). Ratings stay at 12/06 (no slate team played Dec 7). daily_build.py 2026-12-08 for teams_raw, context S rows, trends. Repo season_raw, splits_raw, players_raw (Dec 7 dir) copied. player_logs rebuilt with w/plogs.py; lineups08.txt from lineups.py.
+- Chrome (own tab, closed): Action Network publicbetting API (fetch WITHOUT credentials: include fails CORS), sharp report (second select, 4 s waits), experts from game pages __NEXT_DATA__ (5 game picks). CBS staff (4), Covers (matchup page text regex "SPREAD | <pick> ... Pick Made: | <name>": 1), Pickswise (1 moneyline) read; VSiN not read.
+- nr_drive.py parameterized (Dec 8): python3 nr_drive.py <date> <card folder>; default is its own folder. No dec0x paths left (src/nr_drive.py, repo season/src/nba/nr_drive.py).
+- post15.py needs TSDATE pointing at a repo day with team_stats.json.gz (Dec 8 has none yet; TSDATE=2026-12-07).
+- Injuries: MEM Ty Jerome (hamstring) and Cedric Coward (calf) questionable (both played Dec 5): kept in, SAS-MEM LOW, lineups marked Questionable in lu_merge08.py. ATL Dort out (AC sprain), McCollum out: INJ_ADJ ATL 1.5; MEM Boozer out: 1.5.
+- move_why08.json: BOS-ATL total 213.5 (AN open) to 217.5: Dort ruled out Dec 7, otherwise market driven.
+- No card picks. 6 would-be: BOS ML (FAV_ML_2 Solid, MODEL_ONLY_MONEYLINE Solid), BOS 1H -2.5 (NBA_1H_FAV Strong: fires again with period lines), BOS-ATL Under 217.5 (MODEL_ONLY_TOTAL Lean), SAS-MEM Under 219.5 (NBA_TOT_CAL Strong), Over 219.5 (MODEL_ONLY_TOTAL Lean). hub_picks.json written with no card picks. Validator 0 FAIL.
+- Hub: 11 experts, 7 backtest (Dec 7), runs. Ledger only (pending_hub): 2 game docs, 6 would-be picks, standings.
