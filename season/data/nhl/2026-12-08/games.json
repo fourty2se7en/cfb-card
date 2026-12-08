@@ -1,0 +1,82 @@
+[
+ {
+  "id": 2026020486,
+  "away": "VGK",
+  "home": "MTL",
+  "start": "2026-12-09T00:00:00Z",
+  "venue": "Centre Bell",
+  "neutral": false
+ },
+ {
+  "id": 2026020487,
+  "away": "ANA",
+  "home": "OTT",
+  "start": "2026-12-09T00:00:00Z",
+  "venue": "Canadian Tire Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020488,
+  "away": "BOS",
+  "home": "FLA",
+  "start": "2026-12-09T00:00:00Z",
+  "venue": "Amerant Bank Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020490,
+  "away": "NYR",
+  "home": "CAR",
+  "start": "2026-12-09T00:00:00Z",
+  "venue": "Lenovo Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020492,
+  "away": "PHI",
+  "home": "WPG",
+  "start": "2026-12-09T00:00:00Z",
+  "venue": "Canada Life Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020489,
+  "away": "CHI",
+  "home": "PIT",
+  "start": "2026-12-09T00:30:00Z",
+  "venue": "PPG Paints Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020491,
+  "away": "COL",
+  "home": "STL",
+  "start": "2026-12-09T01:00:00Z",
+  "venue": "Enterprise Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020493,
+  "away": "NSH",
+  "home": "CGY",
+  "start": "2026-12-09T01:00:00Z",
+  "venue": "Scotiabank Saddledome",
+  "neutral": false
+ },
+ {
+  "id": 2026020494,
+  "away": "EDM",
+  "home": "MIN",
+  "start": "2026-12-09T01:00:00Z",
+  "venue": "Grand Casino Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020495,
+  "away": "SEA",
+  "home": "SJS",
+  "start": "2026-12-09T03:00:00Z",
+  "venue": "SAP Center at San Jose",
+  "neutral": false
+ }
+]
