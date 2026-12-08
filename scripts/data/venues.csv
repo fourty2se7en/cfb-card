@@ -3,10 +3,12 @@ id,name,capacity,grass,dome,city,state,zip,countryCode,timezone,latitude,longitu
 218,FIU Stadium,20000.0,False,False,Miami,FL,33199,US,America/New_York,25.7525014,-80.3778912,1.718581796,1995.0
 4779,Thomas A. Robinson National Stadium,15000.0,True,False,Nassau,,,BS,,25.055569,-77.358736,3.182889223,1981.0
 11591,Lokken Stadium,,,False,Valley City,ND,,US,,,,,
+13096,Neenah Rocket Stadium,,,False,Neenah,WI,,USA,,,,,
 3884,RAM Stadium,,,False,East Point,GA,,US,,,,,
 11589,Hinchliffe Stadium,,,True,Paterson,NJ,,US,,,,,
 6043,Bethpage Federal Credit Union Stadium,6000.0,False,False,Brookville,NY,11545,US,America/New_York,40.816284,-73.589546,236,1966.0
 11539,Charlotte & Gordon Hansen Stadium,,,False,Jamestown,ND,,US,,,,,
+13107,Bank Independent Stadium,,False,,Florence,AL,,USA,,,,,
 11712,Bank of Sun Prairie Stadium,,,False,Sun Prairie,WI,,US,,,,,
 11724,Community National Bank and Trust Stadium,,,False,Corsicana,TX,,US,,,,,
 5096,Toyota Stadium,5000.0,,False,Georgetown,KY,40324,US,,38.204444,-84.545556,270.7148743,1997.0
@@ -21,6 +23,8 @@ id,name,capacity,grass,dome,city,state,zip,countryCode,timezone,latitude,longitu
 5831,Dale Lippert Field,1500.0,,False,Franklin,MA,03235,US,,42.0836,-71.397,,
 3689,Cramton Bowl,25000.0,False,False,Montgomery,AL,36101,US,America/Chicago,32.37949,-86.293002,75.10210419,1922.0
 5220,Garrison Stadium,5000.0,,False,Murfreesboro,NC,,US,,36.434053,-77.098431,18.69116974,2007.0
+11946,Juan Ramón Loubriel Stadium,,,False,Bayamon,,,PR,,,,,
+4882,Hiram Bithorn Stadium,,,False,San Juan,,,PR,,,,,
 538,StubHub Center,27000.0,False,False,Carson,CA,92620,US,,33.8322043,-118.2517547,,
 4258,Dignity Health Sports Park,48114.0,True,False,Carson,CA,90746,US,America/Los_Angeles,33.864,-118.261,39,2003.0
 4205,Petco Park,0.0,,False,San Diego,CA,92093,US,,32.7174202,-117.1627728,,
@@ -403,6 +407,7 @@ id,name,capacity,grass,dome,city,state,zip,countryCode,timezone,latitude,longitu
 3495,Georgia Dome,74228.0,False,True,Atlanta,GA,39901,US,America/New_York,33.7576897,-84.4008285,303.1637268,1992.0
 3963,Harry Turpin Stadium,15971.0,False,False,Natchitoches,LA,71457,US,America/Chicago,31.747259,-93.0961357,36.58879089,1976.0
 3750,Harvard Stadium,30323.0,False,False,Boston,MA,2134 ,US,America/New_York,42.366704,-71.1267511,1.96428895,1903.0
+3766,Independence Stadium,52000.0,False,False,Shreveport,LA,71107,US,America/Chicago,32.475556,-93.791944,78.48539734,1924.0
 3754,High Point Solutions Stadium,52454.0,False,False,Piscataway,NJ,8854 ,US,America/New_York,40.5136754,-74.4655737,8.543146133,1994.0
 4765,Hillsboro Stadium,7600.0,False,False,Portland,OR,97124,US,America/Los_Angeles,45.554597,-122.90694,65.4,1999.0
 3757,Hornet Stadium,21195.0,False,False,Sacramento,CA,95819,US,America/Los_Angeles,38.5556718,-121.4229607,12.30015659,1969.0
@@ -413,7 +418,6 @@ id,name,capacity,grass,dome,city,state,zip,countryCode,timezone,latitude,longitu
 3771,Jack Spinks Stadium,22500.0,False,False,Lorman,MS,39096,US,America/Chicago,31.873621,-91.13488,72.25324249,1992.0
 3719,Northwest Stadium,82000.0,True,False,Landover,MD,20785,US,America/New_York,38.907778,-76.864444,59.50488663,1997.0
 3727,Ford Field,64500.0,False,True,Detroit,MI,48226,US,America/Detroit,42.34,-83.045556,183.9643707,2002.0
-3766,Independence Stadium,52000.0,False,False,Shreveport,FL,71107,US,America/Chicago,32.475556,-93.791944,78.48539734,1924.0
 2068,E. Claiborne Robins Stadium,8217.0,False,False,Richmond,VA,23173,US,America/New_York,37.5807765,-77.5372211,60.03879166,2010.0
 1930,Holt Arena,12000.0,False,True,Pocatello,ID,83201,US,America/Boise,42.8702052,-112.4281274,1390.252441,1970.0
 3714,Fargodome,18700.0,False,True,Fargo,ND,51802,US,America/Chicago,46.9029938,-96.8003251,274.4847717,1992.0
