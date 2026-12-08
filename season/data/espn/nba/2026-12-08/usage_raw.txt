@@ -1,0 +1,5 @@
+ESPN box scores 2026-27 totals, built Dec 08 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ATL|0.173,0.123,0.134,0.203|CJ McCollum(14g),Luguentz Dort(22g),Asa Newell(5g)
+BOS|0.000,0.000,0.000,0.000|
+MEM|0.193,0.200,0.213,0.205|Cameron Boozer(16g),Jerami Grant(15g),GG Jackson(12g),Scotty Pippen Jr.(5g)
+SAS|0.000,0.000,0.000,0.000|
