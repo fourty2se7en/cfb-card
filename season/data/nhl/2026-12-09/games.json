@@ -1,0 +1,26 @@
+[
+ {
+  "id": 2026020496,
+  "away": "DET",
+  "home": "NJD",
+  "start": "2026-12-10T00:00:00Z",
+  "venue": "Prudential Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020497,
+  "away": "TOR",
+  "home": "DAL",
+  "start": "2026-12-10T00:30:00Z",
+  "venue": "American Airlines Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020498,
+  "away": "SJS",
+  "home": "LAK",
+  "start": "2026-12-10T02:30:00Z",
+  "venue": "Crypto.com Arena",
+  "neutral": false
+ }
+]
