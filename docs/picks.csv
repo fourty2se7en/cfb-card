@@ -3923,6 +3923,6 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,14,North Dakota,Mercer,price,price_gap,LEAN,D,North Dakota,-6.5,DraftKings,2026-12-04T22:40:00.147116+00:00,loss,2026-12-05T22:25:34.011592+00:00,-6.5,2026-12-04T22:40:00.147116+00:00
 2026,14,Lehigh,Stephen F. Austin,moneyline,moneyline_dog,PASS,D,Lehigh,770.0,consensus,2026-12-05T17:15:50.393686+00:00,loss,2026-12-06T17:12:21.344958+00:00,770.0,2026-12-05T17:15:50.393686+00:00
 2026,15,Navy,Army,spread,model_gap_late,AVOID,D,Army,-1.0,consensus,2026-12-06T17:12:21.344958+00:00,,,2.0,2026-12-08T20:29:53.548513+00:00
-2026,15,Navy,Army,moneyline,moneyline_fav,AVOID,D,Army,-122.0,consensus,2026-12-06T17:12:21.344958+00:00,,,103.0,2026-12-08T20:29:53.548513+00:00
+2026,15,Navy,Army,moneyline,moneyline_fav,AVOID,D,Army,-122.0,consensus,2026-12-06T17:12:21.344958+00:00,,,105.0,2026-12-09T01:22:19.319088+00:00
 2026,15,Navy,Army,total,total_model,AVOID,D,over,38.5,consensus,2026-12-06T17:12:21.344958+00:00,,,37.5,2026-12-08T04:31:49.716748+00:00
-2026,15,Navy,Army,moneyline,moneyline_dog,PASS,D,Army,102.0,consensus,2026-12-08T04:31:49.716748+00:00,,,103.0,2026-12-08T20:29:53.548513+00:00
+2026,15,Navy,Army,moneyline,moneyline_dog,PASS,D,Army,102.0,consensus,2026-12-08T04:31:49.716748+00:00,,,105.0,2026-12-09T01:22:19.319088+00:00
