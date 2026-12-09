@@ -3926,3 +3926,15 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,15,Navy,Army,moneyline,moneyline_fav,AVOID,D,Army,-122.0,consensus,2026-12-06T17:12:21.344958+00:00,,,105.0,2026-12-09T01:22:19.319088+00:00
 2026,15,Navy,Army,total,total_model,AVOID,D,over,38.5,consensus,2026-12-06T17:12:21.344958+00:00,,,37.5,2026-12-08T04:31:49.716748+00:00
 2026,15,Navy,Army,moneyline,moneyline_dog,PASS,D,Army,102.0,consensus,2026-12-08T04:31:49.716748+00:00,,,105.0,2026-12-09T01:22:19.319088+00:00
+2026,15,Mercer,Montana State,spread,model_gap_late,AVOID,D,Mercer,15.5,consensus,2026-12-09T23:29:13.664727+00:00,,,15.5,2026-12-09T23:29:13.664727+00:00
+2026,15,Mercer,Montana State,moneyline,moneyline_dog,PASS,D,Mercer,467.0,consensus,2026-12-09T23:29:13.664727+00:00,,,467.0,2026-12-09T23:29:13.664727+00:00
+2026,15,Mercer,Montana State,total,total_model,AVOID,D,over,53.5,consensus,2026-12-09T23:29:13.664727+00:00,,,53.5,2026-12-09T23:29:13.664727+00:00
+2026,15,Youngstown State,South Dakota State,spread,model_gap_late,AVOID,D,Youngstown State,13.5,consensus,2026-12-09T23:29:13.664727+00:00,,,13.5,2026-12-09T23:29:13.664727+00:00
+2026,15,Youngstown State,South Dakota State,moneyline,moneyline_dog,PASS,D,Youngstown State,363.0,consensus,2026-12-09T23:29:13.664727+00:00,,,363.0,2026-12-09T23:29:13.664727+00:00
+2026,15,Youngstown State,South Dakota State,total,total_model,AVOID,D,over,63.5,consensus,2026-12-09T23:29:13.664727+00:00,,,63.5,2026-12-09T23:29:13.664727+00:00
+2026,15,Austin Peay,Stephen F. Austin,spread,model_gap_late,AVOID,D,Stephen F. Austin,-9.5,consensus,2026-12-09T23:29:13.664727+00:00,,,-9.5,2026-12-09T23:29:13.664727+00:00
+2026,15,Austin Peay,Stephen F. Austin,moneyline,moneyline_fav,AVOID,D,Stephen F. Austin,-371.0,consensus,2026-12-09T23:29:13.664727+00:00,,,-371.0,2026-12-09T23:29:13.664727+00:00
+2026,15,Austin Peay,Stephen F. Austin,total,total_model,AVOID,D,over,59.5,consensus,2026-12-09T23:29:13.664727+00:00,,,59.5,2026-12-09T23:29:13.664727+00:00
+2026,15,South Dakota,Tarleton State,spread,model_gap_late,AVOID,D,Tarleton State,-7.5,consensus,2026-12-09T23:29:13.664727+00:00,,,-7.5,2026-12-09T23:29:13.664727+00:00
+2026,15,South Dakota,Tarleton State,moneyline,moneyline_fav,AVOID,D,Tarleton State,-263.0,consensus,2026-12-09T23:29:13.664727+00:00,,,-263.0,2026-12-09T23:29:13.664727+00:00
+2026,15,South Dakota,Tarleton State,total,total_model,AVOID,D,under,61.5,consensus,2026-12-09T23:29:13.664727+00:00,,,61.5,2026-12-09T23:29:13.664727+00:00
