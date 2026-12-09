@@ -5617,3 +5617,6 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-09T17:13:00Z,props_open,ncaam,event_odds,200,4,13607
 2026-12-09T17:13:00Z,props_open,ncaam,event_odds,200,4,13603
 2026-12-09T17:13:00Z,props_open,ncaam,event_odds,200,4,13599
+2026-12-09T18:13:00Z,open,nba,odds,200,3,13596
+2026-12-09T18:13:00Z,close,ncaam,odds,200,3,13593
+2026-12-09T18:13:00Z,close,ncaam,event_odds,200,4,13589
