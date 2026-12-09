@@ -27,13 +27,13 @@
   "sports/nhl/experts": 185,
   "sports/nhl/games": 228,
   "sports/nhl/inputs": 178,
-  "sports/nhl/picks": 2176,
+  "sports/nhl/picks": 2178,
   "sports/nhl/preview": 29,
   "standings": 6
  },
  "packed_at": "2026-11-19 14:47 Phoenix",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-09 02:14 Phoenix",
+ "updated_at": "2026-12-09 10:38 Phoenix",
  "pending_hub_file": "season/ledger/updates/2026-12-09.json"
 }
