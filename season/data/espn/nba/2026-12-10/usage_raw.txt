@@ -1,0 +1,27 @@
+ESPN box scores 2026-27 totals, built Dec 10 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+BKN|0.140,0.084,0.114,0.126|Moritz Wagner(17g),Nolan Traore(14g)
+CHA|0.001,0.000,0.000,0.000|Kon Knueppel(1g)
+CHI|0.075,0.066,0.031,0.073|Caleb Wilson(10g)
+CLE|0.095,0.150,0.127,0.075|Evan Mobley(12g),Craig Porter Jr.(16g),Norchad Omier(7g)
+DAL|0.009,0.008,0.008,0.011|Sergio de Larrea(4g)
+DEN|0.016,0.028,0.012,0.031|Spencer Jones(11g)
+DET|0.321,0.330,0.302,0.221|Jalen Duren(2g),Cade Cunningham(15g),Paul Reed(21g),Javonte Green(22g),Taurean Prince(3g)
+GSW|0.000,0.000,0.000,0.000|
+HOU|0.000,0.000,0.000,0.000|
+IND|0.074,0.069,0.086,0.081|Ben Sheppard(1g),Quenton Jackson(21g)
+LAC|0.007,0.016,0.003,0.000|Yanic Konan Niederhauser(5g)
+LAL|0.279,0.146,0.298,0.297|Luka Doncic(21g)
+MIA|0.000,0.000,0.000,0.000|
+MIL|0.057,0.110,0.078,0.075|Myles Turner(19g)
+MIN|0.186,0.113,0.217,0.270|LaMelo Ball(19g),Anthony Edwards(4g),Jaylen Clark(12g)
+NOP|0.000,0.000,0.000,0.000|
+NYK|0.025,0.019,0.008,0.018|Jordan Clarkson(13g)
+OKC|0.047,0.077,0.057,0.056|Chet Holmgren(3g),Jalen Williams(3g),Cason Wallace(3g),Jaylin Williams(9g)
+ORL|0.022,0.014,0.027,0.010|Paolo Banchero(2g)
+PHI|0.152,0.160,0.126,0.149|Jaylen Brown(16g),Dean Wade(15g)
+PHX|0.000,0.000,0.000,0.000|
+POR|0.277,0.166,0.338,0.333|Damian Lillard(18g),Yang Hansen(11g),Jrue Holiday(22g),Vit Krejci(7g)
+SAC|0.139,0.066,0.077,0.162|Zach LaVine(16g)
+TOR|0.153,0.166,0.114,0.100|Kawhi Leonard(2g),RJ Barrett(14g),Trayce Jackson-Davis(15g)
+UTA|0.168,0.148,0.123,0.268|Lauri Markkanen(8g),Jaren Jackson Jr.(4g),Svi Mykhailiuk(20g),Josh Green(20g)
+WAS|0.011,0.031,0.009,0.008|Justin Champagnie(4g)
