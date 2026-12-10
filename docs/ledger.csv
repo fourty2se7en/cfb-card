@@ -381,7 +381,7 @@ season,week,away,home,model,market,actual,model_err,market_err,closer,captured,c
 2026,13,Tennessee,Vanderbilt,-12.9,-12.0,-14.0,1.1,2.0,model,pre,2026-11-28T22:12+00:00
 2026,13,Virginia,Virginia Tech,-1.2,3.0,-24.0,22.8,27.0,model,pre,2026-11-28T16:55+00:00
 2026,13,Michigan,Ohio State,16.5,11.0,45.0,28.5,34.0,model,pre,2026-11-28T16:55+00:00
-2026,15,Navy,Army,1.7,-2.0,,,,,pre,2026-12-09T23:29+00:00
+2026,15,Navy,Army,1.7,-2.5,,,,,pre,2026-12-10T05:51+00:00
 2026,6,Florida State,Louisville,8.8,4.2,24.0,15.2,19.8,model,post,2026-10-10T03:29+00:00
 2026,6,Wyoming,San José State,5.8,4.2,-3.0,8.8,7.2,market,post,2026-10-10T14:29+00:00
 2026,6,Iowa,Washington,-3.3,3.0,-17.0,13.7,20.0,model,post,2026-10-10T14:29+00:00
