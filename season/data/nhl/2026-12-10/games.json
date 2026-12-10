@@ -1,0 +1,90 @@
+[
+ {
+  "id": 2026020499,
+  "away": "EDM",
+  "home": "BUF",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "KeyBank Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020500,
+  "away": "ANA",
+  "home": "MTL",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "Centre Bell",
+  "neutral": false
+ },
+ {
+  "id": 2026020501,
+  "away": "VGK",
+  "home": "OTT",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "Canadian Tire Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020502,
+  "away": "BOS",
+  "home": "TBL",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "Benchmark International Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020503,
+  "away": "PIT",
+  "home": "FLA",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "Amerant Bank Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020504,
+  "away": "CGY",
+  "home": "NYI",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "UBS Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020505,
+  "away": "MIN",
+  "home": "CBJ",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "Nationwide Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020506,
+  "away": "CHI",
+  "home": "WPG",
+  "start": "2026-12-11T00:00:00Z",
+  "venue": "Canada Life Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020507,
+  "away": "STL",
+  "home": "UTA",
+  "start": "2026-12-11T02:00:00Z",
+  "venue": "Delta Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020508,
+  "away": "NSH",
+  "home": "VAN",
+  "start": "2026-12-11T02:00:00Z",
+  "venue": "Rogers Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020509,
+  "away": "WSH",
+  "home": "SEA",
+  "start": "2026-12-11T02:30:00Z",
+  "venue": "Climate Pledge Arena",
+  "neutral": false
+ }
+]
