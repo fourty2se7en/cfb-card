@@ -1,3 +1,79 @@
-ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 10 about 9:43 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 10 about 10:13 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+Aaron Gordon|a2.5:h3.2x19a2.1x17 p11.5:h14.7x19a17.8x17 r4.5:h5.8x19a5.8x17 t1.5:h1.4x19a2.1x17
+Ace Bailey|p12.5:h15.6x37a11.8x35 r5.5:h4.1x37a4.3x35 t1.5:h2.5x37a1.3x35
+Anfernee Simons|a1.5:h2.2x27a2.6x28 p7.5:h13.0x27a15.5x28 r1.5:h2.1x27a2.8x28 t1.5:h2.4x27a2.9x28
+Ausar Thompson|a5.5:h3.2x34a3.0x39 p12.5:h10.4x34a9.4x39 r8.5:h6.0x34a5.5x39
+Austin Reaves|a5.5:h5.3x28a5.7x23 p29.5:h23.7x28a22.7x23 r4.5:h5.1x28a4.3x23 t2.5:h2.5x28a2.1x23
+Ayo Dosunmu|a4.5:h3.8x34a3.5x35 p18.5:h14.6x34a15.0x35 r4.5:h3.4x34a3.5x35 t2.5:h1.8x34a1.8x35
+Bam Adebayo|a3.5:h3.3x35a3.0x39 p20.5:h21.8x35a18.2x39 r9.5:h9.3x35a10.5x39 t1.5:h2.0x35a1.4x39
+Bones Hyland|a4.5:h2.7x36a2.7x34 p15.5:h9.0x36a8.3x34 r2.5:h2.0x36a1.6x34 t2.5:h1.9x36a1.4x34
+Brandin Podziemski|a3.5:h4.0x41a3.3x43 p15.5:h14.4x41a13.5x43 r4.5:h4.8x41a5.6x43 t2.5:h1.9x41a1.9x43
+Caleb Martin|a2.5:h1.6x30a1.1x28 p5.5:h4.7x30a3.0x28 r3.5:h2.5x30a2.5x28 t0.5:h0.5x30a0.2x28
+Cameron Johnson|a2.5:h2.6x29a2.3x25 p12.5:h12.6x29a11.8x25 r3.5:h3.5x29a4.2x25 t1.5:h2.3x29a1.8x25
+Charles Bassey|p8.5:h5.5x8a5.3x6 r6.5:h5.8x8a1.8x6
+Christian Braun|a2.5:h2.7x23a2.7x21 p12.5:h13.3x23a10.5x21 r4.5:h5.0x23a4.6x21 t1.5:h1.1x23a0.8x21
+Collin Sexton|a2.5:h3.2x35a3.3x33 p13.5:h14.2x35a16.8x33 r2.5:h2.2x35a2.3x33 t1.5:h1.6x35a1.7x33
+Cooper Flagg|a6.5:h4.2x35a4.8x35 p25.5:h21.7x35a20.3x35 r6.5:h6.7x35a6.6x35 t1.5:h1.1x35a0.9x35
+Daniel Gafford|a1.5:h1.4x28a0.7x27 p9.5:h10.2x28a8.8x27 r6.5:h7.0x28a6.8x27
+Daniss Jenkins|a4.5:h4.6x36a3.2x36 p14.5:h11.0x36a7.6x36 r3.5:h2.7x36a1.9x36 t1.5:h1.2x36a0.9x36
+Darius Acuff Jr.|a6.5:h0.0x0a0.0x0 p24.5:h0.0x0a0.0x0 r3.5:h0.0x0a0.0x0 t2.5:h0.0x0a0.0x0
+Darryn Peterson|a3.5:h0.0x0a0.0x0 p15.5:h0.0x0a0.0x0 r4.5:h0.0x0a0.0x0 t1.5:h0.0x0a0.0x0
+Davion Mitchell|a9.5:h5.8x35a7.1x36 p14.5:h9.9x35a9.4x36 r2.5:h2.8x35a2.6x36 t1.5:h1.4x35a1.2x36
+De'Andre Hunter|a1.5:h1.7x27a2.4x18 p13.5:h13.7x27a13.6x18 r4.5:h3.7x27a4.7x18 t1.5:h1.7x27a1.6x18
+De'Anthony Melton|a2.5:h2.8x26a2.3x25 p8.5:h12.4x26a12.1x25 r3.5:h3.4x26a3.3x25 t1.5:h1.7x26a1.2x25
+DeMar DeRozan|p9.5:h18.1x39a18.8x38
+Deni Avdija|a6.5:h6.9x33a6.4x36 p24.5:h25.2x33a22.6x36 r7.5:h6.9x33a6.5x36 t2.5:h1.7x33a2.0x36
+Domantas Sabonis|a4.5:h2.9x9a5.2x10 p13.5:h13.8x9a17.7x10 r11.5:h10.1x9a12.5x10
+Dominick Barlow|a0.5:h1.2x36a1.2x36 p8.5:h7.4x36a7.9x36 r5.5:h4.2x36a5.3x36
+Donovan Clingan|a2.5:h2.2x40a2.1x38 p11.5:h11.4x40a12.6x38 r12.5:h11.8x40a11.3x38 t0.5:h1.1x40a1.1x38
+Donovan Mitchell|a4.5:h5.0x40a6.1x33 p25.5:h26.8x40a27.0x33 r4.5:h4.3x40a4.4x33 t2.5:h3.2x40a3.1x33
+Draymond Green|a6.5:h5.3x35a5.9x35 p4.5:h8.3x35a8.3x35 r4.5:h5.7x35a5.3x35 t0.5:h1.6x35a1.3x35
+Duncan Robinson|a2.5:h1.9x39a2.2x38 p13.5:h13.9x39a10.5x38 r2.5:h2.7x39a2.6x38 t2.5:h3.4x39a2.3x38
+Evan Mobley|a2.5:h3.8x33a3.4x32 p12.5:h18.5x33a17.8x32 r6.5:h8.9x33a9.1x32 t0.5:h0.9x33a1.0x32
+Giannis Antetokounmpo|a4.5:h5.8x19a5.1x17 p27.5:h27.3x19a27.9x17 r12.5:h9.8x19a9.7x17
+Gui Santos|a1.5:h2.0x31a2.7x39 p8.5:h9.5x31a9.3x39 r4.5:h3.0x31a4.7x39 t0.5:h1.4x31a0.9x39
+Isaiah Joe|a2.5:h1.2x36a1.4x35 p16.5:h11.5x36a10.6x35 r3.5:h2.4x36a2.7x35 t3.5:h2.5x36a2.6x35
+Ja Morant|a6.5:h8.5x13a7.1x7 p18.5:h20.5x13a17.6x7 r3.5:h3.4x13a3.0x7 t1.5:h0.8x13a1.3x7
+Jaden McDaniels|a3.5:h2.5x36a2.9x37 p18.5:h14.8x36a14.9x37 r6.5:h4.3x36a4.2x37 t1.5:h1.4x36a1.5x37
+Jake LaRavia|p7.5:h7.8x41a8.6x41 r4.5:h3.6x41a4.4x41 t0.5:h0.9x41a1.0x41
+Jamal Murray|a5.5:h6.6x37a7.4x40 p22.5:h23.7x37a25.9x40 r4.5:h4.3x37a4.4x40 t2.5:h3.2x37a3.2x40
+James Harden|a6.5:h8.5x33a7.5x37 p18.5:h21.9x33a25.1x37 r4.5:h5.0x33a4.6x37 t2.5:h3.0x33a3.1x37
+Jarrett Allen|a1.5:h1.7x25a1.9x31 p12.5:h13.4x25a16.9x31 r8.5:h8.0x25a8.9x31
+Jaxson Hayes|p8.5:h7.9x28a7.2x38 r5.5:h4.1x28a4.1x38
+Jaylon Tyson|a1.5:h2.4x31a2.1x35 p7.5:h13.5x31a12.9x35 r3.5:h5.5x31a4.8x35 t1.5:h2.2x31a1.9x35
+Joel Embiid|a4.5:h4.2x21a3.6x17 p23.5:h27.6x21a25.9x17 r9.5:h7.7x21a7.7x17 t0.5:h1.4x21a1.4x17
+John Collins|a1.5:h1.1x33a0.9x37 p14.5:h13.2x33a13.8x37 r5.5:h6.1x33a4.8x37 t1.5:h1.1x33a1.4x37
+Jonathan Kuminga|a2.5:h2.2x18a2.4x18 p16.5:h12.3x18a12.1x18 r5.5:h6.2x18a5.1x18 t1.5:h0.8x18a1.1x18
+Julian Strawther|p7.5:h6.4x33a8.4x24 t1.5:h0.9x33a1.2x24
+Jusuf Nurkic|a5.5:h5.7x22a3.7x19 p7.5:h11.5x22a10.2x19 r7.5:h9.5x22a11.4x19
+Keegan Murray|a1.5:h1.6x10a1.7x13 p12.5:h14.9x10a13.2x13 r4.5:h5.8x10a5.7x13 t1.5:h1.3x10a1.4x13
+Kentavious Caldwell-Pope|p5.5:h7.9x26a8.9x25 r2.5:h2.6x26a2.3x25 t1.5:h1.0x26a1.2x25
+Kevin Huerter|a2.5:h2.4x34a2.7x35 p10.5:h10.9x34a9.2x35 r3.5:h3.6x34a3.4x35 t1.5:h1.8x34a1.1x35
+Keyonte George|a5.5:h6.1x30a6.2x24 p19.5:h23.3x30a24.0x24 r3.5:h3.6x30a3.8x24 t2.5:h2.5x30a2.5x24
+Klay Thompson|p14.5:h11.4x38a12.1x31 r2.5:h1.9x38a2.3x31 t3.5:h2.9x38a3.0x31
+Kyrie Irving|a5.5:h0.0x0a0.0x0 p21.5:h0.0x0a0.0x0 r3.5:h0.0x0a0.0x0 t2.5:h0.0x0a0.0x0
+Lauri Markkanen|p17.5:h28.1x19a25.6x23 r5.5:h7.2x19a6.6x23 t2.5:h2.9x19a2.6x23
+LeBron James|a6.5:h7.1x33a6.8x30 p17.5:h19.2x33a21.2x30 r6.5:h5.6x33a6.2x30 t1.5:h1.3x33a1.2x30
+Matisse Thybulle|p7.5:h7.0x14a4.6x17 r2.5:h2.1x14a1.7x17 t1.5:h1.4x14a1.1x17
+Nikola Jokic|a9.5:h11.2x33a9.9x33 p24.5:h27.6x33a26.9x33 r11.5:h12.6x33a12.8x33 t1.5:h1.5x33a1.9x33
+P.J. Washington|a1.5:h1.9x27a1.7x29 p12.5:h13.4x27a14.8x29 r6.5:h6.6x27a7.5x29 t1.5:h1.4x27a1.3x29
+Pelle Larsson|a2.5:h3.6x35a3.2x36 p11.5:h12.5x35a10.3x36 r3.5:h3.5x35a3.5x36 t1.5:h0.9x35a0.8x36
+Peyton Watson|a1.5:h2.5x26a1.7x28 p11.5:h13.5x26a15.6x28 r4.5:h4.8x26a5.0x28 t1.5:h1.5x26a1.5x28
+Precious Achiuwa|p9.5:h10.2x38a9.9x35 r5.5:h6.8x38a6.7x35
+Quentin Grimes|a3.5:h2.9x36a3.6x40 p14.5:h13.2x36a13.4x40 r3.5:h4.0x36a3.4x40 t1.5:h1.5x36a1.8x40
+Robert Williams III|p6.5:h6.5x31a6.8x29 r5.5:h6.7x31a7.4x29
+Rudy Gobert|a1.5:h1.7x39a1.6x37 p9.5:h11.5x39a10.3x37 r10.5:h11.4x39a11.5x37
+Sam Merrill|p7.5:h12.3x23a13.1x29 t1.5:h3.0x23a3.1x29
+Scoot Henderson|a2.5:h4.4x14a3.1x17 p15.5:h16.2x14a12.3x17 r2.5:h2.7x14a2.6x17 t1.5:h2.3x14a1.5x17
+Sidy Cissoko|a1.5:h1.8x37a1.2x38 p7.5:h5.3x37a4.9x38 r3.5:h2.6x37a1.8x38 t1.5:h0.8x37a0.8x38
+Stephen Curry|a4.5:h5.4x23a3.9x22 p24.5:h25.0x23a28.1x22 r3.5:h3.7x23a3.4x22 t3.5:h4.2x23a4.7x22
+Terrence Shannon Jr.|a3.5:h0.6x21a1.1x22 p15.5:h4.6x21a6.5x22 r3.5:h1.1x21a1.2x22 t1.5:h0.6x21a0.9x22
+Toumani Camara|a1.5:h2.4x41a2.4x42 p12.5:h13.9x41a12.8x42 r4.5:h4.9x41a5.4x42 t2.5:h2.8x41a2.5x42
+Tyrese Maxey|a4.5:h6.4x37a6.3x37 p22.5:h26.8x37a27.9x37 r3.5:h3.7x37a4.3x37 t2.5:h3.0x37a3.1x37
+VJ Edgecombe|a3.5:h4.3x38a4.1x38 p12.5:h15.2x38a16.9x38 r5.5:h5.7x38a5.8x38 t1.5:h1.7x38a2.3x38
+Walker Kessler|p13.5:h21.7x3a3.5x2 r11.5:h10.7x3a11.0x2
+Yaxel Lendeborg|a3.5:h0.0x0a0.0x0 p18.5:h0.0x0a0.0x0 r7.5:h0.0x0a0.0x0 t1.5:h0.0x0a0.0x0
+Zaccharie Risacher|a0.5:h1.0x34a1.3x33 p8.5:h10.4x34a8.7x33 r4.5:h3.9x34a3.7x33 t0.5:h1.7x34a1.2x33
+Ziaire Williams|p9.5:h10.4x29a10.0x27 r2.5:h2.8x29a2.0x27 t1.5:h1.6x29a1.5x27
 B2B|S|1494,31.51,0.8957,6073,31.73,0.8932
 B2B|O|2489,23.04,0.7049,9586,21.80,0.7030
