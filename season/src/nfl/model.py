@@ -121,8 +121,9 @@ _wxf = [f for f in sorted(_g.glob(os.environ.get('NFL_WX_GLOB', str(pathlib.Path
 if not _wxf: print('WARNING: no repo weather files found; outdoor games get no weather adjustment')
 for _f in _wxf:
     for _r in _js.load(_gz.open(_f)).values():
-        if _r.get('indoor') or _r.get('error') or _r.get('temp_f') is None or _r['home'] in WX: continue
-        WX[_r['home']] = dict(t=_r['temp_f'], w=max(_r.get('wind_mph') or 0, 0.6*(_r.get('gust_mph') or 0)), p=_r.get('rain_pct') or 0)
+        _h = {'WSH': 'WAS', 'LAR': 'LA', 'JAC': 'JAX'}.get(_r['home'], _r['home'])   # Dec 11 fix: ESPN codes to nflverse (WSH home games got no weather)
+        if _r.get('indoor') or _r.get('error') or _r.get('temp_f') is None or _h in WX: continue
+        WX[_h] = dict(t=_r['temp_f'], w=max(_r.get('wind_mph') or 0, 0.6*(_r.get('gust_mph') or 0)), p=_r.get('rain_pct') or 0)
 
 # ---------------- team logs, standings, division strength ----------------
 def logs():

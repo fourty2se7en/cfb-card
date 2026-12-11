@@ -292,3 +292,10 @@ Backtest (review/fatigue_back_bt.py, output fatigue_back_bt.json; run `cd review
 - Review data: ng.txt and dk.txt appended Dec 7; linescores add Dec 7 (two shootouts written OT0-0,SO1-0). sb, ah, sh2 still stop at Nov 14 (recheck and backtest not run).
 - Hub: 24 card picks and 24 expert docs written. 10 game docs, 64 would-be picks and standings are ledger only with pending_hub (too large to write by hand in one run).
 - Open: Calgary goalie unsettled (Daily Faceoff Cooley Unconfirmed, RotoWire Wolf Expected); the CGY NHL_BACKUP_G_ML card pick depends on Cooley starting.
+
+## Dec 11 run (Fri, 4 games: NYI @ CAR, CGY @ PHI, NYR @ DET 5:00 PM, LAK @ SJS 8:00 PM Phoenix; run about 12:30 to 2:00 PM)
+
+- Work dir /home/claude/season/nhl/dec11 (copy of dec08). Order: tools/inj1211.py, season/t222_nhl.py into w/t222_full.txt then first 8 team lines kept (it lists 14 games, DET twice), tools/gen1211.py (open_1413, now_1921), tools/edit1211.py, tier_flags.json from /tmp/hub meta (no changes), plines_today.json from t222 1P lines, review ng.txt and dk.txt appended Dec 8 to 10 (dk deduped, pre-game P rows dropped), linescores Dec 8 to 10 (NHL API in Chrome), run1211.sh, nb/news_build_local.py (league news unrelated, dropped; w/move_why.json hand written), tools/fix1211.py, tools/wu1211.py (10 card write ups), tools/gfix1211.py, experts.py build on private hub xh, tools/exp1211.py, lineups_build.py (lu11) and tools/lu1211.py. validate.py on vh: no NHL FAIL.
+- Goalies: SJS unsettled (Daily Faceoff Nedeljkovic Likely, RotoWire Askarov Expected); card keeps Nedeljkovic, and the SJS NHL_BACKUP_G_ML pick depends on it.
+- P1O fired twice (Strong tier, off); TT1 fired 10 times.
+- Bug: experts.py does not map Covers "CAL" to CGY (raw edited by hand). sb, ah, sh2 still stop at Nov 14 (recheck and backtest not run).
