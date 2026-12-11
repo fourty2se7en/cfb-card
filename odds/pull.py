@@ -171,7 +171,10 @@ def run(mode, only=None):
             full(sport, 'now', [e['id'] for e in evs], mode)
             if os.environ.get('NOW_PERIODS') == '1' and cfg['periods']:
                 per = []
+                # Dec 11 (A112): period and team total reads only for today's games (Phoenix, to 04:00); full game lines keep the 30 hour window
+                pend = (NOW.astimezone(PHX).replace(hour=0, minute=0, second=0) + dt.timedelta(days=1, hours=4)).astimezone(dt.timezone.utc)
                 for e in evs:
+                    if dt.datetime.fromisoformat(e['commence_time'].replace('Z', '+00:00')) > pend: continue
                     if not ok(int(os.environ.get('NOW_PERIODS_RESERVE') or RESERVE_PERIODS)): print('  periods skipped: budget guard'); break
                     ev = per_event(sport, e['id'], cfg['periods'], 'now_periods', mode)
                     if ev: per += rows(ev, 'now_periods', sport)
