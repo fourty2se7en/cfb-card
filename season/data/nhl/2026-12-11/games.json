@@ -1,0 +1,34 @@
+[
+ {
+  "id": 2026020510,
+  "away": "NYR",
+  "home": "DET",
+  "start": "2026-12-12T00:00:00Z",
+  "venue": "Little Caesars Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020511,
+  "away": "CGY",
+  "home": "PHI",
+  "start": "2026-12-12T00:00:00Z",
+  "venue": "Xfinity Mobile Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020512,
+  "away": "NYI",
+  "home": "CAR",
+  "start": "2026-12-12T00:00:00Z",
+  "venue": "Lenovo Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020513,
+  "away": "LAK",
+  "home": "SJS",
+  "start": "2026-12-12T03:00:00Z",
+  "venue": "SAP Center at San Jose",
+  "neutral": false
+ }
+]
