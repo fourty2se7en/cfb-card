@@ -1,0 +1,3 @@
+ESPN box scores 2026-27 totals, built Dec 11 about 1:14 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+BOS|0.000,0.000,0.000,0.000|
+SAS|0.000,0.000,0.000,0.000|
