@@ -2,7 +2,7 @@
 
     python3 season/lineups_build.py <hub dir (ledger unpack)> <out dir> <YYYY-MM-DD> [sports]
 
-NBA, NCAAM, NCAAW: starters = the five with the most starts in the team's last 3 games (ties by minutes); a starter listed
+NBA, NCAAM: starters = the five with the most starts in the team's last 3 games (ties by minutes); a starter listed
 Out on the ESPN injury report is moved off the five with the next man up named as his backup; rotation players (10+ minutes
 a game) follow with starter false. NHL: the 18 skaters dressed in the team's last game plus the projected goalie (most
 starts in the last 5 games unless NHL_GOALIES names one). Every player gets a 0 to 100 rating (percentile of a per minute

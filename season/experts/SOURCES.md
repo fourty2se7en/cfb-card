@@ -12,7 +12,6 @@ Props are skipped (game markets only). A source with no picks today is fine: not
 | NBA | game pages (existing step) | cbssports.com/nba/expert-picks/ | covers.com/picks/nba | vsin.com/nba/ daily "Best Bets" article | espn.com/espn/betting (picks articles) | RotoWire best bets, Pickswise |
 | NHL | game pages | cbssports.com/nhl/expert-picks/ | covers.com/picks/nhl | vsin.com/nhl/ daily article | ESPN betting articles | RotoWire, Pickswise |
 | NCAAM | game pages | cbssports.com/college-basketball/expert-picks/ | covers.com/picks/ncaab | vsin.com/college-basketball/ (Burke, Peterson) | ESPN betting | RotoWire CBB best bets |
-| NCAAW | game pages | cbssports.com/womens-college-basketball/ (articles) | covers.com/picks/ncaaw if posted | VSiN if posted | ESPN | none regular |
 | NFL | game pages | cbssports.com/nfl/picks/experts/against-the-spread/ (8 named experts) | covers.com/picks/nfl | vsin.com/nfl/ (Makinen, Burke, others) | espn.com/nfl/picks (expert picks grid) | Pickswise, FOX |
 | FBS | game pages | cbssports.com/college-football/picks/experts/ | covers.com/picks/ncaaf | vsin.com/college-football/ | espn.com/college-football/picks | Pickswise |
 

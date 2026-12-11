@@ -1,7 +1,7 @@
-"""NCAAM and NCAAW card inputs from the cfb-card season data (Season Cards A27/A28, Nov 12 2026). Replaces the texas222,
+"""NCAAM card inputs (NCAAW deleted Dec 4 2026) from the cfb-card season data (Season Cards A27/A28, Nov 12 2026). Replaces the texas222,
 ESPN slate, ESPN core odds (DraftKings) and AP poll browser pulls.
 
-    python3 season/adapt_college.py <ncaam|ncaaw> <YYYY-MM-DD Phoenix> <card data dir>
+    python3 season/adapt_college.py ncaam <YYYY-MM-DD Phoenix> <card data dir>
 
 Writes into <card data dir>:
   t222_m.txt / t222_w.txt      lines (The Odds API median of books, latest read), ESPN codes (season/t222_college.py)
@@ -27,6 +27,7 @@ def tm(dt):
 
 
 def main(sport, day, out):
+    if sport != 'ncaam': raise SystemExit('NCAAW was deleted Dec 4 2026 (Trina); NCAAM only')
     out = Path(out); LG = 'M' if sport == 'ncaam' else 'W'; d = ROOT / 'season' / 'data' / 'espn' / sport / day
     ev = json.load(gzip.open(d / 'scoreboard.json.gz'))['events']
     TC.main(sport, day, out / f't222_{LG.lower()}.txt')

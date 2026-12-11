@@ -6,7 +6,7 @@ Needs <dl_dir>/sports/<sport>/picks/*.json (and picks_bg for nfl) as well as the
 
 Turn on rule (Trina, Nov 16, A58; replaces "off to on needs 2 positive pick days"): every tier of every rule, game or
 prop, in every sport is ON when its status record has at least the sport minimum of graded status picks (MIN below:
-NBA, NHL, NCAAM 20; NFL, FBS, NCAAW 10; pushes count) AND its units are green (above 0). Otherwise it is OFF and logs
+NBA, NHL, NCAAM 20; NFL, FBS 10; pushes count) AND its units are green (above 0). Otherwise it is OFF and logs
 would-be picks, with pending_on saying what is missing. On to off is immediate when units are not green (or if a
 regrade drops the count below the minimum). No CLV condition. A red month stays a watch flag, not a switch.
 The closing line replay (backtest) is kept as tiers[t].season for reference only and never turns a tier on.
@@ -21,7 +21,7 @@ Writes per tier: real (status record, season), real_month (status record, traili
 season/month (replay), on, pending_on, switched {date, to, record}."""
 import json, glob, math, os, sys, re, collections
 DL, OUT = sys.argv[1], sys.argv[2]
-MIN = {'nba': 20, 'nhl': 20, 'nfl': 10, 'fbs': 10, 'ncaam': 20, 'ncaaw': 10}   # A58 (Nov 16): minimum graded status picks to turn on
+MIN = {'nba': 20, 'nhl': 20, 'nfl': 10, 'fbs': 10, 'ncaam': 20}   # A58 (Nov 16): minimum graded status picks to turn on
 def sc(l): return 'Strong' if l >= 4 else ('Solid' if l >= 2 else 'Lean')
 TODAY = os.environ.get('TODAY', '')
 def units(d):
@@ -51,7 +51,7 @@ def tier_bt(s, b):
         ss = i.get('side_scores') or {}; side = b['away'] if str(b.get('pick', '')).startswith(b['away']) else b['home']
         oth = b['home'] if side == b['away'] else b['away']; return sc((ss.get(side, 0) or 0) - (ss.get(oth, 0) or 0))
     if s == 'fbs' and i.get('lead') is not None: return sc(float(i['lead']))
-    if s in ('ncaam', 'ncaaw'):
+    if s == 'ncaam':
         g = i.get('edge') if i.get('edge') is not None else i.get('gap_vs_open')
         if g is not None: return sc(min(4, math.floor(abs(float(g)) / 2)))
         return sc(float(i['lead'])) if i.get('lead') is not None else None   # Nov 11: signal lead rules

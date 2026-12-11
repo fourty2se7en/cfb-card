@@ -1,6 +1,6 @@
-"""NCAAM and NCAAW card line files from The Odds API medians (Season Cards, Nov 12 2026; replaces texas222).
+"""NCAAM card line files (NCAAW deleted Dec 4 2026) from The Odds API medians (Season Cards, Nov 12 2026; replaces texas222).
 
-    python3 season/t222_college.py <ncaam|ncaaw> <YYYY-MM-DD Phoenix> <out t222_m.txt|t222_w.txt>
+    python3 season/t222_college.py ncaam <YYYY-MM-DD Phoenix> <out t222_m.txt>
 
 Writes the card's t222 format (header, then away row and home row per game):
     M|4:00 PM|FLA|-9-110|o164.5-110|-480
@@ -45,6 +45,7 @@ def p(x): return '' if x is None else (f'+{x}' if x > 0 else str(x))
 
 
 def main(sport, day, out):
+    if sport != 'ncaam': raise SystemExit('NCAAW was deleted Dec 4 2026 (Trina); NCAAM only')
     ev = json.load(gzip.open(ROOT / 'season' / 'data' / 'espn' / sport / day / 'scoreboard.json.gz'))['events']
     esp = []
     for e in ev:

@@ -1,4 +1,4 @@
-# The Odds API pull for every Season Cards sport (NBA, NHL, NCAAM, NCAAW, NFL, FBS). Trina, Nov 9 2026.
+# The Odds API pull for every Season Cards sport (NBA, NHL, NCAAM, NFL, FBS; NCAAW deleted Dec 4). Trina, Nov 9 2026.
 # Uses the same ODDS_API_KEY secret as cfb-card.yml. The $30 plan has 20,000 credits a month; this pull is sized at about
 # 14,000 in season (odds/pull.py explains the cost and the budget guard).
 #
@@ -26,7 +26,7 @@ on:
         required: false
         default: "status"
       sports:
-        description: "comma list (nba,nhl,ncaam,ncaaw,nfl,fbs); empty = all"
+        description: "comma list (nba,nhl,ncaam,nfl,fbs); empty = all"
         required: false
         default: ""
       periods:

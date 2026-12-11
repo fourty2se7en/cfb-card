@@ -32,7 +32,7 @@ import espn_pull as EP   # noqa: E402  (j, save, trim_summary, SP)
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'season' / 'data'
 PHX = dt.timezone(dt.timedelta(hours=-7))
-START = {'nba': '2026-10-20', 'nhl': '2026-10-06', 'nfl': '2026-09-09', 'fbs': '2026-08-27', 'ncaam': '2026-11-02', 'ncaaw': '2026-11-02'}
+START = {'nba': '2026-10-20', 'nhl': '2026-10-06', 'nfl': '2026-09-09', 'fbs': '2026-08-27', 'ncaam': '2026-11-02'}
 NBA_CODE = {'NY': 'NYK', 'GS': 'GSW', 'SA': 'SAS', 'NO': 'NOP', 'UTAH': 'UTA', 'WSH': 'WAS'}
 NHL = 'https://api-web.nhle.com'
 j = EP.j

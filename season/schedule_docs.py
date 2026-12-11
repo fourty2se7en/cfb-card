@@ -6,7 +6,7 @@ Reads season/data/espn/<sport>/<day>/scoreboard_ahead.json.gz (espn_pull.py ahea
 game doc per game to <out dir>/<sport>/<doc id>.json, only for doc ids not already in <hub dir>/sports/<sport>/games
 (a run's own game doc always wins; this never overwrites one). Team codes follow each sport's existing game docs:
 learned from saved docs by team name, then the sport's code rule (pro: ESPN abbreviation with fixes; NCAA: ESPN
-abbreviation; FBS: school name without spaces or punctuation). NCAAW keeps only games with an AP Top 25 team (card scope).
+abbreviation; FBS: school name without spaces or punctuation).
 Docs carry schedule_only: true; the sport run that day replaces them with the full game doc.
 Season Cards reads them from the published file sched/<sport>.json (no database writes):
     ALL=1 python3 season/schedule_docs.py /tmp/hub /tmp/sched && python3 season/schedule_docs.py --bundle /tmp/sched <publish dir>
@@ -83,7 +83,6 @@ def main():
                 gday = t.date().isoformat()
                 if not (today <= gday <= (d0 + dt.timedelta(days=7)).isoformat()): continue
                 if i == 0 and gday != today: continue
-                if sp == 'ncaaw' and not (rank(A) or rank(H)): continue
                 ac, hc = code(sp, A['team'], names), code(sp, H['team'], names)
                 did = f'{gday}_{ac}-{hc}'.replace('&', ''); n_seen += 1
                 if did in have and (not ALL or gday == today): continue   # today's run docs always win
@@ -96,7 +95,7 @@ def main():
                     o = dict(code=cd, name=T.get('displayName'), short=cd if sp in FIX else (T.get('shortDisplayName') or cd), record=rec,
                              color=('#' + T['color']) if T.get('color') else None, logo=None)
                     r = rank(c)
-                    if r and sp in ('ncaam', 'ncaaw', 'fbs'): o.update(rank=r, rank_label=f'AP #{r}')
+                    if r and sp in ('ncaam', 'fbs'): o.update(rank=r, rank_label=f'AP #{r}')
                     return {k: x for k, x in o.items() if x is not None or k == 'logo'}
                 doc = dict(sport=sp, date=gday, time=hm, kickoff_label=f'{DAYS[t.weekday()]} {hm}', status='scheduled',
                            __id=did, away=team(A, ac), home=team(H, hc), espn_id=int(e['id']) if str(e.get('id', '')).isdigit() else e.get('id'),

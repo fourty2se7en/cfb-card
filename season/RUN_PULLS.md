@@ -17,7 +17,7 @@ The ODDS_API_KEY stays a repository secret; never ask for it in chat.
 | Part | Values | Notes |
 |---|---|---|
 | mode | `now`, `props_now`, `close`, `open`, `props_open`, `status` | anything else runs `status` (free) |
-| sports | comma list `nba,nhl,ncaam,ncaaw,nfl,fbs` | optional; empty = every sport |
+| sports | comma list `nba,nhl,ncaam,nfl,fbs` | optional; empty = every sport |
 | periods | the word `periods` | with `now`: also first half or first period lines and team totals (NOW_PERIODS=1) |
 
 Examples: `now nba,nhl periods` (pick time lines for two sports), `now` (full game lines, all sports), `props_now nba`,
@@ -48,4 +48,4 @@ instead of requesting a pull.
 Every mode stops below 600 credits (RESERVE_ALL); props stop below 4,000; period lines below 2,500, and the loop's scheduled
 `now` reads skip period lines below 5,000 (NOW_PERIODS_RESERVE). Cost: 1 credit per market returned per call; the full game
 read is 3 credits per sport; period lines and team totals are one call per game (about 7 credits NBA and NFL, 6 NHL, 3 to 4
-NCAAM and FBS, near 0 NCAAW where books post none). `status` is free. Report credits left when under 4,000.
+NCAAM and FBS). `status` is free. Report credits left when under 4,000.

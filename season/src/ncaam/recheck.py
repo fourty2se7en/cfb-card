@@ -132,7 +132,7 @@ def run():
     state['updated'] = TODAY; state['warnings'] = warn
     state['recheck_note'] = f"{len(G)} games played this season through {TODAY}." if G else 'Runs daily from the first graded slate. Nothing has been played yet.'
     STATE_F.write_text(json.dumps(state, indent=1))
-    md = [f"# {('NCAAM' if LG == 'M' else 'NCAAW')} re-check {TODAY}", f"{len(G)} games played this season.", '', '| Rule | Variant | W | L | P | Win % | Units | Last 14 |', '|---|---|---|---|---|---|---|---|']
+    md = [f"# {'NCAAM'} re-check {TODAY}", f"{len(G)} games played this season.", '', '| Rule | Variant | W | L | P | Win % | Units | Last 14 |', '|---|---|---|---|---|---|---|---|']
     for (rid, v), x in REC.items():
         s = x['season']; md.append(f"| {rid} | {v} | {s['w']} | {s['l']} | {s['p']} | {'' if s['pct'] is None else f"{100*s['pct']:.1f}%"} | {s['u']:+.2f} | {x['last14']['u']:+.2f} |")
     md += ['', 'Warnings:'] + [f"- {w}" for w in warn]

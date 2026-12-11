@@ -11,7 +11,7 @@ Checks
  6. Counts: meta.counts equals the documents in the hub (what the page compares against).
  7. Preview (Nov 11): preview docs carry as_of, game_id with a game doc, and no opposing picks in one game per as_of; a change entry carries a reason.
  9. Lineups (Nov 11): every prop pick today has its player on the game doc lineups; every prop pick today carries a matchup.
-10. Full lineups (Nov 11): every game from today on lists a full starting lineup per team (NFL, FBS 22 starters; NBA, NCAAM, NCAAW 5; NHL 18 skaters and a goalie), each starter rated, each starter out with a backup named, and model.adjustments when any starter is out.
+10. Full lineups (Nov 11): every game from today on lists a full starting lineup per team (NFL, FBS 22 starters; NBA, NCAAM 5; NHL 18 skaters and a goalie), each starter rated, each starter out with a backup named, and model.adjustments when any starter is out.
  8. Football QBs (Nov 11): every NFL and FBS game doc from today on carries qbs.away and qbs.home with name and depth (QB1, QB2, QB3).
 """
 import json, glob, os, sys, re, math, collections
@@ -34,7 +34,7 @@ def tier_bt(s, b):
         ss = i.get('side_scores') or {}; side = b['away'] if str(b.get('pick', '')).startswith(b['away']) else b['home']
         oth = b['home'] if side == b['away'] else b['away']; return sc((ss.get(side, 0) or 0) - (ss.get(oth, 0) or 0))
     if s == 'fbs' and i.get('lead') is not None: return sc(float(i['lead']))
-    if s in ('ncaam', 'ncaaw'):
+    if s == 'ncaam':
         g = i.get('edge') if i.get('edge') is not None else i.get('gap_vs_open')
         if g is not None: return sc(min(4, math.floor(abs(float(g)) / 2)))
         return sc(float(i['lead'])) if i.get('lead') is not None else None
@@ -134,7 +134,7 @@ for s in SPORTS:
         if not names or sfx(p.get('player', '')) not in names: fails.append(f'{s} {p["__id"]}: player not on the validated lineup')
         if not p.get('matchup'): fails.append(f'{s} {p["__id"]}: no matchup')
     # 10
-    need = {'nfl': 22, 'fbs': 22, 'nba': 5, 'ncaam': 5, 'ncaaw': 5, 'nhl': 19}[s]
+    need = {'nfl': 22, 'fbs': 22, 'nba': 5, 'ncaam': 5, 'nhl': 19}[s]
     for g in games:
         if str(g.get('date') or g['__id'][:10]) < TODAY: continue
         L = g.get('lineups') or {}

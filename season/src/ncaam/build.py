@@ -8,7 +8,8 @@ LG = sys.argv[1] if len(sys.argv) > 1 else 'M'
 DATE = sys.argv[2] if len(sys.argv) > 2 else datetime.date.today().isoformat()
 dt = datetime.date.fromisoformat(DATE)
 DATE_L = dt.strftime('%A, %B ') + str(dt.day) + dt.strftime(', %Y')
-NAME = 'NCAAM' if LG == 'M' else 'NCAAW'
+if LG != 'M': sys.exit('NCAAW was deleted Dec 4 2026 (Trina); NCAAM only')
+NAME = 'NCAAM'
 FULL = "Men's college basketball" if LG == 'M' else "Women's college basketball"
 esc = lambda s: html.escape(str(s), quote=True)
 CONF = {'1': 'America East', '2': 'ACC', '3': 'Atlantic 10', '4': 'Big East', '5': 'Big Sky', '6': 'Big South', '7': 'Big Ten', '8': 'Big 12', '9': 'Big West',

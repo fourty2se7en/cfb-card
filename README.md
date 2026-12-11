@@ -2,7 +2,7 @@
 
 College football analysis, same methodology as the NFL card.
 
-**This repo also runs the odds pull for every Season Cards sport** (NBA, NHL, NCAAM, NCAAW, NFL, FBS): see `odds/README.md` and `.github/workflows/odds.yml`. The college football files are under `scripts/`; the all sports odds files are under `odds/`.
+**This repo also runs the odds pull for every Season Cards sport** (NBA, NHL, NCAAM, NFL, FBS): see `odds/README.md` and `.github/workflows/odds.yml`. The college football files are under `scripts/`; the all sports odds files are under `odds/`.
 
 ## Prop write ups (all Season Cards sports)
     python3 season/prop_writeup.py prop.json [game.json] [--fbs-stats scripts/data/season_stats.csv]

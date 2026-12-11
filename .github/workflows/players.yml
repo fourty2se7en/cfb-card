@@ -21,7 +21,7 @@ on:
         required: false
         default: "all"
       sports:
-        description: "comma list (nba,nhl,ncaam,ncaaw,nfl,fbs); empty = all"
+        description: "comma list (nba,nhl,ncaam,nfl,fbs); empty = all"
         required: false
         default: ""
       date:

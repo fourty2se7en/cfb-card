@@ -17,7 +17,7 @@ Options:  --no-close          skip the close step
           --day YYYY-MM-DD    only picks dated that day Rules, same as every sport skill:
   Moneyline: higher final score (shootout and overtime included). Spread / Puck line: team margin + line > 0 win, = 0 push.
   Total: final total vs line, equal is push. Team total: the team's points. 1st half / 1st period markets: period scores
-  (NBA, NFL, FBS, NCAAW quarters 1+2; NCAAM half 1; NHL period 1). Props: the player's box score stat, more than the line
+  (NBA, NFL, FBS quarters 1+2; NCAAM half 1; NHL period 1). Props: the player's box score stat, more than the line
   is an over win; a player with no box score line did not play and is a push (void). Postponed or not final: left pending.
 """
 import difflib, glob, gzip, json, os, re, sys
@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'odds'))
 ALIAS = {'GSW': 'GS', 'SAS': 'SA', 'NOP': 'NO', 'NYK': 'NY', 'UTA': 'UTAH', 'WAS': 'WSH', 'TBL': 'TB', 'SJS': 'SJ', 'LAK': 'LA',
          'NJD': 'NJ', 'LA': 'LAR', 'JAC': 'JAX', 'MON': 'MTL', 'CLB': 'CBJ', 'VGS': 'VGK', 'NAS': 'NSH', 'WIN': 'WPG', 'CAL': 'CGY'}
-HALF1 = {'nba': [1, 2], 'nfl': [1, 2], 'fbs': [1, 2], 'ncaaw': [1, 2], 'ncaam': [1], 'nhl': [1]}
+HALF1 = {'nba': [1, 2], 'nfl': [1, 2], 'fbs': [1, 2], 'ncaam': [1], 'nhl': [1]}
 STAT = {  # pick stat -> (box score keys summed, groups to search or None for any)
     'points': (['points'], None), 'rebounds': (['rebounds'], None), 'assists': (['assists'], None),
     'threes': (['threePointFieldGoalsMade-threePointFieldGoalsAttempted'], None),

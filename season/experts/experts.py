@@ -29,7 +29,7 @@ ALIAS = {  # source abbreviations to our game codes, by sport
     'nfl': {'WSH': 'WAS', 'JAC': 'JAX', 'LA': 'LAR', 'KAN': 'KC', 'GNB': 'GB', 'NWE': 'NE', 'NOR': 'NO', 'SFO': 'SF', 'TAM': 'TB'},
 }
 SRCNAME = {'COVERS': 'Covers', 'VSIN': 'VSiN', 'ESPN': 'ESPN', 'CBS': 'CBS Sports', 'PICKSWISE': 'Pickswise', 'ROTOWIRE': 'RotoWire', 'DIMERS': 'Dimers', 'FOX': 'FOX Sports'}
-MIN = {'nba': 20, 'nhl': 20, 'ncaam': 20, 'nfl': 10, 'fbs': 10, 'ncaaw': 10}
+MIN = {'nba': 20, 'nhl': 20, 'ncaam': 20, 'nfl': 10, 'fbs': 10}
 
 
 def norm(s): return re.sub(r'[^a-z0-9 ]', '', str(s or '').lower().replace('&', 'and').replace('st.', 'state')).strip()

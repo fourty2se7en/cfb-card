@@ -1,6 +1,6 @@
 """Props builder (model v3), from the Nov 19 2026 scheduled props task (project doc claude/props_build_nov19.py.txt).
 NBA, NHL, FBS and NFL player props from repo logs and The Odds API props reads.
-NCAAM and NCAAW (Nov 19): points and rebounds props from repo box scores (ncaa()).
+NCAAM (Nov 19): points and rebounds props from repo box scores (ncaa()).
 Usage: python3 season/props_build.py <repo> <date> <out.json> [hold_qb_json]
 Meta: reads hub meta from $META_DIR (default /tmp/hub/meta, made by `python3 season/ledger.py unpack /tmp/hub`).
 """
@@ -190,7 +190,7 @@ def wx_apply(d, w, kind, mult, words):
         helps = (mult > 1) == (d['side'] in ('Over', 'over'))
         (d['reasons'] if helps else d['against']).append(item)
 
-out = {'nba': [], 'nhl': [], 'fbs': [], 'nfl': [], 'ncaam': [], 'ncaaw': [], 'skipped': collections.defaultdict(list), 'held': collections.defaultdict(list)}
+out = {'nba': [], 'nhl': [], 'fbs': [], 'nfl': [], 'ncaam': [], 'skipped': collections.defaultdict(list), 'held': collections.defaultdict(list)}
 
 def nba():
     D = f'{REPO}/season/data/espn/nba/{DATE}/'
@@ -443,7 +443,7 @@ def nfl():
         out['nfl'].append(d)
 
 def ncaa(sport):
-    """Nov 19 (Trina: props for every game in every sport). NCAAM and NCAAW points and rebounds props from the repo ESPN box
+    """Nov 19 (Trina: props for every game in every sport). NCAAM points and rebounds props from the repo ESPN box
     scores (last 30 days, finals saved by espn_pull.py) and The Odds API props reads. Team and game come from the player's
     box score team and today's game docs (HUB games); matchup = opponent points or rebounds allowed per game with rank."""
     props, fpath = read_props(sport)

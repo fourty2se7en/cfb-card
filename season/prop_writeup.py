@@ -1,4 +1,4 @@
-"""Prop write up builder for Season Cards (every sport: NBA, NHL, NFL, NCAAM, NCAAW, FBS).
+"""Prop write up builder for Season Cards (every sport: NBA, NHL, NFL, NCAAM, FBS).
 
 Trina, Nov 14: the Why on a player prop must justify the pick with the player's
 numbers and the opponent defense against that stat, not the game spread.

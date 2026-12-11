@@ -64,7 +64,7 @@ def slate(sport, day):
     n += save(sport, day, 'scoreboard', j(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={day.replace('-','')}&limit=500" + (f'&groups={grp}' if grp else '')))
     n += save(sport, day, 'injuries', j(f'https://site.api.espn.com/apis/site/v2/sports/{path}/injuries'))
     n += save(sport, day, 'standings', j(f'https://site.web.api.espn.com/apis/v2/sports/{path}/standings'))
-    if sport in ('fbs', 'ncaam', 'ncaaw'): n += save(sport, day, 'rankings', j(f'https://site.api.espn.com/apis/site/v2/sports/{path}/rankings'))
+    if sport in ('fbs', 'ncaam'): n += save(sport, day, 'rankings', j(f'https://site.api.espn.com/apis/site/v2/sports/{path}/rankings'))
     if sport in ('nba', 'nhl', 'nfl'): n += save(sport, day, 'transactions', j(f'https://site.api.espn.com/apis/site/v2/sports/{path}/transactions'))
     return n
 
