@@ -717,7 +717,6 @@ var RN={
   nhl:{ML1:'Signal moneyline',PL1:'Sharp puck line',TOT1:'Division over'},
   nfl:{fav_ml:'Favorite moneyline',spread:'Signal spread',total_one_sided:'One sided total',dog_ml:'Underdog moneyline',dog_spread:'Underdog spread',over:'Signal over'},
   ncaam:{FAV_ML:'Favorite moneyline',DOG_ML:'Underdog moneyline',SPREAD_MOVE:'Line move spread',UNDER_DROP:'Falling total under (4.5 to 6.5)',OVER:'Rising total over',ROAD1DAY_FADE:'Fade tired road team',EARLY_UNDER_OPEN:'Early under vs opener',EARLY_OVER_OPEN:'Early over vs opener',EFF_SPREAD:'Efficiency spread',EFF_OVER:'Efficiency over'},
-  ncaaw:{FAV_ML:'Favorite moneyline',DOG_ML:'Underdog moneyline',SPREAD_MOVE:'Line move spread',UNDER_DROP:'Falling total under',OVER:'Rising total over',MODEL_EDGE:'Model spread',NEUTRAL_UNDER:'Neutral site under',EARLY_UNDER_OPEN:'Early under vs opener',EARLY_OVER_OPEN:'Early over vs opener',EFF_SPREAD:'Efficiency spread',EFF_OVER:'Efficiency over'},
   fbs:{dog_spread:'Underdog spread',one_sided:'Two signal total',dog_ml:'Underdog moneyline',fav_ml:'Favorite moneyline',strong_spread:'Strong signal spread',fbs_fav_vs_fcs:'FBS favorite vs FCS'}
 };
 var RN_LONG={};
@@ -892,7 +891,7 @@ function sc3(l){return l>=4?'Strong':(l>=2?'Solid':'Lean');}
 function btTier(sport,b){var i=b.inputs||{},m=b.market;
   if(sport==='nba'){if(m==='Total'){var tc=i.total_scores||{};return sc3((tc.U||0)-(tc.O||0));}var ss=i.side_scores||{},side=String(b.pick||'').indexOf(b.away)===0?b.away:b.home,oth=side===b.away?b.home:b.away;return sc3((ss[side]||0)-(ss[oth]||0));}
   if(sport==='fbs'&&i.lead!=null)return sc3(+i.lead);
-  if(sport==='ncaam'||sport==='ncaaw'){var g=i.edge!=null?i.edge:i.gap_vs_open;if(g!=null)return sc3(Math.min(4,Math.floor(Math.abs(+g)/2)));return i.lead!=null?sc3(+i.lead):null;}
+  if(sport==='ncaam'){var g=i.edge!=null?i.edge:i.gap_vs_open;if(g!=null)return sc3(Math.min(4,Math.floor(Math.abs(+g)/2)));return i.lead!=null?sc3(+i.lead):null;}
   var t=titleTier(b.tier);if(t==='Strong'||t==='Solid'||t==='Lean')return t;
   var pk=String(b.pick||'');
   if(m==='Total'&&i.total_over!=null){var d=(+i.total_over||0)-(+i.total_under||0);return sc3(pk.indexOf('Over')===0?d:-d);}
@@ -966,7 +965,7 @@ function dedupeBets(list,M,mark){M=M||curModel;var by={},keys=[];
   return (list||[]).filter(function(p){return keep[betKey(p)]===p;});}
 /* Every pick of the bet p belongs to (p first). */
 function betGroup(M,p){var k=betKey(p);return [p].concat((M.cardAll||[]).filter(function(x){return x!==p&&!x.shadow&&betKey(x)===k&&isCard(M,x);}));}
-/* Rule status (Nov 9): season to date alone turns a rule on or off; the month is a watch. NCAAW: backtest gate. */
+/* Rule status (Nov 9): season to date alone turns a rule on or off; the month is a watch. */
 var DEF_POL={off_min:20,month_min:5,on_min:0};
 function recObj(t){if(!t)return null;if(typeof t==='object')return {w:+t.w||0,l:+t.l||0,p:+t.p||0,u:+t.u||0,label:t.label};var m=String(t).match(/(\d+)-(\d+)(?:-(\d+))?,?\s*([+-]?\d+(?:\.\d+)?)u/);return m?{w:+m[1],l:+m[2],p:+(m[3]||0),u:+m[4]}:null;}
 function recN(r){return r?r.w+r.l+r.p:0;}
@@ -1199,7 +1198,7 @@ var DIV_AB={'Atlantic':'ATL','Metropolitan':'MET','Central':'CEN','Pacific':'PAC
 function divAb(n){n=String(n||'').replace(/ (Division|Conference)$/,'');if(DIV_AB[n])return DIV_AB[n];var m=n.match(/^(AFC|NFC) (East|West|North|South)$/);if(m)return m[1]+' '+m[2].charAt(0);if(n.length<=5)return n.toUpperCase();return n.split(/[\s-]+/).map(function(w){return /^\d+$/.test(w)?w:w.charAt(0);}).join('').toUpperCase();}
 var DIVC={};
 function divOf(T){if(!T)return null;var sp=S.sport,st=S.subs[sp],D=st&&st.std,key=sp+':'+(D&&D.updated||'');
-  if(!DIVC[key]){var mp={};if(D&&Array.isArray(D.groups))D.groups.forEach(function(G){if(G.kind!=='division'&&!(G.kind==='conference'&&/^(fbs|fcs|ncaam|ncaaw)$/.test(sp)))return;(G.rows||[]).forEach(function(r){var c=String(r.code||r.team||'').toUpperCase();if(c&&!mp[c])mp[c]=G.name;var t=String(r.team||'').toUpperCase();if(t&&!mp[t])mp[t]=G.name;});});DIVC={};DIVC[key]=mp;}
+  if(!DIVC[key]){var mp={};if(D&&Array.isArray(D.groups))D.groups.forEach(function(G){if(G.kind!=='division'&&!(G.kind==='conference'&&/^(fbs|fcs|ncaam)$/.test(sp)))return;(G.rows||[]).forEach(function(r){var c=String(r.code||r.team||'').toUpperCase();if(c&&!mp[c])mp[c]=G.name;var t=String(r.team||'').toUpperCase();if(t&&!mp[t])mp[t]=G.name;});});DIVC={};DIVC[key]=mp;}
   var mp=DIVC[key],c=String(T.code||'').toUpperCase(),n=String(T.name||'').toUpperCase();
   var nm=T.division||mp[c]||mp[n]||T.conference||null;return nm;}
 function divChip(T){var nm=divOf(T);if(!nm)return '';return '<span class="dvc" title="'+esc(nm)+'" aria-label="'+esc(nm)+'">'+esc(divAb(nm))+'</span>';}
@@ -1263,7 +1262,7 @@ function closeOne(o){if(!o||o.__cg!==undefined)return o;o.__cg=false;var c=null;
 function cutW(){return addDays(TODAY,-20);}
 function in6(d){d=String(d||'');return d>=cutW()&&d<=TODAY;}
 /* A58 (approved Nov 16): a tier turns on when its season record has the sport minimum of graded season picks and green units. */
-var MINP={nba:20,nhl:20,ncaam:20,nfl:10,fbs:10,ncaaw:10};
+var MINP={nba:20,nhl:20,ncaam:20,nfl:10,fbs:10};
 function onMinOf(M){var p=M&&M.meta&&M.meta.policy,v=p&&+p.on_min;return v>0?v:(MINP[S.sport]||10);}
 function onNeed(M,n){var N=onMinOf(M);return n<N?'Green: turns on at '+N+' picks ('+n+' of '+N+')':'Green: turns on at the next rebuild ('+n+' season picks)';}
 function recB(x){return x&&recN(x)?'<b class="'+uc(x.u)+'">'+wlp(x)+' '+fu(x.u)+'</b>':'<span class="mu">No picks</span>';}
@@ -2571,7 +2570,7 @@ function ruleInfoPop(g,r){
   if(g&&g.kind==='rule'&&how.length)h+='<div class="lbl">How picks are made</div><ul>'+how.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>';
   h+='<div class="lbl">Record</div><div class="box sig">'+(RS.season?'<span>Season to date</span><span>'+recTxt(RS.season)+'</span>':'')+(RS.month?'<span>'+esc(RS.mlabel||monLabel())+'</span><span>'+recTxt(RS.month)+'</span>':'')+(r.every_game?'<span>Re-check, every game</span><span class="'+unitsClassFromText(r.every_game)+'">'+esc(r.every_game)+'</span>':'')+(r.last_3_weeks?'<span>Re-check, last 3 weeks</span><span class="'+unitsClassFromText(r.last_3_weeks)+'">'+esc(r.last_3_weeks)+'</span>':'')+(r.last_14_days?'<span>Re-check, last 14 days</span><span class="'+unitsClassFromText(r.last_14_days)+'">'+esc(r.last_14_days)+'</span>':'')+'</div>';
   if(RS.chip)h+='<div class="lbl">Status</div><p><span class="chip '+esc(RS.cls||'off')+'">'+esc(RS.chip)+'</span> '+esc(RS.gap||'')+'</p>';
-  h+='<div class="lbl">When it switches</div><ul><li>Season to date decides: active while the season record is in the green, off when it goes red (once it has '+P.off_min+'+ graded picks).</li><li>The last 3 weeks is a watch only (counted at '+P.month_min+'+ picks): a red last 3 weeks flags the rule but never switches it.</li><li>When inactive it is still graded on every game it fits, and turns back on when the season record is green.</li>'+(P.gate==='backtest'?'<li>NCAAW: the AP Top 25 three season backtest decides on and off; season and month only warn.</li>':'')+'</ul>';
+  h+='<div class="lbl">When it switches</div><ul><li>Season to date decides: active while the season record is in the green, off when it goes red (once it has '+P.off_min+'+ graded picks).</li><li>The last 3 weeks is a watch only (counted at '+P.month_min+'+ picks): a red last 3 weeks flags the rule but never switches it.</li><li>When inactive it is still graded on every game it fits, and turns back on when the season record is green.</li>'+'</ul>';
   if(r.note||r.switched||r.watch)h+='<div class="lbl">Notes</div><p>'+esc([r.switched,r.note,r.watch?'Watch: '+r.watch:''].filter(Boolean).join(' · '))+'</p>';
   return h+'</div>';
 }
@@ -2849,7 +2848,7 @@ function matchupHtml(M,p,g){var mk=p.market,pk=String(p.pick||''),isTot=mk==='To
     row('Days of rest',function(d){return d.tr.rest_days!=null?d.tr.rest_days:'';})];
   if(kind==='spread'&&side)rows.splice(8,0,row(esc(lbl),function(d,sd){if(sd!==side)return null;var r=atLine(d.G,'spread',X);return wlpS(r);},'This pick\'s number applied to every game'));
   if(kind==='over'||kind==='under')rows.splice(9,0,row(esc(lbl),function(d){var r=atLine(d.G,kind,X);return d.G.length?wlpS(r):'';},'This pick\'s total applied to every game'));
-  /* stat ranks where the run posted them (NBA, NFL, FBS, NCAAW) */
+  /* stat ranks where the run posted them (NBA, NFL, FBS) */
   var SA={};sides.forEach(function(sd){var T=D[sd].T,a=Array.isArray(T.stats)?T.stats:(g.stats&&Array.isArray(g.stats[sd])?g.stats[sd]:[]);a.forEach(function(x){if(x&&x.label)(SA[x.label]=SA[x.label]||{})[sd]=x;});});
   Object.keys(SA).forEach(function(k){if(/^points( allowed)?$/i.test(k))return;rows.push(row(esc(k)+(SA[k].away&&SA[k].away.per==='game'||SA[k].home&&SA[k].home.per==='game'?' a game':''),function(d,sd){var x=SA[k][sd];return x?esc(x.value)+(x.rank?' <small class="mu">'+ordN(x.rank)+'</small>':''):null;}));});
   h+='<h4 class="rp-h">Matchup, season to date</h4><div class="scroll"><table class="smt rp-cmp"><thead><tr><th></th>'+sides.map(function(sd){var T=D[sd].T;return '<th class="n'+(sd===side&&!isTot?' rp-me':'')+'">'+badge(T,'sm')+' '+esc(tShort(T))+(sd===side&&!isTot?'<small>picked</small>':'')+'</th>';}).join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>';
