@@ -1,15 +1,13 @@
-"""Nov 17: no browser in this run, so no Action Network read: splits are neutral (50/50) and no PRO signals. ml_open, sp_open and tot_open are The Odds API opening median (7:13 AM); tot_now the latest read (4:45 PM)."""
+"""Game day read Sat Dec 12 about 7:47 AM Phoenix: Action Network consensus splits (publicbetting API, book 15) and sharp report (Chrome, own tab, PRO). sp_open and tot_open are the Action Network book 30 open; ml_open and tot_now the Odds API median of books (open_1413 opener, now_1441 latest)."""
 AN = {
- 'NYK-TOR': dict(ml_open=(-145, 125), bets=50, money=50, sp_open=-3, sp_bets=50, sp_money=50, tot_open=215.5, tot_now='215.5', o_bets=50, o_money=50,
-                 sig_ml={}, sig_sp={}, sig_tot={}, n_bets=0),
- 'POR-MIN': dict(ml_open=(113, -135), bets=50, money=50, sp_open=2, sp_bets=50, sp_money=50, tot_open=227.5, tot_now='226', o_bets=50, o_money=50,
-                 sig_ml={}, sig_sp={}, sig_tot={}, n_bets=0),
- 'DET-SAS': dict(ml_open=(310, -400), bets=50, money=50, sp_open=9.5, sp_bets=50, sp_money=50, tot_open=222.5, tot_now='221.5', o_bets=50, o_money=50,
-                 sig_ml={}, sig_sp={}, sig_tot={}, n_bets=0),
- 'UTA-LAC': dict(ml_open=(200, -239), bets=50, money=50, sp_open=6.5, sp_bets=50, sp_money=50, tot_open=225.5, tot_now='225.5', o_bets=50, o_money=50,
-                 sig_ml={}, sig_sp={}, sig_tot={}, n_bets=0),
- 'CHA-LAL': dict(ml_open=(250, -305), bets=50, money=50, sp_open=7.5, sp_bets=50, sp_money=50, tot_open=220.5, tot_now='223', o_bets=50, o_money=50,
-                 sig_ml={}, sig_sp={}, sig_tot={}, n_bets=0),
+ 'MIL-MEM': dict(ml_open=(285, -353), bets=15, money=32, sp_open=8.5, sp_bets=45, sp_money=48, tot_open=227.5, tot_now='226', o_bets=61, o_money=58, sig_ml={}, sig_sp={'Sharp Action': 'A'}, sig_tot={'Sharp Action': 'U'}, n_bets=2287),
+ 'CHA-WAS': dict(ml_open=(-104, -115), bets=24, money=23, sp_open=1.5, sp_bets=16, sp_money=25, tot_open=215.5, tot_now='217', o_bets=75, o_money=75, sig_ml={}, sig_sp={'Sharp Action': 'A'}, sig_tot={'Sharp Action': 'U'}, n_bets=2216),
+ 'ORL-PHI': dict(ml_open=(126, -150), bets=12, money=8, sp_open=4.5, sp_bets=17, sp_money=15, tot_open=215.5, tot_now='213.5', o_bets=78, o_money=61, sig_ml={}, sig_sp={'Sharp Action': 'A'}, sig_tot={'Sharp Action': 'U'}, n_bets=2478),
+ 'GSW-CLE': dict(ml_open=(120, -140), bets=62, money=80, sp_open=2.5, sp_bets=61, sp_money=62, tot_open=233.5, tot_now='232.5', o_bets=62, o_money=63, sig_ml={}, sig_sp={'Sharp Action': 'H'}, sig_tot={}, n_bets=2069),
+ 'NYK-MIA': dict(ml_open=(112, -135), bets=25, money=12, sp_open=2.5, sp_bets=19, sp_money=24, tot_open=224.5, tot_now='223.5', o_bets=76, o_money=75, sig_ml={}, sig_sp={'Sharp Action': 'A'}, sig_tot={'Sharp Action': 'U'}, n_bets=1979),
+ 'MIN-PHX': dict(ml_open=(-130, 110), bets=71, money=80, sp_open=-3.5, sp_bets=58, sp_money=55, tot_open=221.5, tot_now='216', o_bets=79, o_money=67, sig_ml={}, sig_sp={'Sharp Action': 'H'}, sig_tot={'Sharp Action': 'U'}, n_bets=1610),
+ 'DEN-UTA': dict(ml_open=(-216, 180), bets=85, money=75, sp_open=-7.5, sp_bets=54, sp_money=48, tot_open=230.5, tot_now='235.5', o_bets=63, o_money=62, sig_ml={}, sig_sp={'Sharp Action': 'H'}, sig_tot={}, n_bets=2282),
+ 'ATL-POR': dict(ml_open=(100, -118), bets=41, money=46, sp_open=2.5, sp_bets=39, sp_money=39, tot_open=224.5, tot_now='226', o_bets=68, o_money=72, sig_ml={}, sig_sp={'Sharp Action': 'A'}, sig_tot={'Sharp Action': 'U'}, n_bets=1782),
 }
 # Model Projections (info only, not scored)
 MODELPROJ = {}

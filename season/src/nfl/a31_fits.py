@@ -31,7 +31,7 @@ def tier_on(rule, tier):
     if t is None: return False, f"The {LABEL[rule]} rule's {tier} tier has no status record yet, so this is a would-be pick only"
     if t.get('on'): return True, ''
     rr = t.get('real')
-    why = (f"status record {rr['w']}-{rr['l']} {rr['u']:+.2f}u" + (f"; {t['pending_on']}" if t.get('pending_on') else '')) if rr else 'no status record yet; it turns on after 2 positive pick days'
+    why = (f"status record {rr['w']}-{rr['l']} {rr['u']:+.2f}u" + (f"; {t['pending_on']}" if t.get('pending_on') else '')) if rr else 'no status record yet; it turns on at 10 graded picks with green units (A58)'
     return False, f"The {LABEL[rule]} rule's {tier} tier is off ({why}), so this is a would-be pick only"
 
 def fits(g):

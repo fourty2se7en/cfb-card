@@ -299,3 +299,13 @@ Backtest (review/fatigue_back_bt.py, output fatigue_back_bt.json; run `cd review
 - Goalies: SJS unsettled (Daily Faceoff Nedeljkovic Likely, RotoWire Askarov Expected); card keeps Nedeljkovic, and the SJS NHL_BACKUP_G_ML pick depends on it.
 - P1O fired twice (Strong tier, off); TT1 fired 10 times.
 - Bug: experts.py does not map Covers "CAL" to CGY (raw edited by hand). sb, ah, sh2 still stop at Nov 14 (recheck and backtest not run).
+
+## Dec 12 run (Sat, 13 games; run about 7:43 to 8:10 AM Phoenix)
+
+- New container: work dir /home/claude/season/nhl/dec12 built from season/run/last/nhl (Dec 11 scripts) plus season/src/nhl review data. review/ng.txt and dk.txt rebuilt through Dec 11 from the repo ng_yday and dk files (513 games). w/pull/linescores.txt now built from ESPN scoreboard_final files in the repo (221 games Nov 1 to Dec 11, matched to NHL ids by date and teams), no Chrome NHL API pull needed.
+- Order: tools/inj1212.py, season/t222_nhl.py (13 games exactly), tools/gen1212.py (open_1413, now_1441), tools/edit1212.py (GAMES from w/G.json, OUT, SR, NOTES, AN, DK), tier_flags.json from /tmp/hub meta, plines_today.json from t222 1P lines, run1212.sh (render, hubdocs, hubx) then extra_nov14, gamefix_nov14, b91, ttflag, writeups, stdoc (needs w/m_nhl.json = hub meta copy), nb/news_build_local.py, tools/fix1212.py, tools/wu1212.py (17 card write ups), tools/gfix1212.py, experts.py on private hub xh (game and pick docs plus 3 Action Network expert docs), tools/exp1212.py, lineups_build.py (lu12) and tools/lu1212.py (goalie status match now by last name).
+- w/pull/ratings.txt and lines_dfo.txt are empty (no Daily Faceoff line combination pull); lineups come from season/lineups_build.py.
+- Key absences in the model: NJD Bratt; BOS Pastrnak, Lindholm; TBL Kucherov, Hagel; UTA Sergachev; CHI Kane; WSH Chychrun; COL MacKinnon; VAN Pettersson.
+- Goalies at 7:46 AM: six teams unsettled (PIT Silovs/Murashov, WPG Daws/Skinner, ANA Husso/Dostal, BUF Lyon/Luukkonen, VGK Hill/Hart, VAN Lankinen/Merilainen); Daily Faceoff kept.
+- Hub: 17 card picks written (v1) and runs/2026-12-12_nhl. Game docs (13 plus 4 Dec 11 finals), 60 would-be picks, 32 experts, 13 inputs and standings are ledger only with pending_hub.
+- Bugs seen: hubdocs opp_name uses teams.TEAMS city names ("New York (Manhattan) Rangers"; fixed in out by a post step); experts.py turns NHL side consensus into a puck line pick even when both experts took the moneyline (MTL-CBJ); experts.py has no Action Network raw line source (docs added to the private hub instead). sb, ah, sh2 still stop at Nov 14.

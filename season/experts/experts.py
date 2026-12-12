@@ -28,7 +28,7 @@ ALIAS = {  # source abbreviations to our game codes, by sport
     'nhl': {'LV': 'VGK', 'NYIS': 'NYI', 'NJ': 'NJD', 'TB': 'TBL', 'LA': 'LAK', 'SJ': 'SJS', 'MON': 'MTL', 'WAS': 'WSH', 'CLB': 'CBJ', 'NAS': 'NSH', 'VEG': 'VGK', 'UTAH': 'UTA', 'ARI': 'UTA'},
     'nfl': {'WSH': 'WAS', 'JAC': 'JAX', 'LA': 'LAR', 'KAN': 'KC', 'GNB': 'GB', 'NWE': 'NE', 'NOR': 'NO', 'SFO': 'SF', 'TAM': 'TB'},
 }
-SRCNAME = {'COVERS': 'Covers', 'VSIN': 'VSiN', 'ESPN': 'ESPN', 'CBS': 'CBS Sports', 'PICKSWISE': 'Pickswise', 'ROTOWIRE': 'RotoWire', 'DIMERS': 'Dimers', 'FOX': 'FOX Sports'}
+SRCNAME = {'COVERS': 'Covers', 'VSIN': 'VSiN', 'ESPN': 'ESPN', 'CBS': 'CBS Sports', 'PICKSWISE': 'Pickswise', 'ROTOWIRE': 'RotoWire', 'DIMERS': 'Dimers', 'FOX': 'FOX Sports', 'SI': 'SI Betting'}
 MIN = {'nba': 20, 'nhl': 20, 'ncaam': 20, 'nfl': 10, 'fbs': 10}
 
 
@@ -214,7 +214,7 @@ def gather(sport, date, raw, hub):
         b = os.path.basename(f)[:-4].lower()
         if b == 'cbs': out += list(src_cbs(f))
         elif b.startswith('lines'):
-            for src in ('COVERS', 'ESPN', 'VSIN', 'CBS', 'PICKSWISE', 'ROTOWIRE', 'DIMERS', 'FOX'): out += list(src_lines(f, src))
+            for src in ('COVERS', 'ESPN', 'VSIN', 'CBS', 'PICKSWISE', 'ROTOWIRE', 'DIMERS', 'FOX', 'SI'): out += list(src_lines(f, src))
         elif b in ('vsin', 'rotowire', 'espn', 'pickswise', 'dimers', 'fox', 'oddsshark', 'athletic') or b.startswith(('vsin_', 'rotowire_', 'espn_', 'pickswise_', 'article_')):
             name = {'vsin': 'VSiN', 'rotowire': 'RotoWire', 'espn': 'ESPN', 'pickswise': 'Pickswise', 'dimers': 'Dimers', 'fox': 'FOX Sports',
                     'oddsshark': 'OddsShark', 'athletic': 'The Athletic'}.get(b.split('_')[0], b.split('_')[0])
@@ -357,6 +357,7 @@ def load_lines(sport, date, G=None, ix=None):
     for gid, g in G.items():
         a, h = (g.get('away') or {}), (g.get('home') or {})
         byname[(norm(a.get('name') if isinstance(a, dict) else a), norm(h.get('name') if isinstance(h, dict) else h))] = gid
+    hname = {gid: norm((g.get('home') or {}).get('name') if isinstance(g.get('home'), dict) else g.get('home')) for gid, g in G.items()}
     for r in csv.DictReader(gzip.open(fs[-1], 'rt')):
         key = (norm(r.get('away')), norm(r.get('home'))); gid = byname.get(key)
         if not gid and ix:
@@ -367,7 +368,8 @@ def load_lines(sport, date, G=None, ix=None):
         try:
             mk = r.get('market'); oc = norm(r.get('outcome'))
             if mk == 'spreads':
-                side = 'home' if oc == norm(r.get('home')) else 'away'
+                hn = hname.get(gid) or norm(r.get('home'))   # B281 (Dec 12): side from the game doc's home team, not the feed's (Army-Navy listed both ways)
+                side = 'home' if (oc == hn or (oc and hn and (oc.startswith(hn) or hn.startswith(oc)))) else 'away'
                 o['spread_' + side] = float(r['point']); o['spread_price_' + side] = int(float(r['price']))
             elif mk == 'totals':
                 side = 'over' if oc.startswith('over') else 'under'

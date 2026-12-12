@@ -5,6 +5,7 @@ from context import loc_factor, b2b_factor, DIVNAME, FAT, HCA_MARGIN
 from model import build, be, amer, fmt, novig, Phi, pois, p_ge, wilson, ROSTER, TRAVEL, INJ_ADJ, QUESTIONABLE
 from signals import AN, WEIGHTS, LAST, MODELPROJ
 import pickrules as PR
+import model as M
 LOCKED_DOCS = json.loads((pathlib.Path(__file__).parent/'locked_picks.json').read_text()) if (pathlib.Path(__file__).parent/'locked_picks.json').exists() else {}
 RSTATE = json.loads((pathlib.Path(__file__).parent/'rules_state.json').read_text()) if (pathlib.Path(__file__).parent/'rules_state.json').exists() else {}
 DK = {}   # second opening source (DraftKings via ESPN core odds): AWAY-HOME|away spread open|away spread now|total open|total now
@@ -13,8 +14,8 @@ if (pathlib.Path(__file__).parent/'dk_raw.txt').exists():
         _f = _ln.split('|'); DK[_f[0]] = dict(sp_open_a=float(_f[1]), sp_now_a=float(_f[2]), tot_open=float(_f[3]), tot_now=float(_f[4]))
 
 D = pathlib.Path(__file__).parent
-DATE, DATE_S, DATE_L, DOW = '2026-11-17', 'Nov 17', 'Tuesday, November 17, 2026', 'Tue'
-READ = 'Read Nov 17 about 4:45 PM Phoenix: The Odds API median of all books (opening read 7:13 AM for picks and prices, latest read 4:45 PM for line moves). No Action Network read today (no browser): splits neutral, no PRO signals.'
+DATE, DATE_S, DATE_L, DOW = '2026-12-12', 'Dec 12', 'Saturday, December 12, 2026', 'Sat'
+READ = 'Sat Dec 12 about 7:50 AM Phoenix: Odds API median of books (opener 7:13 AM for picks and prices, latest 7:41 AM for moves, first half lines and team totals from the 7:41 AM read). Action Network splits, sharp report and experts in Chrome about 7:47 AM. ESPN injury report of Dec 12. Sportradar win chances read about 7:50 AM.'
 games, LG, PLAYERS, PROPS = build()
 NAMES = FULL
 NEWTEAM = set()
@@ -45,13 +46,7 @@ def _pub(k):
     return (f"{sp_b}% of spread tickets on {sp_side}; {ml_b}% of moneyline tickets on {ml_side}; "
             f"{S['o_bets']}% of total tickets and {S['o_money']}% of total money on the over ({S['n_bets']:,} bets, Action Network).")
 PUBLIC = {k: _pub(k) for k in AN}
-NOTES = {
- 'NYK-TOR':[('Same matchup two nights apart','ESPN schedule, injury report','New York won 112-108 in Toronto on Nov 15; Scottie Barnes (illness) is day-to-day and Kawhi Leonard (knee) is out for Toronto.')],
- 'POR-MIN':[('Back-to-back in Minneapolis','ESPN schedule, injury report','Minnesota beat Portland 106-98 on Nov 16; both teams stay in Minneapolis. Minnesota is without Anthony Edwards, Jonathan Kuminga and Donte DiVincenzo; Deni Avdija (foot) is day-to-day for Portland.')],
- 'DET-SAS':[('Detroit thin on the wing','ESPN injury report','Duncan Robinson, Jalen Duren, Ronald Holland II, Isaiah Joe and Taurean Prince are out for Detroit; San Antonio is without Tobias Harris.')],
- 'UTA-LAC':[('Utah short handed','ESPN injury report','Lauri Markkanen, Jaxson Hayes, Jaren Jackson Jr. and Jusuf Nurkic are out for Utah; the Clippers are without Brandon Ingram and Bradley Beal.')],
- 'CHA-LAL':[('Lakers without Reaves and Kessler','ESPN injury report','Austin Reaves (heel) and Walker Kessler (lower leg) are out for the Lakers; Charlotte is without Dennis Schroder and Kon Knueppel.')],
-}
+NOTES = {}
 
 def esc(s): return html.escape(str(s))
 def pct(p): return f'{100*p:.1f}%'
@@ -150,7 +145,7 @@ def _now():
 NOW = _now()
 TODAY_INP = {}
 TIER_OFF = {}   # (game key, 'side'|'total') -> reason: the pick's rule tier is turned off in Season Cards meta (logged as a would-be pick)
-NO_T222 = set()   # games with no texas222 game line at the read (DraftKings stand-in for the model only): no game pick, no would-be pick
+NO_T222 = set()   # every game has a DraftKings line on Nov 28
 STATK = {'points':'p','rebounds':'r','assists':'a','threes':'t','pra':'pra'}
 STATL = {'points':'points','rebounds':'rebounds','assists':'assists','threes':'3-pointers made','pra':'pts + reb + ast'}
 STATT = {'points':'Points','rebounds':'Rebounds','assists':'Assists','threes':'3-pointers','pra':'PRA'}
@@ -423,7 +418,7 @@ def _inp(g):
                 sig_ml=S['sig_ml'], sig_sp=S['sig_sp'], sig_tot=S['sig_tot'], margin=g['margin'], ptotal=g['total'], pace=g['pace'], sdm=g['sdm'], sr=g['sr'],
                 stA=st(stA), stH=st(stH), restA=A['rest'], restH=H['rest'], inj=INJ_ADJ,
                 dsA=CX['dsA'] if CX else None, dsH=CX['dsH'] if CX else None, same_div=CX['sameDiv'] if CX else True, divA=CX['divA'] if CX else None, divH=CX['divH'] if CX else None,
-                lastA=LAST[a][0], lastH=LAST[h][0], cupA=_cup(a), cupH=_cup(h), lg_pace=LG['pace'],
+                neutral=key in getattr(M, 'NEUTRAL', set()), lastA=LAST[a][0], lastH=LAST[h][0], cupA=_cup(a), cupH=_cup(h), lg_pace=LG['pace'],
                 **({'sp_now_a': NOW[a]['sp'][0], 'tot_now_v': NOW[a]['tot'][1]} if a in NOW else {}))
     TODAY_INP[key] = dict(_d, h1=dict(sp_a=g['la'].get('h1sp'), sp_h=g['lh'].get('h1sp')), ml_now=(NOW[a]['ml'], NOW[h]['ml']) if a in NOW else None,
                           sp_now_prices=(NOW[a]['sp'][1], NOW[h]['sp'][1]) if a in NOW else None, tot_now_prices=None)
@@ -490,7 +485,7 @@ def picks(g, graded):
                 if _m == 'side': pick_side = _np
                 else: pick_tot = _np; tside = SC['tside']
     if key in NO_T222:
-        pick_side['why'] = pick_tot['why'] = 'No pick: texas222 had no game line posted at the read (DraftKings via ESPN stand-in for the projection only).'
+        pick_side['why'] = pick_tot['why'] = 'No pick: no DraftKings line was posted yet at the preview read (Action Network consensus number used for the projection only).'
     if LKD:   # tipped before the Oct 30 rules: show the picks the tracker logged
         def old(dc, kind):
             return dict(text=dc['pick'], price=dc['price'], prob=dc['projected'], market=dc['market'], m=None, tier=dc['tier'], conf=dc['conflicting'], score='logged', nopick=False,
@@ -771,6 +766,29 @@ pk_rows = ''.join(f"<tr><td><a class='glink' href='#{k.lower()}' data-tab='{k.lo
 pp_rows = ''.join(f"<tr><td><a class='glink' href='#{tid}' data-tab='{tid}'>{esc(k.replace('-',' @ '))}</a></td><td class='num'>{tm}</td><td><b>{esc(x['pl'])}</b> {esc(x['lab'])}<div class='num'>{esc(x['team'])}</div></td><td class='num'>{fmt(x['price'])}</td><td><span class='tag {'t-a' if x['call']=='PLAY' else 't-c'}'>{x['call']}</span> <span class='tag {tag(x['conf'])}'>{x['conf']}</span></td><td class='num'>{pct(x['est'])} vs {pct(be(x['price']))}</td><td class='whyc'>{why_html(x['short'])}.</td></tr>" for k, tid, tm, x in sorted([z for z in PROPPICKS if z[3]['call'] == 'PLAY'], key=lambda z: -z[3]['edge']))
 props_tbl = f"<h3 class='sh'>Player prop picks</h3><div class='scroll'><table><thead><tr><th>Game</th><th>Tip (Phoenix)</th><th>Prop</th><th>texas222</th><th>Call</th><th>Projected vs needed</th><th>Why</th></tr></thead><tbody>{pp_rows or "<tr><td colspan='7' class='none'>No prop picks tonight.</td></tr>"}</tbody></table></div><div class='sub' style='margin-top:8px'>Only PLAYs are card picks. Graded on last season's per-minute rate blended with this season's (games / (games + 10); hit rates games / (games + 20)), tonight's game script, the opponent's rebounds, assists and 3PM allowed (half weight) and a usage boost when teammates are out. PLAY clears break-even by 3+ points at MED (same team, 20+ games last season, record and rate agree) at a price of -150 or better, never plus money. Points unders at LEAN level (1.5+ at MED, 3+ at LOW) also count as PLAYs at -150 or better. Other LEANs, and PLAY edges at plus money or worse than -150, are logged for tracking only. Props that fight a Solid or Strong total pick are not taken. One prop per player.</div>"
 picks_tbl = f"<h3 class='sh'>Tonight's picks</h3><div class='scroll'><table><thead><tr><th>Game</th><th>Tip (Phoenix)</th><th>Side or spread</th><th>Rule · season</th><th>Total</th><th>Rule · season</th><th>Why</th></tr></thead><tbody>{pk_rows}</tbody></table></div><div class='sub' style='margin-top:8px'>Picks use the card's projection plus Action Network betting signals (sharp action, reverse line movement, fade the public, money vs tickets, PRO systems, big money). They say which side the data favors, not whether the price is good. Open a game for its signal checklist.</div>"
+
+# B225 (Dec 1): the legacy rules above (FAV_ML, DOG_ML, SPREAD_MOVE, UNDER_DROP) are retired. When the run has built the hub
+# docs, it writes hub_picks.json (or points HUB_PICKS at it) and render.py is run again: Tonight's picks then shows the hub
+# card picks (game day) or the active preview picks (preview night), never the legacy rule picks.
+# hub_picks.json = {"mode": "card"|"preview", "as_of": "...", "games": {"AWAY-HOME": {"side": PICK|null, "total": PICK|null}}}
+# PICK = {"pick", "price", "rule_label", "tier", "tier_record", "why", "against", "would_be": n}
+import os as _os
+_HPF = _os.environ.get('HUB_PICKS') or (str(D/'hub_picks.json') if (D/'hub_picks.json').exists() else None)
+if _HPF:
+    _HP = json.loads(pathlib.Path(_HPF).read_text())
+    _prev = _HP.get('mode') == 'preview'
+    def _hpt(p): return "<b>No pick</b>" if not p else f"<b>{esc(p['pick'])}</b> <span class='num'>{fmt(p['price'])}</span>" + (" <span class='tag t-c'>Preview</span>" if _prev else '')
+    def _hpg(p, n):
+        if not p: return "<span class='tag t-np'>No pick</span>" + (f" <span class='num'>{n} would-be</span>" if n else '')
+        return f"<span class='tag t-rule'>{esc(p['rule_label'])}</span> <span class='num'>{esc(p.get('tier',''))} tier {esc(p.get('tier_record') or '')}</span>"
+    def _hpw(p, lab):
+        if not p: return f"<b>{esc(lab)}:</b> no active rule tier fits."
+        return f"<b>{esc(lab)}:</b> {esc(p.get('why',''))}" + (f" <b class='ag'>Against:</b> <span class='agt'>{esc(p['against'])}</span>" if p.get('against') else '')
+    _HG = _HP.get('games', {})
+    pk_rows = ''.join(f"<tr><td><a class='glink' href='#{k.lower()}' data-tab='{k.lower()}'>{esc(k.replace('-',' @ '))}</a></td><td class='num'>{GT[k]}</td><td>{_hpt(v.get('side'))}</td><td>{_hpg(v.get('side'), v.get('side_wb', 0))}</td><td>{_hpt(v.get('total'))}</td><td>{_hpg(v.get('total'), v.get('total_wb', 0))}</td><td class='whyc'>{_hpw(v.get('side'), 'Side')}<br>{_hpw(v.get('total'), 'Total')}</td></tr>"
+                      for k, v in ((k, _HG.get(k, {})) for k in GT))
+    _ttl = f"Preview picks (read {esc(_HP.get('as_of',''))}; not card picks until the game day close-out)" if _prev else "Tonight's picks"
+    picks_tbl = f"<h3 class='sh'>{_ttl}</h3><div class='scroll'><table><thead><tr><th>Game</th><th>Tip (Phoenix)</th><th>Side or spread</th><th>Rule · tier record</th><th>Total</th><th>Rule · tier record</th><th>Why</th></tr></thead><tbody>{pk_rows}</tbody></table></div><div class='sub' style='margin-top:8px'>Only picks from rule tiers that are on (Season Cards status record) show here, the same picks as the Season Cards hub. Would-be picks from tiers that are off show on Season Cards Results under Inactive rules. Open a game for its signal checklist.</div>"
 
 def _rule_tbl():
     R_ = RSTATE.get('rules', {})

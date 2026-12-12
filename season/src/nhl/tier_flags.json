@@ -10,7 +10,7 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "Red, needs +14.91u"
+   "pending_on": "Red, needs +12.09u"
   },
   "Strong": {
    "on": false,
@@ -30,7 +30,7 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "Red, needs +3.14u"
+   "pending_on": "Red, needs +4.14u"
   },
   "Strong": {
    "on": true,
@@ -47,10 +47,10 @@
    "pending_on": null
   },
   "Solid": {
-   "on": false,
+   "on": true,
    "upgraded": false,
-   "downgraded": true,
-   "pending_on": "Red, needs +0.84u"
+   "downgraded": false,
+   "pending_on": null
   },
   "Strong": {
    "on": false,
@@ -64,19 +64,19 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "Red, needs +5.20u"
+   "pending_on": "Red, needs +4.62u"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "12 of 20 status picks needed to turn on; red, needs +3.36u"
+   "pending_on": "13 of 20 status picks needed to turn on; red, needs +2.80u"
   },
   "Strong": {
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "3 of 20 status picks needed to turn on; red, needs +3.00u"
+   "pending_on": "4 of 20 status picks needed to turn on; red, needs +0.88u"
   }
  },
  "TOT1_DIV": {
@@ -84,7 +84,7 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "Green, 13 of 20 picks"
+   "pending_on": "Green, 19 of 20 picks"
   },
   "Solid": {
    "on": false,
@@ -96,7 +96,7 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "1 of 20 status picks needed to turn on; red, needs +1.00u"
+   "pending_on": "2 of 20 status picks needed to turn on; red, needs +0.23u"
   }
  },
  "TOT1_BOTH": {
@@ -104,13 +104,13 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "8 of 20 status picks needed to turn on; red, needs +4.33u"
+   "pending_on": "10 of 20 status picks needed to turn on; red, needs +2.54u"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "4 of 20 status picks needed to turn on; red, needs +4.00u"
+   "pending_on": "6 of 20 status picks needed to turn on; red, needs +2.27u"
   },
   "Strong": {
    "on": false,
@@ -123,61 +123,61 @@
  "PROP_SHOTS_OVER": {
   "Lean": {
    "on": true,
-   "upgraded": null,
-   "downgraded": null,
+   "upgraded": false,
+   "downgraded": false,
    "pending_on": null
   },
   "Solid": {
    "on": false,
-   "upgraded": null,
-   "downgraded": null,
-   "pending_on": "Red, needs +21.35u"
+   "upgraded": false,
+   "downgraded": false,
+   "pending_on": "Red, needs +12.91u"
   },
   "Strong": {
    "on": false,
-   "upgraded": null,
-   "downgraded": null,
-   "pending_on": "Red, needs +24.08u"
+   "upgraded": false,
+   "downgraded": false,
+   "pending_on": "Red, needs +23.53u"
   }
  },
  "PROP_POINTS_OVER": {
   "Lean": {
    "on": true,
-   "upgraded": null,
-   "downgraded": null,
+   "upgraded": false,
+   "downgraded": false,
    "pending_on": null
   },
   "Solid": {
    "on": false,
-   "upgraded": null,
-   "downgraded": null,
-   "pending_on": "Red, needs +7.72u"
+   "upgraded": false,
+   "downgraded": false,
+   "pending_on": "Red, needs +7.70u"
   },
   "Strong": {
    "on": true,
-   "upgraded": null,
-   "downgraded": null,
+   "upgraded": false,
+   "downgraded": false,
    "pending_on": null
   }
  },
  "PROP_GOALS_OVER": {
   "Lean": {
    "on": false,
-   "upgraded": null,
-   "downgraded": null,
-   "pending_on": "Red, needs +13.81u"
+   "upgraded": false,
+   "downgraded": false,
+   "pending_on": "Red, needs +9.96u"
   },
   "Solid": {
-   "on": true,
-   "upgraded": null,
-   "downgraded": null,
-   "pending_on": null
+   "on": false,
+   "upgraded": false,
+   "downgraded": false,
+   "pending_on": "Red, needs +1.25u"
   },
   "Strong": {
    "on": false,
-   "upgraded": null,
-   "downgraded": null,
-   "pending_on": "Red, needs +1.70u"
+   "upgraded": false,
+   "downgraded": false,
+   "pending_on": "Red, needs +3.60u"
   }
  },
  "NHL_REST_ML": {
@@ -185,19 +185,19 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "2 of 20 status picks needed to turn on; red, needs +2.00u"
+   "pending_on": "4 of 20 status picks needed to turn on; red, needs +4.00u"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "2 of 20 status picks needed to turn on; red, needs +2.00u"
+   "pending_on": "5 of 20 status picks needed to turn on; red, needs +0.31u"
   },
   "Strong": {
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "7 of 20 status picks needed to turn on; red, needs +2.45u"
+   "pending_on": "Green, 13 of 20 picks"
   }
  },
  "NHL_BACKUP_G_ML": {
@@ -211,13 +211,13 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "10 of 20 status picks needed to turn on; red, needs +4.36u"
+   "pending_on": "11 of 20 status picks needed to turn on; red, needs +3.71u"
   },
   "Strong": {
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "10 of 20 status picks needed to turn on; red, needs +0.33u"
+   "pending_on": "Green, 12 of 20 picks"
   }
  },
  "MODEL_ONLY_TOTAL": {
@@ -225,19 +225,19 @@
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +3.25u"
+   "pending_on": "Red, needs +3.32u"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +8.06u"
+   "pending_on": "Red, needs +8.27u"
   },
   "Strong": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "17 of 20 status picks needed to turn on; red, needs +4.13u"
+   "pending_on": "Red, needs +1.85u"
   }
  },
  "MODEL_ONLY_MONEYLINE": {
@@ -245,19 +245,19 @@
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +11.73u"
+   "pending_on": "Red, needs +15.08u"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +4.34u"
+   "pending_on": "Red, needs +3.13u"
   },
   "Strong": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "12 of 20 status picks needed to turn on; red, needs +2.22u"
+   "pending_on": "Green, 18 of 20 picks"
   }
  },
  "MODEL_ONLY_PUCK_LINE": {
@@ -265,19 +265,19 @@
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +7.06u"
+   "pending_on": "Red, needs +12.32u"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +8.33u"
+   "pending_on": "Red, needs +9.18u"
   },
   "Strong": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "13 of 20 status picks needed to turn on; red, needs +9.97u"
+   "pending_on": "18 of 20 status picks needed to turn on; red, needs +7.13u"
   }
  },
  "TOT2_2": {
@@ -308,10 +308,10 @@
    "pending_on": "0 of 20 status picks needed to turn on"
   },
   "Solid": {
-   "on": false,
+   "on": true,
    "upgraded": false,
-   "downgraded": true,
-   "pending_on": "Green, 19 of 20 picks"
+   "downgraded": false,
+   "pending_on": null
   },
   "Strong": {
    "on": true,
@@ -337,7 +337,7 @@
    "on": false,
    "upgraded": false,
    "downgraded": true,
-   "pending_on": "7 of 20 status picks needed to turn on; red, needs +1.93u"
+   "pending_on": "19 of 20 status picks needed to turn on; red, needs +0.06u"
   }
  },
  "TT1": {
@@ -345,19 +345,19 @@
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +0.79u"
+   "pending_on": "Red, needs +1.82u"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "Red, needs +6.85u"
+   "pending_on": "Red, needs +5.79u"
   },
   "Strong": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "9 of 20 status picks needed to turn on; red, needs +2.95u"
+   "pending_on": "Red, needs +7.64u"
   }
  },
  "EXPERT_CONSENSUS": {
@@ -365,13 +365,13 @@
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "2 of 20 status picks needed to turn on; red, needs +0.07u"
+   "pending_on": "Green, 15 of 20 picks"
   },
   "Solid": {
    "on": false,
    "upgraded": false,
    "downgraded": false,
-   "pending_on": "0 of 20 status picks needed to turn on"
+   "pending_on": "Green, 3 of 20 picks"
   },
   "Strong": {
    "on": false,

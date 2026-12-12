@@ -33,7 +33,7 @@ def main(sport, day, out, days='7', rots=None):
     for back in range(6, -1, -1):
         for k, g in R.build(sport, (d0 - timedelta(days=back)).strftime('%Y-%m-%d')).items():
             pr = g.get('props_close') or g.get('props_open')
-            if pr: G[k] = dict(g, P=pr)
+            if pr: G[TF.pair_key(g)] = dict(g, P=pr)   # B281: one key per team pair, newest read wins
     rows = []
     for k, g in G.items():
         tc = datetime.fromisoformat(g['commence'].replace('Z', '+00:00')).astimezone(PHX)

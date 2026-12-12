@@ -11,7 +11,7 @@ from autosum import SUM, NOPICK, NICK
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, 'hub')
 D = os.environ.get('RUN_DATE', '2026-11-14')
 W = json.load(open(os.path.join(HERE, 'hub_writes.json')))
-META = json.load(open('/home/claude/season/nhl14w/rbout/m_nhl.json'))
+META = json.load(open('/home/claude/season/nhl/dec12/w/m_nhl.json'))
 LBL = {r['key']: r['label'] for r in META['rules']}
 TF = json.load(open(os.path.join(HERE, 'tier_flags.json')))
 BASE = {'ML1': 'ML1_2', 'PL1': 'PL1_SA', 'TOT1': 'TOT1_DIV', 'TOT2': 'TOT2_2'}

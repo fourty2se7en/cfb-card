@@ -172,3 +172,16 @@
 - Pipeline unchanged from Dec 8: tools/pipeline.sh, gen30.py, fin.py, post3.py (fresh vhub = copy of /tmp/hub meta, standings and sports/ncaam), season/lineups_build.py vhub lu, finalize.py, fixgame.py, srcfix.py, openers regex drops the " · DraftKings ..." piece, experts.py (dec04 work copy) build, apply_experts.py, standings.py, short.py and mkledger5.py now skip the props task's _prop_ docs.
 - Card: 18 docs (18 bets). No opposing card picks. NCAAM_1H_UNDER: 3 fits, all would be.
 - Validator 0 FAIL on vhub. Hub (short form): 18 card picks, 13 game docs, runs doc. Ledger only (pending_hub): 42 would be picks, 29 experts, 287 backtest, standings.
+
+## Dec 12 run (Run All Cards subagent, about 7:43 to 8:50 AM Phoenix; folder /home/claude/season/ncaam/dec12)
+- No regrade, no tier changes. Tiers from /tmp/hub/meta/ncaam.json (FG Efficiency Spread 3+ Solid off per the Dec 12 nightly; its fits are would be).
+- New container: scripts from season/run/last/ncaam (w/src) plus repo data/ and season/ moved to w/data and w/season, with symlinks w/src/season and w/src/data (extras.py and build.py read src/season; without the link build.py runs with no current season efficiency ratings and extras.py stops).
+- Season files: the repo copy (season/src/ncaam/season) ended Nov 29. Nov 30 to Dec 11 rebuilt here (adapt_college boards per date, mky.py, append.py): games_M/box_M 1729 rows. Updated copies in src/ncaam/games_M.txt and box_M.txt (repo path season/src/ncaam/season/).
+- NCAAM_SP_CAL needs w/hub/sports/ncaam/games (copy of /tmp/hub games): without it newrules prints "SP_CAL history 0" and the rule (Lean on) silently makes no picks. With it: 801 history games, 68 card picks today.
+- gapguard.py: the run copy returns [] (A57 retired Nov 19, A68); the repo copy still applies the guard. Use src/ncaam/gapguard.py (repo path season/src/ncaam/gapguard.py).
+- Inputs: Odds API median of books now_1441 vs open_1413, 1H from now_periods_1441 (79 games). 102 on the ESPN slate, 91 lined (11 non D1 or unlined). All spread signs match moneylines.
+- Action Network in Chrome 7:58 AM (own tab, closed): public betting __NEXT_DATA__ written straight to the page as text and read with get_page_text (no 900 character slicing needed). Spread splits on about 25 games (early), ML and total tickets on most. Book 30 openers differ in sign from now on near pick games (VILL-WIS, KU-CONN, OSU-ND, MIA-TEX, GONZ-CREI); build.py uses them as the AN opener (SPREAD_MOVE rules). Sharp report: no pro data. mk_an.py date prefix now 12-13T/12-12T.
+- Experts: CBS 177 (staff), Action Network 9 named (vhub experts docs). Covers and VSiN not read. 2 FG Expert Consensus would be picks.
+- Pipeline: pipeline.sh, gen30, fin, post3, lineups_build, finalize, fixgame (TNTC-ARIZ side to TNTC +23.5 SP_CAL), srcfix, openers regex, "DraftKings spread opened" relabeled Odds API median, experts.py (repo copy, periods fix included), apply_experts, standings, short, mkledger5.
+- Card: 117 docs (SP_CAL Lean 68, OVER_ANY Lean 20, EFF_SPREAD Lean 18 and Strong 1, DOG_ML_1 Lean 4, SPREAD_MOVE_1 Solid 3, DOG_ML_MOVE Solid 2, UNDER_DROP_2 Lean 1). No opposing card picks. Validator 0 FAIL.
+- Hub (short form): 117 card picks, 91 game docs, runs doc. Ledger only (pending_hub): 307 would be, 186 experts, 29 Dec 11 expert grades, 13 Dec 11 finals, 40 Dec 11 backtest, standings.

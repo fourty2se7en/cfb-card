@@ -89,39 +89,51 @@ def parse_injuries():
 
 # Daily inputs ------------------------------------------------------------
 GAMES = [  # away, home, tip Phoenix, venue
- ('NYK', 'TOR', '5:30 PM', 'Scotiabank Arena'),
- ('POR', 'MIN', '6:00 PM', 'Target Center'),
- ('DET', 'SAS', '6:00 PM', 'Frost Bank Center'),
- ('UTA', 'LAC', '8:30 PM', 'Intuit Dome'),
- ('CHA', 'LAL', '9:00 PM', 'Crypto.com Arena'),
+ ('MIL', 'MEM', '3:00 PM', 'FedExForum, Memphis TN'),
+ ('CHA', 'WAS', '5:00 PM', 'Capital One Arena, Washington DC'),
+ ('ORL', 'PHI', '5:30 PM', 'Xfinity Mobile Arena, Philadelphia PA'),
+ ('GSW', 'CLE', '6:00 PM', 'Rocket Arena, Cleveland OH'),
+ ('NYK', 'MIA', '6:30 PM', 'Kaseya Center, Miami FL'),
+ ('MIN', 'PHX', '7:00 PM', 'Mortgage Matchup Center, Phoenix AZ'),
+ ('DEN', 'UTA', '7:30 PM', 'Delta Center, Salt Lake City UT'),
+ ('ATL', 'POR', '8:00 PM', 'Moda Center, Portland OR'),
 ]
-# Neutral-site games: a key here gets no home edge.
+# Neutral-site games: a key here gets no home edge (and no Home court signal point, B279). None today.
 NEUTRAL = set()
-SR = {}   # Sportradar not read Nov 17 (no browser in this run); the projection uses the model alone
-# Starters (or last season's 28+ minute players) ruled OUT. Points of margin lost; star 4 to 6, starter 2 to 3. Shares from repo ESPN box scores.
-INJ_ADJ = {'LAL':(5.0, 'Austin Reaves (heel, 17% of Lakers points, 35 minutes) and Walker Kessler (lower leg, starting center, 14 starts, 12% of points) out'),
- 'MIN':(4.0, 'Jonathan Kuminga (shoulder, 14 starts, 11% of Timberwolves points) and Jaylen Clark (hamstring) out; Anthony Edwards (knee) out since Oct 26; Donte DiVincenzo (Achilles) out'),
- 'DET':(3.0, 'Duncan Robinson (quadriceps, 12 starts, 15% of Pistons points) and Ronald Holland II (knee) out; Jalen Duren (hamstring), Isaiah Joe and Taurean Prince also out'),
- 'UTA':(3.0, 'Jaxson Hayes (knee, 10 starts) and Lauri Markkanen (hand, out since Nov 6, 10% of Jazz points) out; Jaren Jackson Jr. and Jusuf Nurkic also out'),
- 'CHA':(1.5, 'Dennis Schroder (hamstring, 7 starts, 7% of Hornets points) out; Kon Knueppel out'),
- 'POR':(0.5, 'Ja Morant (hamstring) out since Oct 29; Shaedon Sharpe, Vit Krejci and Chris Youngblood out'),
- 'TOR':(0.5, 'Kawhi Leonard (knee) out since Oct 23; Nate Bittle out'),
+SR = {('MIL', 'MEM'): 75.9, ('CHA', 'WAS'): 51.4, ('ORL', 'PHI'): 58.7, ('GSW', 'CLE'): 58.3, ('NYK', 'MIA'): 55.7, ('MIN', 'PHX'): 45.7, ('DEN', 'UTA'): 34.5, ('ATL', 'POR'): 51.6}
+# Starters (or regular rotation players) ruled OUT. Points of margin lost; star 4 to 6, starter 2 to 3, reduced when the absence is already in the season ratings. Shares from repo ESPN box scores. ESPN injury feed of Dec 12.
+INJ_ADJ = {'MEM':(3.5, 'Ty Jerome (hamstring, 19 starts, 21.9 points, 14% of Memphis points, out since Dec 5) and Cameron Boozer (ankle, 16 starts, 16.6 points, out since Nov 19) out'),
+ 'MIL':(2.5, 'Kyle Kuzma (groin, 23 starts, 12.7 points, played Dec 10) and Myles Turner (knee, 19 starts, out since Nov 28) out'),
+ 'POR':(3.0, 'Damian Lillard (calf, 18 starts, 20.9 points, out since Nov 25) and Jrue Holiday (shoulder, 28.1 minutes, 13.8 points, out since Dec 3) out'),
+ 'ATL':(1.5, 'Luguentz Dort (shoulder, out since Dec 4) and CJ McCollum (calf, 9 starts, 14.5 points, out since Nov 15) out'),
+ 'PHI':(1.5, 'Jaylen Brown (hamstring, 16 starts, 21.4 points, out since Nov 25) out'),
+ 'MIN':(1.0, 'LaMelo Ball (ankle, 19 starts, 17.3 points, out since Nov 25) out; Anthony Edwards (knee) has played 4 games all season'),
+ 'NYK':(1.0, 'Miles McBride (groin, 18.0 minutes, 6.7 points off the bench, played Dec 10) out; Jordan Clarkson (foot) out'),
+ 'UTA':(0.5, 'Josh Green (ankle, 13 starts) and Svi Mykhailiuk (calf, 20.0 minutes) out'),
 }
 # Day-to-day starters: game grades LOW until confirmed at warmups.
-QUESTIONABLE = {'NYK-TOR':'Scottie Barnes (illness) is day-to-day for Toronto (9 starts, 15% of Raptors points); he played Nov 15',
- 'POR-MIN':'Deni Avdija (foot) is day-to-day for Portland (13 starts, 20% of Trail Blazers points); he played Nov 16'}
+QUESTIONABLE = {'GSW-CLE':'Golden State: Draymond Green (neck, 19 starts), De\'Anthony Melton (back, 9 starts) and Charles Bassey (quadriceps, 9 starts) are day to day; Cleveland: Meleek Thomas (illness, 22.8 minutes) day to day. The model keeps all four in',
+ 'NYK-MIA':'OG Anunoby (hamstring, 18 starts, 16.2 points, last played Dec 2) and Miami\'s Pelle Larsson (ankle, 11 starts) are day to day; the model keeps both in',
+ 'DEN-UTA':'Jusuf Nurkic (illness, 6 starts, played Dec 10) is day to day; the model keeps him in',
+}
 ROSTER = {}
 TRAVEL = {
- 'NYK':'One day off: won 112-108 on the road at TOR on 11-15; same arena tonight.',
- 'TOR':'One day off: lost 112-108 at home vs NYK on 11-15; home tonight.',
- 'DET':'Two days off: lost 137-117 at MIA on 11-14; away tonight.',
- 'SAS':'One day off: won 110-102 at UTA on 11-15; home tonight.',
- 'POR':'Back-to-back, no travel: lost 106-98 at MIN on 11-16; same arena tonight.',
- 'MIN':'Back-to-back at home: beat POR 106-98 on 11-16; home tonight.',
- 'UTA':'One day off: lost 110-102 at home vs SAS on 11-15; away tonight.',
- 'LAC':'One day off: beat CHA 113-105 at home on 11-15; home tonight.',
- 'CHA':'One day off: lost 113-105 at LAC on 11-15; short trip across town tonight.',
- 'LAL':'One day off: won 131-123 at PHX on 11-15; home tonight.',
+ 'MIL':'One day off: lost 130-119 at home vs TOR on 12-10; away tonight.',
+ 'MEM':'Three days off: lost 109-91 at home vs SAS on 12-08 (Cup semifinal); home tonight.',
+ 'CHA':'One day off: lost 114-103 at home vs NYK on 12-10; away tonight.',
+ 'WAS':'One day off: beat IND 106-105 at home on 12-10; home tonight.',
+ 'ORL':'One day off: lost 106-101 at home vs CHI on 12-10; away tonight.',
+ 'PHI':'One day off: lost 110-93 at home vs DET on 12-10; home tonight.',
+ 'GSW':'One day off: beat DEN 142-117 at home on 12-10; away tonight.',
+ 'CLE':'One day off: lost 139-89 at MIA on 12-10; home tonight.',
+ 'NYK':'One day off: won 114-103 at CHA on 12-10; away tonight.',
+ 'MIA':'One day off: beat CLE 139-89 at home on 12-10; home tonight.',
+ 'MIN':'One day off: lost 109-106 at SAC on 12-10; away tonight.',
+ 'PHX':'One day off: lost 123-104 at home vs OKC on 12-10; home tonight.',
+ 'DEN':'One day off: lost 142-117 at GSW on 12-10; away tonight.',
+ 'UTA':'One day off: won 120-119 at LAL on 12-10; home tonight.',
+ 'ATL':'Three days off: lost 111-97 at home vs BOS on 12-08 (Cup semifinal); away tonight.',
+ 'POR':'One day off: lost 129-95 at DAL on 12-10; home tonight.',
 }
 NAMES = None
 

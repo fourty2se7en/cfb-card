@@ -94,7 +94,8 @@ def score_game(inp, rlm_thr=0.5):
     if inp.get('dsA') is not None and not inp['same_div'] and abs(inp['dsA'] - inp['dsH']) >= 2.0:
         add(sr, sc, 'Division strength', 'Moneyline', 'A' if inp['dsA'] > inp['dsH'] else 'H', 1,
             f"{DIVNAME[inp['divA']]} {inp['dsA']:+.1f} vs {DIVNAME[inp['divH']]} {inp['dsH']:+.1f} per game against other divisions.")
-    add(sr, sc, 'Home court', 'Moneyline', 'H', 1, f'{h} at home.')
+    if inp.get('neutral'): sr.append(('Home court', 'Moneyline', 'H', 0, f'Neutral site: no home court point for {h} (B279).'))
+    else: add(sr, sc, 'Home court', 'Moneyline', 'H', 1, f'{h} at home.')
     for sd, st, t in (('A', A, a), ('H', H, h)):
         m = re.match(r'([WL])(\d+)', st.get('strk') or '')
         if m and m.group(1) == 'W' and int(m.group(2)) >= 3: add(sr, sc, 'Hot streak', 'Moneyline', sd, 1, f'{t} has won {m.group(2)} straight.')

@@ -1,14 +1,14 @@
 import json,re,sys,difflib
-W='/home/claude/season/ncaam/dec11/w/data'; T='/home/claude/season/ncaam/dec11/tools'
+W='/home/claude/season/ncaam/dec12/w/data'; T='/home/claude/season/ncaam/dec12/tools'
 ET={l.split('|')[0]:l.split('|') for l in open(W+'/espn_today_m.txt').read().splitlines()[1:]}
 N2C={};GAMES={}
-for l in open(W+'/raw/teaminfo_m_20261211.txt'):
+for l in open(W+'/raw/teaminfo_m_20261212.txt'):
     gid,a,h,v=l.rstrip('\n').split('|'); e=ET.get(gid)
     if not e: continue
     N2C[a.split('^')[0]]=e[2];N2C[h.split('^')[0]]=e[3]; GAMES[frozenset((e[2],e[3]))]=(e[2],e[3])
 AL={'NW':'NU','TOWS':'TOW','MASSL':'UML','WM':'W&M','MHU':'MERC','ALBY':'UALB','MCNS':'MCN','CSF':'CSUF','VALP':'VAL','L-IL':'LUC','CHS':'CHST','OKLA':'OU','DET':'DETM','NHC':'NHVN','LINW':'LIN','CAMP':'CAM','TARL':'TAR','CHAT':'UTC','WEBB':'GWEB','JAC':'JAX','IND':'IU','UWG':'WGA','HP':'HPU','AFA':'AF','UMKC':'KC','BSU':'BOIS','MIZZ':'MIZ','GC':'GCU','CCAR':'CCU'}
 import gzip
-_EV=json.load(gzip.open('/home/claude/cfb-card/season/data/espn/ncaam/2026-12-11/scoreboard.json.gz'))['events']
+_EV=json.load(gzip.open('/home/claude/cfb-card/season/data/espn/ncaam/2026-12-12/scoreboard.json.gz'))['events']
 _ID2={l.split('|')[0]:l.split('|') for l in open(W+'/espn_today_m.txt').read().splitlines()[1:]}
 _TN={}
 for e in _EV:
@@ -28,11 +28,11 @@ def match(an_a,an_h,ab_a,ab_h):
             if best is None or sc>best[0]: best=(sc,a,h)
     return best
 sec=[]
-for _l in open('/home/claude/season/ncaam/dec11/an/splits_dec11.txt').read().split('## ncaab (NCAAM)')[1].split('\n## ')[0].splitlines()[1:]:
+for _l in open('/home/claude/season/ncaam/dec12/an/splits_dec12.txt').read().split('## ncaab (NCAAM)')[1].split('\n## ')[0].splitlines()[1:]:
     _f=_l.strip().split('|')
     if len(_f)<9: continue
     _n=_f[2].split('/',1)
-    sec.append('|'.join(_f[:2]+_n+['','',('12-12T' if int(_f[3][:2])<10 else '12-11T')+_f[3],_f[4]]+_f[5:9]))
+    sec.append('|'.join(_f[:2]+_n+['','',('12-13T' if int(_f[3][:2])<10 else '12-12T')+_f[3],_f[4]]+_f[5:9]))
 rows=[];S={}
 for l in sec:
     f=l.strip().split('|')
@@ -61,6 +61,6 @@ for l in sec:
       ml=dict(away=mla,home=mlh,home_tickets=mt if (mt or mm) else None,home_money=mm if (mt or mm) else None),
       total=dict(line=float(t[1]) if t else None,over_tickets=tt if (tt or tmm) else None,over_money=tmm if (tt or tmm) else None),open=dict(home_spread=float(o[0]),total=float(o[1])),names=(f[2],f[3]),anab=(f[0],f[1]),sw=sw)
 open(W+'/an_m.txt','w').write('\n'.join(rows)+'\n')
-open(W+'/raw/an_m_20261211.txt','w').write('\n'.join(rows)+'\n')
+open(W+'/raw/an_m_20261212.txt','w').write('\n'.join(rows)+'\n')
 json.dump(S,open(T+'/splits.json','w'),indent=1)
 print('splits rows',len(rows))

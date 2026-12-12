@@ -76,16 +76,25 @@ def wilson(k, n, z=1.96):
     p = k/n; d = 1+z*z/n; c = p+z*z/(2*n); r = z*math.sqrt(p*(1-p)/n+z*z/(4*n*n))
     return ((c-r)/d, (c+r)/d)
 
-GAMES = [  # away, home, puck drop Phoenix, venue, away goalie, status, home goalie, status (Daily Faceoff and RotoWire read Fri Dec 4 ~11:50 AM Phoenix (Chrome); stronger status of the two kept)
-    ('SJS', 'NYI', '5:00 PM', 'UBS Arena', 'Askarov', 'Likely', 'Varlamov', 'Confirmed'),
-    ('CHI', 'STL', '6:00 PM', 'Enterprise Center', 'Commesso', 'Likely', 'Hofer', 'Confirmed'),
-    ('BUF', 'VAN', '7:00 PM', 'Rogers Arena', 'Lyon', 'Likely', 'Meriläinen', 'Likely'),
-    ('SEA', 'ANA', '8:00 PM', 'Honda Center', 'Daccord', 'Likely', 'Dostal', 'Likely'),
+GAMES = [  # away, home, puck drop Phoenix, venue, away goalie, status, home goalie, status (Daily Faceoff and RotoWire read Sat Dec 12 ~7:46 AM Phoenix (Chrome); stronger status of the two kept; different goalies and neither confirmed = Daily Faceoff kept)
+    ('NJD', 'BOS', '11:00 AM', 'TD Garden', 'Hellebuyck', 'Likely', 'Swayman', 'Likely'),
+    ('MTL', 'CBJ', '11:00 AM', 'Nationwide Arena', 'Dobes', 'Confirmed', 'Talbot', 'Likely'),
+    ('PIT', 'TBL', '1:30 PM', 'Benchmark International Arena', 'Silovs', 'Unconfirmed', 'Vasilevskiy', 'Likely'),
+    ('WPG', 'MIN', '1:30 PM', 'Grand Casino Arena', 'Daws', 'Unconfirmed', 'Wallstedt', 'Confirmed'),
+    ('ANA', 'BUF', '5:00 PM', 'KeyBank Center', 'Husso', 'Unconfirmed', 'Lyon', 'Unconfirmed'),
+    ('VGK', 'TOR', '5:00 PM', 'Scotiabank Arena', 'Hill', 'Unconfirmed', 'Stolarz', 'Likely'),
+    ('EDM', 'OTT', '5:00 PM', 'Canadian Tire Centre', 'Levi', 'Likely', 'Ullmark', 'Likely'),
+    ('FLA', 'DET', '5:00 PM', 'Little Caesars Arena', 'Markstrom', 'Likely', 'Gibson', 'Likely'),
+    ('UTA', 'CHI', '5:00 PM', 'United Center', 'Vejmelka', 'Likely', 'Knight', 'Likely'),
+    ('STL', 'DAL', '6:00 PM', 'American Airlines Center', 'Hofer', 'Likely', 'Oettinger', 'Likely'),
+    ('WSH', 'COL', '7:00 PM', 'Ball Arena', 'Thompson', 'Likely', 'Nabokov', 'Likely'),
+    ('NSH', 'SEA', '8:00 PM', 'Climate Pledge Arena', 'Saros', 'Likely', 'Grubauer', 'Likely'),
+    ('VAN', 'LAK', '8:00 PM', 'Crypto.com Arena', 'Lankinen', 'Unconfirmed', 'Forsberg', 'Likely'),
 ]
-T222KEY = {t:t for t in ['SJS', 'NYI', 'CHI', 'STL', 'BUF', 'VAN', 'SEA', 'ANA']}
-NAMES = {'SJS': 'San Jose Sharks', 'NYI': 'New York Islanders', 'CHI': 'Chicago Blackhawks', 'STL': 'St. Louis Blues', 'BUF': 'Buffalo Sabres', 'VAN': 'Vancouver Canucks', 'SEA': 'Seattle Kraken', 'ANA': 'Anaheim Ducks'}
+T222KEY = {t:t for t in ['NJD', 'BOS', 'MTL', 'CBJ', 'PIT', 'TBL', 'WPG', 'MIN', 'ANA', 'BUF', 'VGK', 'TOR', 'EDM', 'OTT', 'FLA', 'DET', 'UTA', 'CHI', 'STL', 'DAL', 'WSH', 'COL', 'NSH', 'SEA', 'VAN', 'LAK']}
+NAMES = {'NJD': 'New Jersey Devils', 'BOS': 'Boston Bruins', 'MTL': 'Montreal Canadiens', 'CBJ': 'Columbus Blue Jackets', 'PIT': 'Pittsburgh Penguins', 'TBL': 'Tampa Bay Lightning', 'WPG': 'Winnipeg Jets', 'MIN': 'Minnesota Wild', 'ANA': 'Anaheim Ducks', 'BUF': 'Buffalo Sabres', 'VGK': 'Vegas Golden Knights', 'TOR': 'Toronto Maple Leafs', 'EDM': 'Edmonton Oilers', 'OTT': 'Ottawa Senators', 'FLA': 'Florida Panthers', 'DET': 'Detroit Red Wings', 'UTA': 'Utah Mammoth', 'CHI': 'Chicago Blackhawks', 'STL': 'St. Louis Blues', 'DAL': 'Dallas Stars', 'WSH': 'Washington Capitals', 'COL': 'Colorado Avalanche', 'NSH': 'Nashville Predators', 'SEA': 'Seattle Kraken', 'VAN': 'Vancouver Canucks', 'LAK': 'Los Angeles Kings'}
 # Key absences (confirmed out tonight): team -> [(player, games played, points, note)]. Daily input from injury news.
-OUT = {'CHI': [('Kane', 22, 18, 'injured reserve, foot (placed Nov 27, ESPN injuries feed Dec 4)'), ('Bedard', 15, 18, 'injured reserve, shoulder surgery (ESPN injuries feed Dec 4)')], 'VAN': [('Pettersson', 24, 23, 'injured reserve, upper body, misses at least the next two games (ESPN injuries feed Dec 3)')], 'SEA': [('Catton', 24, 19, 'injured reserve, fractured patella, surgery Dec 2 (ESPN injuries feed Dec 4)')]}  # Dec 4: ESPN injuries feed (repo pull Dec 4 morning) plus NHL API last game dates
+OUT = {'NJD': [('Bratt', 28, 24, 'injured reserve (face), ESPN feed')], 'BOS': [('Pastrnak', 27, 33, 'injured reserve since Dec 9, ESPN feed'), ('Lindholm', 26, 22, 'injured reserve (wrist surgery), out about four months')], 'TBL': [('Kucherov', 26, 33, 'out, ESPN feed Dec 11'), ('Hagel', 22, 25, 'injured reserve (lower body)')], 'UTA': [('Sergachev', 28, 26, 'injured reserve (lower body)')], 'CHI': [('Kane', 22, 18, 'injured reserve (lower body), not on the road trip')], 'WSH': [('Chychrun', 24, 16, 'injured reserve (upper body)')], 'COL': [('MacKinnon', 20, 30, 'injured reserve (lower body), skating without gear')], 'VAN': [('Pettersson', 24, 23, 'injured reserve (upper body), no timeline')]}  # Dec 12: ESPN injuries feed (repo pull Dec 12): top 4 scorers or 0.6+ points per game out
 REPL_PPG = 0.40   # points per game a replacement skater produces
 PTS_PER_GOAL = 2.6  # league average points credited per goal
 def absence_loss(team):
@@ -96,7 +105,7 @@ def absence_loss(team):
         loss = max(0.0, 0.5*(ppg - REPL_PPG)/PTS_PER_GOAL)
         rows.append((n, gp, pts, note, loss))
     return sum(r[4] for r in rows), rows
-SR = {('SJS', 'NYI'): 59.6, ('CHI', 'STL'): 72.9, ('BUF', 'VAN'): 35.0, ('SEA', 'ANA'): 63.9}  # Sportradar home win %, read Dec 4 ~11:55 AM Phoenix (Sportradar via sports data tool)
+SR = {('NJD', 'BOS'): 40.9, ('MTL', 'CBJ'): 47.3, ('PIT', 'TBL'): 57.0, ('WPG', 'MIN'): 64.3, ('ANA', 'BUF'): 54.3, ('VGK', 'TOR'): 43.4, ('EDM', 'OTT'): 56.2, ('FLA', 'DET'): 36.8, ('UTA', 'CHI'): 35.2, ('STL', 'DAL'): 62.0}  # Sportradar home win %, read Dec 12 ~7:48 AM Phoenix (sports data tool; COL, SEA, LAK games not posted)
 
 def build():
     T = parse_teams(); S, G = parse_skaters(); L = parse_t222()

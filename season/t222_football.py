@@ -49,6 +49,21 @@ def fbs_names():
     return f
 
 
+def pair_key(g):
+    """Team pair plus kickoff day: the same game listed home and away either way is one key (B281)."""
+    return '|'.join(sorted([n(g['away']), n(g['home'])])) + '|' + g['commence'][:10]
+
+
+def swap(g):
+    """Flip a game read to the other home and away order (lines from the new away team's view)."""
+    L = dict(g['L']); out = dict(g, away=g['home'], home=g['away'])
+    if L.get('spread_home') is not None: L['spread_home'] = -L['spread_home']
+    L['spread_home_price'], L['spread_away_price'] = g['L'].get('spread_away_price'), g['L'].get('spread_home_price')
+    L['ml_home'], L['ml_away'] = g['L'].get('ml_away'), g['L'].get('ml_home')
+    out['L'] = L; out['swapped'] = True
+    return out
+
+
 def half(x): return None if x is None else round(x * 2) / 2
 def p(x): return '' if x is None else (f'+{x}' if x > 0 else str(x))
 
@@ -62,11 +77,17 @@ def main(sport, day, out, days='7', rots=None):
     name = (lambda x: x) if sport == 'nfl' else fbs_names()
     d0 = datetime.fromisoformat(day).replace(tzinfo=PHX); d1 = d0 + timedelta(days=int(days))
     # every pull day folder from the window start back 6 days, newest read of each game wins
+    # B281 (Dec 12): key by team pair and kickoff, not by 'Away @ Home', so a game the Odds API re-lists with home and away
+    # swapped (Army-Navy: Navy @ Army Dec 5, Army @ Navy Dec 11) keeps only its newest read; oriented to the rots file below
     G = {}
     for back in range(6, -1, -1):
         for k, g in R.build(sport, (d0 - timedelta(days=back)).strftime('%Y-%m-%d')).items():
             L = g.get('now') or g.get('open')
-            if L: G[k] = dict(g, L=L)
+            if L: G[pair_key(g)] = dict(g, L=L)
+    if sport == 'fbs':
+        for k in list(G):
+            g = G[k]; a_, h_ = name(g['away']), name(g['home'])
+            if a_ and h_ and f'{n(a_)}@{n(h_)}' not in R_ and f'{n(h_)}@{n(a_)}' in R_: G[k] = swap(g)
     rows, miss, seq = [], [], 9000
     for k, g in sorted(G.items(), key=lambda kv: kv[1]['commence']):
         tc = datetime.fromisoformat(g['commence'].replace('Z', '+00:00')).astimezone(PHX)

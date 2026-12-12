@@ -6844,5 +6844,387 @@
 }
 }
 }
+},
+"2026-12-12": {
+"an": {
+"MIL-MEM": {
+"ml_open": [
+285,
+-353
+],
+"bets": 15,
+"money": 32,
+"sp_open": 8.5,
+"sp_bets": 45,
+"sp_money": 48,
+"tot_open": 227.5,
+"tot_now": "226",
+"o_bets": 61,
+"o_money": 58,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "A"
+},
+"sig_tot": {
+"Sharp Action": "U"
+},
+"n_bets": 2287
+},
+"CHA-WAS": {
+"ml_open": [
+-104,
+-115
+],
+"bets": 24,
+"money": 23,
+"sp_open": 1.5,
+"sp_bets": 16,
+"sp_money": 25,
+"tot_open": 215.5,
+"tot_now": "217",
+"o_bets": 75,
+"o_money": 75,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "A"
+},
+"sig_tot": {
+"Sharp Action": "U"
+},
+"n_bets": 2216
+},
+"ORL-PHI": {
+"ml_open": [
+126,
+-150
+],
+"bets": 12,
+"money": 8,
+"sp_open": 4.5,
+"sp_bets": 17,
+"sp_money": 15,
+"tot_open": 215.5,
+"tot_now": "213.5",
+"o_bets": 78,
+"o_money": 61,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "A"
+},
+"sig_tot": {
+"Sharp Action": "U"
+},
+"n_bets": 2478
+},
+"GSW-CLE": {
+"ml_open": [
+120,
+-140
+],
+"bets": 62,
+"money": 80,
+"sp_open": 2.5,
+"sp_bets": 61,
+"sp_money": 62,
+"tot_open": 233.5,
+"tot_now": "232.5",
+"o_bets": 62,
+"o_money": 63,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "H"
+},
+"sig_tot": {},
+"n_bets": 2069
+},
+"NYK-MIA": {
+"ml_open": [
+112,
+-135
+],
+"bets": 25,
+"money": 12,
+"sp_open": 2.5,
+"sp_bets": 19,
+"sp_money": 24,
+"tot_open": 224.5,
+"tot_now": "223.5",
+"o_bets": 76,
+"o_money": 75,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "A"
+},
+"sig_tot": {
+"Sharp Action": "U"
+},
+"n_bets": 1979
+},
+"MIN-PHX": {
+"ml_open": [
+-130,
+110
+],
+"bets": 71,
+"money": 80,
+"sp_open": -3.5,
+"sp_bets": 58,
+"sp_money": 55,
+"tot_open": 221.5,
+"tot_now": "216",
+"o_bets": 79,
+"o_money": 67,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "H"
+},
+"sig_tot": {
+"Sharp Action": "U"
+},
+"n_bets": 1610
+},
+"DEN-UTA": {
+"ml_open": [
+-216,
+180
+],
+"bets": 85,
+"money": 75,
+"sp_open": -7.5,
+"sp_bets": 54,
+"sp_money": 48,
+"tot_open": 230.5,
+"tot_now": "235.5",
+"o_bets": 63,
+"o_money": 62,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "H"
+},
+"sig_tot": {},
+"n_bets": 2282
+},
+"ATL-POR": {
+"ml_open": [
+100,
+-118
+],
+"bets": 41,
+"money": 46,
+"sp_open": 2.5,
+"sp_bets": 39,
+"sp_money": 39,
+"tot_open": 224.5,
+"tot_now": "226",
+"o_bets": 68,
+"o_money": 72,
+"sig_ml": {},
+"sig_sp": {
+"Sharp Action": "A"
+},
+"sig_tot": {
+"Sharp Action": "U"
+},
+"n_bets": 1782
+}
+},
+"inj": {
+"MEM": 3.5,
+"MIL": 2.5,
+"POR": 3.0,
+"ATL": 1.5,
+"PHI": 1.5,
+"MIN": 1.0,
+"NYK": 1.0,
+"UTA": 0.5
+},
+"dk": {
+"MIL-MEM": {
+"sp_open_a": 8.5,
+"sp_now_a": 8.5,
+"tot_open": 226.0,
+"tot_now": 226.0
+},
+"CHA-WAS": {
+"sp_open_a": 1.0,
+"sp_now_a": -1.5,
+"tot_open": 217.0,
+"tot_now": 217.0
+},
+"ORL-PHI": {
+"sp_open_a": 3.5,
+"sp_now_a": 3.5,
+"tot_open": 213.5,
+"tot_now": 213.5
+},
+"GSW-CLE": {
+"sp_open_a": 2.5,
+"sp_now_a": 2.5,
+"tot_open": 232.5,
+"tot_now": 232.5
+},
+"NYK-MIA": {
+"sp_open_a": 2.5,
+"sp_now_a": 2.5,
+"tot_open": 223.5,
+"tot_now": 223.5
+},
+"MIN-PHX": {
+"sp_open_a": -2.0,
+"sp_now_a": -2.0,
+"tot_open": 216.0,
+"tot_now": 216.0
+},
+"DEN-UTA": {
+"sp_open_a": -5.5,
+"sp_now_a": -5.5,
+"tot_open": 235.5,
+"tot_now": 235.5
+},
+"ATL-POR": {
+"sp_open_a": 1.5,
+"sp_now_a": 1.5,
+"tot_open": 228.5,
+"tot_now": 226.0
+}
+},
+"t222": {
+"MIL-MEM": {
+"sp_a": 8.5,
+"tot": 226.0,
+"ml_a": 285,
+"ml_h": -353
+},
+"CHA-WAS": {
+"sp_a": 1.0,
+"tot": 217.0,
+"ml_a": -104,
+"ml_h": -115
+},
+"ORL-PHI": {
+"sp_a": 3.5,
+"tot": 213.5,
+"ml_a": 126,
+"ml_h": -150
+},
+"GSW-CLE": {
+"sp_a": 2.5,
+"tot": 232.5,
+"ml_a": 120,
+"ml_h": -140
+},
+"NYK-MIA": {
+"sp_a": 2.5,
+"tot": 223.5,
+"ml_a": 112,
+"ml_h": -135
+},
+"MIN-PHX": {
+"sp_a": -2.0,
+"tot": 216.0,
+"ml_a": -130,
+"ml_h": 110
+},
+"DEN-UTA": {
+"sp_a": -5.5,
+"tot": 235.5,
+"ml_a": -216,
+"ml_h": 180
+},
+"ATL-POR": {
+"sp_a": 1.5,
+"tot": 228.5,
+"ml_a": 100,
+"ml_h": -118
+}
+},
+"model": {
+"MIL-MEM": {
+"home_margin": 10.98,
+"total": 223.1,
+"pace": 97.9,
+"model_home_win": 0.81,
+"sr_home_win": 75.9,
+"blended_home_win": 0.764,
+"inj": {
+"MIL": 2.5,
+"MEM": 3.5
+}
+},
+"CHA-WAS": {
+"home_margin": -1.17,
+"total": 214.9,
+"pace": 95.6,
+"model_home_win": 0.463,
+"sr_home_win": 51.4,
+"blended_home_win": 0.503,
+"inj": {}
+},
+"ORL-PHI": {
+"home_margin": 1.37,
+"total": 214.5,
+"pace": 96.2,
+"model_home_win": 0.544,
+"sr_home_win": 58.7,
+"blended_home_win": 0.571,
+"inj": {
+"PHI": 1.5
+}
+},
+"GSW-CLE": {
+"home_margin": 1.83,
+"total": 226.8,
+"pace": 99.0,
+"model_home_win": 0.558,
+"sr_home_win": 58.3,
+"blended_home_win": 0.565,
+"inj": {}
+},
+"NYK-MIA": {
+"home_margin": 0.58,
+"total": 224.1,
+"pace": 98.7,
+"model_home_win": 0.518,
+"sr_home_win": 55.7,
+"blended_home_win": 0.545,
+"inj": {
+"NYK": 1.0
+}
+},
+"MIN-PHX": {
+"home_margin": -6.46,
+"total": 218.0,
+"pace": 98.4,
+"model_home_win": 0.303,
+"sr_home_win": 45.7,
+"blended_home_win": 0.426,
+"inj": {
+"MIN": 1.0
+}
+},
+"DEN-UTA": {
+"home_margin": -5.37,
+"total": 230.1,
+"pace": 99.8,
+"model_home_win": 0.334,
+"sr_home_win": 34.5,
+"blended_home_win": 0.342,
+"inj": {
+"UTA": 0.5
+}
+},
+"ATL-POR": {
+"home_margin": 0.67,
+"total": 221.4,
+"pace": 101.7,
+"model_home_win": 0.521,
+"sr_home_win": 51.6,
+"blended_home_win": 0.519,
+"inj": {
+"ATL": 1.5,
+"POR": 3.0
+}
+}
+}
 }
 }

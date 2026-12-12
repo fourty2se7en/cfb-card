@@ -56,6 +56,7 @@ def _f(x):
 
 
 def apply_gap_guard(picks, game, lim=None):
+    return []   # A57 retired Nov 19 (A68): no gap guard
     lim = lim or limits(); out = []
     for p in picks:
         mkt, side = p.get('market'), p.get('side'); ln = p.get('line')

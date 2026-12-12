@@ -8,7 +8,7 @@ Daily inputs: SUM, NOPICK (game analysis written from the run's own data and res
 import json, os, re, collections
 import model as M, render as R, rules as RL
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, 'hub')
-D = '2026-12-04'
+D = '2026-12-12'
 W = json.load(open(os.path.join(HERE, 'hub_writes.json')))
 def load(w): return json.load(open(w['file_path']))
 def save(w, d): json.dump(d, open(w['file_path'], 'w'))
@@ -111,7 +111,7 @@ def units(t):
 
 
 # ---------------- full lineups (Daily Faceoff line combinations) and ratings (NHL API club stats, tonight's 12 teams)
-WK = '/home/claude/season/nhl/dec04/w/pull'
+WK = '/home/claude/season/nhl/dec12/w/pull'
 RAT = {}
 for ln in [x for x in open(os.path.join(WK, 'ratings.txt')).read().strip().split('\n') if x]:
     t, rest = ln.split('|', 1)

@@ -48,6 +48,6 @@ for cf, nm in (('E', 'Eastern'), ('W', 'Western')):
 G.append(dict(name='League standings', kind='league', columns=COLS, rows=[trow(i, r) for i, r in enumerate(sorted(rows, key=lambda r: r['lg']))]))
 old = json.load(open('/tmp/hub/standings/nhl.json'))
 G.append(next(g for g in old['groups'] if g['kind'] == 'guide'))
-doc = dict(sport='nhl', updated='2026-12-04', title_label='Cup odds', groups=G,
+doc = dict(sport='nhl', updated='2026-12-12', title_label='Cup odds', groups=G,
            source_note='NHL standings through games of Nov 22 (NHL API) · Stanley Cup and conference futures from texas222 as last read Nov 11, about 1:20 PM Phoenix (texas222 retired; futures not yet on The Odds API path). Teams sort by points, then the NHL\'s own tiebreakers. Early season: clubs have played 15 to 20 games, so points percentage (P%) is the fairer comparison.')
 json.dump(doc, open('hub/standings__nhl.json', 'w')); print(len(json.dumps(doc)), [g['name'] for g in G])
