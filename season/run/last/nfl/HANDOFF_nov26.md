@@ -1,0 +1,6 @@
+## Nov 26 run (Thanksgiving, Week 12 game day: PHI@DAL, KC@BUF; CHI@DET started 11:00 AM; preview refresh Fri to Mon)
+- Folder /home/claude/season/nfl/nov26 (copied from nov25). Chrome reads: /home/claude/an/splits_nfl_nov26.txt (AN public betting API, book 15 / book 30 opens), sharp_nfl_nov26.txt, experts_nfl_nov26_raw.txt (45 named AN picks); Open-Meteo kickoff weather in tools/inputs26.py.
+- Lines: adapt_football.py then t222.txt rows for Fri to Mon replaced with the fresh ESPN DraftKings scoreboard_ahead read (adapt read stale Nov 25 Odds API folder rows; t222_adapt.txt keeps the original).
+- QB/transactions: PIT Rodgers released (Rudolph Confirmed), DEN Dobbins suspended, SF McKivitz IR, SF Purdy Questionable, ARI Josh Johnson expected.
+- Run: build_ratings, elo, model.py, render.py, hub_build.py hub, hub_trends.py, build_preview.py, a31_fits.py, tools/fill26.py, tools/seed26.py, writeups.py out/picks --write, tools/finish26.py, tools/fix_lineups26.py (prop players added to lineups; validate NFL FAILs 16 -> 1, remaining = fav_ml tier vs backtest sum after the new GB-LA backtest docs: needs rebuild_tiers).
+- Card: PHI +8.5 -110 (MODEL_ONLY_SPREAD Lean, tier on 10-5 +4.14u). Would-be: PHI ML, PHI +8.5 NFL_DIV_DOG, Over 49.5 MODEL_ONLY_TOTAL Solid and over_l3 Solid, KC ML, Under 45.5 total_one_sided Solid.
