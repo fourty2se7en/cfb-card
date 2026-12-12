@@ -1,0 +1,17 @@
+ESPN box scores 2026-27 totals, built Dec 12 about 1:27 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ATL|0.000,0.000,0.000,0.000|
+CHA|0.000,0.000,0.000,0.000|
+CLE|0.000,0.000,0.000,0.000|
+DEN|0.000,0.000,0.000,0.000|
+GSW|0.000,0.000,0.000,0.000|
+MEM|0.000,0.000,0.000,0.000|
+MIA|0.000,0.000,0.000,0.000|
+MIL|0.000,0.000,0.000,0.000|
+MIN|0.000,0.000,0.000,0.000|
+NYK|0.000,0.000,0.000,0.000|
+ORL|0.000,0.000,0.000,0.000|
+PHI|0.000,0.000,0.000,0.000|
+PHX|0.000,0.000,0.000,0.000|
+POR|0.000,0.000,0.000,0.000|
+UTA|0.000,0.000,0.000,0.000|
+WAS|0.000,0.000,0.000,0.000|
