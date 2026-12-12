@@ -12347,69 +12347,69 @@ McNeese,Southland,totalYards,3987
 McNeese,Southland,totalYardsOpponent,4844
 McNeese,Southland,turnovers,19
 McNeese,Southland,turnoversOpponent,20
-Mercer,Southern,firstDowns,248
-Mercer,Southern,firstDownsOpponent,221
+Mercer,Southern,firstDowns,260
+Mercer,Southern,firstDownsOpponent,245
 Mercer,Southern,fourthDownConversions,11
-Mercer,Southern,fourthDownConversionsOpponent,10
+Mercer,Southern,fourthDownConversionsOpponent,12
 Mercer,Southern,fourthDowns,16
-Mercer,Southern,fourthDownsOpponent,20
-Mercer,Southern,fumblesLost,4
-Mercer,Southern,fumblesLostOpponent,8
-Mercer,Southern,fumblesRecovered,8
-Mercer,Southern,fumblesRecoveredOpponent,5
-Mercer,Southern,games,13
+Mercer,Southern,fourthDownsOpponent,23
+Mercer,Southern,fumblesLost,5
+Mercer,Southern,fumblesLostOpponent,9
+Mercer,Southern,fumblesRecovered,9
+Mercer,Southern,fumblesRecoveredOpponent,6
+Mercer,Southern,games,14
 Mercer,Southern,interceptions,9
 Mercer,Southern,interceptionsOpponent,16
 Mercer,Southern,interceptionTDs,3
 Mercer,Southern,interceptionTDsOpponent,0
 Mercer,Southern,interceptionYards,254
 Mercer,Southern,interceptionYardsOpponent,36
-Mercer,Southern,kickReturns,26
-Mercer,Southern,kickReturnsOpponent,15
+Mercer,Southern,kickReturns,30
+Mercer,Southern,kickReturnsOpponent,16
 Mercer,Southern,kickReturnTDs,0
 Mercer,Southern,kickReturnTDsOpponent,0
-Mercer,Southern,kickReturnYards,491
-Mercer,Southern,kickReturnYardsOpponent,331
-Mercer,Southern,netPassingYards,2247
-Mercer,Southern,netPassingYardsOpponent,2332
-Mercer,Southern,passAttempts,287
-Mercer,Southern,passAttemptsOpponent,372
-Mercer,Southern,passCompletions,186
-Mercer,Southern,passCompletionsOpponent,214
+Mercer,Southern,kickReturnYards,542
+Mercer,Southern,kickReturnYardsOpponent,353
+Mercer,Southern,netPassingYards,2469
+Mercer,Southern,netPassingYardsOpponent,2552
+Mercer,Southern,passAttempts,314
+Mercer,Southern,passAttemptsOpponent,395
+Mercer,Southern,passCompletions,199
+Mercer,Southern,passCompletionsOpponent,231
 Mercer,Southern,passesIntercepted,16
 Mercer,Southern,passesInterceptedOpponent,9
 Mercer,Southern,passingTDs,22
-Mercer,Southern,passingTDsOpponent,10
-Mercer,Southern,penalties,105
-Mercer,Southern,penaltiesOpponent,62
-Mercer,Southern,penaltyYards,897
-Mercer,Southern,penaltyYardsOpponent,532
-Mercer,Southern,possessionTime,23023
-Mercer,Southern,possessionTimeOpponent,23253
+Mercer,Southern,passingTDsOpponent,11
+Mercer,Southern,penalties,113
+Mercer,Southern,penaltiesOpponent,64
+Mercer,Southern,penaltyYards,975
+Mercer,Southern,penaltyYardsOpponent,547
+Mercer,Southern,possessionTime,24675
+Mercer,Southern,possessionTimeOpponent,25201
 Mercer,Southern,puntReturns,20
-Mercer,Southern,puntReturnsOpponent,21
+Mercer,Southern,puntReturnsOpponent,23
 Mercer,Southern,puntReturnTDs,0
 Mercer,Southern,puntReturnTDsOpponent,0
 Mercer,Southern,puntReturnYards,247
-Mercer,Southern,puntReturnYardsOpponent,160
-Mercer,Southern,rushingAttempts,531
-Mercer,Southern,rushingAttemptsOpponent,485
+Mercer,Southern,puntReturnYardsOpponent,187
+Mercer,Southern,rushingAttempts,561
+Mercer,Southern,rushingAttemptsOpponent,529
 Mercer,Southern,rushingTDs,24
-Mercer,Southern,rushingTDsOpponent,17
-Mercer,Southern,rushingYards,3220
-Mercer,Southern,rushingYardsOpponent,1889
-Mercer,Southern,sacks,31
-Mercer,Southern,sacksOpponent,26
-Mercer,Southern,tacklesForLoss,89
-Mercer,Southern,tacklesForLossOpponent,68
+Mercer,Southern,rushingTDsOpponent,22
+Mercer,Southern,rushingYards,3339
+Mercer,Southern,rushingYardsOpponent,2175
+Mercer,Southern,sacks,32
+Mercer,Southern,sacksOpponent,30
+Mercer,Southern,tacklesForLoss,92
+Mercer,Southern,tacklesForLossOpponent,74
 Mercer,Southern,thirdDownConversions,56
-Mercer,Southern,thirdDownConversionsOpponent,57
-Mercer,Southern,thirdDowns,167
-Mercer,Southern,thirdDownsOpponent,187
-Mercer,Southern,totalYards,5467
-Mercer,Southern,totalYardsOpponent,4221
-Mercer,Southern,turnovers,13
-Mercer,Southern,turnoversOpponent,24
+Mercer,Southern,thirdDownConversionsOpponent,61
+Mercer,Southern,thirdDowns,178
+Mercer,Southern,thirdDownsOpponent,199
+Mercer,Southern,totalYards,5808
+Mercer,Southern,totalYardsOpponent,4727
+Mercer,Southern,turnovers,14
+Mercer,Southern,turnoversOpponent,25
 Mercyhurst,NEC,firstDowns,195
 Mercyhurst,NEC,firstDownsOpponent,255
 Mercyhurst,NEC,fourthDownConversions,8
@@ -12725,69 +12725,69 @@ Montana,Big Sky,totalYards,6521
 Montana,Big Sky,totalYardsOpponent,6153
 Montana,Big Sky,turnovers,14
 Montana,Big Sky,turnoversOpponent,19
-Montana State,Big Sky,firstDowns,314
-Montana State,Big Sky,firstDownsOpponent,277
-Montana State,Big Sky,fourthDownConversions,10
+Montana State,Big Sky,firstDowns,338
+Montana State,Big Sky,firstDownsOpponent,289
+Montana State,Big Sky,fourthDownConversions,12
 Montana State,Big Sky,fourthDownConversionsOpponent,13
-Montana State,Big Sky,fourthDowns,16
+Montana State,Big Sky,fourthDowns,19
 Montana State,Big Sky,fourthDownsOpponent,32
-Montana State,Big Sky,fumblesLost,4
-Montana State,Big Sky,fumblesLostOpponent,6
-Montana State,Big Sky,fumblesRecovered,6
-Montana State,Big Sky,fumblesRecoveredOpponent,4
-Montana State,Big Sky,games,13
+Montana State,Big Sky,fumblesLost,5
+Montana State,Big Sky,fumblesLostOpponent,7
+Montana State,Big Sky,fumblesRecovered,7
+Montana State,Big Sky,fumblesRecoveredOpponent,5
+Montana State,Big Sky,games,14
 Montana State,Big Sky,interceptions,4
 Montana State,Big Sky,interceptionsOpponent,16
 Montana State,Big Sky,interceptionTDs,2
 Montana State,Big Sky,interceptionTDsOpponent,0
 Montana State,Big Sky,interceptionYards,278
 Montana State,Big Sky,interceptionYardsOpponent,34
-Montana State,Big Sky,kickReturns,26
-Montana State,Big Sky,kickReturnsOpponent,30
+Montana State,Big Sky,kickReturns,27
+Montana State,Big Sky,kickReturnsOpponent,34
 Montana State,Big Sky,kickReturnTDs,2
 Montana State,Big Sky,kickReturnTDsOpponent,1
-Montana State,Big Sky,kickReturnYards,777
-Montana State,Big Sky,kickReturnYardsOpponent,703
-Montana State,Big Sky,netPassingYards,3119
-Montana State,Big Sky,netPassingYardsOpponent,3028
-Montana State,Big Sky,passAttempts,362
-Montana State,Big Sky,passAttemptsOpponent,480
-Montana State,Big Sky,passCompletions,257
-Montana State,Big Sky,passCompletionsOpponent,294
+Montana State,Big Sky,kickReturnYards,799
+Montana State,Big Sky,kickReturnYardsOpponent,754
+Montana State,Big Sky,netPassingYards,3339
+Montana State,Big Sky,netPassingYardsOpponent,3250
+Montana State,Big Sky,passAttempts,385
+Montana State,Big Sky,passAttemptsOpponent,507
+Montana State,Big Sky,passCompletions,274
+Montana State,Big Sky,passCompletionsOpponent,307
 Montana State,Big Sky,passesIntercepted,16
 Montana State,Big Sky,passesInterceptedOpponent,4
-Montana State,Big Sky,passingTDs,25
+Montana State,Big Sky,passingTDs,26
 Montana State,Big Sky,passingTDsOpponent,15
-Montana State,Big Sky,penalties,64
-Montana State,Big Sky,penaltiesOpponent,60
-Montana State,Big Sky,penaltyYards,617
-Montana State,Big Sky,penaltyYardsOpponent,445
-Montana State,Big Sky,possessionTime,22783
-Montana State,Big Sky,possessionTimeOpponent,24017
-Montana State,Big Sky,puntReturns,27
+Montana State,Big Sky,penalties,66
+Montana State,Big Sky,penaltiesOpponent,68
+Montana State,Big Sky,penaltyYards,632
+Montana State,Big Sky,penaltyYardsOpponent,523
+Montana State,Big Sky,possessionTime,24731
+Montana State,Big Sky,possessionTimeOpponent,25669
+Montana State,Big Sky,puntReturns,29
 Montana State,Big Sky,puntReturnsOpponent,13
 Montana State,Big Sky,puntReturnTDs,1
 Montana State,Big Sky,puntReturnTDsOpponent,1
-Montana State,Big Sky,puntReturnYards,366
+Montana State,Big Sky,puntReturnYards,393
 Montana State,Big Sky,puntReturnYardsOpponent,102
-Montana State,Big Sky,rushingAttempts,481
-Montana State,Big Sky,rushingAttemptsOpponent,426
-Montana State,Big Sky,rushingTDs,39
+Montana State,Big Sky,rushingAttempts,525
+Montana State,Big Sky,rushingAttemptsOpponent,456
+Montana State,Big Sky,rushingTDs,44
 Montana State,Big Sky,rushingTDsOpponent,12
-Montana State,Big Sky,rushingYards,2862
-Montana State,Big Sky,rushingYardsOpponent,1509
-Montana State,Big Sky,sacks,25
-Montana State,Big Sky,sacksOpponent,15
-Montana State,Big Sky,tacklesForLoss,61
-Montana State,Big Sky,tacklesForLossOpponent,44
-Montana State,Big Sky,thirdDownConversions,79
+Montana State,Big Sky,rushingYards,3148
+Montana State,Big Sky,rushingYardsOpponent,1628
+Montana State,Big Sky,sacks,29
+Montana State,Big Sky,sacksOpponent,16
+Montana State,Big Sky,tacklesForLoss,67
+Montana State,Big Sky,tacklesForLossOpponent,47
+Montana State,Big Sky,thirdDownConversions,83
 Montana State,Big Sky,thirdDownConversionsOpponent,68
-Montana State,Big Sky,thirdDowns,149
-Montana State,Big Sky,thirdDownsOpponent,182
-Montana State,Big Sky,totalYards,5981
-Montana State,Big Sky,totalYardsOpponent,4537
-Montana State,Big Sky,turnovers,8
-Montana State,Big Sky,turnoversOpponent,22
+Montana State,Big Sky,thirdDowns,161
+Montana State,Big Sky,thirdDownsOpponent,193
+Montana State,Big Sky,totalYards,6487
+Montana State,Big Sky,totalYardsOpponent,4878
+Montana State,Big Sky,turnovers,9
+Montana State,Big Sky,turnoversOpponent,23
 Morehead State,Pioneer,firstDowns,224
 Morehead State,Pioneer,firstDownsOpponent,255
 Morehead State,Pioneer,fourthDownConversions,3
