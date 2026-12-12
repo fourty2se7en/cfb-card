@@ -540,13 +540,17 @@ if __name__ == '__main__':
             if mk and 'total' not in mk: continue
             if any(x in mk for x in ('1st', 'first', 'team', 'half', 'period')): continue
             side = g.get('side') or ('Over' if 'over' in (g.get('pick') or '').lower() else 'Under' if 'under' in (g.get('pick') or '').lower() else None)
-            if side in ('Over', 'Under'): tot[g.get('game_id')] = (side, g.get('pick') or side, g.get('rule_label') or g.get('rule'), g.get('tier'))
+            side = (side or '').capitalize()
+            # Dec 12: NHL and NCAAM total docs carry no game_id; take it from the file name (DATE_AWAY-HOME_total...)
+            gid = g.get('game_id') or '_'.join(os.path.basename(f).split('_')[:2])
+            if side in ('Over', 'Under'): tot[gid] = (side, g.get('pick') or side, g.get('rule_label') or g.get('rule'), g.get('tier'))
         for d in out[s]:
             gt = tot.get(d.get('game_id'))
-            if not gt or d.get('shadow') or d.get('side') not in ('Over', 'Under') or d.get('side') == gt[0]: continue
+            ps = (d.get('side') or '').capitalize()   # Dec 12: prop docs use lowercase over/under, so the hold never fired
+            if not gt or d.get('shadow') or ps not in ('Over', 'Under') or ps == gt[0]: continue
             d['shadow'] = True; d['held'] = True
-            d['conflict'] = f"Held: a {d['side']} prop against today's card total {gt[1]} ({gt[2]} {gt[3]}); logged as a would-be pick"
-            out['held'].setdefault(s, []).append(f"{d.get('player')} {d.get('stat')} {d['side']} vs card {gt[1]}")
+            d['conflict'] = f"Held: an {ps} prop against today's card total {gt[1]} ({gt[2]} {gt[3]}); logged as a would-be pick"
+            out['held'].setdefault(s, []).append(f"{d.get('player')} {d.get('stat')} {ps} vs card {gt[1]}")
     json.dump(out, open(OUT, 'w'), indent=1, default=str)
     for s in ('nba', 'nhl', 'fbs', 'nfl', 'ncaam'):
         c = collections.Counter((d['tier'], d['shadow']) for d in out[s])
