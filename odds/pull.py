@@ -216,6 +216,23 @@ if __name__ == '__main__':
     # Nov 23 (Trina): while odds/pause.txt exists, no pull spends credits: open, now and close come from ESPN's free
     # DraftKings lines (season/espn_lines.py, same file format); props reads are skipped. A pushed odds/run.txt request
     # spends credits only when its first line carries the word "credits" (for example "props_now nfl credits").
+    # Dec 11 (A112, Trina approved): automatic pause. When credits fall under AUTO_PAUSE_UNDER (2,500) on or before the
+    # 28th of the month, write odds/pause.txt marked AUTO <month>: game lines switch to ESPN's free DraftKings lines and props
+    # keep their 1,000 floor (same as the Nov 23 pause). In a new month (credits reset on the 1st) the AUTO file is deleted.
+    # A pause.txt written by hand (not starting with AUTO) is never touched.
+    _P = ROOT / 'pause.txt'; _mon = NOW.astimezone(PHX).strftime('%Y-%m'); _day = NOW.astimezone(PHX).day
+    if _P.exists() and _P.read_text().startswith('AUTO') and _P.read_text().split()[1] != _mon:
+        _P.unlink(); print(f'auto pause ended: new month {_mon}')
+    elif not _P.exists() and _day <= int(os.environ.get('AUTO_PAUSE_LAST_DAY') or 28):
+        try:
+            with open(USAGE_F, 'rb') as _f:
+                _f.seek(0, 2); _f.seek(max(0, _f.tell() - 4000)); _tail = _f.read().decode('utf-8', 'ignore').strip().splitlines()
+            _r = _tail[-1].split(',')
+            _left, _ts = int(_r[-1]), dt.datetime.fromisoformat(_r[0].replace('Z', '+00:00'))
+            if _left < int(os.environ.get('AUTO_PAUSE_UNDER') or 2500) and _ts.astimezone(PHX).strftime('%Y-%m') == _mon:
+                _P.write_text(f'AUTO {_mon} credits {_left} at {iso(NOW)}: game lines from ESPN DraftKings, props keep the 1,000 floor; deleted automatically next month (A112)\n')
+                print(f'auto pause on: credits {_left}')
+        except Exception as _e: print('auto pause check skipped:', _e)
     first = (ROOT / 'run.txt').read_text().splitlines()[0] if (ROOT / 'run.txt').exists() else ''
     optin = os.environ.get('GITHUB_EVENT_NAME') == 'push' and 'credits' in first.split()
     if (ROOT / 'props_once.txt').exists() and m == 'props_open' and not (ROOT / 'pause.txt').exists():
