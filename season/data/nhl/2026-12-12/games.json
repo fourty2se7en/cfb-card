@@ -1,0 +1,106 @@
+[
+ {
+  "id": 2026020514,
+  "away": "NJD",
+  "home": "BOS",
+  "start": "2026-12-12T18:00:00Z",
+  "venue": "TD Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020515,
+  "away": "MTL",
+  "home": "CBJ",
+  "start": "2026-12-12T18:00:00Z",
+  "venue": "Nationwide Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020516,
+  "away": "PIT",
+  "home": "TBL",
+  "start": "2026-12-12T20:30:00Z",
+  "venue": "Benchmark International Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020517,
+  "away": "WPG",
+  "home": "MIN",
+  "start": "2026-12-12T20:30:00Z",
+  "venue": "Grand Casino Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020518,
+  "away": "ANA",
+  "home": "BUF",
+  "start": "2026-12-13T00:00:00Z",
+  "venue": "KeyBank Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020519,
+  "away": "VGK",
+  "home": "TOR",
+  "start": "2026-12-13T00:00:00Z",
+  "venue": "Scotiabank Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020520,
+  "away": "EDM",
+  "home": "OTT",
+  "start": "2026-12-13T00:00:00Z",
+  "venue": "Canadian Tire Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020521,
+  "away": "FLA",
+  "home": "DET",
+  "start": "2026-12-13T00:00:00Z",
+  "venue": "Little Caesars Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020522,
+  "away": "UTA",
+  "home": "CHI",
+  "start": "2026-12-13T00:00:00Z",
+  "venue": "United Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020523,
+  "away": "STL",
+  "home": "DAL",
+  "start": "2026-12-13T01:00:00Z",
+  "venue": "American Airlines Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020524,
+  "away": "WSH",
+  "home": "COL",
+  "start": "2026-12-13T02:00:00Z",
+  "venue": "Ball Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020525,
+  "away": "VAN",
+  "home": "LAK",
+  "start": "2026-12-13T03:00:00Z",
+  "venue": "Crypto.com Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020526,
+  "away": "NSH",
+  "home": "SEA",
+  "start": "2026-12-13T03:00:00Z",
+  "venue": "Climate Pledge Arena",
+  "neutral": false
+ }
+]
