@@ -1,0 +1,42 @@
+GAMES = [  # away, home, tip Phoenix, venue
+ ('BOS', 'BKN', '1:00 PM', 'Barclays Center, Brooklyn NY'),
+ ('TOR', 'OKC', '1:30 PM', 'Paycom Center, Oklahoma City OK'),
+ ('DET', 'IND', '3:00 PM', 'Gainbridge Fieldhouse, Indianapolis IN'),
+ ('HOU', 'CHI', '4:00 PM', 'United Center, Chicago IL'),
+ ('LAC', 'SAS', '5:00 PM', 'Frost Bank Center, San Antonio TX'),
+ ('NOP', 'SAC', '7:00 PM', 'Golden 1 Center, Sacramento CA'),
+]
+# Neutral-site games: a key here gets no home edge (and no Home court signal point, B279). None today.
+NEUTRAL = set()
+SR = {('BOS', 'BKN'): 25.2, ('TOR', 'OKC'): 63.1, ('DET', 'IND'): 53.3, ('HOU', 'CHI'): 20.8, ('LAC', 'SAS'): 71.2, ('NOP', 'SAC'): 37.7}
+# Starters (or regular rotation players) ruled OUT. Points of margin lost; star 4 to 6, starter 2 to 3, reduced when the absence is already in the season ratings. Shares from repo ESPN box scores. ESPN injury feed of Dec 13.
+INJ_ADJ = {'DET':(3.5, 'Cade Cunningham (knee, 15 starts, 24.2 points, 14% of Detroit points, out since Nov 22, at least two more weeks), Paul Reed (ankle, 25.2 minutes) and Javonte Green (groin) out'),
+ 'CHI':(3.0, 'Norman Powell (hamstring management, 14 starts, 20.4 points, 11% of Chicago points, played Dec 10) and Caleb Wilson (hand, 10 starts, out since Nov 11) out'),
+ 'SAS':(2.5, "De'Aaron Fox (hamstring, 23 starts, 12.3 points, played Dec 11) and Keldon Johnson (hamstring, 23.3 minutes off the bench) out"),
+ 'BKN':(1.5, 'Nolan Traore (hamstring, 10 starts, out since Nov 20) and Moritz Wagner (knee) out; traded Michael Porter Jr. (38 minutes) to New Orleans Dec 11 for Trey Murphy III and Jordan Poole (half credit, first week)'),
+ 'OKC':(1.0, 'Jalen Williams, Chet Holmgren and Cason Wallace out since Oct 25 (mostly in the season ratings)'),
+ 'TOR':(0.5, 'Kawhi Leonard (knee, out since Oct 23, in the season ratings) out'),
+ 'IND':(0.5, 'Quenton Jackson (foot, 21.0 minutes) out'),
+}
+# Day-to-day starters: game grades LOW until confirmed at warmups.
+QUESTIONABLE = {'BOS-BKN':'Paul George (21 starts, 18.8 points) and Neemias Queta (19 starts) are questionable for rest the day after the Cup final; the model keeps both in',
+ 'TOR-OKC':'Collin Murray-Boyles (shin contusion, 8 starts, 23.5 minutes) is questionable; the model keeps him in',
+ 'DET-IND':'Tyrese Haliburton (right calf tightness, 7 starts, 20.9 points) is questionable; the model keeps him in',
+ 'LAC-SAS':'Victor Wembanyama (left hip contusion, 24 starts, 31.5 points) and Dylan Harper (ankle, 19 starts, 18.5 points) are questionable; the model keeps both in',
+ 'NOP-SAC':'Keegan Murray (ankle, 14 starts) is questionable; the model keeps him in',
+}
+ROSTER = {}
+TRAVEL = {
+ 'BOS':'One day off: won the NBA Cup final 94-84 over SAS in Indianapolis on 12-11; away tonight.',
+ 'BKN':'Two days off: beat NOP 121-116 at home on 12-10; home tonight.',
+ 'TOR':'Two days off: won 130-119 at MIL on 12-10; away tonight.',
+ 'OKC':'Two days off: won 123-104 at PHX on 12-10; home tonight.',
+ 'DET':'Two days off: won 110-93 at PHI on 12-10; away tonight.',
+ 'IND':'Two days off: lost 106-105 at WAS on 12-10; home tonight.',
+ 'HOU':'Two days off: won 127-113 at LAC on 12-10; away tonight.',
+ 'CHI':'Two days off: won 106-101 at ORL on 12-10; home tonight.',
+ 'LAC':'Two days off: lost 127-113 at home vs HOU on 12-10; away tonight.',
+ 'SAS':'One day off: lost the NBA Cup final 94-84 to BOS in Indianapolis on 12-11; home tonight.',
+ 'NOP':'Two days off: lost 121-116 at BKN on 12-10; away tonight.',
+ 'SAC':'Two days off: beat MIN 109-106 at home on 12-10; home tonight.',
+}
