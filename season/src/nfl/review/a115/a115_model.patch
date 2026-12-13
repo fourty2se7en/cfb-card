@@ -1,0 +1,47 @@
+--- a/season/src/nfl/model.py
++++ b/season/src/nfl/model.py
+@@ -51,6 +51,27 @@
+ done = sch[sch.result.notna()].copy()
+ LOGR = RU.build_log(nfl.load_schedules([SEASON-1, SEASON]).to_pandas())
+ 
++# A115 (Dec 13): optional fade of the QB1 out points by the named starter's prior starts for this team this season.
++# signals.json qb_out_fade_starts: 0 or missing = off (the model as before: full points every week). L > 0 = full points
++# for the starter's first start, then a straight line to 0 points once he has L prior starts, because the team ratings
++# already hold his games. Tested Dec 13 (season/nfl/a115/report.md): not adopted, so the switch stays 0.
++QB_FADE = float(SIG.get('qb_out_fade_starts', 0) or 0)
++def _qbkey(n):
++    w = [x for x in re.sub(r'[^A-Za-z ]', '', str(n or '')).split() if x not in ('Jr', 'Sr', 'II', 'III', 'IV')]
++    return w[-1].lower() if w else ''
++def qb_prior_starts(team, name, before):
++    k = _qbkey(name)
++    if not k or 'away_qb_name' not in done.columns: return 0
++    g = done[done.gameday < before]
++    return int(((g.away_team == team) & (g.away_qb_name.map(_qbkey) == k)).sum() + ((g.home_team == team) & (g.home_qb_name.map(_qbkey) == k)).sum())
++def qb_pts(team, q, before):
++    """Points the model takes off a team whose QB1 is out (signals.json qb_out_pts or the team's pts_off), faded when QB_FADE is on."""
++    po = q.get('pts_off', SIG['qb_out_pts'])
++    if QB_FADE > 0:
++        n = qb_prior_starts(team, q.get('starter', ''), before)
++        po = po*max(0.0, 1 - n/QB_FADE)
++    return po
++
+ def Phi(z): return 0.5*(1+math.erf(z/math.sqrt(2)))
+ def implied(o): return None if o is None else (100/(o+100) if o > 0 else -o/(-o+100))
+ def novig(a, b):
+@@ -244,12 +265,13 @@
+     qa, qh = INJ.get(a, {}), INJ.get(h, {})
+     for t, q, sign in ((a, qa, +1), (h, qh, -1)):
+         if q.get('qb1_out'):
+-            po = q.get('pts_off', SIG['qb_out_pts'])
+-            adj += sign*po; notes.append(f"{t} QB1 {q['qb1']} out ({q.get('note','')}), {q.get('starter','backup')} starts: {po:g} points off {t}")
++            po = qb_pts(t, q, g.gameday)
++            adj += sign*po; notes.append(f"{t} QB1 {q['qb1']} out ({q.get('note','')}), {q.get('starter','backup')} starts: {po:g} points off {t}"
++                                         + (f" (faded by {qb_prior_starts(t, q.get('starter', ''), g.gameday)} prior starts, A115)" if QB_FADE > 0 else ''))
+     qb_only = adj
+     # Nov 30 fix (Nov 28 NE @ LAC: two backup QBs cancelled in the spread and left the total untouched): a QB1 out also takes
+     # his points off the game total, qb_out_total_frac (signals.json, default 1.0) of the same points, since the loss is that team's own scoring.
+-    qb_tot = -SIG.get('qb_out_total_frac', 1.0)*sum(q.get('pts_off', SIG['qb_out_pts']) for q in (qa, qh) if q.get('qb1_out'))
++    qb_tot = -SIG.get('qb_out_total_frac', 1.0)*sum(qb_pts(t, q, g.gameday) for t, q in ((a, qa), (h, qh)) if q.get('qb1_out'))
+     tot_adj = qb_tot
+     if qb_tot: notes.append(f"QB change on the total: {qb_tot:+g} points")
+     for t, sign in ((a, -1), (h, +1)):

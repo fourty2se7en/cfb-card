@@ -1,0 +1,4 @@
+fade after 2 starts: margin MAE change -0.02 (90% -0.60 to +0.56); total MAE change +0.06 (90% -0.53 to +0.63); games changed 21
+fade after 3 starts: margin MAE change +0.14 (90% -0.30 to +0.60); total MAE change -0.01 (90% -0.50 to +0.44); games changed 21
+fade after 4 starts: margin MAE change +0.10 (90% -0.25 to +0.46); total MAE change -0.03 (90% -0.38 to +0.30); games changed 21
+no QB adjustment: margin MAE change +0.01 (90% -0.74 to +0.76); total MAE change +0.31 (90% -0.60 to +1.21); games changed 29
