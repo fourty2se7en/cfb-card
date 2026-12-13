@@ -3935,6 +3935,6 @@ season,week,away,home,market,strategy,tier,grade,side,number,book,issued_utc,res
 2026,15,Austin Peay,Stephen F. Austin,spread,model_gap_late,AVOID,D,Stephen F. Austin,-9.5,consensus,2026-12-09T23:29:13.664727+00:00,win,2026-12-13T00:11:22.763497+00:00,-12.5,2026-12-13T00:11:22.763497+00:00
 2026,15,Austin Peay,Stephen F. Austin,moneyline,moneyline_fav,AVOID,D,Stephen F. Austin,-371.0,consensus,2026-12-09T23:29:13.664727+00:00,win,2026-12-13T00:11:22.763497+00:00,-506.0,2026-12-13T00:11:22.763497+00:00
 2026,15,Austin Peay,Stephen F. Austin,total,total_model,AVOID,D,over,59.5,consensus,2026-12-09T23:29:13.664727+00:00,win,2026-12-13T00:11:22.763497+00:00,60.5,2026-12-13T00:11:22.763497+00:00
-2026,15,South Dakota,Tarleton State,spread,model_gap_late,AVOID,D,Tarleton State,-7.5,consensus,2026-12-09T23:29:13.664727+00:00,,,-7.0,2026-12-11T01:36:20.488247+00:00
-2026,15,South Dakota,Tarleton State,moneyline,moneyline_fav,AVOID,D,Tarleton State,-263.0,consensus,2026-12-09T23:29:13.664727+00:00,,,-259.0,2026-12-13T00:11:22.763497+00:00
-2026,15,South Dakota,Tarleton State,total,total_model,AVOID,D,under,61.5,consensus,2026-12-09T23:29:13.664727+00:00,,,62.5,2026-12-13T00:11:22.763497+00:00
+2026,15,South Dakota,Tarleton State,spread,model_gap_late,AVOID,D,Tarleton State,-7.5,consensus,2026-12-09T23:29:13.664727+00:00,loss,2026-12-13T06:02:21.946446+00:00,-7.0,2026-12-11T01:36:20.488247+00:00
+2026,15,South Dakota,Tarleton State,moneyline,moneyline_fav,AVOID,D,Tarleton State,-263.0,consensus,2026-12-09T23:29:13.664727+00:00,loss,2026-12-13T06:02:21.946446+00:00,-259.0,2026-12-13T00:11:22.763497+00:00
+2026,15,South Dakota,Tarleton State,total,total_model,AVOID,D,under,61.5,consensus,2026-12-09T23:29:13.664727+00:00,loss,2026-12-13T06:02:21.946446+00:00,62.5,2026-12-13T00:11:22.763497+00:00
