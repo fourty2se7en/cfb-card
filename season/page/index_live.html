@@ -942,7 +942,8 @@ function build(sport){
   list.forEach(function(g){if(g.kind==='shadow'){shadow.push.apply(shadow,g.picks);sgr.push(g);return;}(g.kind==='track'?track:card).push.apply(g.kind==='track'?track:card,g.picks);});
   list=list.filter(function(g){return g.kind!=='shadow';});
   /* Nov 11 (Trina): preview picks for the next game date (no games today, or football before game day). Never card picks. */
-  var pv=(st.pv||[]).map(function(p){var q=Object.assign({},p);q.__pv=true;q.date=q.game_date||q.date;if(q.market!=='Prop'&&q.rule&&groups['r:'+q.rule])q.__g='r:'+q.rule;return q;});
+  /* Dec 13 (Trina): a preview never shows for a game on or before today. On game day the run's card picks (or No card pick) replace it. */
+  var pv=(st.pv||[]).filter(function(p){return String(p.game_date||p.date||'')>TODAY;}).map(function(p){var q=Object.assign({},p);q.__pv=true;q.date=q.game_date||q.date;if(q.market!=='Prop'&&q.rule&&groups['r:'+q.rule])q.__g='r:'+q.rule;return q;});
   var M={meta:meta,groups:list,byId:groups,card:card,cardAll:card,track:track,shadow:shadow,shadowGroups:sgr,all:card.concat(track),allRaw:card.concat(track),era:era,st:st,pv:pv};
   /* A61 (Nov 16, Trina): one card pick per bet. M.cardAll keeps every rule's pick (rule and tier records);
      M.card counts each bet once (card level totals). The kept pick carries the others in p.__also. */
