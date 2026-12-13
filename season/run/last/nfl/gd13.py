@@ -1,6 +1,7 @@
 """Dec 13 game day (Week 14): Sunday preview docs (as_of 2026-12-13) become card pick docs (out/picks) and would-be docs; game docs get card picks or No pick;
 PIT@JAX (Mon) stays a preview. Change entries vs the Dec 12 preview already sit on each doc (seed13/post13)."""
 import json, glob, os, re
+RL = {k: r.get('label') or r['key'] for r in __import__('json').load(open('/tmp/hub/meta/nfl.json'))['rules'] for k in (r.get('keys') or [r['key']])}  # Dec 13 (Trina): labels, never raw rule keys
 W = '/home/claude/season/nfl/dec13'; os.chdir(W)
 NOW = '2026-12-13 ~8:15 AM Phoenix'
 M = json.load(open('/tmp/hub/meta/nfl.json')); R = {r['key']: r for r in M['rules']}
@@ -37,7 +38,7 @@ for f in sorted(glob.glob('out/games/2026-12-13_*.json')):
         else:
             an = re.sub(r'Picks post on game day \([^)]*\)\. ?', '', x.get('analysis') or '').strip()
             nn = re.sub(r'Picks post on game day \([^)]*\)\. ?', '', x.get('none') or '').replace('As of today no', 'No').strip()
-            if wb: nn = (nn + ' Would-be fits (tiers off): ' + '; '.join(f"{w['pick']} ({w['rule']}, {w['tier']})" for w in wb) + '.').strip()
+            if wb: nn = (nn + ' Would-be fits (tiers off): ' + '; '.join(f"{w['pick']} ({w.get('rule_label') or RL.get(w['rule'], w['rule'])}, {w['tier']})" for w in wb) + '.').strip()
             g['picks'][m] = dict(none=nn or 'No rule tier that is on fits this market on the game day read.', analysis=an, would_be=wb)
     # pick_history entries for today become card or would-be issued picks
     g['status'] = 'scheduled'; g.pop('preview_note', None)

@@ -1318,8 +1318,12 @@ function mktOf(p){return p.market==='Prop'?'Player prop':(p.market||'');}
 function ruleNameOf(M,p){
   if(p.market==='Prop')return propRuleName(p);
   var g=M.byId[p.__g],R=g&&g.rule;
+  /* Dec 13 (Trina): never show a raw rule key when the pick or meta has a real name. */
+  if(R&&R.label&&R.label!==R.key)return R.label;
+  var a=rShort(p.rule);if(a&&a!==p.rule)return a;
+  if(p.rule_label&&p.rule_label!==p.rule)return rShort(p.rule_label)||p.rule_label;
   if(R&&R.label)return R.label;
-  return rShort(p.rule)||rShort(p.rule_label)||p.rule_label||p.rule||'';
+  return a||p.rule||'';
 }
 function tmv(t){var m=String(t||'').match(/(\d+):(\d+)\s*([AP]M)?/i);if(!m)return 9999;var h=+m[1]%12;if(/p/i.test(m[3]||''))h+=12;return h*60+ +m[2];}
 /* Rule record for a Today row (Nov 9): season and current month units (the re-check, every game the rule fits)
