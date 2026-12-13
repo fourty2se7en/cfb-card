@@ -17,7 +17,7 @@ for f in sorted(glob.glob('out/picks/2026-12-13_*.json')):
             h[k] = [r for r in L if r.get('points') is not None or r['label'] in ('Card projection side', 'Card total projection', 'Experts')]
     json.dump(h, open(f'hubw/picks/{i}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 GK = ('sport', 'date', 'time', 'kickoff_label', 'week', 'status', 'away', 'home', 'venue', 'neutral', 'conference_game', 'weather', 'rain_impact', 'lines', 'model',
-      'splits', 'moves', 'qbs', 'move_why')
+      'splits', 'moves', 'qbs', 'move_why', 'reasons')  # Dec 13: reasons feed the Signals section
 for f in sorted(glob.glob('out/games/2026-12-13_*.json')):
     g = json.load(open(f)); i = os.path.basename(f)[:-5]
     h = {k: g[k] for k in GK if k in g}
