@@ -1,0 +1,17 @@
+ANA: Gauthier 33g 27-12-39 134sh s2:30 s3:25 s4:19 p23 g17 a11 pp20 | Granlund 33g 9-28-37 63sh s2:18 s3:9 s4:4 p21 g9 a19 pp16 | Sennecke 30g 17-19-36 73sh s2:22 s3:13 s4:8 p21 g13 a13 pp15 | LaCombe 34g 2-32-34 29sh s2:8 s3:1 s4:0 p24 g2 a22 pp20
+BOS: Pastrnak 27g 11-22-33 89sh s2:21 s3:20 s4:15 p18 g9 a16 pp12 | Geekie 31g 11-20-31 58sh s2:17 s3:11 s4:3 p19 g10 a15 pp13 | Peterka 31g 9-16-25 67sh s2:20 s3:9 s4:6 p17 g9 a10 pp6 | Zacha 30g 7-16-23 52sh s2:13 s3:9 s4:2 p17 g6 a13 pp11 | Minten 31g 11-9-20 59sh s2:15 s3:11 s4:4 p12 g10 a7 pp2
+CAR: Aho 31g 17-26-43 84sh s2:22 s3:15 s4:10 p24 g15 a18 pp15 | Blake 31g 11-20-31 80sh s2:21 s3:13 s4:9 p26 g11 a17 pp12 | Gostisbehere 31g 4-22-26 55sh s2:18 s3:9 s4:2 p17 g4 a15 pp14 | Svechnikov 29g 15-11-26 84sh s2:21 s3:14 s4:10 p17 g10 a10 pp11 | Stankoven 30g 11-13-24 92sh s2:21 s3:20 s4:12 p16 g8 a10 pp3
+CBJ: Werenski 30g 8-20-28 95sh s2:22 s3:18 s4:11 p20 g8 a16 pp7 | Johnson 30g 10-17-27 65sh s2:20 s3:10 s4:5 p21 g9 a16 pp5 | Coyle 30g 9-12-21 65sh s2:20 s3:8 s4:4 p14 g7 a9 pp6 | Knies 30g 9-10-19 58sh s2:17 s3:9 s4:4 p13 g8 a9 pp6 | Fantilli 30g 9-6-15 85sh s2:25 s3:14 s4:9 p11 g8 a6 pp5
+NYR: Fox 31g 3-30-33 46sh s2:15 s3:6 s4:3 p22 g3 a21 pp14 | Miller 32g 9-21-30 63sh s2:19 s3:8 s4:4 p19 g8 a14 pp10 | Lafrenière 32g 11-18-29 71sh s2:21 s3:13 s4:6 p15 g8 a11 pp10 | Zibanejad 31g 10-17-27 57sh s2:17 s3:9 s4:3 p19 g8 a14 pp11 | Cuylle 32g 12-7-19 70sh s2:20 s3:13 s4:7 p11 g7 a7 pp3 | Dorofeyev 22g 6-6-12 66sh s2:18 s3:12 s4:9 p11 g6 a6 pp6
+STL: Thomas 32g 6-29-35 42sh s2:15 s3:4 s4:1 p19 g6 a18 pp7 | Snuggerud 30g 19-10-29 69sh s2:21 s3:13 s4:4 p17 g15 a9 pp8 | Holloway 33g 10-14-24 78sh s2:22 s3:13 s4:6 p17 g7 a12 pp4 | Neighbours 33g 8-16-24 54sh s2:15 s3:8 s4:4 p15 g7 a9 pp9 | McTavish 33g 10-7-17 74sh s2:19 s3:14 s4:9 p14 g9 a7 pp3
+TBL: Guentzel 31g 15-19-34 82sh s2:21 s3:14 s4:7 p21 g10 a15 pp11 | Kucherov 26g 10-23-33 76sh s2:18 s3:13 s4:6 p18 g7 a14 pp11 | Hagel 22g 13-12-25 84sh s2:18 s3:17 s4:10 p14 g8 a10 pp4 | Carlson 31g 7-15-22 75sh s2:17 s3:13 s4:9 p13 g6 a9 pp7
+TOR: Matthews 33g 15-22-37 103sh s2:27 s3:20 s4:14 p22 g14 a15 pp14 | Nylander 33g 12-14-26 78sh s2:22 s3:14 s4:8 p15 g9 a10 pp9 | Roslovic 30g 10-14-24 72sh s2:20 s3:13 s4:8 p17 g9 a13 pp2 | Raddysh 33g 2-21-23 85sh s2:25 s3:14 s4:7 p19 g2 a19 pp12
+GOALIES (season: GS W-L-OT GAA SV%)
+ANA Dostal 17 6-9-1 4.05 .847; Husso 9 4-5-1 3.40 .864; Brossoit 8 5-2-1 3.28 .870
+BOS Swayman 23 12-10-1 3.07 .890; DiPietro 8 6-2-0 2.10 .925
+CAR Kochetkov 18 15-2-1 1.78 .913; Bussi 13 9-2-2 2.43 .905
+CBJ Talbot 16 9-6-1 2.63 .904; Greaves 14 5-9-0 3.14 .893
+NYR Garand 17 8-10-1 2.76 .901; Korpisalo 9 5-3-1 3.44 .892; Shesterkin 5 3-1-0 1.79 .927; Reimer 1 0-0-0 9.00 .625
+STL Hofer 24 13-9-2 2.47 .916; Binnington 9 4-4-1 4.62 .852
+TBL Vasilevskiy 24 13-8-3 2.41 .899; Hildeby 7 4-2-1 3.40 .864
+TOR Bobrovsky 17 3-11-3 3.47 .880; Stolarz 16 9-5-2 2.68 .907
