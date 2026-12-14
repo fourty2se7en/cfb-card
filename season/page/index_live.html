@@ -655,6 +655,7 @@ details.bld>.scroll{padding:0 4px 6px}
 @media (max-width:640px){.cs>.cs-h{padding:10px 8px 10px 12px!important}.cs-s,.cs-d{padding:0 12px 12px}table.smt th,table.smt td{padding:6px 5px;font-size:12.5px}}
 .cs-d>.trl{padding:0}.cs-d .ph{padding-left:0;padding-right:0}ol.csol,ul.csol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.5;max-width:780px}.cstx ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;line-height:1.5}
 table.smt tr.tp td{background:var(--sumtp,rgba(240,162,74,.10))}table.smt.sumt td{overflow-wrap:anywhere}.sumh{font:700 18px 'Barlow Condensed',Inter,sans-serif;margin:14px 0 6px}.sum-i{margin:0 0 10px}.sumg{margin-top:12px}details.sumsp{border:1px solid var(--line,rgba(0,0,0,.12));border-radius:10px;margin-top:8px;background:var(--surface)}details.sumsp>summary{flex-wrap:wrap}.sumsn{font:800 16px 'Barlow Semi Condensed',Inter,sans-serif;margin-right:6px}.sumsb{padding:0 12px 12px}.sumgh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:6px 0 6px 10px;border-left:3px solid var(--accent,#F0A24A);margin-bottom:4px}.sumgl{font:700 15px 'Barlow Semi Condensed',Inter,sans-serif}.sumgl .small{font-weight:500}.sumgr{text-align:right;white-space:nowrap;font-weight:700}
+.gsx{padding:12px 14px}.gsx-t{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4}.gsx-t th{text-align:left;font-weight:600;color:var(--soft);padding:7px 10px 7px 0;vertical-align:top;white-space:nowrap;width:1%}.gsx-t td{padding:7px 0;vertical-align:top;overflow-wrap:anywhere;text-align:left}.gsx-t th,.gsx-t td{text-align:left!important}.gsx-t tr{border-top:1px solid var(--line,rgba(0,0,0,.12))}.gsx-t tr:first-child{border-top:0}.gsx-t tr.gsx-c{border-top:0}.gsx .gsm,.gsx-w .gsm{color:var(--faint);font-size:12.5px}.gsx-w{margin-top:12px;font-size:14.5px;line-height:1.55}.gsx-w p{margin:0 0 10px}.gsx-wh{font:700 17px 'Barlow Condensed',Inter,sans-serif;margin:0 0 4px}.gsx-pk{margin-top:8px;padding-top:8px;border-top:1px solid var(--line,rgba(0,0,0,.12))}.gsx-pt{font-weight:700;margin-bottom:3px}.gsx-new{outline:3px dashed #e8590c;outline-offset:3px;position:relative}.gsx-new::before{content:'NEW';position:absolute;top:-11px;right:10px;background:#e8590c;color:#fff;font:700 11px Inter,sans-serif;padding:2px 7px;border-radius:9px;z-index:2}
 .gsum{padding:12px 14px}.gsum-h{font:700 20px 'Barlow Condensed',Inter,sans-serif;margin:0 0 6px}.gsum-l{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.45}.gsum-l li{overflow-wrap:anywhere}.gsum-l li span.gsm{display:inline;color:var(--faint);white-space:normal}
 </style>
 
@@ -1559,8 +1560,15 @@ function findGame(id){var gs=gamesOf(S.sport);for(var i=0;i<gs.length;i++)if(gs[
 /* Dec 13 (Trina): hub game docs can be trimmed copies (NFL hub_slim); fill every field the live doc lacks (trends, game log, experts, history, lineups, reasons) from the full snapshot copy of the same game. */
 function fillLineups(st){var SD=st&&st.snapD&&st.snapD.games;if(!SD||!st.games)return;var m={};SD.forEach(function(g){m[g.__id]=g;});
   st.games.forEach(function(g){var o=m[g.__id];if(!o||o===g)return;Object.keys(o).forEach(function(k){if(k.charAt(0)==='_')return;if(g[k]===undefined||g[k]===null)g[k]=o[k];});});}
-function mergeSched(st){fillLineups(st);if(!st||!st.sched)return;var have={};(st.games||[]).forEach(function(g){if(!g.__sched)have[g.__id]=1;});
-  st.games=(st.games||[]).filter(function(g){return !g.__sched;}).concat(st.sched.filter(function(g){return !have[g.__id]&&String(g.date)>=TODAY;}));}
+/* Dec 14 (Trina): one row per game. ESPN can flip home and away at a neutral site (FBS bowls) or spell a code
+   differently (NCAAM L-MD vs LMD), so games match by date and the two team codes in any order. A run's game doc
+   beats a schedule row; between two game docs the one with picks, then more fields, stays. */
+function gPairKey(g){var n=function(T){return String((T&&(T.code||T.short||T.name))||'').toLowerCase().replace(/[^a-z0-9]/g,'');};
+  var a=n(g.away),h=n(g.home);if(!a||!h)return 'id:'+g.__id;return gDate(g)+'|'+[a,h].sort().join('|');}
+function gKeep(x,y){if(!!x.__sched!==!!y.__sched)return x.__sched?y:x;var px=Object.keys(x.picks||{}).length,py=Object.keys(y.picks||{}).length;if(px!==py)return px>py?x:y;return Object.keys(y).length>Object.keys(x).length?y:x;}
+function dedupeGames(L){var by={},ord=[];(L||[]).forEach(function(g){var k=gPairKey(g);if(!by[k]){by[k]=g;ord.push(k);}else by[k]=gKeep(by[k],g);});return ord.map(function(k){return by[k];});}
+function mergeSched(st){fillLineups(st);if(!st)return;if(!st.sched){st.games=dedupeGames(st.games);return;}var have={};(st.games||[]).forEach(function(g){if(!g.__sched)have[g.__id]=1;});
+  st.games=dedupeGames((st.games||[]).filter(function(g){return !g.__sched;}).concat(st.sched.filter(function(g){return !have[g.__id]&&String(g.date)>=TODAY;})));}
 function gDate(g){return g.date||String(g.__id||'').slice(0,10);}
 function isFinal(g){return g.status==='final'||!!g.final;}
 /* Nov 14 (Trina): rain on football game cards (NFL and FBS). One rule, change it here.
@@ -2068,7 +2076,64 @@ function gsCut(s){return s.length>170?s.slice(0,s.lastIndexOf(' ',167))+'…':s;
   var gr=ps.filter(gradedP),a=gr.length?agg(gr):null;
   return 'Card: '+ps.slice(0,6).map(function(p){var r=p.result==='win'?' <b class="up">W</b>':p.result==='loss'?' <b class="dn">L</b>':p.result==='push'?' <span class="gsm">push</span>':'';return '<b>'+esc(p.market==='Prop'?pickLabel(p,g):p.pick)+'</b> '+esc(fprice(p.price))+(pTier(p)?' <span class="gsm">('+esc(pTier(p))+')</span>':'')+r;}).join(' · ')+(ps.length>6?' and '+(ps.length-6)+' more':'')+
     (fin&&a?' · went <b class="'+uc(a.u)+'">'+wlp(a)+' '+fu(a.u)+'</b>':'')+'.';}
-function gameSumHtml(M,g){var A=teamOf(g,'away'),H=teamOf(g,'home'),T=g.trends||{},rows=[];
+/* Dec 14 (Trina): Game summary as a table that reads on a phone, then the full write up: the game analysis and
+   why each card pick was made (and what goes against it). The same write up shows in every pick card once opened.
+   One builder for every sport. GSX turns it on (preview first, per the layout rule). */
+var GSX=false,GSX_HI=false;
+function gsxStrip(t){return String(t||'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();}
+function gsxSent(t){t=String(t||'').replace(/\.{2,}/g,'.').trim();if(!t)return '';return /[.!?]$/.test(t)?t:t+'.';}
+function gsxJoin(a,seen){seen=seen||{};var o=[];a.forEach(function(x){String(x||'').split(/(?<=[.!?])\s+(?=[A-Z0-9])/).forEach(function(z){z=z.trim();var k=z.toLowerCase().replace(/[^a-z0-9]/g,'');if(!z||k.length<4||seen[k])return;seen[k]=1;o.push(gsxSent(z));});});return o.join(' ');}
+var GSX_LBL={side:'The side',spread:'The spread',moneyline:'The moneyline',puck_line:'The puck line',first_half:'First half',total:'The total'};
+function gsxGame(g,seen){var P=g.picks||{},out=[];
+  if(g.game_summary){var t0=gsxJoin([Array.isArray(g.game_summary)?g.game_summary.join(' '):g.game_summary],seen);if(t0)out.push({h:'The game',t:t0});}
+  var ks=pkKeys(P).filter(function(k){return P[k]&&!Array.isArray(P[k]);});if(ks.indexOf('side')<0)ks.unshift('side');if(ks.indexOf('total')<0)ks.push('total');
+  var MW=g.move_why||{};
+  ks.forEach(function(k){var x=P[k]||{},mw=k==='total'?MW.total:(k==='side'?(MW.spread||MW.side||MW.moneyline):MW[k]);var t=gsxJoin([x.analysis||noneSum(g,k),mw],seen);if(t)out.push({h:GSX_LBL[k]||k,t:t});});
+  var I=Array.isArray(g.injuries)?g.injuries:[],o=I.filter(function(i){return /^out|doubtful|\bir\b/i.test(String(i.status||''));});
+  var ex=[];if(o.length)ex.push('Out or doubtful: '+o.slice(0,8).map(function(i){return (i.player||'')+(i.team?' ('+i.team+')':'');}).join(', ')+(o.length>8?' and '+(o.length-8)+' more':''));
+  if(g.weather&&RAIN_SPORTS[S.sport])ex.push('Weather: '+g.weather);
+  var te=gsxJoin(ex,seen);if(te)out.push({h:'Who is out and weather',t:te});
+  return out;}
+function gsxPick(M,g,p,seen){var key=p.market==='Total'?'total':(p.market==='Prop'?'prop':'side'),pk=(g.picks||{})[key]||null;
+  if(pk&&pk.pick&&String(pk.pick)!==String(p.pick))pk=null;
+  var rs=Array.isArray(p.reasons)&&p.reasons.length?p.reasons:(Array.isArray(p.signals)?p.signals:[]),ag=Array.isArray(p.against)?p.against:[];
+  var SM=autoSum(g,key,pk,p,rs,ag)||{},mk=p.market==='Total'?'total':'spread',MW=(g.move_why||{})[mk]||'';
+  var st=p.market==='Prop'?'':storyOf(M,p,g,/model/i.test(SM.for||''),!!MW||/opened/i.test(SM.for||''));
+  var TP=tierPack(M,p),rn=p.market==='Prop'?propRuleName(p):(ruleNameOf(M,p)||'');
+  var rule=rn?'The rule: '+rn+(pTier(p)?', '+pTier(p)+' tier':'')+(TP&&TP.season?', '+wlp(TP.season)+' '+fu(TP.season.u)+' this season':'')+'.':'';
+  var sig=rs.filter(function(r){return r&&typeof r==='object'&&r.label;}).map(function(r){return r.label;}).slice(0,5);
+  var own={};var why=gsxJoin([st,SM.for,MW],own);
+  /* drop sentences the game paragraphs already said, but keep at least the pick's own story */
+  var why2=gsxJoin([why],seen);if(!why2)why2=why.split(/(?<=[.!?])\s+/).slice(0,2).join(' ');
+  var agt=gsxJoin([SM.against,ag.map(function(a){return typeof a==='object'?(a.label+(a.detail?': '+a.detail:'')):a;}).join('. ')],{});
+  return {title:(p.market==='Prop'?pickLabel(p,g):p.pick)+(p.price!=null&&p.price!==''?' '+fprice(p.price):''),tier:pTier(p)||'',why:why2,rule:rule,sig:sig.length?'Signals for it: '+sig.join(', ')+'.':'',against:agt||'Nothing notable against it.'};}
+function gsxNone(g){var P=g.picks||{},o=[];['side','total'].forEach(function(k){var x=P[k];if(x&&x.none&&!x.pick)o.push((k==='side'?'No side pick':'No total pick')+': '+String(x.none).replace(/^no card pick[.:]?\s*/i,''));});return o;}
+function gsxWrite(M,g,only){var ps=M.card.filter(function(p){return gidOf(p)===g.__id&&(!only||p===only||p.__id===only.__id);});
+  if(only&&!ps.length)ps=[only];var seen={},G=gsxGame(g,seen);
+  var h='<div class="gsx-w'+(GSX_HI?' gsx-new':'')+'"><div class="gsx-wh">Full analysis</div>'+(G.length?G.map(function(x){return '<p><b>'+esc(x.h)+'.</b> '+esc(x.t)+'</p>';}).join(''):'<p>No game write up posted yet.</p>');
+  ps.forEach(function(p){var W=gsxPick(M,g,p,seen);h+='<div class="gsx-pk"><div class="gsx-pt">Why '+esc(W.title)+(W.tier?' <span class="gsm">('+esc(W.tier)+')</span>':'')+'</div><p>'+esc(W.why||'Not posted.')+'</p>'+(W.rule||W.sig?'<p class="gsm">'+esc([W.rule,W.sig].filter(Boolean).join(' '))+'</p>':'')+'<p><b class="dn">Against it.</b> '+esc(W.against)+'</p></div>';});
+  if(!only)gsxNone(g).forEach(function(t){h+='<p class="gsm">'+esc(gsxSent(t))+'</p>';});
+  return h+'</div>';}
+function gsxTable(M,g){var A=teamOf(g,'away'),H=teamOf(g,'home'),T=g.trends||{},rows=[],r=function(l,v){if(v)rows.push('<tr><th scope="row">'+esc(l)+'</th><td>'+v+'</td></tr>');};
+  function tm(Tm,tr){var b=[Tm.record,Tm.venue_record].filter(Boolean),l5=tr&&Array.isArray(tr.last5)?tr.last5:[];if(l5.length){var w=l5.filter(function(x){return /^W/i.test(x);}).length;b.push('last '+l5.length+' '+w+'-'+(l5.length-w));}if(tr&&tr.streak)b.push(tr.streak);if(tr&&tr.back_to_back)b.push('2nd of back to back');return '<b>'+esc(tName(Tm))+'</b>'+(b.length?'<br><span class="gsm">'+esc(b.join(' · '))+'</span>':'');}
+  if(isFinal(g))r('Final','<b>'+esc(g.final||g.final_score||'')+'</b>');
+  r('Away',tm(A,T.away));r('Home',tm(H,T.home)+(g.neutral?' <span class="gsm">(neutral site)</span>':''));
+  var L=g.lines||{},sp=L.spread||{},a=firstNum(sp.away),hm=firstNum(sp.home),ml=L.moneyline||{},mk=[];
+  if(a!=null&&hm!=null)mk.push('Spread '+(a<0?tShort(A)+' '+a:(hm<0?tShort(H)+' '+hm:'pick em')));
+  if(ml.away||ml.home)mk.push('ML '+tShort(A)+' '+(ml.away||'·')+' / '+tShort(H)+' '+(ml.home||'·'));
+  var t=L.total&&firstNum(L.total.over);if(t!=null)mk.push('Total '+t);r('Market',esc(mk.join(' · ')));
+  var md=g.model||{},m=[];if(md.our_spread)m.push('Spread '+md.our_spread);if(md.our_total!=null&&md.our_total!=='')m.push('Total '+md.our_total+(t!=null&&num(md.our_total)!=null?' ('+(num(md.our_total)>t?'+':'')+r1(num(md.our_total)-t)+')':''));
+  var wp=md.win_pct_home!=null?md.win_pct_home:md.blended_win_pct_home;if(wp!=null)m.push(tShort(H)+' wins '+Math.round(num(wp)>1?num(wp):num(wp)*100)+'%');r('Our model',esc(m.join(' · ')));
+  var mo=gsMoney(g,A,H);r('Money',mo?mo.replace(/^Money:\s*/,''):'');
+  var ou=gsOut(g);r('Out',ou?ou.replace(/^Out:\s*/,''):'');
+  if(g.weather&&RAIN_SPORTS[S.sport])r('Weather',esc(g.weather));
+  var ps=M.card.filter(function(p){return gidOf(p)===g.__id;});
+  if(ps.length)ps.forEach(function(p,i){var res=p.result==='win'?' <b class="up">W</b>':p.result==='loss'?' <b class="dn">L</b>':p.result==='push'?' <span class="gsm">push</span>':'';
+    r(i?'':(ps.length>1?'Card picks':'Card pick'),'<b>'+esc(p.market==='Prop'?pickLabel(p,g):p.pick)+'</b> '+esc(fprice(p.price))+res+'<br><span class="gsm">'+esc([ruleNameOf(M,p)||(p.market==='Prop'?propRuleName(p):''),pTier(p)].filter(Boolean).join(' · '))+'</span>');});
+  else{var wb=(M.shadow||[]).filter(function(p){return gidOf(p)===g.__id;}).length;r('Card pick','No pick'+(wb?' <span class="gsm">('+plural(wb,'would-be pick')+' from tiers that are off)</span>':''));}
+  return '<div class="scroll"><table class="gsx-t">'+rows.join('').replace(/<tr><th scope="row"><\/th>/g,'<tr class="gsx-c"><th scope="row"></th>')+'</table></div>';}
+function gameSumHtml(M,g){if(GSX)return '<section class="panel gsx'+(GSX_HI?' gsx-new':'')+'" aria-label="Game summary"><h2 class="gsum-h">Game summary</h2>'+gsxTable(M,g)+gsxWrite(M,g)+'</section>';return gameSumOld(M,g);}
+function gameSumOld(M,g){var A=teamOf(g,'away'),H=teamOf(g,'home'),T=g.trends||{},rows=[];
   var own=g.game_summary;if(own){var L=Array.isArray(own)?own:String(own).split(/\n+/);rows=L.filter(Boolean).map(function(x){return esc(x);});}
   else{
     if(isFinal(g))rows.push('<b>Final</b> '+esc(g.final||g.final_score||''));
@@ -2665,6 +2730,7 @@ function pickPop(p){
   // signals
   var rs=Array.isArray(p.reasons)&&p.reasons.length?p.reasons:(Array.isArray(p.signals)&&p.signals.length?p.signals:null);
   var agp=Array.isArray(p.against)?p.against:[];var gg=findGame(gidOf(p))||{};var SM=autoSum(gg,p.market==='Total'?'total':'side',null,p,rs||[],agp)||{};var mkey=p.market==='Total'?'total':'spread',MW=(gg.move_why||{})[mkey]||'';var lead=storyOf(M,p,gg,/model/i.test(SM.for||''),!!MW||/opened/i.test(SM.for||''));var F0=String(SM.for||'');if(MW)F0=F0.split(/(?<=\.)\s+/).filter(function(x){return !/opened|sharp report|is now|moved (from|toward)/i.test(x);}).join(' ');h+=sumHtml({for:[MW,lead,F0].filter(Boolean).join(' '),against:SM.against});
+  if(GSX&&gg.__id&&!isPr)h+='<div class="sec"><div class="lbl">Full analysis</div>'+gsxWrite(M,gg,p)+'</div>';
   /* Nov 24 (Trina, A92): the news behind the game (injuries, previews, team headlines) from the run's news step. */
   var NW=Array.isArray(gg.news)?gg.news:[];if(NW.length)h+='<div class="sec"><div class="lbl">In the news</div><ul class="nwl">'+NW.slice(0,6).map(function(x){return '<li><span class="nwk">'+esc({injury:'Injury',preview:'Preview',news:'News',league:'Team news'}[x.kind]||'News')+'</span> '+esc(x.text||'')+(x.source?' <span class="small mu">'+esc(x.source)+'</span>':'')+'</li>';}).join('')+'</ul></div>';
   h+=sigBtn(p.pick,rs||[],(Array.isArray(p.against)?p.against:[]),p.market==='Total'?'total':'side',p.tier_basis||'',gg,p.pick,'',p.market);
