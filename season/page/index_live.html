@@ -805,6 +805,8 @@ function subscribe(sport){
   /* Nov 24 (Trina, A92): full season game log per team from the ESPN schedule and finals (season/team_log.py), so pick cards list every game played. */
   if(sport==='nfl'){fetch('qb/nfl.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(J){if(J&&J.games){QBD=J;if(S.sport==='nfl'&&S.view!=='summary')render();}}).catch(function(){});}
   st.tlog=null;fetch('tlog/'+sport+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(J){if(J&&J.teams)st.tlog=J.teams;}).catch(function(){});
+  /* Dec 14 (Trina): season stats with ranks for every team, used when a game doc carries no stats (NHL, NCAAM, NFL, FBS). */
+  st.tstats=null;fetch('tstats/'+sport+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(J){if(J&&J.teams){st.tstats=J.teams;if(S.sport===sport)rerender();}}).catch(function(){});
   fetch('sched/'+sport+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(J){
     if(!J||!J.games)return;st.sched=J.games.map(function(o){o=thaw(o);o.__sched=true;return o;});mergeSched(st);
     if(S.sport===sport||S.view==='summary')rerender();}).catch(function(){});
@@ -1916,6 +1918,7 @@ function trendCard(g,side){
 function thirdOf(r,of){if(!(r&&of))return null;var f=r/of;return f<=1/3?'top':(f>2/3?'bot':'mid');}
 function statsCard(g,side){
   var T=teamOf(g,side),tr=(g.trends||{})[side]||{},A=Array.isArray(T.stats)?T.stats:(g.stats&&Array.isArray(g.stats[side])?g.stats[side]:null);
+  if(!A||!A.length){var ts=(S.subs[S.sport]||{}).tstats,c=String(T.code||T.abbr||T.short||'').toUpperCase();if(ts&&c&&ts[c]&&Array.isArray(ts[c].stats))A=ts[c].stats;}
   var h='<div class="card2 tr3"><div class="who">'+badge(T)+'<span>'+esc(tName(T))+(T.record?'<br><small>'+esc(T.record)+'</small>':'')+'</span></div>';
   function row(lbl,val,per,r,of){if(val==null||val==='')return '';var t=thirdOf(num(r),num(of));
     return '<div class="ssr"><span>'+esc(lbl)+(per==='game'?' a game':'')+'</span><b>'+esc(val)+'</b>'+(t?'<span class="ssk s-'+t+'">'+esc(ordN(r)+' of '+of+' · '+(t==='top'?'top third':(t==='bot'?'bottom third':'middle')))+'</span>':'<span class="ssk"></span>')+'</div>';}
@@ -1932,7 +1935,7 @@ function statsHtml(g){return '<section class="gs" aria-labelledby="gs-ss"><h3 id
 var GRADE_ORD={play:0,held:1,pass:2};
 /* Nov 14 (Trina): why a game has no prop picks, in one plain line. The run writes game doc props_note; without it the
    page derives it: no props read (preview: props post on game day), read but none at edge 1.5+, or the league has none. */
-var PROP_LEAGUES={nba:1,nhl:1,nfl:1,fbs:1};
+var PROP_LEAGUES={nba:1,nhl:1,nfl:1,fbs:1,ncaam:1}; /* Dec 14: NCAAM gets props too (Trina Nov 19) */
 function propsNote(g,props){if(g&&g.props_note)return String(g.props_note);
   if(!PROP_LEAGUES[S.sport])return 'No props offered for this league';
   if(!props.length){var P=g&&g.picks||{},pv=(P.side&&P.side.preview)||(P.total&&P.total.preview)||gDate(g)>TODAY;return pv?'Props post on game day':'No prop picks: lines not posted yet';}
@@ -2931,7 +2934,7 @@ function gcModel(g){var LN=g.lines||{},md=g.model||{},A=tShort(teamOf(g,'away'))
     rows.push('<tr><td>'+esc((x.market||'Market')+' splits')+'</td><td colspan="2">'+esc((tot?'Over ':A+' ')+s(a)+' · '+(tot?'Under ':H+' ')+s(b))+'</td></tr>');});
   if(!rows.length)return line1('No model numbers or lines posted for this game.');
   return smt(['','Ours','Market'],rows)+(g.splits&&g.splits.length?line1('Splits read tickets / money.'):'');}
-function statsOf(g,sd){var T=teamOf(g,sd);return Array.isArray(T.stats)?T.stats:(g.stats&&Array.isArray(g.stats[sd])?g.stats[sd]:null);}
+function statsOf(g,sd){var T=teamOf(g,sd);if(Array.isArray(T.stats)&&T.stats.length)return T.stats;if(g.stats&&Array.isArray(g.stats[sd])&&g.stats[sd].length)return g.stats[sd];var ts=(S.subs[S.sport]||{}).tstats,c=String(T.code||T.abbr||T.short||'').toUpperCase();return ts&&c&&ts[c]&&Array.isArray(ts[c].stats)?ts[c].stats:null;}
 function gcStats(g){var A=teamOf(g,'away'),H=teamOf(g,'home'),sa=statsOf(g,'away')||[],sh=statsOf(g,'home')||[],rows=[];
   function cell(x){if(!x||x.value==null||x.value==='')return '<span class="mu">·</span>';var t=thirdOf(num(x.rank),num(x.of));return esc(x.value)+(x.rank?' <span class="ssk'+(t?' s-'+t:'')+'">'+esc(ordN(x.rank))+'</span>':'');}
   if(sa.length||sh.length){var src=sa.length?sa:sh,off=src.filter(function(x){return x&&!/^def/i.test(String(x.side||''));}).slice(0,3),def=src.filter(function(x){return x&&/^def/i.test(String(x.side||''));}).slice(0,3),of0=(src[0]&&src[0].of)||'';

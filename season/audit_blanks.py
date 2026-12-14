@@ -56,6 +56,12 @@ def check(sport, g, picks_by_game, props_by_game):
         out.append('Lineups: none')
     if sport == 'nfl' and side_list(g.get('qbs')):
         out.append('QBs: none')
+    A, H = g.get('away') or {}, g.get('home') or {}
+    if not ((isinstance(A.get('stats'), list) and A['stats'] and isinstance(H.get('stats'), list) and H['stats'])
+            or isinstance(g.get('stats'), dict)):
+        out.append('Season stats: no full stats or ranks (only record and points)')
+    if not any(k in M for k in ('win_pct_home', 'blended_win_pct_home', 'win_home', 'home_win')):
+        out.append('Model and lines: no model win chance (moneyline shows a dot)')
     if empty(g.get('experts')):
         out.append('Experts: none')
     if empty(g.get('move_why')) and empty(g.get('moves')):
