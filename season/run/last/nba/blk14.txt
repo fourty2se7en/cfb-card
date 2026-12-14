@@ -1,0 +1,68 @@
+GAMES = [  # away, home, tip Phoenix, venue
+ ('BKN', 'DET', '5:00 PM', 'Little Caesars Arena, Detroit MI'),
+ ('TOR', 'CHA', '5:00 PM', 'Spectrum Center, Charlotte NC'),
+ ('PHI', 'ORL', '5:00 PM', 'Kia Center, Orlando FL'),
+ ('WAS', 'BOS', '5:30 PM', 'TD Garden, Boston MA'),
+ ('MIA', 'CHI', '6:00 PM', 'United Center, Chicago IL'),
+ ('MIL', 'DAL', '6:00 PM', 'American Airlines Center, Dallas TX'),
+ ('GSW', 'MEM', '6:00 PM', 'FedExForum, Memphis TN'),
+ ('NYK', 'HOU', '6:30 PM', 'Toyota Center, Houston TX'),
+ ('ATL', 'PHX', '7:00 PM', 'Mortgage Matchup Center, Phoenix AZ'),
+ ('MIN', 'UTA', '7:00 PM', 'Delta Center, Salt Lake City UT'),
+ ('NOP', 'LAL', '8:00 PM', 'Crypto.com Arena, Los Angeles CA'),
+]
+# Neutral-site games: a key here gets no home edge (and no Home court signal point, B279). None today.
+NEUTRAL = set()
+SR = {('BKN', 'DET'): 74.6, ('TOR', 'CHA'): 48.6, ('PHI', 'ORL'): 44.9, ('WAS', 'BOS'): 76.0, ('MIA', 'CHI'): 26.5, ('MIL', 'DAL'): 71.4, ('GSW', 'MEM'): 47.5, ('NYK', 'HOU'): 62.1, ('ATL', 'PHX'): 53.4, ('MIN', 'UTA'): 36.4}
+# Starters (or regular rotation players) ruled OUT. Points of margin lost; star 4 to 6, starter 2 to 3, reduced when the absence is already in the season ratings. Shares from repo ESPN box scores. ESPN injury feed of Dec 14.
+INJ_ADJ = {'LAL':(5.0, 'Luka Doncic (calf, 21 starts, 35.9 points, 27% of Los Angeles points, out since Dec 6) out'),
+ 'BOS':(4.5, 'Paul George (rest, 21 starts, 18.8 points), Payton Pritchard (personal, 28.2 minutes, 13.4 points) and Neemias Queta (rest, 19 starts) out on the second night of a back-to-back'),
+ 'ORL':(4.0, 'Franz Wagner (ankle, 23 starts, 24.7 points, 23% of Orlando points, hurt Dec 12) and Paolo Banchero (ankle, out since Oct 23, in the season ratings) out'),
+ 'DET':(3.5, 'Cade Cunningham (knee, 15 starts, 24.2 points, 14% of Detroit points, out since Nov 22), Paul Reed (ankle, 25.2 minutes) and Javonte Green (groin) out'),
+ 'ATL':(3.5, 'Jalen Johnson (ankle, 21 starts, 19.7 points, 15% of Atlanta points, played Dec 12), Luguentz Dort (shoulder, out since Dec 4) and CJ McCollum (calf, out since Nov 15) out'),
+ 'CHI':(3.0, 'Norman Powell (hamstring, 14 starts, 20.4 points, played Dec 10) and Caleb Wilson (hand, 10 starts, out since Nov 11) out'),
+ 'MEM':(3.0, 'Ty Jerome (hamstring, 19 starts, 21.9 points, 14% of Memphis points, out since Dec 5) and Cameron Boozer (ankle, 16 starts, out since Nov 19) out'),
+ 'PHI':(2.0, 'Jaylen Brown (hamstring, 16 starts, 21.4 points, out since Nov 25) and Dean Wade (hamstring) out'),
+ 'BKN':(1.5, 'Nolan Traore (hamstring, 10 starts, out since Nov 20) and Moritz Wagner (knee) out; traded Michael Porter Jr. to New Orleans Dec 11 for Trey Murphy III and Jordan Poole (half credit, first week)'),
+ 'MIN':(1.5, 'LaMelo Ball (ankle, 19 starts, out since Nov 25) and Anthony Edwards (knee, out since Oct 26, in the season ratings) out'),
+ 'TOR':(1.5, 'Collin Murray-Boyles (lower leg, 8 starts, 23.5 minutes) out; Kawhi Leonard (knee) has not played since Oct 23 (in the season ratings)'),
+ 'MIL':(1.0, 'Myles Turner (knee, 19 starts, out since Nov 28) out'),
+ 'NYK':(0.5, 'Miles McBride (groin, 18.0 minutes) out'),
+ 'PHX':(0.5, 'Luke Kennard (back, 17.2 minutes) out'),
+ 'NOP':(0.5, 'Karlo Matkovic (Achilles, 8 starts) and Bennedict Mathurin (foot) out'),
+ 'UTA':(0.5, 'Josh Green (ankle, 13 starts) and Jaren Jackson Jr. (knee, in the season ratings) out'),
+}
+# Day-to-day starters: game grades LOW until confirmed at warmups.
+QUESTIONABLE = {'MIL-DAL':'Kyrie Irving (thumb, 19 starts, 20.2 points) and Kyle Kuzma (groin, 23 starts) are day-to-day; the model keeps both in',
+ 'NYK-HOU':'Jalen Brunson (wrist, 25 starts, 25.6 points, 23% of New York points) is day-to-day; the model keeps him in',
+ 'GSW-MEM':'Draymond Green (shoulder, 19 starts, last played Dec 7) is day-to-day; the model keeps him in',
+ 'WAS-BOS':'Kyshawn George (wrist, 25 starts, 17.8 points) is day-to-day; the model keeps him in',
+ 'MIA-CHI':'Pelle Larsson (ankle, 11 starts) is day-to-day; the model keeps him in',
+ 'MIN-UTA':'Terrence Shannon Jr. (wrist, 24.7 minutes) is day-to-day; the model keeps him in',
+ 'ATL-PHX':'Khaman Maluach (ankle, 10 starts) is day-to-day; the model keeps him in',
+}
+ROSTER = {}
+TRAVEL = {
+ 'BKN':'Back-to-back with travel: lost 115-105 at home vs BOS on 12-13; away tonight.',
+ 'DET':'Back-to-back with travel: lost 122-108 at IND on 12-13; home tonight.',
+ 'TOR':'Back-to-back with travel: lost 116-110 at OKC on 12-13; away tonight.',
+ 'CHA':'One day off: won 96-90 at WAS on 12-12; home tonight.',
+ 'PHI':'One day off: lost 118-100 at home vs ORL on 12-12; away tonight.',
+ 'ORL':'One day off: won 118-100 at PHI on 12-12; home tonight.',
+ 'WAS':'One day off: lost 96-90 at home vs CHA on 12-12; away tonight.',
+ 'BOS':'Back-to-back with travel: won 115-105 at BKN on 12-13; home tonight.',
+ 'MIA':'One day off: beat NYK 104-98 at home on 12-12; away tonight.',
+ 'CHI':'Back-to-back at home: beat HOU 115-107 at home on 12-13; home tonight.',
+ 'MIL':'One day off: lost 136-103 at MEM on 12-12; away tonight.',
+ 'DAL':'Three days off: beat POR 129-95 at home on 12-10; home tonight.',
+ 'GSW':'One day off: won 116-106 at CLE on 12-12; away tonight.',
+ 'MEM':'One day off: beat MIL 136-103 at home on 12-12; home tonight.',
+ 'NYK':'One day off: lost 104-98 at MIA on 12-12; away tonight.',
+ 'HOU':'Back-to-back with travel: lost 115-107 at CHI on 12-13; home tonight.',
+ 'ATL':'One day off: won 121-114 at POR on 12-12; away tonight.',
+ 'PHX':'One day off: lost 131-119 at home vs MIN on 12-12; home tonight.',
+ 'MIN':'One day off: won 131-119 at PHX on 12-12; away tonight.',
+ 'UTA':'One day off: lost 137-123 at home vs DEN on 12-12; home tonight.',
+ 'NOP':'Back-to-back with travel: won 122-110 at SAC on 12-13; away tonight.',
+ 'LAL':'Three days off: lost 120-119 at home vs UTA on 12-10; home tonight.',
+}

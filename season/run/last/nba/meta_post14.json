@@ -1,0 +1,3318 @@
+{
+  "a48_resort": "A48 follow up (Nov 14, about 11:30 AM): MODEL_ONLY_TOTAL is now FG Model Only Total, No Line Move (disjoint from NBA_TOT_MOVE); 4 Nov 13 duplicate MODEL_ONLY_TOTAL docs deleted. Tiers rebuilt TODAY 2026-11-14.",
+  "a64": "A64 (Trina, approved Nov 19): one season record graded at the closing line and price saved by the repo (no saved close keeps the run line grade); it turns tiers on and off. Trailing 3 weeks (21 days) replaces the month record and watch flag. Tiers rebuilt Nov 19 with season/rebuild_tiers.py.",
+  "counts": {
+    "at": "2026-12-13 ~8:40 AM Phoenix",
+    "bt": 319,
+    "games": 211,
+    "picks": 3703,
+    "pv": 51
+  },
+  "disjoint_split": "A48 (Trina approved Nov 14 10:41 AM): every split pair is non overlapping; a game fits at most one rule of a pair. Duplicate looser docs deleted from the ledger.",
+  "how": [
+    "Betting signals score each side: sharp action, reverse line move, big money, PRO systems, money vs tickets, fade the public.",
+    "The side with more points is the side the signals favor.",
+    "A pick is made only when that side fits a rule that is on. Otherwise the game shows No pick.",
+    "The tier (Strong, Solid, Thin) comes from the size of the signal lead."
+  ],
+  "notes": "Daily re-check log: Oct 31 UNDER_DROP moved lowered to strict; Nov 5 DOG_ML switched off (9-13, -0.84u on 22 picks); Nov 5 SPREAD_MOVE switched off (21-19, -0.27u on 40 picks). Nov 6: no game rule switches. Nov 7: no switches (game or prop); DOG_ML and SPREAD_MOVE (both off) negative over the last 14 days. Prop rules now tracked as Category · Side under the Season Cards policy: Points Over, Assists Over, Assists Under, Rebounds Under and Threes Under are off (tracking only); Points Under, Rebounds Over and Threes Over are on. Props against the card's total pick are held back. Prop leans are tracking only. Picks before Oct 30 were made before the rules. Nov 8: no game rule switches (FAV_ML 17-8 +3.62u on, UNDER_DROP 32-19 +10.03u on, DOG_ML 10-18 -4.56u off, SPREAD_MOVE 21-24 -5.27u off); DOG_ML and SPREAD_MOVE negative over the last 14 days. Points · Under switched off (season 34-21-4 +7.57u, Nov 12-10-2 -0.06u on 24 picks). Would-be picks from inactive rules are logged as shadow docs. Nov 9: no game rule switches (FAV_ML 17-9 +2.62u on, UNDER_DROP 32-20 +9.03u on, DOG_ML 10-18 -4.56u off, SPREAD_MOVE 21-25 -6.27u off); FAV_ML last 14 days negative (9-6 -0.13u). Points · Under switched back on (season 38-21-4 +10.85u, Nov 16-10-2 +3.21u). Late run (4:20 PM): no morning read. Nov 10: season only policy applied (minimum 20, month watch). Assists · Over switched on (season 15-13-3 +0.20u on 31 picks). No game rule switches. NBA recheck.py and prop_rules.py now use the season only test (B14). Pick doc rule_record.last_14_days is the re-check every game record (B12).",
+  "pending_hub": true,
+  "pending_hub_rules": true,
+  "policy": {
+    "basis": "Turn on rule (Trina, Nov 16, A58): every tier of every rule, game or prop, is on when its status record has at least 20 graded status picks (NBA minimum) and its units are green (above 0). Otherwise it is off and logs would-be picks. On to off is immediate when units are red. No CLV condition. A red month on an active tier is a watch flag, not a switch. Status record: card picks while on plus would-be picks while off (Trina, Nov 11). The closing line replay is reference only.",
+    "freeze_until": null,
+    "month_min": 5,
+    "month_role": "watch",
+    "off_min": 20,
+    "on_min": 20,
+    "pick_min_basis": "A58 (Trina, Nov 16): 20 graded status picks to turn on",
+    "policy_date": "2026-11-16",
+    "text": [
+      "Turn on rule (Trina, Nov 16, A58): every tier of every rule, game or prop, is on when its status record has at least 20 graded status picks (NBA minimum) and its units are green (above 0). Otherwise it is off and logs would-be picks. On to off is immediate when units are red. No CLV condition. A red month on an active tier is a watch flag, not a switch.",
+      "Status record: card picks while the tier is on plus would-be picks while it is off. Backfill, held props and fits that never showed on the card do not count.",
+      "Every tier is tracked on its own: game rule tiers by signal lead (Strong, Solid, Lean), prop rule tiers by edge over the price (Strong 5+, Solid 3 to 5, Lean 1.5 to 3).",
+      "The backtest replay is reference only and never turns a tier on."
+    ],
+    "tier_downgrade": true,
+    "tier_upgrade_min": 20,
+    "two_red_months": true
+  },
+  "prop_lean_tracking": true,
+  "retier": {
+    "2026-10-30_CHA-WAS_side": "Lean",
+    "2026-10-30_DEN-PHX_side": "Solid",
+    "2026-10-30_IND-MIA_total": "Strong",
+    "2026-10-30_IND-MIA_total_UNDER_DROP_75": "Strong",
+    "2026-10-30_LAC-MIN_side": "Lean",
+    "2026-10-30_LAC-MIN_side_SPREAD_MOVE_1": "Lean",
+    "2026-10-31_CLE-MIL_side": "Lean",
+    "2026-10-31_OKC-HOU_side": "Strong",
+    "2026-10-31_OKC-HOU_side_SPREAD_MOVE_1": "Strong",
+    "2026-10-31_PHI-CHA_side": "Strong",
+    "2026-11-01_BKN-IND_side": "Solid",
+    "2026-11-01_BKN-IND_side_SPREAD_MOVE_1": "Solid",
+    "2026-11-02_ATL-IND_side": "Lean",
+    "2026-11-02_CHI-PHI_side": "Lean",
+    "2026-11-02_CHI-PHI_side_SPREAD_MOVE_1": "Lean",
+    "2026-11-02_NOP-MEM_side": "Lean",
+    "2026-11-02_NOP-MEM_side_SPREAD_MOVE_1": "Lean",
+    "2026-11-02_OKC-CLE_side": "Strong",
+    "2026-11-02_SAC-DAL_total": "Strong",
+    "2026-11-02_SAC-DAL_total_UNDER_DROP_75": "Strong",
+    "2026-11-02_TOR-LAC_side": "Lean",
+    "2026-11-02_WAS-ORL_side": "Lean",
+    "2026-11-02_WAS-ORL_side_SPREAD_MOVE_1": "Lean",
+    "2026-11-04_ATL-WAS_side": "Solid",
+    "2026-11-04_CLE-OKC_side": "Strong",
+    "2026-11-04_MIA-LAC_side": "Lean",
+    "2026-11-04_MIL-BOS_side": "Lean",
+    "2026-11-04_MIL-BOS_side_SPREAD_MOVE_1": "Lean",
+    "2026-11-04_POR-PHX_side": "Solid",
+    "2026-11-04_TOR-DEN_side": "Solid",
+    "2026-11-04_TOR-DEN_side_SPREAD_MOVE_1": "Solid"
+  },
+  "rules": [
+    {
+      "desc": "Favorite -200 to -100 with a moneyline signal lead of exactly 2 on it (a lead of 3 or more goes to FG Favorite ML Lead 3+)",
+      "disjoint": "A48 (Trina, Nov 14): split rules are non overlapping; this rule now covers only the band its stricter rule misses.",
+      "every_game": "17-10 +1.62u",
+      "key": "FAV_ML_2",
+      "keys": [
+        "FAV_ML_2",
+        "FAV_ML"
+      ],
+      "label": "FG Favorite ML Lead 2",
+      "last_14_days": "8-7 -1.69u",
+      "market": "Moneyline",
+      "month": {
+        "l": 3,
+        "label": "Nov",
+        "p": 0,
+        "u": 0.31,
+        "w": 5
+      },
+      "on": true,
+      "season": {
+        "l": 10,
+        "p": 0,
+        "u": 1.62,
+        "w": 17
+      },
+      "split": "2026-11-14",
+      "split_from": "FAV_ML",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 1,
+            "p": 0,
+            "u": 1.05,
+            "w": 3
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 4 of 20 picks",
+          "real": {
+            "l": 1,
+            "p": 0,
+            "u": 1.05,
+            "w": 3
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 0.35,
+            "w": 2
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 4,
+            "p": 0,
+            "u": 0.21,
+            "w": 7
+          },
+          "month": {
+            "l": 8,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -6.89,
+            "w": 2
+          },
+          "n": 35,
+          "on": false,
+          "pending_on": "Green, 10 of 20 picks",
+          "real": {
+            "l": 3,
+            "p": 0,
+            "u": 1.21,
+            "w": 7
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 0.0,
+            "w": 2
+          },
+          "season": {
+            "l": 17,
+            "p": 0,
+            "u": -5.12,
+            "w": 18
+          },
+          "switched": {
+            "date": "2026-11-16",
+            "record": "4-1 +1.39u",
+            "to": "off"
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 3,
+            "p": 0,
+            "u": 0.2,
+            "w": 5
+          },
+          "month": {
+            "l": 5,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.68,
+            "w": 7
+          },
+          "n": 34,
+          "on": false,
+          "pending_on": "Green, 7 of 20 picks",
+          "real": {
+            "l": 2,
+            "p": 0,
+            "u": 1.2,
+            "w": 5
+          },
+          "real_month": null,
+          "season": {
+            "l": 14,
+            "p": 0,
+            "u": -0.72,
+            "w": 20
+          },
+          "switched": {
+            "date": "2026-11-16",
+            "record": "5-2 +1.20u",
+            "to": "off"
+          },
+          "upgraded": false
+        }
+      },
+      "version": "lowered",
+      "warn": true,
+      "warning": "Last 14 days negative on 8+ picks",
+      "watch": false
+    },
+    {
+      "desc": "Favorite -200 to -100 with a moneyline signal lead of 3+ on it",
+      "every_game": "17-10 +1.62u",
+      "key": "FAV_ML_3",
+      "keys": [
+        "FAV_ML_3"
+      ],
+      "label": "FG Favorite ML Lead 3+",
+      "last_14_days": "8-7 -1.69u",
+      "market": "Moneyline",
+      "month": {
+        "l": 3,
+        "label": "Nov",
+        "p": 0,
+        "u": 0.31,
+        "w": 5
+      },
+      "on": true,
+      "season": {
+        "l": 10,
+        "p": 0,
+        "u": 1.62,
+        "w": 17
+      },
+      "split": "2026-11-14",
+      "split_from": "FAV_ML",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": null,
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "0 of 20 status picks needed to turn on",
+          "real": null,
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 0,
+            "p": 0,
+            "u": 2.09,
+            "w": 3
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 3 of 20 picks",
+          "real": {
+            "l": 0,
+            "p": 0,
+            "u": 2.09,
+            "w": 3
+          },
+          "real_month": {
+            "l": 0,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 0.8,
+            "w": 1
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 10,
+            "p": 0,
+            "u": -7.29,
+            "w": 4
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "14 of 20 status picks needed to turn on; red, needs +7.29u",
+          "real": {
+            "l": 10,
+            "p": 0,
+            "u": -7.29,
+            "w": 4
+          },
+          "real_month": {
+            "l": 6,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -4.7,
+            "w": 2
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        }
+      },
+      "version": "lowered",
+      "warn": true,
+      "warning": "Last 14 days negative on 8+ picks",
+      "watch": false
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "desc": "Underdog +100 to +200 with the signals on it (lead 1+) and no line move toward it against the tickets (a line move goes to FG Underdog ML Line Move)",
+      "disjoint": "A48 (Trina, Nov 14): split rules are non overlapping; this rule now covers only the band its stricter rule misses.",
+      "every_game": "10-20 -6.56u",
+      "key": "DOG_ML_1",
+      "keys": [
+        "DOG_ML_1",
+        "DOG_ML"
+      ],
+      "label": "FG Underdog ML No Line Move",
+      "last_14_days": "7-13 -3.33u",
+      "market": "Moneyline",
+      "month": {
+        "l": 12,
+        "label": "Nov",
+        "p": 0,
+        "u": -6.48,
+        "w": 4
+      },
+      "on": false,
+      "season": {
+        "l": 20,
+        "p": 0,
+        "u": -6.56,
+        "w": 10
+      },
+      "split": "2026-11-14",
+      "split_from": "DOG_ML",
+      "switched": "Off Nov 5",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 13,
+            "p": 0,
+            "u": -6.27,
+            "w": 5
+          },
+          "month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1.55,
+            "w": 1
+          },
+          "n": 14,
+          "on": false,
+          "pending_on": "14 of 20 status picks needed to turn on; red, needs +4.57u",
+          "real": {
+            "l": 10,
+            "p": 0,
+            "u": -4.57,
+            "w": 4
+          },
+          "real_month": {
+            "l": 5,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1.68,
+            "w": 2
+          },
+          "season": {
+            "l": 10,
+            "p": 0,
+            "u": -4.61,
+            "w": 4
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 6,
+            "p": 0,
+            "u": -1.56,
+            "w": 3
+          },
+          "month": {
+            "l": 2,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 2.07,
+            "w": 4
+          },
+          "n": 30,
+          "on": false,
+          "pending_on": "Green, 4 of 20 picks",
+          "real": {
+            "l": 2,
+            "p": 0,
+            "u": 1.1,
+            "w": 2
+          },
+          "real_month": null,
+          "season": {
+            "l": 18,
+            "p": 0,
+            "u": -2.68,
+            "w": 12
+          },
+          "switched": {
+            "date": "2026-11-12",
+            "record": "1-3 -1.55u",
+            "to": "off"
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 7,
+            "p": 0,
+            "u": -5.45,
+            "w": 1
+          },
+          "month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1.81,
+            "w": 1
+          },
+          "n": 13,
+          "on": false,
+          "pending_on": "6 of 20 status picks needed to turn on; red, needs +3.45u",
+          "real": {
+            "l": 5,
+            "p": 0,
+            "u": -3.45,
+            "w": 1
+          },
+          "real_month": null,
+          "season": {
+            "l": 9,
+            "p": 0,
+            "u": -3.79,
+            "w": 4
+          },
+          "upgraded": false
+        }
+      },
+      "version": "lowered",
+      "warn": true,
+      "warning": "Last 14 days negative on 8+ picks",
+      "watch": true
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "desc": "Underdog +100 to +200 with the signals on it and the spread moved toward it against the tickets",
+      "every_game": "10-20 -6.56u",
+      "key": "DOG_ML_MOVE",
+      "keys": [
+        "DOG_ML_MOVE"
+      ],
+      "label": "FG Underdog ML Line Move",
+      "last_14_days": "7-13 -3.33u",
+      "market": "Moneyline",
+      "month": {
+        "l": 12,
+        "label": "Nov",
+        "p": 0,
+        "u": -6.48,
+        "w": 4
+      },
+      "on": false,
+      "season": {
+        "l": 20,
+        "p": 0,
+        "u": -6.56,
+        "w": 10
+      },
+      "split": "2026-11-14",
+      "split_from": "DOG_ML",
+      "switched": "Off Nov 5",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 4,
+            "p": 0,
+            "u": 0.29,
+            "w": 4
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 8 of 20 picks",
+          "real": {
+            "l": 4,
+            "p": 0,
+            "u": 0.29,
+            "w": 4
+          },
+          "real_month": {
+            "l": 4,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.81,
+            "w": 3
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 3,
+            "p": 0,
+            "u": -2.02,
+            "w": 1
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "4 of 20 status picks needed to turn on; red, needs +2.02u",
+          "real": {
+            "l": 3,
+            "p": 0,
+            "u": -2.02,
+            "w": 1
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.02,
+            "w": 1
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 1,
+            "p": 0,
+            "u": 0.22,
+            "w": 1
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 2 of 20 picks",
+          "real": {
+            "l": 1,
+            "p": 0,
+            "u": 0.22,
+            "w": 1
+          },
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        }
+      },
+      "version": "lowered",
+      "warn": true,
+      "warning": "Last 14 days negative on 8+ picks",
+      "watch": true
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "desc": "Spread on the side the line moved toward by 0.5 or more at both sources against the ticket majority, but not by 1 or more at both (a 1+ move goes to FG Spread Move 1+)",
+      "disjoint": "A48 (Trina, Nov 14): split rules are non overlapping; this rule now covers only the band its stricter rule misses.",
+      "every_game": "22-27 -7.37u",
+      "key": "SPREAD_MOVE_05",
+      "keys": [
+        "SPREAD_MOVE_05",
+        "SPREAD_MOVE"
+      ],
+      "label": "FG Spread Move 0.5 to 1",
+      "last_14_days": "10-20 -11.05u",
+      "market": "Spread",
+      "month": {
+        "l": 15,
+        "label": "Nov",
+        "p": 0,
+        "u": -8.73,
+        "w": 7
+      },
+      "on": false,
+      "season": {
+        "l": 27,
+        "p": 0,
+        "u": -7.37,
+        "w": 22
+      },
+      "split": "2026-11-14",
+      "split_from": "SPREAD_MOVE",
+      "switched": "Off Nov 5",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 4,
+            "p": 0,
+            "u": -0.41,
+            "w": 4
+          },
+          "month": {
+            "l": 7,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 1.22,
+            "w": 9
+          },
+          "n": 43,
+          "on": false,
+          "pending_on": "8 of 20 status picks needed to turn on; red, needs +0.41u",
+          "real": {
+            "l": 4,
+            "p": 0,
+            "u": -0.41,
+            "w": 4
+          },
+          "real_month": null,
+          "season": {
+            "l": 23,
+            "p": 0,
+            "u": -5.0,
+            "w": 20
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 1,
+            "p": 0,
+            "u": -0.09,
+            "w": 1
+          },
+          "month": {
+            "l": 4,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.3,
+            "w": 4
+          },
+          "n": 21,
+          "on": false,
+          "pending_on": "2 of 20 status picks needed to turn on; red, needs +0.09u",
+          "real": {
+            "l": 1,
+            "p": 0,
+            "u": -0.09,
+            "w": 1
+          },
+          "real_month": null,
+          "season": {
+            "l": 12,
+            "p": 0,
+            "u": -3.89,
+            "w": 9
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 0,
+            "p": 0,
+            "u": 2.72,
+            "w": 3
+          },
+          "month": {
+            "l": 7,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1.53,
+            "w": 6
+          },
+          "n": 40,
+          "on": false,
+          "pending_on": "Green, 3 of 20 picks",
+          "real": {
+            "l": 0,
+            "p": 0,
+            "u": 2.72,
+            "w": 3
+          },
+          "real_month": {
+            "l": 0,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 2.72,
+            "w": 3
+          },
+          "season": {
+            "l": 19,
+            "p": 0,
+            "u": -0.06,
+            "w": 21
+          },
+          "upgraded": false
+        }
+      },
+      "version": "lowered",
+      "warn": true,
+      "warning": "Last 14 days negative on 8+ picks",
+      "watch": true
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "desc": "Spread on the side the line moved toward by 1+ at both sources against the ticket majority",
+      "every_game": "22-27 -7.37u",
+      "key": "SPREAD_MOVE_1",
+      "keys": [
+        "SPREAD_MOVE_1"
+      ],
+      "label": "FG Spread Move 1+",
+      "last_14_days": "10-20 -11.05u",
+      "market": "Spread",
+      "month": {
+        "l": 15,
+        "label": "Nov",
+        "p": 0,
+        "u": -8.73,
+        "w": 7
+      },
+      "on": false,
+      "season": {
+        "l": 27,
+        "p": 0,
+        "u": -7.37,
+        "w": 22
+      },
+      "split": "2026-11-14",
+      "split_from": "SPREAD_MOVE",
+      "switched": "Off Nov 5",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 13,
+            "p": 0,
+            "u": -1.99,
+            "w": 12
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 19 of 20 picks",
+          "real": {
+            "l": 8,
+            "p": 0,
+            "u": 2.1,
+            "w": 11
+          },
+          "real_month": {
+            "l": 2,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 3.45,
+            "w": 6
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 12,
+            "p": 1,
+            "u": -7.5,
+            "w": 5
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "17 of 20 status picks needed to turn on; red, needs +6.50u",
+          "real": {
+            "l": 11,
+            "p": 1,
+            "u": -6.5,
+            "w": 5
+          },
+          "real_month": {
+            "l": 4,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -3.09,
+            "w": 1
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 10,
+            "p": 0,
+            "u": -3.66,
+            "w": 7
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "14 of 20 status picks needed to turn on; red, needs +2.57u",
+          "real": {
+            "l": 8,
+            "p": 0,
+            "u": -2.57,
+            "w": 6
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.3,
+            "w": 3
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        }
+      },
+      "version": "lowered",
+      "warn": true,
+      "warning": "Last 14 days negative on 8+ picks",
+      "watch": true
+    },
+    {
+      "desc": "Under when the total dropped from the open at both sources and under 75% of tickets are on the over (75%+ goes to FG Falling Total Under 75%+ Over Tickets)",
+      "disjoint": "A48 (Trina, Nov 14): split rules are non overlapping; this rule now covers only the band its stricter rule misses.",
+      "every_game": "33-22 +7.95u",
+      "key": "UNDER_DROP_ANY",
+      "keys": [
+        "UNDER_DROP_ANY",
+        "UNDER_DROP"
+      ],
+      "label": "FG Falling Total Under Below 75% Over Tickets",
+      "last_14_days": "23-19 +1.91u",
+      "market": "Total",
+      "month": {
+        "l": 11,
+        "label": "Nov",
+        "p": 0,
+        "u": 1.75,
+        "w": 14
+      },
+      "on": true,
+      "season": {
+        "l": 22,
+        "p": 0,
+        "u": 7.95,
+        "w": 33
+      },
+      "split": "2026-11-14",
+      "split_from": "UNDER_DROP",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 1,
+            "p": 0,
+            "u": 0.86,
+            "w": 2
+          },
+          "month": null,
+          "n": 1,
+          "on": false,
+          "pending_on": "Green, 3 of 20 picks",
+          "real": {
+            "l": 1,
+            "p": 0,
+            "u": 0.86,
+            "w": 2
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.05,
+            "w": 1
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0.88,
+            "w": 1
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 2,
+            "p": 0,
+            "u": 5.28,
+            "w": 8
+          },
+          "month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 0.82,
+            "w": 2
+          },
+          "n": 17,
+          "on": false,
+          "pending_on": "Green, 10 of 20 picks",
+          "real": {
+            "l": 2,
+            "p": 0,
+            "u": 5.28,
+            "w": 8
+          },
+          "real_month": {
+            "l": 0,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 1.81,
+            "w": 2
+          },
+          "season": {
+            "l": 7,
+            "p": 0,
+            "u": 2.16,
+            "w": 10
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 8,
+            "p": 0,
+            "u": 3.84,
+            "w": 13
+          },
+          "month": {
+            "l": 12,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -3.85,
+            "w": 9
+          },
+          "n": 71,
+          "on": true,
+          "real": {
+            "l": 8,
+            "p": 0,
+            "u": 3.84,
+            "w": 13
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 6.14,
+            "w": 10
+          },
+          "season": {
+            "l": 34,
+            "p": 0,
+            "u": -0.49,
+            "w": 37
+          },
+          "switched": {
+            "date": "2026-12-06",
+            "record": "12-8 +2.94u",
+            "to": "on"
+          },
+          "upgraded": false
+        }
+      },
+      "version": "strict",
+      "warn": false,
+      "watch": false
+    },
+    {
+      "desc": "Under when the total dropped at both sources with 75%+ of tickets on the over",
+      "every_game": "33-22 +7.95u",
+      "key": "UNDER_DROP_75",
+      "keys": [
+        "UNDER_DROP_75"
+      ],
+      "label": "FG Falling Total Under 75%+ Over Tickets",
+      "last_14_days": "23-19 +1.91u",
+      "market": "Total",
+      "month": {
+        "l": 11,
+        "label": "Nov",
+        "p": 0,
+        "u": 1.75,
+        "w": 14
+      },
+      "on": true,
+      "season": {
+        "l": 22,
+        "p": 0,
+        "u": 7.95,
+        "w": 33
+      },
+      "split": "2026-11-14",
+      "split_from": "UNDER_DROP",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": null,
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "0 of 20 status picks needed to turn on",
+          "real": null,
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 5,
+            "p": 0,
+            "u": -0.45,
+            "w": 5
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "8 of 20 status picks needed to turn on; red, needs +2.27u",
+          "real": {
+            "l": 5,
+            "p": 0,
+            "u": -2.27,
+            "w": 3
+          },
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 27,
+            "p": 0,
+            "u": -5.29,
+            "w": 24
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +5.97u",
+          "real": {
+            "l": 25,
+            "p": 0,
+            "u": -5.97,
+            "w": 21
+          },
+          "real_month": {
+            "l": 9,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 0.93,
+            "w": 11
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        }
+      },
+      "version": "strict",
+      "warn": false,
+      "watch": false
+    },
+    {
+      "back_on": "When a tested over rule wins.",
+      "desc": "No over rule has a winning record yet: overs are No pick.",
+      "key": "OVER",
+      "keys": [
+        "OVER"
+      ],
+      "label": "FG Overs",
+      "label_old": "Overs",
+      "market": "Total",
+      "on": false,
+      "switched": "Never on",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": null,
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "0 of 20 status picks needed to turn on",
+          "real": null,
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": null,
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "0 of 20 status picks needed to turn on",
+          "real": null,
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": null,
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "0 of 20 status picks needed to turn on",
+          "real": null,
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        }
+      }
+    },
+    {
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged assists over prop (Play and tracking) in the hub ledger",
+      "every_game": "15-13-3 +0.20u",
+      "fits": {
+        "l": 209,
+        "p": 33,
+        "u": 22.37,
+        "w": 257
+      },
+      "key": "PROP_ASSISTS_OVER",
+      "keys": [
+        "prop:assists|over"
+      ],
+      "label": "Assists · Over",
+      "market": "Prop",
+      "month": {
+        "l": 6,
+        "label": "Nov",
+        "p": 3,
+        "u": -0.57,
+        "w": 6
+      },
+      "on": true,
+      "real": {
+        "l": 209,
+        "p": 33,
+        "u": 22.37,
+        "w": 257
+      },
+      "real_month": {
+        "l": 10,
+        "label": "Nov",
+        "p": 3,
+        "u": 0.75,
+        "w": 11
+      },
+      "season": {
+        "l": 13,
+        "p": 3,
+        "u": 0.2,
+        "w": 15
+      },
+      "switched": {
+        "date": "2026-11-11",
+        "record": "4-0 +2.93u",
+        "to": "on"
+      },
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 101,
+            "p": 11,
+            "u": 5.86,
+            "w": 122
+          },
+          "month": null,
+          "n": 234,
+          "on": true,
+          "real": {
+            "l": 101,
+            "p": 11,
+            "u": 5.86,
+            "w": 122
+          },
+          "real_month": {
+            "l": 66,
+            "label": "Last 3 weeks",
+            "p": 3,
+            "u": -2.46,
+            "w": 74
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-19",
+            "record": "27-19 +5.36u",
+            "to": "on"
+          }
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 61,
+            "p": 15,
+            "u": 21.79,
+            "w": 92
+          },
+          "month": null,
+          "n": 168,
+          "on": true,
+          "real": {
+            "l": 61,
+            "p": 15,
+            "u": 21.79,
+            "w": 92
+          },
+          "real_month": {
+            "l": 38,
+            "label": "Last 3 weeks",
+            "p": 11,
+            "u": 16.6,
+            "w": 60
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-17",
+            "record": "11-8 +0.44u",
+            "to": "on"
+          }
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 47,
+            "p": 7,
+            "u": -5.28,
+            "w": 43
+          },
+          "month": null,
+          "n": 97,
+          "on": false,
+          "pending_on": "Red, needs +5.28u",
+          "real": {
+            "l": 47,
+            "p": 7,
+            "u": -5.28,
+            "w": 43
+          },
+          "real_month": {
+            "l": 32,
+            "label": "Last 3 weeks",
+            "p": 6,
+            "u": -3.39,
+            "w": 29
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-28",
+            "record": "20-24 -4.52u",
+            "to": "off"
+          }
+        }
+      },
+      "watch": true
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged assists under prop (Play and tracking) in the hub ledger",
+      "every_game": "13-14-1 -3.00u",
+      "fits": {
+        "l": 42,
+        "p": 2,
+        "u": -5.23,
+        "w": 46
+      },
+      "key": "PROP_ASSISTS_UNDER",
+      "keys": [
+        "prop:assists|under"
+      ],
+      "label": "Assists · Under",
+      "market": "Prop",
+      "month": {
+        "l": 4,
+        "label": "Nov",
+        "p": 1,
+        "u": -1.11,
+        "w": 3
+      },
+      "on": false,
+      "real": {
+        "l": 42,
+        "p": 2,
+        "u": -5.23,
+        "w": 46
+      },
+      "real_month": {
+        "l": 6,
+        "label": "Nov",
+        "p": 1,
+        "u": -0.47,
+        "w": 6
+      },
+      "season": {
+        "l": 14,
+        "p": 1,
+        "u": -3,
+        "w": 13
+      },
+      "switched": "Off Nov 6 (12-12 -2.50u on 24 picks; month 2-2 -0.61u)",
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 29,
+            "p": 0,
+            "u": -8.83,
+            "w": 27
+          },
+          "month": null,
+          "n": 56,
+          "on": false,
+          "pending_on": "Red, needs +8.83u",
+          "real": {
+            "l": 29,
+            "p": 0,
+            "u": -8.83,
+            "w": 27
+          },
+          "real_month": {
+            "l": 8,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -3.32,
+            "w": 6
+          },
+          "season": null
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 9,
+            "p": 1,
+            "u": -1.06,
+            "w": 9
+          },
+          "month": null,
+          "n": 19,
+          "on": false,
+          "pending_on": "19 of 20 status picks needed to turn on; red, needs +1.06u",
+          "real": {
+            "l": 9,
+            "p": 1,
+            "u": -1.06,
+            "w": 9
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.31,
+            "w": 1
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-16",
+            "record": "3-3 +0.24u",
+            "to": "off"
+          }
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 4,
+            "p": 1,
+            "u": 4.67,
+            "w": 10
+          },
+          "month": null,
+          "n": 15,
+          "on": false,
+          "pending_on": "Green, 15 of 20 picks",
+          "real": {
+            "l": 4,
+            "p": 1,
+            "u": 4.67,
+            "w": 10
+          },
+          "real_month": {
+            "l": 0,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 2.97,
+            "w": 3
+          },
+          "season": null
+        }
+      },
+      "watch": true
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged points over prop (Play and tracking) in the hub ledger",
+      "every_game": "39-39-4 -6.24u",
+      "fits": {
+        "l": 396,
+        "p": 55,
+        "u": -80.18,
+        "w": 362
+      },
+      "key": "PROP_POINTS_OVER",
+      "keys": [
+        "prop:points|over"
+      ],
+      "label": "Points · Over",
+      "market": "Prop",
+      "month": {
+        "l": 18,
+        "label": "Nov",
+        "p": 1,
+        "u": -5.49,
+        "w": 15
+      },
+      "on": false,
+      "real": {
+        "l": 396,
+        "p": 55,
+        "u": -80.18,
+        "w": 362
+      },
+      "real_month": {
+        "l": 21,
+        "label": "Nov",
+        "p": 1,
+        "u": 0.24,
+        "w": 25
+      },
+      "season": {
+        "l": 39,
+        "p": 4,
+        "u": -6.24,
+        "w": 39
+      },
+      "switched": "Off Nov 6 (32-31-4 -3.98u on 67 picks; month 8-10-1 -3.22u)",
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 151,
+            "p": 20,
+            "u": -22.72,
+            "w": 147
+          },
+          "month": null,
+          "n": 318,
+          "on": false,
+          "pending_on": "Red, needs +22.72u",
+          "real": {
+            "l": 151,
+            "p": 20,
+            "u": -22.72,
+            "w": 147
+          },
+          "real_month": {
+            "l": 88,
+            "label": "Last 3 weeks",
+            "p": 10,
+            "u": -16.13,
+            "w": 82
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-16",
+            "record": "24-21 -0.67u",
+            "to": "off"
+          }
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 133,
+            "p": 16,
+            "u": -34.69,
+            "w": 113
+          },
+          "month": null,
+          "n": 262,
+          "on": false,
+          "pending_on": "Red, needs +34.69u",
+          "real": {
+            "l": 133,
+            "p": 16,
+            "u": -34.69,
+            "w": 113
+          },
+          "real_month": {
+            "l": 86,
+            "label": "Last 3 weeks",
+            "p": 12,
+            "u": -28.06,
+            "w": 66
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-21",
+            "record": "34-32 -3.14u",
+            "to": "off"
+          }
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 112,
+            "p": 19,
+            "u": -22.77,
+            "w": 102
+          },
+          "month": null,
+          "n": 233,
+          "on": false,
+          "pending_on": "Red, needs +22.77u",
+          "real": {
+            "l": 112,
+            "p": 19,
+            "u": -22.77,
+            "w": 102
+          },
+          "real_month": {
+            "l": 75,
+            "label": "Last 3 weeks",
+            "p": 12,
+            "u": -13.13,
+            "w": 71
+          },
+          "season": null
+        }
+      },
+      "watch": true
+    },
+    {
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged points under prop (Play and tracking) in the hub ledger",
+      "every_game": "38-22-4 +9.85u",
+      "fits": {
+        "l": 92,
+        "p": 11,
+        "u": 8.35,
+        "w": 117
+      },
+      "key": "PROP_POINTS_UNDER",
+      "keys": [
+        "prop:points|under"
+      ],
+      "label": "Points · Under",
+      "market": "Prop",
+      "month": {
+        "l": 11,
+        "label": "Nov",
+        "p": 2,
+        "u": 2.21,
+        "w": 16
+      },
+      "on": true,
+      "real": {
+        "l": 92,
+        "p": 11,
+        "u": 8.35,
+        "w": 117
+      },
+      "real_month": {
+        "l": 17,
+        "label": "Nov",
+        "p": 4,
+        "u": 4.85,
+        "w": 26
+      },
+      "season": {
+        "l": 22,
+        "p": 4,
+        "u": 9.85,
+        "w": 38
+      },
+      "switched": "Back on Nov 9 (season 38-21-4 +10.85u; Nov 16-10-2 +3.21u)",
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 34,
+            "p": 6,
+            "u": 7.6,
+            "w": 48
+          },
+          "month": null,
+          "n": 88,
+          "on": true,
+          "real": {
+            "l": 34,
+            "p": 6,
+            "u": 7.6,
+            "w": 48
+          },
+          "real_month": {
+            "l": 5,
+            "label": "Last 3 weeks",
+            "p": 1,
+            "u": 2.22,
+            "w": 8
+          },
+          "season": null
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 34,
+            "p": 4,
+            "u": 2.08,
+            "w": 43
+          },
+          "month": null,
+          "n": 81,
+          "on": true,
+          "real": {
+            "l": 34,
+            "p": 4,
+            "u": 2.08,
+            "w": 43
+          },
+          "real_month": {
+            "l": 9,
+            "label": "Last 3 weeks",
+            "p": 1,
+            "u": -2.22,
+            "w": 8
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-12-04",
+            "record": "39-32 +0.65u",
+            "to": "on"
+          }
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 24,
+            "p": 1,
+            "u": -1.33,
+            "w": 26
+          },
+          "month": null,
+          "n": 51,
+          "on": false,
+          "pending_on": "Red, needs +1.33u",
+          "real": {
+            "l": 24,
+            "p": 1,
+            "u": -1.33,
+            "w": 26
+          },
+          "real_month": {
+            "l": 10,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -3.09,
+            "w": 8
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-12-02",
+            "record": "22-20 -0.93u",
+            "to": "off"
+          }
+        }
+      },
+      "watch": false
+    },
+    {
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged rebounds over prop (Play and tracking) in the hub ledger",
+      "every_game": "22-18-1 +1.57u",
+      "fits": {
+        "l": 285,
+        "p": 39,
+        "u": 15.94,
+        "w": 328
+      },
+      "key": "PROP_REBOUNDS_OVER",
+      "keys": [
+        "prop:rebounds|over"
+      ],
+      "label": "Rebounds · Over",
+      "market": "Prop",
+      "month": {
+        "l": 5,
+        "label": "Nov",
+        "p": 1,
+        "u": 3.71,
+        "w": 9
+      },
+      "on": true,
+      "real": {
+        "l": 285,
+        "p": 39,
+        "u": 15.94,
+        "w": 328
+      },
+      "real_month": {
+        "l": 10,
+        "label": "Nov",
+        "p": 1,
+        "u": 3.6,
+        "w": 14
+      },
+      "season": {
+        "l": 18,
+        "p": 1,
+        "u": 1.57,
+        "w": 22
+      },
+      "switched": {
+        "date": "2026-11-14",
+        "record": "27-23 +1.45u",
+        "to": "on"
+      },
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 121,
+            "p": 19,
+            "u": -3.53,
+            "w": 130
+          },
+          "month": null,
+          "n": 270,
+          "on": false,
+          "pending_on": "Red, needs +3.53u",
+          "real": {
+            "l": 121,
+            "p": 19,
+            "u": -3.53,
+            "w": 130
+          },
+          "real_month": {
+            "l": 69,
+            "label": "Last 3 weeks",
+            "p": 14,
+            "u": -1.72,
+            "w": 74
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-30",
+            "record": "79-75 -3.63u",
+            "to": "off"
+          }
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 76,
+            "p": 10,
+            "u": 23.78,
+            "w": 110
+          },
+          "month": null,
+          "n": 196,
+          "on": true,
+          "real": {
+            "l": 76,
+            "p": 10,
+            "u": 23.78,
+            "w": 110
+          },
+          "real_month": {
+            "l": 45,
+            "label": "Last 3 weeks",
+            "p": 5,
+            "u": 16.74,
+            "w": 68
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-22",
+            "record": "30-24 +2.43u",
+            "to": "on"
+          }
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 88,
+            "p": 10,
+            "u": -4.31,
+            "w": 88
+          },
+          "month": null,
+          "n": 186,
+          "on": false,
+          "pending_on": "Red, needs +4.31u",
+          "real": {
+            "l": 88,
+            "p": 10,
+            "u": -4.31,
+            "w": 88
+          },
+          "real_month": {
+            "l": 59,
+            "label": "Last 3 weeks",
+            "p": 9,
+            "u": 0.16,
+            "w": 62
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-14",
+            "record": "0-3 -3.00u",
+            "to": "off"
+          }
+        }
+      },
+      "watch": false
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged rebounds under prop (Play and tracking) in the hub ledger",
+      "every_game": "22-24-1 -3.38u",
+      "fits": {
+        "l": 69,
+        "p": 2,
+        "u": -10.95,
+        "w": 67
+      },
+      "key": "PROP_REBOUNDS_UNDER",
+      "keys": [
+        "prop:rebounds|under"
+      ],
+      "label": "Rebounds · Under",
+      "market": "Prop",
+      "month": {
+        "l": 10,
+        "label": "Nov",
+        "p": 0,
+        "u": -3.05,
+        "w": 7
+      },
+      "on": true,
+      "real": {
+        "l": 69,
+        "p": 2,
+        "u": -10.95,
+        "w": 67
+      },
+      "real_month": {
+        "l": 10,
+        "label": "Nov",
+        "p": 0,
+        "u": -1.87,
+        "w": 8
+      },
+      "season": {
+        "l": 24,
+        "p": 1,
+        "u": -3.38,
+        "w": 22
+      },
+      "switched": "Off Nov 6 (19-20-1 -2.03u on 40 picks; month 4-6 -1.70u)",
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 36,
+            "p": 1,
+            "u": 0.26,
+            "w": 42
+          },
+          "month": null,
+          "n": 79,
+          "on": true,
+          "real": {
+            "l": 36,
+            "p": 1,
+            "u": 0.26,
+            "w": 42
+          },
+          "real_month": {
+            "l": 7,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 5.26,
+            "w": 14
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-30",
+            "record": "38-31 +1.53u",
+            "to": "on"
+          }
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 19,
+            "p": 0,
+            "u": -5.15,
+            "w": 15
+          },
+          "month": null,
+          "n": 34,
+          "on": false,
+          "pending_on": "Red, needs +5.15u",
+          "real": {
+            "l": 19,
+            "p": 0,
+            "u": -5.15,
+            "w": 15
+          },
+          "real_month": {
+            "l": 7,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -3.38,
+            "w": 4
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-16",
+            "record": "8-7 +0.90u",
+            "to": "off"
+          }
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 14,
+            "p": 1,
+            "u": -6.06,
+            "w": 10
+          },
+          "month": null,
+          "n": 25,
+          "on": false,
+          "pending_on": "Red, needs +6.06u",
+          "real": {
+            "l": 14,
+            "p": 1,
+            "u": -6.06,
+            "w": 10
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.3,
+            "w": 3
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-16",
+            "record": "1-1 +0.10u",
+            "to": "off"
+          }
+        }
+      },
+      "watch": true
+    },
+    {
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged threes over prop (Play and tracking) in the hub ledger",
+      "every_game": "4-5 +0.50u",
+      "fits": {
+        "l": 241,
+        "p": 27,
+        "u": -32.06,
+        "w": 200
+      },
+      "key": "PROP_THREES_OVER",
+      "keys": [
+        "prop:threes|over"
+      ],
+      "label": "Threes · Over",
+      "market": "Prop",
+      "month": {
+        "l": 3,
+        "label": "Nov",
+        "p": 0,
+        "u": -0.45,
+        "w": 2
+      },
+      "note": "9 picks: cannot switch off before 20",
+      "on": false,
+      "real": {
+        "l": 241,
+        "p": 27,
+        "u": -32.06,
+        "w": 200
+      },
+      "real_month": {
+        "l": 3,
+        "label": "Nov",
+        "p": 0,
+        "u": 3.98,
+        "w": 5
+      },
+      "season": {
+        "l": 5,
+        "p": 0,
+        "u": 0.5,
+        "w": 4
+      },
+      "switched": {
+        "date": "2026-11-14",
+        "record": "7-5 +4.93u",
+        "to": "on"
+      },
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 100,
+            "p": 12,
+            "u": -10.29,
+            "w": 93
+          },
+          "month": null,
+          "n": 205,
+          "on": false,
+          "pending_on": "Red, needs +10.29u",
+          "real": {
+            "l": 100,
+            "p": 12,
+            "u": -10.29,
+            "w": 93
+          },
+          "real_month": {
+            "l": 67,
+            "label": "Last 3 weeks",
+            "p": 7,
+            "u": -7.94,
+            "w": 61
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-24",
+            "record": "32-33 -2.35u",
+            "to": "off"
+          }
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 82,
+            "p": 11,
+            "u": -17.95,
+            "w": 64
+          },
+          "month": null,
+          "n": 157,
+          "on": false,
+          "pending_on": "Red, needs +17.95u",
+          "real": {
+            "l": 82,
+            "p": 11,
+            "u": -17.95,
+            "w": 64
+          },
+          "real_month": {
+            "l": 58,
+            "label": "Last 3 weeks",
+            "p": 8,
+            "u": -20.0,
+            "w": 38
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-12-07",
+            "record": "56-58 -2.02u",
+            "to": "off"
+          }
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 59,
+            "p": 4,
+            "u": -3.82,
+            "w": 43
+          },
+          "month": null,
+          "n": 106,
+          "on": false,
+          "pending_on": "Red, needs +3.82u",
+          "real": {
+            "l": 59,
+            "p": 4,
+            "u": -3.82,
+            "w": 43
+          },
+          "real_month": {
+            "l": 44,
+            "label": "Last 3 weeks",
+            "p": 2,
+            "u": -7.01,
+            "w": 28
+          },
+          "season": null,
+          "switched": {
+            "date": "2026-11-30",
+            "record": "24-29 -0.13u",
+            "to": "off"
+          }
+        }
+      },
+      "watch": true
+    },
+    {
+      "back_on": "Back on when season units are green (month is a watch only).",
+      "basis": "real picks, no minimum (Trina Nov 11)",
+      "desc": "Every logged threes under prop (Play and tracking) in the hub ledger",
+      "every_game": "18-22-1 -6.37u",
+      "fits": {
+        "l": 46,
+        "p": 3,
+        "u": -19.04,
+        "w": 34
+      },
+      "key": "PROP_THREES_UNDER",
+      "keys": [
+        "prop:threes|under"
+      ],
+      "label": "Threes · Under",
+      "market": "Prop",
+      "month": {
+        "l": 8,
+        "label": "Nov",
+        "p": 1,
+        "u": -4.56,
+        "w": 4
+      },
+      "on": false,
+      "real": {
+        "l": 46,
+        "p": 3,
+        "u": -19.04,
+        "w": 34
+      },
+      "real_month": {
+        "l": 10,
+        "label": "Nov",
+        "p": 1,
+        "u": -5.12,
+        "w": 6
+      },
+      "season": {
+        "l": 22,
+        "p": 1,
+        "u": -6.37,
+        "w": 18
+      },
+      "switched": {
+        "date": "2026-11-14",
+        "record": "20-24 -6.93u",
+        "to": "off"
+      },
+      "tiers": {
+        "Lean": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 26,
+            "p": 0,
+            "u": -9.42,
+            "w": 21
+          },
+          "month": null,
+          "n": 47,
+          "on": false,
+          "pending_on": "Red, needs +9.42u",
+          "real": {
+            "l": 26,
+            "p": 0,
+            "u": -9.42,
+            "w": 21
+          },
+          "real_month": {
+            "l": 0,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 3.48,
+            "w": 4
+          },
+          "season": null
+        },
+        "Solid": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 17,
+            "p": 1,
+            "u": -7.98,
+            "w": 11
+          },
+          "month": null,
+          "n": 29,
+          "on": false,
+          "pending_on": "Red, needs +7.98u",
+          "real": {
+            "l": 17,
+            "p": 1,
+            "u": -7.98,
+            "w": 11
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1.68,
+            "w": 2
+          },
+          "season": null
+        },
+        "Strong": {
+          "basis": "prop tier by edge (Strong 5+, Solid 3 to 5, Lean 1.5 to 3); status record per tier (Trina Nov 14); on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "fits": {
+            "l": 3,
+            "p": 2,
+            "u": -1.64,
+            "w": 2
+          },
+          "month": null,
+          "n": 7,
+          "on": false,
+          "pending_on": "7 of 20 status picks needed to turn on; red, needs +1.64u",
+          "real": {
+            "l": 3,
+            "p": 2,
+            "u": -1.64,
+            "w": 2
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 0.36,
+            "w": 2
+          },
+          "season": null
+        }
+      },
+      "watch": true
+    },
+    {
+      "added": "Nov 11 (Trina A29, A31): season replay at the close, walk-forward; on while green, off when red, same status policy as every rule",
+      "desc": "Model total blended 50/50 with the opening total, then calibrated on this season's results (walk-forward); picks the side with a 1%+ edge at the price.",
+      "every_game": "56-39 +11.88u",
+      "key": "NBA_TOT_CAL",
+      "keys": [
+        "NBA_TOT_CAL"
+      ],
+      "label": "FG Model Total Calibrated",
+      "label_old": "Model total, blended and calibrated",
+      "market": "Total",
+      "on": true,
+      "season": {
+        "l": 39,
+        "p": 0,
+        "u": 11.88,
+        "w": 56
+      },
+      "switched": {
+        "date": "2026-11-11",
+        "record": "56-39 +11.88u",
+        "to": "on"
+      },
+      "tiered": "signal lead in its own market (Trina Nov 12)",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 22,
+            "p": 0,
+            "u": -5.6,
+            "w": 18
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +5.60u",
+          "real": {
+            "l": 22,
+            "p": 0,
+            "u": -5.6,
+            "w": 18
+          },
+          "real_month": {
+            "l": 12,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -2.87,
+            "w": 10
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": null,
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 6,
+            "p": 0,
+            "u": 3.11,
+            "w": 10
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 16 of 20 picks",
+          "real": {
+            "l": 6,
+            "p": 0,
+            "u": 3.11,
+            "w": 10
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.25,
+            "w": 3
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-11-12",
+            "record": "19-19 -1.64u",
+            "to": "off"
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 12,
+            "p": 0,
+            "u": -1.11,
+            "w": 12
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +1.11u",
+          "real": {
+            "l": 12,
+            "p": 0,
+            "u": -1.11,
+            "w": 12
+          },
+          "real_month": {
+            "l": 8,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.74,
+            "w": 8
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-12-13",
+            "record": "12-12 -1.11u",
+            "to": "off"
+          },
+          "upgraded": false
+        }
+      },
+      "version": "base"
+    },
+    {
+      "added": "Nov 11 (Trina A29, A31): season replay at the close, walk-forward; on while green, off when red, same status policy as every rule",
+      "desc": "Model total side with a 1%+ edge at the price, only when the total moved toward the model since the open.",
+      "every_game": "22-16 +3.89u",
+      "key": "NBA_TOT_MOVE",
+      "keys": [
+        "NBA_TOT_MOVE"
+      ],
+      "label": "FG Model Total With Line Move",
+      "label_old": "Model total with the line move",
+      "market": "Total",
+      "on": true,
+      "season": {
+        "l": 16,
+        "p": 0,
+        "u": 3.89,
+        "w": 22
+      },
+      "switched": {
+        "date": "2026-11-11",
+        "record": "22-16 +3.89u",
+        "to": "on"
+      },
+      "tiered": "signal lead in its own market (Trina Nov 12)",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 7,
+            "p": 0,
+            "u": -1.47,
+            "w": 6
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "13 of 20 status picks needed to turn on; red, needs +1.47u",
+          "real": {
+            "l": 7,
+            "p": 0,
+            "u": -1.47,
+            "w": 6
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.2,
+            "w": 3
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": null,
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 6,
+            "p": 0,
+            "u": -4.16,
+            "w": 2
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "8 of 20 status picks needed to turn on; red, needs +4.16u",
+          "real": {
+            "l": 6,
+            "p": 0,
+            "u": -4.16,
+            "w": 2
+          },
+          "real_month": {
+            "l": 5,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -5,
+            "w": 0
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-11-12",
+            "record": "1-3 -2.09u",
+            "to": "off"
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 10,
+            "p": 0,
+            "u": 2.76,
+            "w": 14
+          },
+          "month": null,
+          "n": 0,
+          "on": true,
+          "real": {
+            "l": 10,
+            "p": 0,
+            "u": 2.76,
+            "w": 14
+          },
+          "real_month": {
+            "l": 6,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 5.87,
+            "w": 13
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-12-02",
+            "record": "12-8 +2.90u",
+            "to": "on"
+          },
+          "upgraded": false
+        }
+      },
+      "version": "base"
+    },
+    {
+      "added": "Nov 11 (Trina A29, A31): season replay at the close, walk-forward; on while green, off when red, same status policy as every rule",
+      "desc": "The model's side in every game with a 1%+ edge at the price, no signals (Trina A29). On only while its status record is green.",
+      "every_game": "63-70 -13.08u",
+      "key": "MODEL_ONLY_SPREAD",
+      "keys": [
+        "MODEL_ONLY_SPREAD"
+      ],
+      "label": "FG Model Only Spread",
+      "label_old": "Model only · Spread",
+      "market": "Spread",
+      "on": false,
+      "season": {
+        "l": 70,
+        "p": 0,
+        "u": -13.08,
+        "w": 63
+      },
+      "switched": {
+        "date": "2026-11-11",
+        "record": "63-70 -13.08u",
+        "to": "off"
+      },
+      "tiered": "signal lead in its own market (Trina Nov 12)",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 23,
+            "p": 0,
+            "u": -0.89,
+            "w": 24
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +0.80u",
+          "real": {
+            "l": 22,
+            "p": 0,
+            "u": -0.8,
+            "w": 23
+          },
+          "real_month": {
+            "l": 15,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -3.97,
+            "w": 12
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-12-02",
+            "record": "15-16 -2.16u",
+            "to": "off"
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 14,
+            "p": 0,
+            "u": -4.9,
+            "w": 10
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +4.90u",
+          "real": {
+            "l": 14,
+            "p": 0,
+            "u": -4.9,
+            "w": 10
+          },
+          "real_month": {
+            "l": 6,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -2.37,
+            "w": 4
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": null,
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 23,
+            "p": 0,
+            "u": -9.41,
+            "w": 15
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +9.41u",
+          "real": {
+            "l": 23,
+            "p": 0,
+            "u": -9.41,
+            "w": 15
+          },
+          "real_month": {
+            "l": 13,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -5.7,
+            "w": 8
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-11-12",
+            "record": "19-14 +3.11u",
+            "to": "on"
+          },
+          "upgraded": false
+        }
+      },
+      "version": "base"
+    },
+    {
+      "added": "Nov 11 (Trina A29, A31): season replay at the close, walk-forward; on while green, off when red, same status policy as every rule",
+      "desc": "The model's side in every game with a 1%+ edge at the price, no signals (Trina A29). On only while its status record is green.",
+      "every_game": "57-64 -12.50u",
+      "key": "MODEL_ONLY_TOTAL",
+      "keys": [
+        "MODEL_ONLY_TOTAL"
+      ],
+      "label": "FG Model Only Total, No Line Move",
+      "label_old": "Model only · Total",
+      "market": "Total",
+      "on": false,
+      "season": {
+        "l": 64,
+        "p": 0,
+        "u": -12.5,
+        "w": 57
+      },
+      "switched": {
+        "date": "2026-11-11",
+        "record": "57-64 -12.50u",
+        "to": "off"
+      },
+      "tiered": "signal lead in its own market (Trina Nov 12)",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 18,
+            "p": 0,
+            "u": -5.16,
+            "w": 14
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +5.16u",
+          "real": {
+            "l": 18,
+            "p": 0,
+            "u": -5.16,
+            "w": 14
+          },
+          "real_month": {
+            "l": 7,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.59,
+            "w": 7
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": null,
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 10,
+            "p": 0,
+            "u": -5.4,
+            "w": 5
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "15 of 20 status picks needed to turn on; red, needs +5.40u",
+          "real": {
+            "l": 10,
+            "p": 0,
+            "u": -5.4,
+            "w": 5
+          },
+          "real_month": {
+            "l": 6,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -3.24,
+            "w": 3
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": null,
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 10,
+            "p": 0,
+            "u": -5.45,
+            "w": 5
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "15 of 20 status picks needed to turn on; red, needs +5.45u",
+          "real": {
+            "l": 10,
+            "p": 0,
+            "u": -5.45,
+            "w": 5
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 1.55,
+            "w": 5
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": null,
+          "upgraded": false
+        }
+      },
+      "version": "base"
+    },
+    {
+      "added": "Nov 11 (Trina A29, A31): season replay at the close, walk-forward; on while green, off when red, same status policy as every rule",
+      "desc": "The model's side in every game with a 1%+ edge at the price, no signals (Trina A29). On only while its status record is green.",
+      "every_game": "69-59 -15.65u",
+      "key": "MODEL_ONLY_MONEYLINE",
+      "keys": [
+        "MODEL_ONLY_MONEYLINE"
+      ],
+      "label": "FG Model Only Moneyline",
+      "label_old": "Model only · Moneyline",
+      "market": "Moneyline",
+      "on": false,
+      "season": {
+        "l": 59,
+        "p": 0,
+        "u": -15.65,
+        "w": 69
+      },
+      "switched": {
+        "date": "2026-11-11",
+        "record": "69-59 -15.65u",
+        "to": "off"
+      },
+      "tiered": "signal lead in its own market (Trina Nov 12)",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 21,
+            "p": 0,
+            "u": -2.57,
+            "w": 19
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +2.57u",
+          "real": {
+            "l": 21,
+            "p": 0,
+            "u": -2.57,
+            "w": 19
+          },
+          "real_month": {
+            "l": 11,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1.82,
+            "w": 11
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-11-16",
+            "record": "3-4 -0.50u",
+            "to": "off"
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 14,
+            "p": 0,
+            "u": -4.65,
+            "w": 16
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +4.65u",
+          "real": {
+            "l": 14,
+            "p": 0,
+            "u": -4.65,
+            "w": 16
+          },
+          "real_month": {
+            "l": 11,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -5.45,
+            "w": 9
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": null,
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 17,
+            "p": 0,
+            "u": -11.15,
+            "w": 22
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Red, needs +11.60u",
+          "real": {
+            "l": 17,
+            "p": 0,
+            "u": -11.6,
+            "w": 21
+          },
+          "real_month": {
+            "l": 7,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -4.58,
+            "w": 9
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "switched": {
+            "date": "2026-11-12",
+            "record": "24-9 +0.60u",
+            "to": "on"
+          },
+          "upgraded": false
+        }
+      },
+      "version": "base"
+    },
+    {
+      "added": "Nov 12 (Trina): game props; green replay, on",
+      "desc": "Game prop: when the favorite moneyline rule (FAV_ML) fits, take the same team on the 1st half spread. SBR 1st half close Oct 20 to Nov 11: 17-10 +6.4u (halves +2.6u, +3.8u).",
+      "every_game": "17-10 +6.4u",
+      "key": "NBA_1H_FAV",
+      "keys": [
+        "NBA_1H_FAV"
+      ],
+      "label": "1H Favorite Spread",
+      "label_old": "Favorite 1st half spread",
+      "market": "1st half spread",
+      "on": true,
+      "season": {
+        "l": 10,
+        "p": 0,
+        "u": 6.4,
+        "w": 17
+      },
+      "switched": {
+        "date": "2026-11-12",
+        "record": "17-10 +6.4u",
+        "to": "on"
+      },
+      "tiered": "FAV_ML signal lead (Trina Nov 12)",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 0,
+            "p": 0,
+            "u": 0.95,
+            "w": 1
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 1 of 20 picks",
+          "real": {
+            "l": 0,
+            "p": 0,
+            "u": 0.95,
+            "w": 1
+          },
+          "real_month": null,
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 2,
+            "p": 1,
+            "u": 0.74,
+            "w": 3
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 6 of 20 picks",
+          "real": {
+            "l": 2,
+            "p": 1,
+            "u": 0.74,
+            "w": 3
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1,
+            "w": 0
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": true,
+          "fits": {
+            "l": 3,
+            "p": 0,
+            "u": -1.24,
+            "w": 2
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "5 of 20 status picks needed to turn on; red, needs +1.24u",
+          "real": {
+            "l": 3,
+            "p": 0,
+            "u": -1.24,
+            "w": 2
+          },
+          "real_month": {
+            "l": 2,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -1.13,
+            "w": 1
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        }
+      },
+      "version": "base"
+    },
+    {
+      "added": "Dec 1 (Trina): expert picks from Action Network, CBS Sports, Covers, VSiN, ESPN and other sources, in every sport",
+      "desc": "A side or total where named experts from two or more sources agree. Net agreement (experts on the side minus experts against): Strong 5+, Solid 3 to 4, Lean 2. Starts off and logs would-be picks until a tier has the sport minimum of graded picks with green units (A58).",
+      "key": "EXPERT_CONSENSUS",
+      "keys": [
+        "EXPERT_CONSENSUS"
+      ],
+      "label": "FG Expert Consensus",
+      "market": "Spread or Total",
+      "on": false,
+      "tiered": "net expert agreement",
+      "tiers": {
+        "Lean": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 8,
+            "p": 0,
+            "u": -2.64,
+            "w": 6
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "14 of 20 status picks needed to turn on; red, needs +2.64u",
+          "real": {
+            "l": 8,
+            "p": 0,
+            "u": -2.64,
+            "w": 6
+          },
+          "real_month": {
+            "l": 8,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -2.64,
+            "w": 6
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Solid": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 3,
+            "p": 0,
+            "u": 3.42,
+            "w": 7
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "Green, 10 of 20 picks",
+          "real": {
+            "l": 3,
+            "p": 0,
+            "u": 3.42,
+            "w": 7
+          },
+          "real_month": {
+            "l": 3,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": 3.42,
+            "w": 7
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        },
+        "Strong": {
+          "basis": "status record: card picks plus would-be picks while off; on with at least 20 graded status picks and units above 0 (Trina Nov 16, A58)",
+          "downgraded": false,
+          "fits": {
+            "l": 1,
+            "p": 0,
+            "u": -0.11,
+            "w": 1
+          },
+          "month": null,
+          "n": 0,
+          "on": false,
+          "pending_on": "2 of 20 status picks needed to turn on; red, needs +0.11u",
+          "real": {
+            "l": 1,
+            "p": 0,
+            "u": -0.11,
+            "w": 1
+          },
+          "real_month": {
+            "l": 1,
+            "label": "Last 3 weeks",
+            "p": 0,
+            "u": -0.11,
+            "w": 1
+          },
+          "season": {
+            "l": 0,
+            "p": 0,
+            "u": 0,
+            "w": 0
+          },
+          "upgraded": false
+        }
+      }
+    }
+  ],
+  "rules_split": "2026-11-14",
+  "sport": "nba",
+  "status_policy": "Status record (Trina, Nov 11; Nov 13 A36 and A37): every rule tier and prop rule tier turns on or off only on the picks it showed on the card: card picks while on, plus would-be picks while off. A tier with no status record yet is off and logs would-be picks; the backtest replay is reference only and never turns a tier on. Turn on rule (Trina, Nov 16, A58): every tier of every rule, game or prop, is on when its status record has at least 20 graded status picks (NBA minimum) and its units are green (above 0). Otherwise it is off and logs would-be picks. On to off is immediate when units are red. No CLV condition. A red month on an active tier is a watch flag, not a switch. Minimums by sport: NBA, NHL, NCAAM 20; NFL, FBS, NCAAW 10.",
+  "status_rebuilt": "2026-11-16",
+  "tiers_rebuilt": "2026-11-16 A58 (minimum status picks by sport and green units)",
+  "updated": "2026-11-12 10:20 AM Phoenix"
+}

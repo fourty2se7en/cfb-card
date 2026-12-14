@@ -11,7 +11,7 @@ from autosum import SUM, NOPICK, NICK
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, 'hub')
 D = os.environ.get('RUN_DATE', '2026-11-14')
 W = json.load(open(os.path.join(HERE, 'hub_writes.json')))
-META = json.load(open('/home/claude/season/nhl/dec12/w/m_nhl.json'))
+META = json.load(open('/home/claude/season/nhl/dec14/w/m_nhl.json'))
 LBL = {r['key']: r['label'] for r in META['rules']}
 TF = json.load(open(os.path.join(HERE, 'tier_flags.json')))
 BASE = {'ML1': 'ML1_2', 'PL1': 'PL1_SA', 'TOT1': 'TOT1_DIV', 'TOT2': 'TOT2_2'}
@@ -51,7 +51,8 @@ for p in R.PICKS:
         sk = STRICT[x['rule']]; sid = f"{D}_{k}_{mk}_{sk}"
         d = copy.deepcopy(bd); d['rule'] = sk; d['rule_key'] = sk; d['rule_label'] = LBL.get(sk, sk); d['split_from'] = x['rule']
         st = tstat(sk, d['tier']); d['shadow'] = st == 'off'
-        d['conflict'] = dict(reason=f"New separate rule from Nov 14 (old {x['rule']} strict version): its {d['tier']} tier has no status record yet, so it is off and logs would-be picks until it is green after 2 pick days.", kept=None, **{'with': None})
+        if d['shadow']: d['conflict'] = dict(reason=f"The {d['tier']} tier of {d['rule_label']} is off (season record under the minimum or red); logged as a would-be pick.", kept=None, **{'with': None})
+        else: d.pop('conflict', None)
         d['rule_record'] = dict(rule=sk, every_game=None, card=None, note='New rule Nov 14; replay reference in hub meta (replay_strict).')
         sw = dict(op='set', collection='sports/nhl/picks', doc_id=sid, file_path=os.path.join(OUT, ('sports/nhl/picks__' + sid).replace('/', '_') + '.json'))
         save(sw, d); W.append(sw); picks[sid] = (sw, d); nstrict += 1

@@ -370,3 +370,13 @@ season-cards SKILL.md:
 - Injuries: SAS Fox out (hamstring from the Cup final), Wembanyama (hip) and Harper (ankle) questionable; CHI Powell out; DET Cunningham out 2+ weeks; BOS George and Queta questionable (rest); IND Haliburton, TOR Murray-Boyles, SAC Keegan Murray questionable.
 - Card pick: TOR @ OKC Under 222.5 -110 (FG Model Total With Line Move, Strong). UNDER_DROP_75 Strong fits the same bet (tier off, would-be). 18 would-be. No expert consensus. NBA_1H_FAV no fit.
 - Hub: card pick, TOR-OKC game doc, 7 experts, 17 backtest (Dec 12), runs. Ledger only (pending_hub): 5 game docs, 18 would-be, standings. Validator 0 FAIL.
+
+## 31. Dec 14 game day run (Run All Cards subagent, Mon Dec 14 about 8:25 to 9:45 AM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/dec14)
+
+- Action Network gave error pages in Chrome from about 9:05 to 9:25 (Covers too). The run stopped before picks, then resumed when the coordinator confirmed it loaded again. Splits, sharp report (second select, 4.5 s waits) and experts (game pages __NEXT_DATA__) are in an14/.
+- Inputs: w/adapt_fix12.py 2026-12-14 (open_1413 picks and prices, now_1523 moves with period lines and team totals). Season files: Dec 13 (6 games) appended (w/fill_fix14.py), splits from dec13/an13 (w/fill_splits14.py). Ratings row 12/12 from the repo rescaled x1.0196 / pace x0.974. daily_build.py 2026-12-14. Repo season_raw, splits_raw, players_raw, usage_raw and matchup_raw (Dec 13) copied.
+- Trade (BKN/NOP, Dec 11): lineups.py now files Murphy and Poole with BKN and Porter with NOP (one game each). w/tx_lu14.py sets their minutes to the Dec 13 numbers. lineups_build.py still uses the old teams; w/lu_merge14.py moves them. Transactions are in w/tx14.json via w/patch14b.py.
+- BUG fixed (shared code, src/experts/experts.py goes to season/experts/experts.py): load_lines kept the LAST book's row from the now file, not the median. TOR @ CHA consensus read CHA PK when the median was CHA +1.5. It now uses the line most books post, with the median price at that line.
+- Experts on all 11 games: Action Network 17, CBS staff 22, Covers 4 (Walder, Metler, Cordell; the matchup pages are mostly EV model prop picks, which are skipped). 7 FG Expert Consensus would-be picks.
+- Injuries: LAL Doncic out 5.0; BOS George, Queta (rest) and Pritchard (personal) out 4.5; ORL Franz Wagner out 4.0 (hurt Dec 12); ATL Jalen Johnson out (AJC) 3.5. Day-to-day: Brunson, Irving, Kuzma, Draymond Green, Kyshawn George.
+- No card picks. 41 would-be. Validator 0 NBA FAIL. Hub: 43 experts, 9 backtest (Dec 13), runs. Ledger only (pending_hub): 11 game docs, 41 would-be picks, standings.

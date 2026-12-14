@@ -196,3 +196,16 @@
 - Pipeline: pipeline.sh, gen30, fin, post3 (vhub = full copy of /tmp/hub sports/ncaam + meta + standings), lineups_build, finalize, fixgame (CCSU-LMD side L-MD ML -> CCSU -1.5), srcfix, openers regex (drops " · DraftKings ..."), experts.py, apply_experts, standings, short, mkledger5. Backtest Dec 12: 246 new docs (BT_SOURCE "backtest Dec 13").
 - Card: 26 docs (SP_CAL Lean 17, EFF_SPREAD Solid 3, OVER_ANY Lean 4, DOG_ML_1 Lean 1, SPREAD_MOVE_1 Strong 1). No opposing card picks. Validator 0 FAIL.
 - Hub (short form): 26 card picks, 28 game docs, runs doc (all version 1). Ledger only (pending_hub): 95 would be, 55 experts, 182 Dec 12 expert grades, 91 Dec 12 finals, 246 backtest, standings.
+
+## Dec 14 run (Run All Cards subagent, 8:24 to 9:20 AM Phoenix; folder /home/claude/season/ncaam/dec14)
+- No regrade, no tier changes. Tiers from /tmp/hub/meta/ncaam.json (Dec 14 nightly: FG Underdog ML No Line Move Solid on; no fit today).
+- Folder copied from dec13, dates shifted with one sed (12-14 to 12-15 first, then 13 to 14, then 12 to 13). B287: w/hub/sports/ncaam/games = copy of /tmp/hub games.
+- Action Network did not load in Chrome 8:25 to 8:45 AM (agent proxy logged www/api.actionnetwork.com connect_rejected 403); run paused before picks and resumed 8:46 when AN loaded.
+- Inputs: adapt_college.py on Odds API median of books, now_1523 vs open_1413; 16 on the ESPN slate, 11 lined (5 non D1 unlined); 1H lines on 11. Spread signs match moneylines.
+- Season files: Dec 13 appended (mky.py + append.py, 28 games, 28 Odds API closes): games_M/box_M 1848 rows. Backtest Dec 13: 76 new docs (BT_SOURCE "backtest Dec 14", run from bt/ with ROOT=w).
+- AN public betting: __NEXT_DATA__ scoreboardResponse.games, book 15 bet_info and book 30 open, written as an/splits_dec14.txt with a JS map (see run). AN lists McNeese @ Santa Clara, ESPN SCU @ MCN (mk_an swap). Sharp report: DOM rows, td[3..7], 2 buttons each, lit class css-1m5q1hm; Spread/Total/Moneyline via the second select (set value + change event).
+- Experts: CBS 20 (staff), AN 6 named (initialExpertsResponse profiles; Action CBB Model excluded as a model), Covers 0 posted, VSiN not read. 1 FG Expert Consensus would be (SCU-MCN Over Lean, tier off).
+- New: tools/fill_reasons.py (repo season/src/ncaam/fill_reasons.py) fills empty reasons.side/side_against/total/total_against on every game doc from splits (money vs tickets, fade the public 65%+), AN sharp report tags, Odds API open to now move, AN open to now move, model vs line, rest, home court; no pick markets get side_lean/total_lean. Expert consensus rows added after experts.py. All 11 game docs have signals.
+- move_why filled on every game (ASU-ORST web searched: no news, market driven).
+- Card: 12 docs (11 bets): OVER_ANY Lean 5, EFF_SPREAD Solid 3, UNDER_DROP_2 Lean 2, NCAAM_SP_CAL Lean 2 (STET +29.5 shared with EFF_SPREAD). 36 would be. Validator 0 NCAAM FAIL.
+- Hub: 12 card picks (short), 11 game docs (trimmed copy: reasons, trends without game logs, lineups, experts, picks kept), runs doc. Ledger only (pending_hub): 36 would be, 26 experts, 53 Dec 13 expert grades, 28 Dec 13 finals, 76 backtest, standings.

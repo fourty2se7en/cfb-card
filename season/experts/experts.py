@@ -358,23 +358,35 @@ def load_lines(sport, date, G=None, ix=None):
         a, h = (g.get('away') or {}), (g.get('home') or {})
         byname[(norm(a.get('name') if isinstance(a, dict) else a), norm(h.get('name') if isinstance(h, dict) else h))] = gid
     hname = {gid: norm((g.get('home') or {}).get('name') if isinstance(g.get('home'), dict) else g.get('home')) for gid, g in G.items()}
+    # Dec 14 fix (NBA run): the now file has one row per book; the old loop kept the LAST book's row (for example TOR @ CHA
+    # read CHA PK from one book while the median of books was CHA +1.5). Use the line most books post, with the median price there.
+    from collections import Counter, defaultdict
+    from statistics import median
+    acc = defaultdict(list)
     for r in csv.DictReader(gzip.open(fs[-1], 'rt')):
         key = (norm(r.get('away')), norm(r.get('home'))); gid = byname.get(key)
         if not gid and ix:
             fa, fh = find_team(ix, r.get('away', '')), find_team(ix, r.get('home', ''))
             if fa and fh and fa[0] == fh[0]: gid = fa[0]
         if not gid: continue
-        o = out.setdefault(gid, {})
         try:
             mk = r.get('market'); oc = norm(r.get('outcome'))
             if mk == 'spreads':
                 hn = hname.get(gid) or norm(r.get('home'))   # B281 (Dec 12): side from the game doc's home team, not the feed's (Army-Navy listed both ways)
                 side = 'home' if (oc == hn or (oc and hn and (oc.startswith(hn) or hn.startswith(oc)))) else 'away'
-                o['spread_' + side] = float(r['point']); o['spread_price_' + side] = int(float(r['price']))
+                acc[(gid, 'spread', side)].append((float(r['point']), int(float(r['price']))))
             elif mk == 'totals':
                 side = 'over' if oc.startswith('over') else 'under'
-                o['total'] = float(r['point']); o['total_price_' + side] = int(float(r['price']))
+                acc[(gid, 'total', side)].append((float(r['point']), int(float(r['price']))))
         except (KeyError, ValueError, TypeError): pass
+    def dec(p): return 1 + (p / 100 if p > 0 else 100 / -p)
+    def amer(d): return int(round((d - 1) * 100)) if d >= 2 else int(round(-100 / (d - 1)))
+    for (gid, mk, side), rows in acc.items():
+        pt = Counter(p for p, _ in rows).most_common(1)[0][0]
+        pr = amer(median(dec(q) for p, q in rows if p == pt))
+        o = out.setdefault(gid, {})
+        if mk == 'spread': o['spread_' + side] = pt; o['spread_price_' + side] = pr
+        else: o['total'] = pt; o['total_price_' + side] = pr
     return out
 
 
