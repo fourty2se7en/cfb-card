@@ -1,12 +1,12 @@
 {
  "collections": {
   "meta": 6,
-  "runs": 444,
+  "runs": 450,
   "sports/fbs/backtest": 681,
   "sports/fbs/experts": 753,
   "sports/fbs/games": 284,
   "sports/fbs/picks": 1018,
-  "sports/fbs/preview": 387,
+  "sports/fbs/preview": 389,
   "sports/nba/backtest": 328,
   "sports/nba/experts": 428,
   "sports/nba/games": 222,
@@ -34,6 +34,6 @@
  "packed_at": "2026-11-19 14:47 Phoenix",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-14 10:40 Phoenix",
+ "updated_at": "2026-12-14 10:43 Phoenix",
  "pending_hub_file": "season/ledger/updates/2026-12-14.json"
 }
