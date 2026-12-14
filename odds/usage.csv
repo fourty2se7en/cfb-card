@@ -6598,3 +6598,6 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-14T00:13:00Z,close,ncaam,event_odds,200,4,9545
 2026-12-14T00:13:00Z,close,nfl,odds,200,3,9542
 2026-12-14T00:13:00Z,close,nfl,event_odds,200,7,9535
+2026-12-14T00:43:00Z,close,nhl,odds,200,3,9532
+2026-12-14T00:43:00Z,close,ncaam,odds,200,3,9529
+2026-12-14T00:43:00Z,close,nfl,odds,200,3,9526
