@@ -74,7 +74,11 @@ python3 season/gap_build.py <dir> DATE          # gap/<sport>.json: ledger docs 
 python3 season/team_log.py <dir> <sport>        # each sport: tlog/<sport>.json (NFL pass and rush yards allowed)
 python3 season/qb_tab.py /tmp/hub <next NFL game date> <dir>   # qb/nfl.json for the QBs tab
 cp /home/claude/season/<sport>.html <dir>/sports/
+python3 season/tstats_build.py . <dir>           # tstats/<sport>.json: season stats with ranks (B311)
+python3 season/injury_build.py . <dir> /tmp/hub  # inj/<sport>.json: Injuries row (status, games missed, season averages) (A118)
+python3 season/rain_history.py . <dir>           # rain/nfl.json, rain/fbs.json: rain game history (A118)
 ```
+- Game summary (A118, Dec 14): table plus Full analysis is on (GSX true in index_live.html). Publish inj, rain and tstats files every run.
 
 ## 7. Publish Season Cards (publish_files, patch mode)
 - First list_files and note index.html sha256 (B275). Two calls: snap/ncaam.json alone (about 27 MB), then everything else.

@@ -2084,7 +2084,7 @@ function gsCut(s){return s.length>170?s.slice(0,s.lastIndexOf(' ',167))+'…':s;
 /* Dec 14 (Trina): Game summary as a table that reads on a phone, then the full write up: the game analysis and
    why each card pick was made (and what goes against it). The same write up shows in every pick card once opened.
    One builder for every sport. GSX turns it on (preview first, per the layout rule). */
-var GSX=false,GSX_HI=false;
+var GSX=true,GSX_HI=false; /* A118 approved by Trina Dec 14 4:23 PM */
 function gsxStrip(t){return String(t||'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();}
 function gsxSent(t){t=String(t||'').replace(/\.{2,}/g,'.').trim();if(!t)return '';return /[.!?]$/.test(t)?t:t+'.';}
 function gsxJoin(a,seen){seen=seen||{};var o=[];a.forEach(function(x){String(x||'').split(/(?<=[.!?])\s+(?=[A-Z0-9])/).forEach(function(z){z=z.trim();var k=z.toLowerCase().replace(/[^a-z0-9]/g,'');if(!z||k.length<4||seen[k])return;seen[k]=1;o.push(gsxSent(z));});});return o.join(' ');}
