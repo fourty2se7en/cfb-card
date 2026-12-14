@@ -1,0 +1,23 @@
+ESPN box scores 2026-27 totals, built Dec 14 about 9:43 AM Phoenix: share of each team's season points, rebounds, assists, 3PM produced by players listed Out (ESPN injuries). team|pts,reb,ast,3pm|players (games played)
+ATL|0.309,0.282,0.308,0.242|Jalen Johnson(21g),CJ McCollum(14g),Luguentz Dort(22g),Asa Newell(5g)
+BKN|0.135,0.103,0.134,0.114|Moritz Wagner(17g),Nolan Traore(14g),Grant Nelson(8g)
+BOS|0.340,0.306,0.340,0.306|Paul George(21g),Neemias Queta(24g),Payton Pritchard(25g)
+CHA|0.001,0.000,0.000,0.000|Kon Knueppel(1g)
+CHI|0.199,0.142,0.100,0.175|Caleb Wilson(10g),Norman Powell(14g),Leonard Miller(14g)
+DAL|0.008,0.008,0.008,0.010|Sergio de Larrea(4g)
+DET|0.295,0.302,0.277,0.203|Jalen Duren(2g),Cade Cunningham(15g),Paul Reed(21g),Javonte Green(22g),Taurean Prince(3g)
+GSW|0.000,0.000,0.000,0.000|
+HOU|0.000,0.000,0.000,0.000|
+LAL|0.267,0.141,0.284,0.291|Luka Doncic(21g)
+MEM|0.253,0.206,0.273,0.232|Cameron Boozer(16g),Ty Jerome(19g),GG Jackson(12g)
+MIA|0.000,0.000,0.000,0.000|
+MIL|0.052,0.104,0.072,0.068|Myles Turner(19g)
+MIN|0.171,0.105,0.202,0.247|LaMelo Ball(19g),Anthony Edwards(4g),Jaylen Clark(12g)
+NOP|0.060,0.079,0.048,0.088|Bennedict Mathurin(13g),Karlo Matkovic(20g)
+NYK|0.075,0.051,0.039,0.119|Jordan Clarkson(13g),Miles McBride(21g)
+ORL|0.248,0.166,0.317,0.086|Paolo Banchero(2g),Franz Wagner(23g)
+PHI|0.142,0.148,0.119,0.143|Jaylen Brown(16g),Dean Wade(15g)
+PHX|0.057,0.037,0.049,0.108|Luke Kennard(21g)
+TOR|0.092,0.146,0.057,0.036|Trayce Jackson-Davis(15g),Collin Murray-Boyles(20g)
+UTA|0.053,0.048,0.039,0.062|Jaren Jackson Jr.(4g),Josh Green(20g)
+WAS|0.011,0.028,0.008,0.007|Justin Champagnie(4g)
