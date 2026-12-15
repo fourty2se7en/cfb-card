@@ -436,3 +436,5 @@ run_utc,mode,season,week,group,games,priced,hours_to_first_kick
 2026-12-14T05:48+00:00,refresh,2026,15,FCS,4,4,-51.8
 2026-12-15T05:14+00:00,grade,2026,15,FBS,1,1,-57.2
 2026-12-15T05:14+00:00,grade,2026,15,FCS,4,4,-75.2
+2026-12-15T12:07+00:00,refresh,2026,15,FBS,1,1,-64.1
+2026-12-15T12:07+00:00,refresh,2026,15,FCS,4,4,-82.1
