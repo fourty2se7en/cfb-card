@@ -1,3 +1,29 @@
-ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 15 about 9:43 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 15 about 10:13 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+Aaron Gordon|a2.5:h3.2x19a2.1x17 p9.5:h14.7x19a17.8x17 r4.5:h5.8x19a5.8x17 t0.5:h1.4x19a2.1x17
+Cameron Johnson|a2.5:h2.6x29a2.3x25 p11.5:h12.6x29a11.8x25 r3.5:h3.5x29a4.2x25 t1.5:h2.3x29a1.8x25
+Christian Braun|a2.5:h2.7x23a2.7x21 p11.5:h13.3x23a10.5x21 r4.5:h5.0x23a4.6x21 t1.5:h1.1x23a0.8x21
+DeMar DeRozan|a2.5:h4.1x39a4.1x38 p10.5:h18.1x39a18.8x38 r1.5:h2.8x39a3.1x38
+Deni Avdija|a6.5:h6.9x33a6.4x36 p25.5:h25.2x33a22.6x36 r7.5:h6.9x33a6.5x36 t2.5:h1.7x33a2.0x36
+Devin Vassell|a3.5:h2.6x35a2.4x33 p12.5:h12.8x35a15.1x33 r3.5:h3.7x35a4.3x33 t2.5:h2.2x35a2.8x33
+Donovan Clingan|a2.5:h2.2x40a2.1x38 p12.5:h11.4x40a12.6x38 r11.5:h11.8x40a11.3x38 t0.5:h1.1x40a1.1x38
+Donovan Mitchell|a4.5:h5.0x40a6.1x33 p24.5:h26.8x40a27.0x33 r4.5:h4.3x40a4.4x33 t2.5:h3.2x40a3.1x33
+Dylan Harper|a4.5:h4.1x33a3.5x37 p18.5:h11.8x33a12.0x37 r4.5:h4.0x33a2.9x37 t1.5:h1.1x33a0.8x37
+Evan Mobley|a3.5:h3.8x33a3.4x32 p15.5:h18.5x33a17.8x32 r7.5:h8.9x33a9.1x32 t1.5:h0.9x33a1.0x32
+Ja Morant|a6.5:h8.5x13a7.1x7 p19.5:h20.5x13a17.6x7 r2.5:h3.4x13a3.0x7 t1.5:h0.8x13a1.3x7
+Jamal Murray|a5.5:h6.6x37a7.4x40 p25.5:h23.7x37a25.9x40 r4.5:h4.3x37a4.4x40 t2.5:h3.2x37a3.2x40
+James Harden|a6.5:h8.5x33a7.5x37 p17.5:h21.9x33a25.1x37 r4.5:h5.0x33a4.6x37 t2.5:h3.0x33a3.1x37
+Jarrett Allen|a1.5:h1.7x25a1.9x31 p11.5:h13.4x25a16.9x31 r7.5:h8.0x25a8.9x31
+Julian Champagnie|a1.5:h1.5x42a1.6x41 p10.5:h10.6x42a11.4x41 r4.5:h5.6x42a5.8x41 t2.5:h2.2x42a2.6x41
+Julian Strawther|a1.5:h0.9x33a1.2x24 p8.5:h6.4x33a8.4x24 r2.5:h1.8x33a2.2x24 t1.5:h0.9x33a1.2x24
+Meleek Thomas|p9.5:h0.0x0a0.0x0 t1.5:h0.0x0a0.0x0
+Nikola Jokic|a8.5:h11.2x33a9.9x33 p24.5:h27.6x33a26.9x33 r11.5:h12.6x33a12.8x33 t1.5:h1.5x33a1.9x33
+Peyton Watson|a1.5:h2.5x26a1.7x28 p10.5:h13.5x26a15.6x28 r4.5:h4.8x26a5.0x28 t1.5:h1.5x26a1.5x28
+Sam Merrill|a1.5:h2.8x23a2.1x29 p7.5:h12.3x23a13.1x29 r2.5:h2.5x23a2.6x29 t1.5:h3.0x23a3.1x29
+Scoot Henderson|a2.5:h4.4x14a3.1x17 p14.5:h16.2x14a12.3x17 r2.5:h2.7x14a2.6x17 t2.5:h2.3x14a1.5x17
+Sidy Cissoko|a1.5:h1.8x37a1.2x38 p8.5:h5.3x37a4.9x38 r3.5:h2.6x37a1.8x38 t1.5:h0.8x37a0.8x38
+Stephon Castle|a7.5:h7.6x34a7.3x35 p17.5:h16.8x34a16.5x35 r5.5:h5.4x34a5.3x35 t1.5:h1.2x34a1.2x35
+Tobias Harris|p8.5:h12.6x29a13.8x34 r3.5:h5.0x29a5.2x34 t0.5:h1.3x29a1.3x34
+Toumani Camara|a1.5:h2.4x41a2.4x42 p13.5:h13.9x41a12.8x42 r4.5:h4.9x41a5.4x42 t2.5:h2.8x41a2.5x42
+Victor Wembanyama|a3.5:h3.1x34a2.8x33 p31.5:h26.1x34a23.2x33 r13.5:h11.5x34a10.9x33 t2.5:h2.2x34a1.6x33
 B2B|S|275,31.51,0.9555,1157,31.74,0.9360
 B2B|O|334,23.68,0.7401,1285,22.77,0.7226
