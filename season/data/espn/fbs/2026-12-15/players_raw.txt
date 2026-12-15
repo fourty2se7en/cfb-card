@@ -1,0 +1,87 @@
+Buffalo|Jason Wright|pass|185/2,60/0,140/1,170/1,171/0,134/2,127/1,358/2,48/1,152/1,88/1,187/1
+Buffalo|Elijah Holmes|pass|189/3,61/0
+Buffalo|Chance Morrow|rec|48/3,170/2,31/0,58/1,90/0,17/0,27/0,39/0,199/2,14/1,17/1,36/0,64/0
+Buffalo|Jaylen Andrews|rec|28/0,11/0,12/0,26/0,28/0,24/0,18/0,41/0,-1/0,64/0,15/0,44/0
+Buffalo|Clint Walker|rec|41/0,5/0,7/0,29/0,28/0,45/2,40/1,30/0,60/0,23/1
+Buffalo|Dwayne Early Jr.|rec|18/0,10/0,30/0,77/0,33/0,24/0,80/0,5/0,11/0,3/0
+Buffalo|Patrick Clacks III|rec|15/0,7/0,-4/0,59/1,21/0,5/0,28/0,0/0,13/0,56/0
+Buffalo|Trevor Wilson|rec|14/0,32/0,6/0
+Buffalo|Terrance Shelton Jr.|rec|11/0,0/0,21/1
+Buffalo|Jasaiah Gathings|rec|14/0,4/0,3/0,10/0
+Buffalo|Messiah Burch|rush|74/0,16/0,10/0,146/0,106/1,137/1,172/0,184/3,56/0,209/2,200/2,130/1,20/1
+Buffalo|Terrance Shelton Jr.|rush|46/0,29/0,41/0,92/1,81/1,10/0,-5/0
+Buffalo|Jason Wright|rush|3/0,3/0,95/1,-11/0,20/1,13/0,35/0,4/2,1/0,2/1,15/0,27/0
+Buffalo|Nino Hill|rush|20/0,64/2,40/0,24/0,22/0,32/0
+Buffalo|James McNeil Jr.|rush|17/0,8/0,80/1,15/0
+Buffalo|Elijah Holmes|rush|17/0,6/0
+Kennesaw State|Rickie Collins|pass|171/1,260/1,189/0,129/0,293/1,260/1,124/0,206/3,55/0
+Kennesaw State|Landon Varnes|pass|43/0,111/0,254/1,181/1,219/2,311/3
+Kennesaw State|Dylan Gary|rec|52/1,27/0,5/0,135/1,43/0,59/2,92/0,26/0,75/1,166/2
+Kennesaw State|Brayden Munroe|rec|18/0,54/0,34/0,34/0,159/0,53/0,45/0,43/0,20/0,36/1,28/0
+Kennesaw State|Javon Rogers|rec|55/0,74/0,20/0,45/0,35/1,79/0,42/0,47/0,4/0,11/0
+Kennesaw State|Davis Bryson|rec|17/0,16/0,15/0,2/0,31/0,46/1,69/0,56/0,28/0,28/1
+Kennesaw State|Boogie Woods III|rec|15/0,2/0,-4/0,20/0,20/0,36/0,21/0,1/0,12/0,38/1,18/0
+Kennesaw State|Navelle Dean|rec|13/0,38/0,9/0,-4/0,2/0,6/0,11/0,23/0,14/0,59/0
+Kennesaw State|Zion Booker|rec|31/0,52/0,78/0
+Kennesaw State|Reed Jesiolowski|rec|0/0,15/0,19/0,3/0,8/0,77/1,11/0,8/0,5/0
+Kennesaw State|Latrelle Murrell|rec|14/0,0/0,6/0,15/0,40/0,14/0
+Kennesaw State|Jamari Harrold|rec|15/1,25/0,23/0,1/0
+Kennesaw State|Keon Davis|rec|12/0,11/0,1/0,16/0
+Kennesaw State|Gerard Bullock Jr.|rec|5/0,12/0,7/0
+Kennesaw State|Triston Morgan|rec|8/0,3/0,9/0
+Kennesaw State|Boogie Woods III|rush|49/1,6/0,13/0,101/2,37/0,47/1,38/0,67/2,90/2,101/0,100/2,99/1
+Kennesaw State|Rickie Collins|rush|51/2,46/1,36/0,52/0,61/1,25/1,24/0,29/0,-3/1
+Kennesaw State|Latrelle Murrell|rush|88/2,12/0,31/0,23/0,13/1,1/0,1/0,22/0,14/0,63/1,19/0
+Kennesaw State|Triston Morgan|rush|76/1,1/0,20/0,7/0,0/0,3/0
+Kennesaw State|Davis Bryson|rush|7/0,12/0,1/0,30/0,-1/0,7/0
+Kennesaw State|Skyler Williams|rush|11/0,-1/0,10/0,3/0,6/0
+Kennesaw State|Devin Ingram|rush|24/0,2/0
+North Texas|Tayven Jackson|pass|192/0,233/2,492/3,270/1,332/4,349/5,305/3,404/4,303/1,125/0
+North Texas|James Tyre|pass|63/0,122/1,149/2
+North Texas|Chris Jimerson Jr.|pass|0/0,55/1,70/1,124/0
+North Texas|Chaston Ditta|pass|23/0,28/0,75/1,33/0
+North Texas|Justin Stevenson|rec|47/0,43/0,122/0,69/1,50/2,122/2,209/2,119/1,117/0,39/0,93/0,75/0
+North Texas|Max Reese|rec|9/0,16/1,15/0,70/0,101/1,39/1,85/0,72/0,50/1,73/0,23/1
+North Texas|Baron Tipton|rec|13/0,58/0,17/1,9/0,93/1,10/0,8/1,52/0,63/0,38/0,36/1
+North Texas|Jahiem White|rec|36/0,34/1,56/1,17/0,12/0,37/0,58/0,27/0,31/0,3/0,44/0
+North Texas|Corri Milliner|rec|66/0,65/0,80/1,65/0,49/0
+North Texas|Kyle Koch|rec|58/1,37/0,48/1,55/1,28/1,78/2,4/0
+North Texas|Josiah Martin|rec|26/0,24/0,73/0,38/0,21/0,4/0,13/0
+North Texas|Dalton Carnes|rec|6/0,66/0,31/1,19/0,32/0,18/0,15/0
+North Texas|Brec Long|rec|14/0,25/0,21/0,27/0,0/0,21/0
+North Texas|TJ Chukwurah|rec|14/0,41/0,9/0,28/1,9/0
+North Texas|Grayson O'Bara|rec|52/0,36/0
+North Texas|Jahiem White|rush|61/1,124/1,45/1,133/4,219/1,105/1,174/2,186/2,139/3,32/0,148/0,53/0,34/0
+North Texas|Brendon Haygood|rush|28/0,36/1,50/1,35/0,15/0,7/0,45/1,26/0,103/2,106/1,46/2
+North Texas|James Tyre|rush|31/0,78/1,109/0
+North Texas|Chris Jimerson Jr.|rush|11/0,4/0,41/0,1/0,34/0,33/1,20/1
+North Texas|Tayven Jackson|rush|22/0,15/1,18/0,0/1,8/0,-8/0,41/0,2/2,10/0
+North Texas|Josiah Martin|rush|15/0,6/0,8/0,-5/0,5/0,13/0,4/0
+North Texas|Nick Osho|rush|14/0,1/0,26/0
+North Texas|Keenan Jackson Jr.|rush|25/0,11/0,2/0
+North Texas|Adarion Nettles|rush|24/0,-1/0
+Tulsa|Baylor Hayes|pass|227/1,126/0,211/3,268/1,249/3,262/2,338/4,309/2,285/4,217/2
+Tulsa|Dexter Williams II|pass|0/0,164/3,176/0,0/0
+Tulsa|Oran Singleton Jr.|rec|99/1,26/0,38/1,39/0,104/0,81/1,87/1,61/0,177/3,63/0,116/3,60/0
+Tulsa|Javon Ross|rec|30/0,33/0,23/0,18/0,18/1,90/0,31/1,84/1,32/0,163/0,74/0,68/0
+Tulsa|Jimmy Calloway|rec|71/0,14/0,38/0,4/0,88/1,55/1,25/2,70/0,84/1
+Tulsa|David Wells Jr.|rec|9/0,24/0,28/2,74/1,52/0,7/0,13/0,10/0
+Tulsa|Damari Alston|rec|39/0,16/0,22/0,5/0,26/0,24/0,28/0,7/1,1/0
+Tulsa|Donnell Gee Jr.|rec|12/0,38/1,49/0,12/0
+Tulsa|Chris Gacayan II|rec|23/0,32/0,8/0,30/0
+Tulsa|Luke Tevis|rec|16/0,22/0,-1/0
+Tulsa|Trequan Jones|rec|1/0,1/0,8/0,18/0,8/0,-2/0
+Tulsa|Jewlyen Roberts|rec|6/0,17/0
+Tulsa|Jackson Shockley|rec|22/1
+Tulsa|Damari Alston|rush|73/2,45/0,68/1,27/1,79/1,22/0,56/1,59/0,52/1,92/1,73/0,43/1
+Tulsa|Trequan Jones|rush|35/0,125/2,14/0,22/0,25/0,24/0,77/1,66/1,44/0,88/2,109/1,6/0
+Tulsa|Seth Davis|rush|90/1,45/1,3/0
+Tulsa|Baylor Hayes|rush|28/0,14/0,14/2,14/0,3/0,-3/0,16/0,20/0,2/1,-5/0
+Tulsa|DJ McKinney|rush|7/0,7/0,56/0,2/0,1/0,5/0,2/0
+Tulsa|Javon Ross|rush|36/0,8/1,20/1,-3/0,4/0
+Tulsa|Tristan Lawyer|rush|56/1
+Tulsa|Oran Singleton Jr.|rush|-9/0,9/0,7/0,22/0,-1/0,-2/0,11/0,12/0
+Tulsa|Jimmy Calloway|rush|2/0,12/0,1/0,20/0,6/0,11/0,-3/0,-9/0
+Tulsa|Dexter Williams II|rush|-3/0,9/0,8/0,1/0,-2/0,16/0,4/0
+Tulsa|Sevion Morrison|rush|14/0,1/1,14/1
+Tulsa|Max Tulen|rush|23/0
