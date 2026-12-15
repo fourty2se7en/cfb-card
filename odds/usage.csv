@@ -6755,3 +6755,10 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-15T01:43:22Z,close,nba,odds,200,3,8855
 2026-12-15T01:43:22Z,close,nhl,odds,200,3,8852
 2026-12-15T01:43:22Z,close,ncaam,odds,200,3,8849
+2026-12-15T02:13:00Z,close,nba,odds,200,3,8846
+2026-12-15T02:13:00Z,close,nba,event_odds,200,7,8839
+2026-12-15T02:13:00Z,close,nhl,odds,200,3,8836
+2026-12-15T02:13:00Z,close,nhl,event_odds,200,6,8830
+2026-12-15T02:13:00Z,close,ncaam,odds,200,3,8827
+2026-12-15T02:13:00Z,close,ncaam,event_odds,200,4,8823
+2026-12-15T02:13:00Z,close,ncaam,event_odds,200,4,8819
