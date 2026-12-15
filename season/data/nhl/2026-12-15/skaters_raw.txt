@@ -1,0 +1,45 @@
+BOS: Pastrnak 27g 11-22-33 89sh s2:21 s3:20 s4:15 p18 g9 a16 pp12 | Geekie 32g 11-20-31 61sh s2:18 s3:12 s4:3 p19 g10 a15 pp13 | Peterka 32g 9-16-25 69sh s2:21 s3:9 s4:6 p17 g9 a10 pp6 | Zacha 31g 7-16-23 52sh s2:13 s3:9 s4:2 p17 g6 a13 pp11
+BUF: Thompson 33g 19-16-35 112sh s2:25 s3:20 s4:14 p22 g15 a14 pp9 | Benson 31g 9-24-33 78sh s2:23 s3:14 s4:7 p21 g8 a18 pp5 | Quinn 33g 17-14-31 100sh s2:27 s3:20 s4:13 p20 g14 a10 pp10 | Dahlin 30g 8-17-25 76sh s2:24 s3:15 s4:7 p19 g8 a15 pp10
+CAR: Aho 32g 17-27-44 87sh s2:23 s3:16 s4:10 p25 g15 a19 pp15 | Blake 32g 12-20-32 83sh s2:22 s3:14 s4:9 p27 g12 a17 pp12 | Svechnikov 30g 15-12-27 85sh s2:21 s3:14 s4:10 p18 g10 a11 pp11 | Gostisbehere 32g 4-22-26 55sh s2:18 s3:9 s4:2 p17 g4 a15 pp14 | Stankoven 31g 12-14-26 93sh s2:21 s3:20 s4:12 p17 g9 a11 pp3
+CBJ: Werenski 31g 8-20-28 99sh s2:23 s3:19 s4:12 p20 g8 a16 pp7 | Johnson 31g 10-17-27 67sh s2:21 s3:10 s4:5 p21 g9 a16 pp5 | Coyle 31g 9-13-22 67sh s2:21 s3:8 s4:4 p15 g7 a10 pp7 | Knies 31g 9-11-20 58sh s2:17 s3:9 s4:4 p14 g8 a10 pp7 | Fantilli 31g 9-6-15 86sh s2:25 s3:14 s4:9 p11 g8 a6 pp5
+CGY: Farabee 34g 11-16-27 92sh s2:26 s3:18 s4:9 p19 g11 a14 pp11 | Coronato 34g 8-13-21 82sh s2:24 s3:15 s4:6 p15 g8 a8 pp8 | Gridin 34g 6-11-17 67sh s2:19 s3:9 s4:6 p12 g5 a10 pp6 | Strome 34g 5-11-16 61sh s2:18 s3:9 s4:4 p13 g5 a9 pp3 | Backlund 32g 4-8-12 84sh s2:23 s3:15 s4:9 p10 g4 a7 pp0
+DAL: Rantanen 31g 16-25-41 67sh s2:19 s3:12 s4:4 p24 g12 a16 pp13 | Robertson 31g 17-23-40 103sh s2:27 s3:23 s4:13 p21 g12 a17 pp11 | Johnston 29g 13-21-34 89sh s2:25 s3:17 s4:10 p21 g10 a15 pp10 | Hintz 31g 10-17-27 54sh s2:17 s3:7 s4:3 p17 g9 a12 pp6
+DET: Raymond 32g 12-18-30 83sh s2:26 s3:14 s4:7 p18 g11 a13 pp11 | Arvidsson 32g 9-13-22 85sh s2:22 s3:17 s4:11 p14 g7 a11 pp9 | DeBrincat 32g 11-11-22 116sh s2:29 s3:22 s4:15 p15 g9 a10 pp7 | Seider 32g 1-19-20 69sh s2:21 s3:11 s4:5 p15 g1 a14 pp6
+FLA: M.Tkachuk 33g 8-32-40 76sh s2:23 s3:14 s4:6 p25 g7 a19 pp19 | Jones 34g 6-27-33 75sh s2:21 s3:16 s4:6 p23 g6 a18 pp16 | B.Tkachuk 34g 16-16-32 111sh s2:27 s3:22 s4:14 p18 g8 a13 pp16 | Reinhart 34g 14-17-31 96sh s2:27 s3:17 s4:9 p19 g12 a12 pp11 | Bennett 34g 14-9-23 81sh s2:22 s3:15 s4:9 p16 g9 a9 pp2
+LAK: Panarin 26g 13-20-33 77sh s2:21 s3:17 s4:8 p19 g11 a15 pp14 | Laferriere 30g 11-17-28 100sh s2:27 s3:17 s4:11 p16 g10 a11 pp10 | Kempe 29g 9-15-24 85sh s2:22 s3:17 s4:10 p17 g6 a14 pp11 | Clarke 30g 3-14-17 52sh s2:13 s3:8 s4:3 p15 g3 a13 pp6
+MIN: Kaprizov 34g 21-31-52 90sh s2:24 s3:20 s4:10 p27 g17 a19 pp15 | Boldy 35g 16-22-38 126sh s2:30 s3:25 s4:15 p22 g11 a18 pp9 | Hughes 29g 8-29-37 73sh s2:21 s3:15 s4:8 p25 g8 a24 pp13 | Eriksson Ek 35g 13-17-30 110sh s2:32 s3:22 s4:11 p20 g11 a13 pp9
+NJD: J.Hughes 33g 16-32-48 122sh s2:31 s3:23 s4:15 p26 g13 a22 pp14 | Hischier 33g 17-16-33 72sh s2:22 s3:12 s4:6 p21 g12 a13 pp13 | Gritsyuk 33g 13-17-30 80sh s2:20 s3:12 s4:10 p21 g11 a14 pp6 | L.Hughes 33g 13-13-26 77sh s2:23 s3:13 s4:7 p15 g10 a10 pp5 | Meier 33g 14-10-24 116sh s2:28 s3:22 s4:14 p17 g12 a9 pp5 | Hamilton 33g 2-14-16 86sh s2:24 s3:14 s4:7 p14 g2 a12 pp3
+NSH: Stamkos 33g 18-20-38 79sh s2:24 s3:14 s4:6 p26 g15 a15 pp16 | Forsberg 33g 12-25-37 92sh s2:26 s3:18 s4:6 p24 g10 a18 pp14 | Josi 33g 8-27-35 94sh s2:27 s3:15 s4:8 p22 g6 a18 pp16 | O'Reilly 33g 11-22-33 57sh s2:15 s3:9 s4:7 p21 g8 a16 pp13
+NYI: Horvat 32g 11-16-27 96sh s2:29 s3:19 s4:9 p21 g10 a14 pp8 | Schaefer 32g 9-17-26 110sh s2:26 s3:18 s4:13 p17 g6 a12 pp7 | Holmstrom 32g 11-11-22 53sh s2:16 s3:8 s4:2 p15 g8 a10 pp3 | Schenn 32g 7-13-20 48sh s2:15 s3:7 s4:1 p15 g7 a11 pp4
+NYR: Fox 32g 3-30-33 49sh s2:16 s3:7 s4:3 p22 g3 a21 pp14 | Miller 33g 9-22-31 66sh s2:20 s3:9 s4:4 p20 g8 a15 pp10 | Lafrenière 33g 11-19-30 72sh s2:21 s3:13 s4:6 p16 g8 a12 pp10 | Zibanejad 32g 10-18-28 60sh s2:18 s3:10 s4:3 p20 g8 a15 pp11 | Cuylle 33g 13-7-20 75sh s2:21 s3:14 s4:8 p12 g8 a7 pp3
+PIT: Malkin 29g 11-18-29 64sh s2:18 s3:11 s4:4 p18 g11 a12 pp8 | Karlsson 33g 3-24-27 70sh s2:21 s3:10 s4:6 p21 g3 a20 pp11 | Crosby 33g 10-12-22 68sh s2:20 s3:11 s4:5 p17 g7 a11 pp5 | Novak 33g 11-10-21 58sh s2:17 s3:10 s4:3 p14 g9 a9 pp6 | Rakell 32g 10-7-17 78sh s2:24 s3:14 s4:7 p13 g9 a7 pp6
+SEA: Montour 30g 8-17-25 56sh s2:19 s3:10 s4:2 p17 g7 a14 pp3 | Eberle 31g 10-11-21 58sh s2:15 s3:9 s4:4 p20 g10 a11 pp10 | Beniers 31g 9-11-20 58sh s2:15 s3:7 s4:4 p16 g9 a9 pp4 | Kakko 31g 6-13-19 36sh s2:11 s3:3 s4:0 p15 g5 a11 pp4 | McMann 27g 4-6-10 66sh s2:17 s3:13 s4:6 p9 g4 a5 pp4 | Dunn 31g 7-11-18 62sh s2:18 s3:9 s4:6 p15 g7 a9 pp7
+STL: Thomas 33g 6-30-36 43sh s2:15 s3:4 s4:1 p20 g6 a19 pp7 | Snuggerud 31g 20-10-30 70sh s2:21 s3:13 s4:4 p18 g16 a9 pp8 | Holloway 34g 11-14-25 79sh s2:22 s3:13 s4:6 p18 g8 a12 pp4 | Broberg 34g 8-16-24 64sh s2:15 s3:9 s4:5 p18 g8 a14 pp9 | McTavish 34g 10-7-17 74sh s2:19 s3:14 s4:9 p14 g9 a7 pp3
+TBL: Guentzel 32g 16-20-36 83sh s2:21 s3:14 s4:7 p22 g11 a16 pp11 | Kucherov 26g 10-23-33 76sh s2:18 s3:13 s4:6 p18 g7 a14 pp11 | Carlson 32g 8-17-25 77sh s2:18 s3:13 s4:9 p14 g7 a10 pp8 | Hagel 22g 13-12-25 84sh s2:18 s3:17 s4:10 p14 g8 a10 pp4
+TOR: Matthews 34g 16-22-38 108sh s2:28 s3:21 s4:15 p23 g15 a15 pp14 | Nylander 34g 12-14-26 81sh s2:23 s3:15 s4:8 p15 g9 a10 pp9 | Roslovic 31g 11-14-25 76sh s2:21 s3:14 s4:9 p18 g10 a13 pp2 | Raddysh 34g 2-21-23 87sh s2:26 s3:14 s4:7 p19 g2 a19 pp12
+UTA: Keller 34g 8-29-37 82sh s2:24 s3:15 s4:10 p24 g6 a22 pp21 | Cooley 31g 17-20-37 56sh s2:16 s3:11 s4:4 p23 g11 a18 pp16 | Sergachev 28g 7-19-26 69sh s2:22 s3:12 s4:7 p18 g7 a15 pp13 | Schmaltz 22g 10-13-23 55sh s2:16 s3:12 s4:4 p14 g9 a8 pp14 | Guenther 29g 10-13-23 73sh s2:21 s3:13 s4:9 p17 g9 a12 pp11 | Lee 35g 6-13-19 69sh s2:17 s3:13 s4:7 p16 g5 a13 pp1
+WPG: Connor 35g 25-19-44 142sh s2:35 s3:24 s4:19 p23 g19 a15 pp10 | Scheifele 35g 13-28-41 75sh s2:25 s3:13 s4:3 p24 g12 a19 pp12 | Perfetti 35g 11-16-27 86sh s2:24 s3:16 s4:11 p19 g10 a12 pp12 | Vilardi 35g 7-18-25 66sh s2:23 s3:8 s4:2 p17 g5 a15 pp9
+WSH: Hutson 30g 13-18-31 72sh s2:23 s3:16 s4:4 p20 g10 a13 pp13 | Leonard 30g 12-16-28 85sh s2:29 s3:16 s4:7 p21 g12 a14 pp12 | Tuch 30g 16-9-25 75sh s2:23 s3:13 s4:6 p16 g12 a7 pp4 | Strome 30g 7-18-25 59sh s2:16 s3:9 s4:5 p16 g5 a14 pp7 | Chychrun 24g 3-13-16 72sh s2:20 s3:12 s4:9 p12 g3 a12 pp6
+GOALIES (season: GS W-L-OT GAA SV%)
+BOS Swayman 23 12-10-1 3.07 .890; DiPietro 9 6-3-0 2.30 .920
+BUF Luukkonen 18 10-6-3 3.15 .885; Ellis 11 5-4-1 3.23 .875; Lyon 4 0-3-1 3.10 .897
+CAR Kochetkov 19 16-2-1 1.74 .914; Bussi 13 9-2-2 2.43 .905
+CBJ Talbot 16 9-6-1 2.63 .904; Greaves 15 5-10-0 3.07 .896
+CGY Wolf 17 7-8-2 3.43 .879; Cooley 16 7-9-0 3.24 .898; Sergeev 1 0-1-0 5.00 .853
+DAL Oettinger 24 18-5-1 2.09 .910; DeSmith 7 2-4-1 3.05 .875
+DET Gibson 17 5-10-1 3.40 .861; Tarasov 14 4-7-3 2.74 .894; Postava 1 1-0-1 2.33 .897
+FLA Markstrom 20 14-4-1 2.47 .904; Schmid 13 6-5-3 2.92 .885; Black 1 0-1-0 3.15 .857
+LAK Kuemper 19 11-7-1 3.14 .890; Forsberg 11 2-8-1 2.62 .904
+MIN Wallstedt 28 19-5-5 2.29 .911; Gustavsson 4 2-1-0 3.03 .865; Pickard 3 1-1-1 3.60 .855
+NJD Hellebuyck 17 15-1-0 2.27 .911; Allen 12 8-5-0 3.34 .876; Daws 4 2-2-0 2.78 .872
+NSH Saros 24 12-7-5 2.49 .913; Annunen 8 5-2-1 3.85 .871; Murray 1 0-0-1 1.85 .900
+NYI Sorokin 22 12-7-3 2.43 .917; Varlamov 10 2-4-4 2.87 .895
+NYR Garand 18 9-10-1 2.66 .903; Korpisalo 9 5-3-1 3.44 .892; Shesterkin 5 3-1-0 1.79 .927; Reimer 1 0-0-0 9.00 .625
+PIT Silovs 19 7-11-1 3.19 .879; Murashov 14 6-7-1 3.06 .893
+SEA Daccord 15 6-8-1 3.89 .874; Grubauer 13 6-5-2 3.01 .895; Kokko 3 2-0-1 3.75 .887
+STL Hofer 24 13-9-2 2.47 .916; Binnington 10 4-5-1 4.85 .848
+TBL Vasilevskiy 24 13-8-3 2.41 .899; Hildeby 8 5-2-1 3.23 .867
+TOR Bobrovsky 18 3-12-3 3.51 .881; Stolarz 16 9-5-2 2.68 .907
+UTA Vejmelka 23 13-8-2 2.94 .883; Cossa 12 6-5-1 3.51 .868
+WPG Skinner 22 9-7-5 3.24 .886; Daws 9 6-4-0 2.51 .916; Stevenson 4 1-3-0 3.61 .870
+WSH Thompson 23 13-8-0 2.94 .888; Lindgren 6 3-5-0 3.84 .849; Stevenson 1 1-0-0 1.00 .938
