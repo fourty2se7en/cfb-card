@@ -5,17 +5,17 @@
   "sports/fbs/backtest": 684,
   "sports/fbs/experts": 771,
   "sports/fbs/games": 284,
-  "sports/fbs/picks": 1037,
+  "sports/fbs/picks": 1042,
   "sports/fbs/preview": 389,
   "sports/nba/backtest": 341,
   "sports/nba/experts": 479,
   "sports/nba/games": 237,
-  "sports/nba/picks": 4099,
+  "sports/nba/picks": 4283,
   "sports/nba/preview": 51,
   "sports/ncaam/backtest": 4569,
   "sports/ncaam/experts": 1023,
   "sports/ncaam/games": 1524,
-  "sports/ncaam/picks": 6678,
+  "sports/ncaam/picks": 6682,
   "sports/ncaam/preview": 258,
   "sports/nfl/backtest": 1831,
   "sports/nfl/experts": 516,
@@ -27,7 +27,7 @@
   "sports/nhl/experts": 268,
   "sports/nhl/games": 266,
   "sports/nhl/inputs": 206,
-  "sports/nhl/picks": 2512,
+  "sports/nhl/picks": 2529,
   "sports/nhl/preview": 29,
   "standings": 6
  },
@@ -35,5 +35,5 @@
  "pending_hub_file": "season/ledger/updates/2026-12-16.json",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-16 10:24 Phoenix"
+ "updated_at": "2026-12-16 10:40 Phoenix"
 }

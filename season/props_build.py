@@ -361,6 +361,9 @@ def fbs():
         except KeyError as e: out['skipped']['fbs'].append(f'{player} {slab}: team not in repo team stats ({e})'); continue
         nA, nH = tA['location'], tH['location']
         gid = f"{DATE}_{key_name(nA.replace('(OH)', 'OH'))}-{key_name(nH)}"
+        # Dec 16: neutral site bowls list teams the other way in The Odds API; use the hub game doc id when only the reversed one exists
+        rgid = f"{DATE}_{key_name(nH.replace('(OH)', 'OH'))}-{key_name(nA)}"
+        if not os.path.exists(f'{HUB}/sports/fbs/games/{gid}.json') and os.path.exists(f'{HUB}/sports/fbs/games/{rgid}.json'): gid = rgid
         team = nA if (nA, norm(player), kind) in logs else nH if (nH, norm(player), kind) in logs else None
         if not team: out['skipped']['fbs'].append(f'{player} {slab}: no repo game log'); continue
         if kind in ('pass', 'rec') and team in HOLD_QB:
@@ -371,7 +374,7 @@ def fbs():
         m = oT['matchup'].get(slab)
         lgv = [t['matchup'][slab]['allowed_per_game'] for t in teams.values() if t.get('ranked') and slab in t.get('matchup', {})]
         mf = max(0.88, min(1.12, 1 + 0.5*(m['allowed_per_game']/st.mean(lgv)-1))) if m and lgv else 1.0
-        w = WXF.get((tA['abbr'], tH['abbr']))
+        w = WXF.get((tA['abbr'], tH['abbr'])) or WXF.get((tH['abbr'], tA['abbr']))
         if not w or w.get('error'):
             out['held']['fbs'].append(f'{player} {slab} {q["line"]:g}: no weather read for {nA} @ {nH} ({(w or {}).get("error", "no weather file")})'); continue
         wm, wsd, wwords = wx_factor(w, kind)
