@@ -40,7 +40,7 @@ def check(sport, g, picks_by_game, props_by_game):
     if empty(g.get('splits')):
         out.append('Model and lines: no betting splits')
     R = g.get('reasons') or {}
-    if empty(R) or all(empty(R.get(k)) for k in ('side', 'side_against', 'total', 'total_against')):
+    if empty(R) or not any(isinstance(v, list) and v for k, v in R.items() if not k.endswith(('_against', '_lean', '_note', '_team')) and k != 'basis'):   # Dec 15: football keys side_away, side_home, total_over, total_under count too (page sigKeys)
         out.append('Signals: no signals')
     P = g.get('picks') or {}
     if empty(P):
