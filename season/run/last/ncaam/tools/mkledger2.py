@@ -1,5 +1,5 @@
 import json,glob,os
-B='/home/claude/season/ncaam/dec08'; L=B+'/ledger'; V=B+'/vhub'; VER=[]
+B='/home/claude/season/ncaam/dec15'; L=B+'/ledger'; V=B+'/vhub'; VER=[]
 def put(col,i,d,ver):
     p=f"{L}/{col.replace('/','__')}"; os.makedirs(p,exist_ok=True)
     json.dump(d,open(f'{p}/{i}.json','w'),ensure_ascii=False); VER.append(dict(collection=col,doc_id=i,version=ver))

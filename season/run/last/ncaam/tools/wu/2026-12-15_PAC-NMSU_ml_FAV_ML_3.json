@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-15",
+ "game": "PAC @ NMSU",
+ "away": "PAC",
+ "home": "NMSU",
+ "time": "7:00 PM",
+ "conflicting": false,
+ "projected": null,
+ "result": "pending",
+ "final": "",
+ "line_source": "Odds API median of books",
+ "conference": "WCC vs Conference USA",
+ "market": "Moneyline",
+ "pick": "NMSU ML",
+ "price": -155,
+ "line": -3.0,
+ "side": "home",
+ "tier": "Strong",
+ "tier_basis": "signal lead 4 (for 4, against 0)",
+ "rule": "FAV_ML_3",
+ "rule_key": "FAV_ML_3",
+ "shadow": true,
+ "reasons": [
+  {
+   "label": "Line moved toward it at both books (2)",
+   "detail": "line moved toward it at both books (2)",
+   "points": 2,
+   "source": "Card signals",
+   "market": "Spread"
+  },
+  {
+   "label": "Rest edge 6 vs 3 days",
+   "detail": "rest edge 6 vs 3 days",
+   "points": 1,
+   "source": "Card signals",
+   "market": "Game context"
+  },
+  {
+   "label": "Home court",
+   "detail": "home court",
+   "points": 1,
+   "source": "Card signals",
+   "market": "Game context"
+  },
+  {
+   "label": "Sharp Action",
+   "detail": "Action Network sharp report: Sharp Action on NMSU (spread)",
+   "points": null,
+   "market": "Spread",
+   "source": "Action Network"
+  }
+ ],
+ "against": [
+  {
+   "label": "Efficiency model vs spread",
+   "detail": "model PAC -0.3 vs NMSU -3 (-3.3 for NMSU)",
+   "points": null,
+   "source": "Card model",
+   "market": "Spread"
+  },
+  {
+   "label": "Public side",
+   "detail": "NMSU 62% of tickets, 38% of money",
+   "points": null,
+   "source": "Action Network",
+   "market": "Spread"
+  },
+  {
+   "label": "Injuries unknown",
+   "detail": "College injury reporting is thin; no confirmed absences pulled (LOW)",
+   "points": null,
+   "source": "ESPN",
+   "market": "Game context"
+  },
+  {
+   "label": "Top Experts",
+   "detail": "Action Network sharp report: Top Experts on PAC (moneyline)",
+   "points": null,
+   "market": "Moneyline",
+   "source": "Action Network"
+  },
+  {
+   "label": "Public side",
+   "detail": "NMSU has 79% of moneyline tickets and 76% of the money",
+   "points": null,
+   "market": "Moneyline",
+   "source": "Action Network"
+  }
+ ],
+ "rule_record": {
+  "rule": "FAV_ML_3",
+  "every_game": "6-11 -6.78u",
+  "last_3_weeks": "6-11 -6.78u (season began Nov 2)",
+  "tier": "Strong tier: 5-4 -0.52u (season record at the close, Dec 15 nightly rebuild)"
+ },
+ "model": {
+  "projection": "PAC by 0.3",
+  "needed_pct": 60.8,
+  "edge": -3.3,
+  "edge_note": "model margin vs the spread for the pick side"
+ },
+ "experts": [],
+ "conflict": "This rule's Strong tier is off (no green status record for 2 pick days yet)",
+ "rule_label": "FG Favorite ML Lead 3+",
+ "summary": {
+  "for": "The spread opened NMSU -1 and is now NMSU -3, a move toward New Mexico State Aggies. Our model projects Pacific Tigers 68, New Mexico State Aggies 68, Pacific Tigers by 0.3, against a market of New Mexico State Aggies -3 (-155 on the moneyline). New Mexico State Aggies is 2-8, scoring 67.2 and allowing 75.8 a game against Division I teams with a line, 6-3 against the spread.",
+  "against": "Pacific Tigers is 8-4, scoring 69.3 and allowing 64.9 a game against Division I teams with a line, 5-5 against the spread. New Mexico State Aggies has 62% of spread tickets and 38% of the money at Action Network."
+ },
+ "run": "2026-12-15"
+}

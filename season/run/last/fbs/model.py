@@ -65,15 +65,15 @@ LIVE = json.load(open(D / 'live_numbers.json'))
 def parse_side(s):
     m = re.match(r'(.+?) ([+-]\d+(?:\.\d+)?)$', (s or '').strip())
     return (m.group(1), float(m.group(2))) if m else (None, None)
-def our_home_margin(a, h):
+def our_home_margin(a, h, neutral=False):
     L = LIVE.get(f'{a}@{h}')
     if L and L.get('our_spread'):
         t, v = parse_side(L['our_spread'])
         if t == h: return -v, 'card'
         if t == a: return v, 'card'
     if a in PR.index and h in PR.index:
-        neu = False
-        return PR.rating[h] - PR.rating[a] + META['hfa'], 'ratings'
+        # B318 (Dec 15): no home field edge at a neutral site (was always + META['hfa'], 4.2 pts to the listed home team)
+        return PR.rating[h] - PR.rating[a] + (0.0 if neutral else META['hfa']), 'ratings'
     return None, None
 def our_total(a, h):
     L = LIVE.get(f'{a}@{h}')
@@ -289,7 +289,7 @@ for r in SL.itertuples():
     elif g.get('book') and g.get('ml_book') is None and ODDS_BK.get((a, h)):
         g['ml_a'], g['ml_h'], g['ml_book'] = ODDS_BK[(a, h)][0], ODDS_BK[(a, h)][1], 'The Odds API'   # then The Odds API median
     g['line_source'] = 'The Odds API median of books' if g.get('book') == 'The Odds API median of books' else ('consensus' if g.get('book') else None)
-    hm, src = our_home_margin(a, h); g['our_margin'] = hm; g['our_src'] = src; g['our_total'] = our_total(a, h)
+    hm, src = our_home_margin(a, h, bool(g.get('neutral'))); g['our_margin'] = hm; g['our_src'] = src; g['our_total'] = our_total(a, h)
     for t, k in ((a, 'a'), (h, 'h')):
         g['rating_' + k] = round(float(PR.rating[t]), 1) if t in PR.index else None
         g['rank_' + k] = int(PR['rank'][t]) if t in PR.index and PR['rank'][t] == PR['rank'][t] else None

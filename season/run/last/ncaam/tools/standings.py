@@ -1,5 +1,5 @@
 import json,gzip
-D='/home/claude/cfb-card/season/data/espn/ncaam/2026-12-11/'
+D='/home/claude/cfb-card/season/data/espn/ncaam/2026-12-15/'
 s=json.load(gzip.open(D+'standings.json.gz')); r=json.load(gzip.open(D+'rankings.json.gz'))
 ap=r['rankings'][0]; G=[]
 rows=[]
@@ -18,6 +18,6 @@ for c in s.get('children',[]):
         t=e['team']
         rows.append(dict(team=t.get('displayName'),code=t.get('abbreviation'),values={'Overall':st.get('overall'),'Conf':conf[0] if conf else None,'Streak':st.get('streak'),'PPG':st.get('avgPointsFor'),'Opp PPG':st.get('avgPointsAgainst')},mark=None))
     G.append(dict(name=c.get('name'),kind='conference',columns=['Overall','Conf','Streak','PPG','Opp PPG'],rows=rows))
-doc=dict(sport='ncaam',updated='2026-12-11',title_label=None,groups=G,source='ESPN standings and AP poll (repo pull Dec 11)')
-json.dump(doc,open('/home/claude/season/ncaam/dec11/vhub/standings/ncaam.json','w'),ensure_ascii=False)
+doc=dict(sport='ncaam',updated='2026-12-15',title_label=None,groups=G,source='ESPN standings and AP poll (repo pull Dec 15)')
+json.dump(doc,open('/home/claude/season/ncaam/dec15/vhub/standings/ncaam.json','w'),ensure_ascii=False)
 print(len(G),sum(len(g['rows']) for g in G),G[1]['rows'][0])

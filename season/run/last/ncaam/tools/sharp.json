@@ -1,0 +1,133 @@
+{
+ "SHSU-OMA": [
+  [
+   "spread",
+   "Sharp Action",
+   0
+  ],
+  [
+   "spread",
+   "Big Money",
+   0
+  ],
+  [
+   "total",
+   "Sharp Action",
+   0
+  ],
+  [
+   "total",
+   "Big Money",
+   1
+  ],
+  [
+   "ml",
+   "Big Money",
+   1
+  ]
+ ],
+ "GWEB-WAKE": [
+  [
+   "spread",
+   "Sharp Action",
+   0
+  ],
+  [
+   "spread",
+   "Big Money",
+   0
+  ],
+  [
+   "total",
+   "Sharp Action",
+   1
+  ],
+  [
+   "total",
+   "Big Money",
+   1
+  ],
+  [
+   "total",
+   "Model Projections",
+   0
+  ]
+ ],
+ "CP-COLO": [
+  [
+   "spread",
+   "Sharp Action",
+   0
+  ]
+ ],
+ "PAC-NMSU": [
+  [
+   "spread",
+   "Sharp Action",
+   1
+  ],
+  [
+   "total",
+   "Sharp Action",
+   0
+  ],
+  [
+   "total",
+   "Model Projections",
+   1
+  ],
+  [
+   "ml",
+   "Top Experts",
+   0
+  ]
+ ],
+ "APSU-SEA": [
+  [
+   "spread",
+   "Sharp Action",
+   1
+  ],
+  [
+   "total",
+   "Model Projections",
+   1
+  ]
+ ],
+ "CLEM-SC": [
+  [
+   "spread",
+   "Sharp Action",
+   0
+  ],
+  [
+   "spread",
+   "Model Projections",
+   1
+  ],
+  [
+   "total",
+   "Sharp Action",
+   1
+  ],
+  [
+   "ml",
+   "Model Projections",
+   1
+  ]
+ ],
+ "WEB-BYU": [
+  [
+   "total",
+   "Sharp Action",
+   1
+  ]
+ ],
+ "MER-UNM": [
+  [
+   "total",
+   "Sharp Action",
+   0
+  ]
+ ]
+}

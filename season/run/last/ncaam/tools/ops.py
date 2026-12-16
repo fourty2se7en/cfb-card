@@ -1,5 +1,5 @@
 import json,glob,os,re
-T='/home/claude/season/ncaam/dec11/tools'; W='/home/claude/season/ncaam/dec11/w'
+T='/home/claude/season/ncaam/dec15/tools'; W='/home/claude/season/ncaam/dec15/w'
 S=json.load(open(T+'/splits.json'))
 ET={}
 for l in open(W+'/data/espn_today_m.txt').read().splitlines()[1:]:
@@ -29,12 +29,12 @@ for f in sorted(glob.glob(T+'/gd/*.json')):
             g['splits'].append(dict(market='Moneyline',source='Action Network',away_or_over=dict(tickets=100-v['ml']['home_tickets'],money=100-v['ml']['home_money'],tags=[]),home_or_under=dict(tickets=v['ml']['home_tickets'],money=v['ml']['home_money'],tags=[])))
         if v['total']['over_tickets'] is not None and not any(s.get('market')=='Total' for s in g['splits']):
             g['splits'].append(dict(market='Total',opener=f"{v['open']['total']:g}",source='Action Network',away_or_over=dict(tickets=v['total']['over_tickets'],money=v['total']['over_money'],tags=[]),home_or_under=dict(tickets=100-v['total']['over_tickets'],money=100-v['total']['over_money'],tags=[])))
-    g['run']='2026-12-11'
+    g['run']='2026-12-15'
     t=tmin(ET[k][1]) if k in ET else 9999
     ops.append((t,0,dict(op='set',path=f'sports/ncaam/games/{gid}',data=g)))
 for i,d in PD.items():
     k=i.split('_')[1]; t=tmin(ET[k][1]) if k in ET else 9999
-    d['run']='2026-12-11'
+    d['run']='2026-12-15'
     ops.append((t,1 if not d.get('shadow') else 2,dict(op='set',path=f'sports/ncaam/picks/{i}',data={a:b for a,b in d.items() if a!='last5'})))
 ops.sort(key=lambda o:(o[0],o[1],o[2]['path']))
 ch=[];cur=[];b=0;lt=[]

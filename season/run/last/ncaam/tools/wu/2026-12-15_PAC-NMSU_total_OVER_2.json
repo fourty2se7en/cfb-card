@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-15",
+ "game": "PAC @ NMSU",
+ "away": "PAC",
+ "home": "NMSU",
+ "time": "7:00 PM",
+ "conflicting": false,
+ "projected": null,
+ "result": "pending",
+ "final": "",
+ "line_source": "Odds API median of books",
+ "conference": "WCC vs Conference USA",
+ "market": "Total",
+ "pick": "Over 141.5",
+ "price": -114,
+ "line": 141.5,
+ "side": "over",
+ "tier": "Lean",
+ "tier_basis": "signal lead 0 (for 0, against 0)",
+ "rule": "OVER_2",
+ "rule_key": "OVER_2",
+ "shadow": true,
+ "reasons": [
+  {
+   "label": "Total moved with the pick",
+   "detail": "opened 136.5, The Odds API median of books now 141.5",
+   "points": null,
+   "source": "DraftKings open, The Odds API median of books",
+   "market": "Total"
+  },
+  {
+   "label": "Sharp Action",
+   "detail": "Action Network sharp report: Sharp Action on Over (total)",
+   "points": null,
+   "market": "Total",
+   "source": "Action Network"
+  }
+ ],
+ "against": [
+  {
+   "label": "Efficiency model vs opener",
+   "detail": "model total 136.3 vs DraftKings opening total 136.5 (-0.2)",
+   "points": null,
+   "source": "Card model",
+   "market": "Total"
+  },
+  {
+   "label": "Model vs current total",
+   "detail": "model 136.3 vs 141.5 now (-5.2)",
+   "points": null,
+   "source": "Card model",
+   "market": "Total"
+  },
+  {
+   "label": "Injuries unknown",
+   "detail": "College injury reporting is thin; no confirmed absences pulled (LOW)",
+   "points": null,
+   "source": "ESPN",
+   "market": "Game context"
+  },
+  {
+   "label": "Model Projections",
+   "detail": "Action Network sharp report: Model Projections on Under (total)",
+   "points": null,
+   "market": "Total",
+   "source": "Action Network"
+  },
+  {
+   "label": "Public side",
+   "detail": "Over has 97% of tickets and 92% of the money",
+   "points": null,
+   "market": "Total",
+   "source": "Action Network"
+  }
+ ],
+ "rule_record": {
+  "rule": "OVER_2",
+  "every_game": "79-102 -30.18u",
+  "last_3_weeks": "79-102 -30.18u (season began Nov 2)",
+  "tier": "Lean tier: 76-74-1 -5.12u (season record at the close, Dec 15 nightly rebuild)"
+ },
+ "model": {
+  "projection": 136.3,
+  "needed_pct": 53.3,
+  "edge": -5.2
+ },
+ "experts": [],
+ "conflict": "This rule's Lean tier is off (no green status record for 2 pick days yet)",
+ "rule_label": "FG Total Rise 2+ Over",
+ "summary": {
+  "for": "Pacific Tigers games have averaged 134.2 combined points (10 lined games).",
+  "against": "Against the current number our model is 5.2 points on the other side, so the edge is against the opener rather than today's total. These two teams' games went 7-12 to the over against closing totals so far."
+ },
+ "contradiction": true,
+ "run": "2026-12-15"
+}

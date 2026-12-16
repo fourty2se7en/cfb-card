@@ -1,7 +1,7 @@
 import json,glob,os
-T='/home/claude/season/ncaam/dec08/tools'; V='/home/claude/season/ncaam/dec08/vhub/'
+T='/home/claude/season/ncaam/dec15/tools'; V='/home/claude/season/ncaam/dec15/vhub/'
 exec(open(T+'/post2.py').read().split('allo={}')[0])  # chunk()
-T='/home/claude/season/ncaam/dec08/tools'; V='/home/claude/season/ncaam/dec08/vhub/'
+T='/home/claude/season/ncaam/dec15/tools'; V='/home/claude/season/ncaam/dec15/vhub/'
 for f in glob.glob(T+'/gshort_*.json'): os.remove(f)
 G=[]
 for nm in ('card','games','shadow'):

@@ -1,5 +1,5 @@
 import json,glob,os,re,subprocess
-T='/home/claude/season/ncaam/dec11/tools'
+T='/home/claude/season/ncaam/dec15/tools'
 ops=[o for f in sorted(glob.glob(T+'/w/*.json')) for o in json.load(open(f))]
 picks=[o for o in ops if '/picks/' in o['path']]; games=[o for o in ops if '/games/' in o['path']]
 for f in glob.glob(T+'/wu/*.json'): os.remove(f)
@@ -21,7 +21,7 @@ for o in picks:
     if isinstance(d.get('summary'),dict): d['summary']={k:clean(v) for k,v in d['summary'].items()}
     o['data']=d
 PS={o['path'].split('/')[-1]:o['data'] for o in picks}
-NB='/home/claude/season/ncaam/dec11/nb/out2'; MW=json.load(open(T+'/move_web.json')) if os.path.exists(T+'/move_web.json') else {}
+NB='/home/claude/season/ncaam/dec15/nb/out2'; MW=json.load(open(T+'/move_web.json')) if os.path.exists(T+'/move_web.json') else {}
 for o in games:
     g=o['data']; gid=o['path'].split('/')[-1]
     f=f'{NB}/{gid}.json'

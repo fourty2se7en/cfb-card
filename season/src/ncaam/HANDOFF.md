@@ -209,3 +209,10 @@
 - move_why filled on every game (ASU-ORST web searched: no news, market driven).
 - Card: 12 docs (11 bets): OVER_ANY Lean 5, EFF_SPREAD Solid 3, UNDER_DROP_2 Lean 2, NCAAM_SP_CAL Lean 2 (STET +29.5 shared with EFF_SPREAD). 36 would be. Validator 0 NCAAM FAIL.
 - Hub: 12 card picks (short), 11 game docs (trimmed copy: reasons, trends without game logs, lineups, experts, picks kept), runs doc. Ledger only (pending_hub): 36 would be, 26 experts, 53 Dec 13 expert grades, 28 Dec 13 finals, 76 backtest, standings.
+## Dec 15 run (Run All Cards subagent; prep 7:20 AM, picks 6:26 to 6:40 PM Phoenix; folder /home/claude/season/ncaam/dec15)
+- Chrome was not connected until 6:26 PM: only the 8 games not yet started got picks (SHSU@OMA 6:45, CLEM@SC, CP@COLO, GWEB@WAKE, MER@UNM, PAC@NMSU, WEB@BYU 7:00, APSU@SEA 8:00). 27 earlier lined games: no picks, drafted game docs ledger only (picks.none "Game started before the run posted picks").
+- Lines: Odds API median, now_0126 (6:26 PM) vs open_1413. mark_started.py on every tip before 6:45 PM.
+- AN public betting: __NEXT_DATA__ scoreboardResponse.games, book 15 bet_info, book 30 open, away/home by away_team_id (JS in run). AN abbreviations: NEOM=OMA, WEBB=GWEB, SCAR=SC, PEAY=APSU (mk_an matches by name). Sharp report: td[3..7] buttons, class css-1m5q1hm, second select value setter + change event works.
+- Experts: AN ncaab/picks initialExpertsResponse: 1 named pending pick in the 8 games (DiSturco CLEM +5). CBS, Covers, VSiN not read.
+- Card 8: SP_CAL Lean 3 (SHSU -7.5, PAC +3, APSU +14.5), EFF_SPREAD Solid 2 (WEB +34, MER +21.5), OVER_ANY Lean 2 (CP-COLO o157.5, APSU-SEA o146.5), UNDER_DROP_2 Lean 1 (GWEB-WAKE u146.5). 31 would be. Validator 0 FAIL.
+- Hub: 8 card picks (short), 8 full game docs, runs doc. Ledger only: 31 would be, 27 drafted started game docs, 11 Dec 14 finals, 26 Dec 14 expert grades + 1 expert, 26 backtest, standings.

@@ -1,0 +1,306 @@
+{
+ "SHSU-OMA": {
+  "away": "SHSU",
+  "home": "OMA",
+  "start_utc": "2026-12-16T01:45",
+  "bets": 3175,
+  "spread": {
+   "home_line": 7.5,
+   "price": -113,
+   "home_tickets": 65,
+   "home_money": 20,
+   "away_tickets": 35,
+   "away_money": 80
+  },
+  "ml": {
+   "away": -305,
+   "home": 245,
+   "home_tickets": 7,
+   "home_money": 72
+  },
+  "total": {
+   "line": 151.5,
+   "over_tickets": 88,
+   "over_money": 38
+  },
+  "open": {
+   "home_spread": 3.5,
+   "total": 149.5
+  },
+  "names": [
+   "Sam Houston Bearkats",
+   "Omaha Mavericks"
+  ],
+  "anab": [
+   "SHSU",
+   "NEOM"
+  ],
+  "sw": false
+ },
+ "WEB-BYU": {
+  "away": "WEB",
+  "home": "BYU",
+  "start_utc": "2026-12-16T02:00",
+  "bets": 1681,
+  "spread": {
+   "home_line": -34.5,
+   "price": -110,
+   "home_tickets": 54,
+   "home_money": 55,
+   "away_tickets": 46,
+   "away_money": 45
+  },
+  "ml": {
+   "away": null,
+   "home": null,
+   "home_tickets": null,
+   "home_money": null
+  },
+  "total": {
+   "line": 172.5,
+   "over_tickets": 78,
+   "over_money": 82
+  },
+  "open": {
+   "home_spread": -34.5,
+   "total": 171.5
+  },
+  "names": [
+   "Weber State Wildcats",
+   "BYU Cougars"
+  ],
+  "anab": [
+   "WEB",
+   "BYU"
+  ],
+  "sw": false
+ },
+ "GWEB-WAKE": {
+  "away": "GWEB",
+  "home": "WAKE",
+  "start_utc": "2026-12-16T02:00",
+  "bets": 1671,
+  "spread": {
+   "home_line": -28.5,
+   "price": -113,
+   "home_tickets": 56,
+   "home_money": 18,
+   "away_tickets": 44,
+   "away_money": 82
+  },
+  "ml": {
+   "away": 3500,
+   "home": -10000,
+   "home_tickets": 96,
+   "home_money": 100
+  },
+  "total": {
+   "line": 146.5,
+   "over_tickets": 94,
+   "over_money": 50
+  },
+  "open": {
+   "home_spread": -28.5,
+   "total": 150.5
+  },
+  "names": [
+   "Gardner-Webb Runnin' Bulldogs",
+   "Wake Forest Demon Deacons"
+  ],
+  "anab": [
+   "WEBB",
+   "WAKE"
+  ],
+  "sw": false
+ },
+ "CP-COLO": {
+  "away": "CP",
+  "home": "COLO",
+  "start_utc": "2026-12-16T02:00",
+  "bets": 1857,
+  "spread": {
+   "home_line": -17.5,
+   "price": -105,
+   "home_tickets": 81,
+   "home_money": 80,
+   "away_tickets": 19,
+   "away_money": 20
+  },
+  "ml": {
+   "away": 1048,
+   "home": -2000,
+   "home_tickets": 98,
+   "home_money": 99
+  },
+  "total": {
+   "line": 157.5,
+   "over_tickets": 81,
+   "over_money": 61
+  },
+  "open": {
+   "home_spread": -15.5,
+   "total": 156.5
+  },
+  "names": [
+   "Cal Poly Mustangs",
+   "Colorado Buffaloes"
+  ],
+  "anab": [
+   "CP",
+   "COLO"
+  ],
+  "sw": false
+ },
+ "CLEM-SC": {
+  "away": "CLEM",
+  "home": "SC",
+  "start_utc": "2026-12-16T02:00",
+  "bets": 11006,
+  "spread": {
+   "home_line": -3.5,
+   "price": -110,
+   "home_tickets": 72,
+   "home_money": 65,
+   "away_tickets": 28,
+   "away_money": 35
+  },
+  "ml": {
+   "away": 146,
+   "home": -182,
+   "home_tickets": 93,
+   "home_money": 75
+  },
+  "total": {
+   "line": 134.5,
+   "over_tickets": 97,
+   "over_money": 95
+  },
+  "open": {
+   "home_spread": -6.0,
+   "total": 137.5
+  },
+  "names": [
+   "Clemson Tigers",
+   "South Carolina Gamecocks"
+  ],
+  "anab": [
+   "CLEM",
+   "SCAR"
+  ],
+  "sw": false
+ },
+ "PAC-NMSU": {
+  "away": "PAC",
+  "home": "NMSU",
+  "start_utc": "2026-12-16T02:00",
+  "bets": 5210,
+  "spread": {
+   "home_line": -2.5,
+   "price": -115,
+   "home_tickets": 62,
+   "home_money": 38,
+   "away_tickets": 38,
+   "away_money": 62
+  },
+  "ml": {
+   "away": 124,
+   "home": -149,
+   "home_tickets": 79,
+   "home_money": 76
+  },
+  "total": {
+   "line": 141.5,
+   "over_tickets": 97,
+   "over_money": 92
+  },
+  "open": {
+   "home_spread": -1.5,
+   "total": 133.5
+  },
+  "names": [
+   "Pacific Tigers",
+   "New Mexico State Aggies"
+  ],
+  "anab": [
+   "PAC",
+   "NMSU"
+  ],
+  "sw": false
+ },
+ "MER-UNM": {
+  "away": "MER",
+  "home": "UNM",
+  "start_utc": "2026-12-16T02:00",
+  "bets": 1504,
+  "spread": {
+   "home_line": -21.5,
+   "price": -110,
+   "home_tickets": 69,
+   "home_money": 74,
+   "away_tickets": 31,
+   "away_money": 26
+  },
+  "ml": {
+   "away": 1670,
+   "home": -5836,
+   "home_tickets": 97,
+   "home_money": 98
+  },
+  "total": {
+   "line": 165.5,
+   "over_tickets": 67,
+   "over_money": 68
+  },
+  "open": {
+   "home_spread": -23.5,
+   "total": 162.5
+  },
+  "names": [
+   "Mercer Bears",
+   "New Mexico Lobos"
+  ],
+  "anab": [
+   "MER",
+   "UNM"
+  ],
+  "sw": false
+ },
+ "APSU-SEA": {
+  "away": "APSU",
+  "home": "SEA",
+  "start_utc": "2026-12-16T03:00",
+  "bets": 1989,
+  "spread": {
+   "home_line": -14.5,
+   "price": -111,
+   "home_tickets": 76,
+   "home_money": 58,
+   "away_tickets": 24,
+   "away_money": 42
+  },
+  "ml": {
+   "away": 827,
+   "home": -1425,
+   "home_tickets": 98,
+   "home_money": 91
+  },
+  "total": {
+   "line": 146.5,
+   "over_tickets": 94,
+   "over_money": 78
+  },
+  "open": {
+   "home_spread": -14.5,
+   "total": 145.5
+  },
+  "names": [
+   "Austin Peay Governors",
+   "Seattle Redhawks"
+  ],
+  "anab": [
+   "PEAY",
+   "SEA"
+  ],
+  "sw": false
+ }
+}

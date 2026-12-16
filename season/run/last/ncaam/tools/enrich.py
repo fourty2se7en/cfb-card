@@ -1,5 +1,5 @@
 import json,os,re,glob,copy
-W='/home/claude/season/ncaam/dec11/w'; T='/home/claude/season/ncaam/dec11/tools'
+W='/home/claude/season/ncaam/dec15/w'; T='/home/claude/season/ncaam/dec15/tools'
 S=json.load(open(T+'/splits.json')); SH=json.load(open(T+'/sharp.json'))
 P=json.load(open(W+'/out/hubw/picks.json')); SD=json.load(open(W+'/out/hubw/shadow.json')); G=json.load(open(W+'/out/hubw/games_today.json'))
 GD={g['id']:g['data'] for g in G}

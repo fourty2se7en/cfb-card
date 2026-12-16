@@ -13,4 +13,4 @@ def build(sport,day):
     return out
 R.build=build
 sys.argv=['season_fill.py']+sys.argv[1:]
-runpy.run_path('/home/claude/season/nba/dec14/season_fill.py', run_name='__main__')
+runpy.run_path('/home/claude/season/nba/dec15/season_fill.py', run_name='__main__')

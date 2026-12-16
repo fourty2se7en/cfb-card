@@ -1,6 +1,6 @@
 import json
-X=json.load(open('/home/claude/season/ncaam/dec08/tools/board_oddsfix.json'))
-P='/home/claude/season/ncaam/dec08/w/data/espn_board.txt'
+X=json.load(open('/home/claude/season/ncaam/dec15/tools/board_oddsfix.json'))
+P='/home/claude/season/ncaam/dec15/w/data/espn_board.txt'
 FLIP_OPEN={'401911395'}   # NCCU@GWEB open spread sign flipped (ML GWEB -125)
 HASH=set()
 g=lambda v:('%g'%v)

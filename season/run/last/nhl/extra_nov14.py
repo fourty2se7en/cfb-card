@@ -5,8 +5,8 @@ Appends to hub_writes.json."""
 import json, os, re, math, glob, collections
 import render as R, model as M, rules as RL
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, 'hub')
-D = '2026-12-11'
-META = json.load(open('/home/claude/season/nhl/dec11/w/m_nhl.json')); META = META.get('data', META)
+D = '2026-12-15'
+META = json.load(open('/home/claude/season/nhl/dec15/w/m_nhl.json')); META = META.get('data', META)
 TF = json.load(open(os.path.join(HERE, 'tier_flags.json')))
 MR = {r['key']: r for r in META['rules']}
 W = json.load(open(os.path.join(HERE, 'hub_writes.json')))

@@ -76,16 +76,14 @@ def wilson(k, n, z=1.96):
     p = k/n; d = 1+z*z/n; c = p+z*z/(2*n); r = z*math.sqrt(p*(1-p)/n+z*z/(4*n*n))
     return ((c-r)/d, (c+r)/d)
 
-GAMES = [  # away, home, puck drop Phoenix, venue, away goalie, status, home goalie, status (Daily Faceoff and RotoWire read Fri Dec 11 ~12:50 PM Phoenix (Chrome); stronger status of the two kept)
-    ('NYI', 'CAR', '5:00 PM', 'Lenovo Center', 'Varlamov', 'Confirmed', 'Bussi', 'Likely'),
-    ('CGY', 'PHI', '5:00 PM', 'Xfinity Mobile Arena', 'Cooley', 'Confirmed', 'Woll', 'Confirmed'),
-    ('NYR', 'DET', '5:00 PM', 'Little Caesars Arena', 'Korpisalo', 'Confirmed', 'Tarasov', 'Confirmed'),
-    ('LAK', 'SJS', '8:00 PM', 'SAP Center at San Jose', 'Kuemper', 'Likely', 'Nedeljkovic', 'Likely'),
+GAMES = [  # away, home, puck drop Phoenix, venue, away goalie, status, home goalie, status (Daily Faceoff and RotoWire read Tue Dec 15 ~6:30 PM Phoenix (Chrome); stronger status of the two kept; different goalies and neither confirmed = Daily Faceoff kept)
+    ('NYI', 'UTA', '7:00 PM', 'Delta Center', 'Sorokin', 'Confirmed', 'Cossa', 'Likely'),
+    ('WSH', 'DAL', '7:30 PM', 'American Airlines Center', 'Thompson', 'Confirmed', 'Oettinger', 'Confirmed'),
 ]
-T222KEY = {t:t for t in ['NYI', 'CAR', 'CGY', 'PHI', 'NYR', 'DET', 'LAK', 'SJS']}
-NAMES = {'NYI': 'New York Islanders', 'CAR': 'Carolina Hurricanes', 'CGY': 'Calgary Flames', 'PHI': 'Philadelphia Flyers', 'NYR': 'New York Rangers', 'DET': 'Detroit Red Wings', 'LAK': 'Los Angeles Kings', 'SJS': 'San Jose Sharks'}
+T222KEY = {t:t for t in ['NYI', 'UTA', 'WSH', 'DAL']}
+NAMES = {'FLA': 'Florida Panthers', 'BOS': 'Boston Bruins', 'CGY': 'Calgary Flames', 'BUF': 'Buffalo Sabres', 'NYR': 'New York Rangers', 'NJD': 'New Jersey Devils', 'TBL': 'Tampa Bay Lightning', 'PIT': 'Pittsburgh Penguins', 'CAR': 'Carolina Hurricanes', 'CBJ': 'Columbus Blue Jackets', 'LAK': 'Los Angeles Kings', 'DET': 'Detroit Red Wings', 'WPG': 'Winnipeg Jets', 'STL': 'St. Louis Blues', 'SEA': 'Seattle Kraken', 'NSH': 'Nashville Predators', 'TOR': 'Toronto Maple Leafs', 'MIN': 'Minnesota Wild', 'NYI': 'New York Islanders', 'UTA': 'Utah Mammoth', 'WSH': 'Washington Capitals', 'DAL': 'Dallas Stars'}
 # Key absences (confirmed out tonight): team -> [(player, games played, points, note)]. Daily input from injury news.
-OUT = {}  # Dec 11: ESPN injuries feed (repo pull Dec 11) plus NHL API last game dates; no top 4 scorer out tonight
+OUT = {'FLA': [('Tkachuk', 33, 40, 'out (upper body), will not play Monday at Philadelphia or Tuesday at Boston per the Panthers site; ESPN feed Dec 15')], 'BOS': [('Pastrnak', 27, 33, 'injured reserve since Dec 9, ESPN feed'), ('Lindholm', 26, 22, 'injured reserve (wrist surgery), out about four months')], 'BUF': [('Ostlund', 25, 15, 'injured reserve (undisclosed) since late November, ESPN feed')], 'NJD': [('Bratt', 28, 24, 'injured reserve (face), retroactive to Dec 1, ESPN feed')], 'TBL': [('Kucherov', 26, 33, 'day to day (upper body), has missed every game since Nov 28; ESPN feed lists return Dec 15, PROVISIONAL until lineup news'), ('Cirelli', 24, 16, 'day to day (lower body), has missed every game since Nov 28; PROVISIONAL until lineup news'), ('Hagel', 22, 25, 'injured reserve (lower body)')], 'SEA': [('Samoskevich', 28, 19, 'injured reserve since Dec 10, ESPN feed'), ('Catton', 24, 19, 'injured reserve (fractured patella, surgery)'), ('McCann', 11, 8, 'injured reserve (lower body), about 10 weeks')], 'MIN': [('Kaprizov', 34, 52, 'injured reserve (lower body), expected out 7 to 14 days from Dec 12')], 'UTA': [('Sergachev', 28, 26, 'injured reserve (lower body) since Nov 30, ESPN feed')], 'WSH': [('Chychrun', 24, 16, 'injured reserve (upper body)'), ('Kyrou', 21, 14, 'injured reserve (upper body) since Nov 27')]}  # Dec 15: ESPN injuries feed (repo pull Dec 15): top 4 scorers or 0.6+ points per game out
 REPL_PPG = 0.40   # points per game a replacement skater produces
 PTS_PER_GOAL = 2.6  # league average points credited per goal
 def absence_loss(team):
@@ -96,7 +94,7 @@ def absence_loss(team):
         loss = max(0.0, 0.5*(ppg - REPL_PPG)/PTS_PER_GOAL)
         rows.append((n, gp, pts, note, loss))
     return sum(r[4] for r in rows), rows
-SR = {('NYI', 'CAR'): 78.8, ('CGY', 'PHI'): 64.5, ('NYR', 'DET'): 53.3, ('LAK', 'SJS'): 45.3}  # Sportradar home win %, read Dec 11 ~12:55 PM Phoenix (Sportradar via sports data tool)
+SR = {('FLA', 'BOS'): 49.6, ('CGY', 'BUF'): 58.6, ('NYR', 'NJD'): 68.2, ('TBL', 'PIT'): 45.7, ('CAR', 'CBJ'): 30.3, ('LAK', 'DET'): 49.2, ('WPG', 'STL'): 54.4, ('SEA', 'NSH'): 65.5, ('TOR', 'MIN'): 63.5, ('NYI', 'UTA'): 52.9}  # Sportradar home win %, read Dec 15 ~7:30 AM Phoenix (sports data tool)
 
 def build():
     T = parse_teams(); S, G = parse_skaters(); L = parse_t222()

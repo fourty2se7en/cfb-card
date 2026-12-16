@@ -31,7 +31,7 @@ def orient(G):
         out[gid]=(round(s,2),fl,eid[:12],d)
     return out
 O=orient(load('open_1413.csv.gz'));N=orient(load('now_1440.csv.gz'))
-json.dump(dict(O=O,N=N),open('/home/claude/season/ncaam/dec08/tools/board_oddsfix.json','w'))
+json.dump(dict(O=O,N=N),open('/home/claude/season/ncaam/dec15/tools/board_oddsfix.json','w'))
 for l in open('data/espn_board.txt'):
     f=l.rstrip('\n').split('|');gid=f[1]
     o=O.get(gid,(0,0,0,{}))[3];n=N.get(gid,(0,0,0,{}))[3]

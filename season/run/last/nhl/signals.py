@@ -2,17 +2,13 @@
 Per game keyed AWAY-HOME. ml: open away/home (AN), bets% away, money% away.
 Sharp Action lit on one moneyline in 3 games; totals Sharp Action in 2 games. Big Money on 3 puck lines.
 sig_ml / sig_pl / sig_tot: dict signal -> side ('A','H','O','U')."""
-AN = {  # Action Network public betting and sharp report read Fri Dec 11 ~12:45 PM Phoenix (Chrome, PRO): moneyline, puck line and total splits; ml_open = Odds API median of books opener (7:13 AM); tot_now = Odds API median of books 12:21 PM
- 'NYI-CAR': dict(ml_open=(314, -400), bets=4, money=14, pl_bets=3, pl_money=13, tot_open=6.5, tot_now=6.5, o_bets=85, o_money=87, sig_ml={'Sharp Action': 'H'}, sig_pl={}, sig_tot={'Sharp Action': 'U'}),
- 'CGY-PHI': dict(ml_open=(159, -191), bets=21, money=37, pl_bets=77, pl_money=72, tot_open=6.0, tot_now=6.0, o_bets=86, o_money=85, sig_ml={}, sig_pl={}, sig_tot={'Sharp Action': 'U'}),
- 'NYR-DET': dict(ml_open=(-101, -118), bets=52, money=72, pl_bets=81, pl_money=64, tot_open=6.0, tot_now=6.0, o_bets=74, o_money=69, sig_ml={'Sharp Action': 'A'}, sig_pl={}, sig_tot={'Sharp Action': 'O'}),
- 'LAK-SJS': dict(ml_open=(-134, 114), bets=80, money=55, pl_bets=48, pl_money=87, tot_open=6.5, tot_now=6.5, o_bets=88, o_money=93, sig_ml={'Big Money': 'H', 'PRO Systems': 'A'}, sig_pl={'Big Money': 'A'}, sig_tot={}),
+AN = {  # Action Network public betting and sharp report read Tue Dec 15 ~6:29 PM Phoenix (Chrome, PRO): moneyline, puck line and total splits; ml_open = Odds API median of books opener (7:13 AM); tot_now = Odds API median of books 6:26 PM
+ 'NYI-UTA': dict(ml_open=(105, -125), bets=31, money=55, pl_bets=55, pl_money=45, tot_open=6.0, tot_now=6.0, o_bets=69, o_money=68, sig_ml={'Sharp Action': 'A'}, sig_pl={}, sig_tot={'Sharp Action': 'U'}),
+ 'WSH-DAL': dict(ml_open=(108, -126), bets=15, money=16, pl_bets=44, pl_money=21, tot_open=6.5, tot_now=5.5, o_bets=84, o_money=81, sig_ml={'Sharp Action': 'A'}, sig_pl={}, sig_tot={'Sharp Action': 'U'}),
 }
-DK = {  # second source: Odds API median of books opener (7:13 AM Phoenix Dec 11)
- 'NYI-CAR': {'ml': (314, -400), 'pl': (1.5, 130, -150), 'total': (6.5, -102, -117)},
- 'CGY-PHI': {'ml': (159, -191), 'pl': (1.5, -161, 130), 'total': (6.0, -107, -110)},
- 'NYR-DET': {'ml': (-101, -118), 'pl': (1.5, -265, 212), 'total': (6.0, -108, -110)},
- 'LAK-SJS': {'ml': (-134, 114), 'pl': (-1.5, 185, -220), 'total': (6.5, -106, -114)},
+DK = {  # second source: Odds API median of books opener (7:13 AM Phoenix Dec 15)
+ 'NYI-UTA': {'ml': (105, -125), 'pl': (1.5, -236, 195), 'total': (6.0, -115, -102)},
+ 'WSH-DAL': {'ml': (108, -126), 'pl': (1.5, -238, 195), 'total': (6.5, 105, -125)},
 }
 WEIGHTS = {'Sharp Action':2, 'PRO Systems':1, 'Big Money':1}
 # 2025-26 final regular season (NHL API standings 2026-04-16): points % and goal differential

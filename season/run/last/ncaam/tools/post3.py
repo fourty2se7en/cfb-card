@@ -1,5 +1,5 @@
 import json,glob,os
-T='/home/claude/season/ncaam/dec11/tools/fin'; V='/home/claude/season/ncaam/dec11/vhub/'
+T='/home/claude/season/ncaam/dec15/tools/fin'; V='/home/claude/season/ncaam/dec15/vhub/'
 R=[]
 def chunk(lst,lim=24000):
     ch=[];cur=[];b=0
@@ -18,7 +18,7 @@ for nm in ('card','games','shadow'):
         L+=json.loads(s); os.remove(f)
     if nm=='games':
         for o in L:
-            gid=o['path'].split('/')[-1]; lf=f'/home/claude/season/ncaam/dec11/lu/ncaam/{gid}.json'
+            gid=o['path'].split('/')[-1]; lf=f'/home/claude/season/ncaam/dec15/lu/ncaam/{gid}.json'
             if os.path.exists(lf):
                 x=json.load(open(lf)); o['data']['lineups']=x['lineups']; o['data']['lineups_source']=x.get('lineups_source'); o['data'].pop('lineups_note',None)
     for n,c in enumerate(chunk(L)): open(f'{T}/{nm}_{n:02d}.json','w').write(json.dumps(c,separators=(',',':'),ensure_ascii=False))

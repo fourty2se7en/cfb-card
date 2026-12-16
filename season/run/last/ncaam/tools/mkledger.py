@@ -1,5 +1,5 @@
 import json,glob,os
-B='/home/claude/season/ncaam/dec08'; L=B+'/ledger'; T=B+'/tools'
+B='/home/claude/season/ncaam/dec15'; L=B+'/ledger'; T=B+'/tools'
 V=[]
 def put(col,i,d,ver):
     p=f"{L}/{col.replace('/','__')}"; os.makedirs(p,exist_ok=True)

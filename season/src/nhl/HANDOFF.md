@@ -329,3 +329,10 @@ Backtest (review/fatigue_back_bt.py, output fatigue_back_bt.json; run `cd review
 - Key absences in the model: UTA Sergachev, COL MacKinnon. VAN DeBrusk (IR, 0.59 ppg) removed from skaters, not in OUT. COL Blackwood out, so a backup starts.
 - Card picks: BUF-OTT Over 6 -109 (TOT2_3 Solid), BUF-OTT 1P Over 1.5 -130 (P1O Solid), EDM ML -105 (ML1_3 Strong), EDM-MTL Over 6 -115 (TOT2_2 Solid), EDM-MTL 1P Over 1.5 -127 (P1O Solid), UTA-COL Under 6.5 -103 (TOT2_3 Solid).
 - Hub: 6 card picks, 5 game docs (trimmed copies), runs/2026-12-14_nhl. Ledger only (pending_hub): 27 would-be picks, 15 experts, 5 inputs, standings.
+## Dec 15 run (Tue, 11 games; Chrome not connected until 6:26 PM, so only NYI @ UTA 7:00 PM and WSH @ DAL 7:30 PM carded)
+- Morning prep 7:20 to 7:35 AM (RESUME_dec15.md); resume 6:26 to 6:45 PM with Action Network (6:29 PM), Daily Faceoff and RotoWire (6:30 PM), Odds API now_0126 (6:26 PM).
+- Odds file names are UTC HHMM and wrap at midnight: gen1215 now picks the newest file by its snap field, not the file name. t222_nhl.py includes tomorrow's games from late pulls; t222.txt was filtered to today's teams (first occurrence).
+- divs_raw.txt rebuilt from review/ng.txt through Dec 14 (was stale since Nov 15; method reproduces the Nov 14 file exactly).
+- tools/lu1215.py adds a next man up from repo skater logs when a dressed skater is out and lineups_build found no backup (DAL Myers -> Trey Taylor), with a percentile rating.
+- edit1215 and fix1215 read times from w/read_at.json; PUBLIC is generated from AN.
+- Card picks: NYI-UTA Over 6 -116, WSH-DAL Over 5.5 -117 (both FG Contrarian Total 3+ Strong). 14 would-be picks ledger only. No experts read.

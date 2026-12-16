@@ -1,0 +1,19 @@
+== 2026-12-15_APSU-SEA_total.json | Over 146.5
+   to Against : Our model projects Austin Peay Governors 66, Seattle U Redhawks 77, a 142.4 point total against 146.5 (opened 146).
+== 2026-12-15_CLEM-SC_total_UNDER_DROP_ANY.json | Under 134.5
+   to Against : Our model projects Clemson Tigers 67, South Carolina Gamecocks 69, a 135.8 point total against 134.5 (opened 135).
+== 2026-12-15_GWEB-WAKE_total.json | Under 146.5
+   to Against : Our model projects Gardner-Webb Runnin' Bulldogs 63, Wake Forest Demon Deacons 92, a 154.8 point total against 146.5 (opened 149.5).
+== 2026-12-15_MER-UNM_total_OVER_2.json | Over 165.5
+   to Against : Our model projects Mercer Bears 73, New Mexico Lobos 90, a 162.2 point total against 165.5 (opened 162.5).
+== 2026-12-15_PAC-NMSU_ml_FAV_ML_3.json | NMSU ML
+   lead : The spread opened NMSU -1 and is now NMSU -3, a move toward New Mexico State Aggies.
+== 2026-12-15_PAC-NMSU_total_OVER_2.json | Over 141.5
+   to Against : Our model projects Pacific Tigers 68, New Mexico State Aggies 68, a 136.3 point total against 141.5 (opened 136.5).
+== 2026-12-15_SHSU-OMA_side_EFF_SPREAD.json | SHSU -7.5
+   lead : The spread opened OMA +5.5 and is now OMA +7.5, a move toward Sam Houston Bearkats even though Sam Houston Bearkats has only 35% of the tickets and 80% of the money; the bigger bets are on Sam Houston Bearkats.
+== 2026-12-15_SHSU-OMA_side_SPREAD_MOVE_1.json | SHSU -7.5
+   lead : The spread opened OMA +5.5 and is now OMA +7.5, a move toward Sam Houston Bearkats even though Sam Houston Bearkats has only 35% of the tickets and 80% of the money; the bigger bets are on Sam Houston Bearkats.
+== 2026-12-15_WEB-BYU_total_OVER_2.json | Over 172.5
+   to Against : Our model projects Weber State Wildcats 70, BYU Cougars 100, a 170.6 point total against 172.5 (opened 170.5).
+changed 9
