@@ -7191,3 +7191,13 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-16T23:13:00Z,close,ncaam,event_odds,200,4,7061
 2026-12-16T23:13:00Z,close,ncaam,event_odds,200,4,7057
 2026-12-16T23:13:00Z,close,ncaam,event_odds,200,4,7053
+2026-12-16T23:43:00Z,close,nba,odds,200,3,7050
+2026-12-16T23:43:00Z,close,nba,event_odds,200,7,7043
+2026-12-16T23:43:00Z,close,nba,event_odds,200,7,7036
+2026-12-16T23:43:00Z,close,nhl,odds,200,3,7033
+2026-12-16T23:43:00Z,close,nhl,event_odds,200,6,7027
+2026-12-16T23:43:00Z,close,ncaam,odds,200,3,7024
+2026-12-16T23:43:00Z,close,ncaam,event_odds,200,4,7020
+2026-12-16T23:43:00Z,close,ncaam,event_odds,200,4,7016
+2026-12-16T23:43:00Z,close,fbs,odds,200,3,7013
+2026-12-16T23:43:00Z,close,fbs,event_odds,200,4,7009
