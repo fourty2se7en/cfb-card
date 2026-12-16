@@ -1,0 +1,17 @@
+ANA: Gauthier 34g 28-13-41 137sh s2:31 s3:26 s4:19 p24 g18 a12 pp21 | Granlund 34g 9-28-37 64sh s2:18 s3:9 s4:4 p21 g9 a19 pp16 | LaCombe 35g 2-34-36 30sh s2:8 s3:1 s4:0 p25 g2 a23 pp21 | Sennecke 31g 17-19-36 77sh s2:23 s3:14 s4:9 p21 g13 a13 pp15
+COL: Lehkonen 33g 20-12-32 77sh s2:25 s3:12 s4:6 p21 g16 a12 pp5 | Makar 29g 7-25-32 88sh s2:25 s3:17 s4:11 p17 g5 a15 pp9 | Necas 29g 12-19-31 69sh s2:23 s3:12 s4:5 p16 g9 a12 pp8 | MacKinnon 20g 10-20-30 71sh s2:16 s3:10 s4:9 p13 g8 a10 pp8 | Kadri 33g 9-17-26 85sh s2:25 s3:18 s4:8 p21 g8 a15 pp9
+NYI: Horvat 33g 13-16-29 98sh s2:30 s3:19 s4:9 p22 g11 a14 pp8 | Schaefer 33g 9-19-28 113sh s2:27 s3:19 s4:13 p18 g6 a13 pp7 | Holmstrom 33g 11-11-22 55sh s2:17 s3:8 s4:2 p15 g8 a10 pp3 | Schenn 33g 8-13-21 50sh s2:16 s3:7 s4:1 p16 g8 a11 pp4
+NYR: Fox 33g 3-31-34 50sh s2:16 s3:7 s4:3 p23 g3 a22 pp14 | Lafrenière 34g 12-20-32 77sh s2:22 s3:14 s4:7 p17 g9 a13 pp10 | Miller 34g 9-22-31 68sh s2:21 s3:9 s4:4 p20 g8 a15 pp10 | Zibanejad 33g 11-19-30 65sh s2:19 s3:11 s4:4 p21 g9 a16 pp11 | Cuylle 34g 13-8-21 78sh s2:22 s3:15 s4:8 p13 g8 a8 pp3 | Kartye 34g 10-8-18 69sh s2:20 s3:10 s4:6 p14 g9 a7 pp2
+PHI: Michkov 33g 15-11-26 54sh s2:16 s3:8 s4:3 p21 g13 a10 pp9 | Drysdale 35g 3-17-20 46sh s2:15 s3:3 s4:2 p15 g3 a14 pp6 | Barkey 31g 5-14-19 34sh s2:10 s3:4 s4:1 p16 g4 a13 pp7 | Dvorak 35g 5-13-18 55sh s2:16 s3:8 s4:4 p15 g5 a12 pp5 | Foerster 34g 9-9-18 74sh s2:21 s3:13 s4:4 p12 g7 a7 pp4 | Zegras 35g 6-11-17 65sh s2:17 s3:13 s4:5 p13 g6 a8 pp8 | Tippett 27g 7-5-12 62sh s2:16 s3:12 s4:6 p11 g7 a4 pp4
+SJS: Celebrini 35g 15-35-50 131sh s2:32 s3:22 s4:18 p26 g14 a21 pp19 | Smith 37g 14-15-29 87sh s2:26 s3:18 s4:6 p20 g11 a14 pp9 | Stenberg 37g 14-15-29 67sh s2:20 s3:10 s4:5 p22 g14 a14 pp13 | Orlov 37g 3-18-21 42sh s2:10 s3:2 s4:0 p14 g3 a12 pp11
+VAN: Boeser 36g 8-23-31 65sh s2:17 s3:11 s4:2 p23 g8 a18 pp15 | Pettersson 26g 7-18-25 34sh s2:9 s3:5 s4:0 p19 g7 a14 pp10 | Hronek 36g 3-21-24 54sh s2:13 s3:5 s4:3 p20 g3 a18 pp12 | Lekkerimäki 36g 10-13-23 59sh s2:17 s3:6 s4:2 p17 g8 a12 pp11 | DeBrusk 29g 9-8-17 68sh s2:19 s3:12 s4:7 p13 g7 a7 pp8 | Karlsson 36g 6-8-14 66sh s2:21 s3:9 s4:4 p12 g5 a7 pp1
+VGK: Eichel 34g 13-29-42 98sh s2:25 s3:18 s4:15 p25 g12 a18 pp20 | Marner 32g 6-32-38 74sh s2:20 s3:17 s4:6 p25 g6 a23 pp19 | Stone 30g 13-16-29 53sh s2:16 s3:10 s4:2 p20 g11 a13 pp16 | Hertl 34g 12-14-26 81sh s2:26 s3:16 s4:7 p19 g9 a12 pp13
+GOALIES (season: GS W-L-OT GAA SV%)
+ANA Dostal 17 6-9-1 4.05 .847; Husso 10 5-5-1 3.37 .865; Brossoit 8 5-2-1 3.28 .870
+COL Blackwood 19 14-4-1 2.47 .906; Wedgewood 11 5-3-3 2.93 .892; Nabokov 3 1-2-0 2.33 .905
+NYI Sorokin 23 13-7-3 2.41 .917; Varlamov 10 2-4-4 2.87 .895
+NYR Garand 18 9-10-1 2.66 .903; Korpisalo 10 6-3-1 3.29 .893; Shesterkin 5 3-1-0 1.79 .927; Reimer 1 0-0-0 9.00 .625
+PHI Woll 20 7-11-2 3.01 .893; Vladar 15 5-6-4 3.19 .880
+SJS Askarov 24 9-12-2 3.39 .886; Nedeljkovic 13 7-6-1 3.67 .878
+VAN Meriläinen 22 4-15-2 3.79 .875; Lankinen 12 2-11-0 4.63 .837; Tolopilo 2 1-1-0 4.95 .875
+VGK Hart 18 9-6-3 2.87 .883; Hill 16 10-2-4 2.58 .901
