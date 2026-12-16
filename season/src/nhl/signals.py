@@ -2,35 +2,17 @@
 Per game keyed AWAY-HOME. ml: open away/home (AN), bets% away, money% away.
 Sharp Action lit on one moneyline in 3 games; totals Sharp Action in 2 games. Big Money on 3 puck lines.
 sig_ml / sig_pl / sig_tot: dict signal -> side ('A','H','O','U')."""
-AN = {  # Action Network public betting and sharp report read Sat Dec 12 ~7:47 AM Phoenix (Chrome, PRO): moneyline, puck line and total splits (no puck line splits for VAN-LAK, NSH-SEA); ml_open = Odds API median of books opener (7:13 AM); tot_now = Odds API median of books 7:41 AM
- 'NJD-BOS': dict(ml_open=(-153, 130), bets=85, money=94, pl_bets=58, pl_money=93, tot_open=6.5, tot_now=6.5, o_bets=72, o_money=70, sig_ml={'PRO Systems': 'A'}, sig_pl={'Big Money': 'A'}, sig_tot={'Sharp Action': 'U'}),
- 'MTL-CBJ': dict(ml_open=(-122, 105), bets=65, money=82, pl_bets=28, pl_money=81, tot_open=6.0, tot_now=6.0, o_bets=66, o_money=69, sig_ml={'PRO Systems': 'A'}, sig_pl={'Big Money': 'A'}, sig_tot={'Sharp Action': 'O'}),
- 'PIT-TBL': dict(ml_open=(125, -147), bets=14, money=17, pl_bets=51, pl_money=29, tot_open=6.0, tot_now=6.0, o_bets=72, o_money=90, sig_ml={'Sharp Action': 'A'}, sig_pl={}, sig_tot={'Sharp Action': 'U'}),
- 'WPG-MIN': dict(ml_open=(170, -200), bets=13, money=5, pl_bets=58, pl_money=15, tot_open=6.5, tot_now=6.5, o_bets=66, o_money=73, sig_ml={}, sig_pl={'Big Money': 'H'}, sig_tot={'Sharp Action': 'U'}),
- 'ANA-BUF': dict(ml_open=(110, -132), bets=27, money=30, pl_bets=70, pl_money=69, tot_open=6.5, tot_now=6.5, o_bets=57, o_money=68, sig_ml={'Sharp Action': 'A'}, sig_pl={}, sig_tot={}),
- 'VGK-TOR': dict(ml_open=(-145, 125), bets=92, money=86, pl_bets=55, pl_money=69, tot_open=6.0, tot_now=6.0, o_bets=61, o_money=64, sig_ml={}, sig_pl={}, sig_tot={}),
- 'EDM-OTT': dict(ml_open=(119, -140), bets=43, money=88, pl_bets=78, pl_money=81, tot_open=6.0, tot_now=6.0, o_bets=59, o_money=62, sig_ml={'Big Money': 'A'}, sig_pl={}, sig_tot={}),
- 'FLA-DET': dict(ml_open=(-199, 170), bets=93, money=99, pl_bets=63, pl_money=98, tot_open=5.5, tot_now=6.0, o_bets=55, o_money=55, sig_ml={}, sig_pl={'Big Money': 'A'}, sig_tot={}),
- 'UTA-CHI': dict(ml_open=(-219, 180), bets=90, money=98, pl_bets=57, pl_money=96, tot_open=6.5, tot_now=6.5, o_bets=58, o_money=59, sig_ml={'Sharp Action': 'H', 'PRO Systems': 'A'}, sig_pl={'Big Money': 'A'}, sig_tot={}),
- 'STL-DAL': dict(ml_open=(155, -186), bets=12, money=11, pl_bets=45, pl_money=26, tot_open=5.5, tot_now=5.5, o_bets=47, o_money=45, sig_ml={'Sharp Action': 'A'}, sig_pl={}, sig_tot={}),
- 'WSH-COL': dict(ml_open=(118, -138), bets=12, money=20, pl_bets=55, pl_money=56, tot_open=6.5, tot_now=6.5, o_bets=54, o_money=54, sig_ml={'Sharp Action': 'A'}, sig_pl={}, sig_tot={}),
- 'NSH-SEA': dict(ml_open=(-155, 132), bets=85, money=94, pl_bets=50, pl_money=50, tot_open=6.5, tot_now=6.5, o_bets=55, o_money=90, sig_ml={'PRO Systems': 'A'}, sig_pl={}, sig_tot={'Big Money': 'O'}),
- 'VAN-LAK': dict(ml_open=(215, -262), bets=4, money=8, pl_bets=50, pl_money=50, tot_open=6.5, tot_now=6.5, o_bets=49, o_money=49, sig_ml={}, sig_pl={}, sig_tot={}),
+AN = {  # Action Network public betting and sharp report read Wed Dec 16 ~10:13 AM Phoenix (Chrome, PRO): moneyline, puck line and total splits; ml_open = Odds API median of books opener (7:13 AM); tot_now = Odds API median of books 10:10 AM
+ 'NYR-PHI': dict(ml_open=(128, -150), bets=31, money=45, pl_bets=63, pl_money=60, tot_open=6.0, tot_now=6.0, o_bets=86, o_money=83, sig_ml={}, sig_pl={}, sig_tot={'Sharp Action': 'O'}),
+ 'NYI-COL': dict(ml_open=(215, -260), bets=8, money=6, pl_bets=31, pl_money=6, tot_open=6.5, tot_now=6.5, o_bets=63, o_money=57, sig_ml={}, sig_pl={'Big Money': 'H'}, sig_tot={}),
+ 'VAN-ANA': dict(ml_open=(220, -265), bets=9, money=13, pl_bets=22, pl_money=18, tot_open=7.0, tot_now=7.0, o_bets=82, o_money=90, sig_ml={}, sig_pl={}, sig_tot={'Sharp Action': 'U'}),
+ 'SJS-VGK': dict(ml_open=(200, -239), bets=12, money=13, pl_bets=27, pl_money=3, tot_open=6.5, tot_now=6.5, o_bets=74, o_money=74, sig_ml={}, sig_pl={}, sig_tot={}),
 }
-DK = {  # second source: Odds API median of books opener (7:13 AM Phoenix Dec 12)
- 'NJD-BOS': {'ml': (-153, 130), 'pl': (-1.5, 162, -190), 'total': (6.5, -105, -115)},
- 'MTL-CBJ': {'ml': (-122, 105), 'pl': (-1.5, 205, -250), 'total': (6.0, -111, -108)},
- 'PIT-TBL': {'ml': (125, -147), 'pl': (1.5, -197, 163), 'total': (6.0, -117, 100)},
- 'WPG-MIN': {'ml': (170, -200), 'pl': (1.5, -150, 125), 'total': (6.5, 100, -122)},
- 'ANA-BUF': {'ml': (110, -132), 'pl': (1.5, -209, 177), 'total': (6.5, -143, 120)},
- 'VGK-TOR': {'ml': (-145, 125), 'pl': (-1.5, 166, -199), 'total': (6.0, -110, -106)},
- 'EDM-OTT': {'ml': (119, -140), 'pl': (1.5, -220, 183), 'total': (6.0, 100, -120)},
- 'FLA-DET': {'ml': (-199, 170), 'pl': (-1.5, 130, -152), 'total': (5.5, -129, 109)},
- 'UTA-CHI': {'ml': (-219, 180), 'pl': (-1.5, 118, -140), 'total': (6.5, 100, -120)},
- 'STL-DAL': {'ml': (155, -186), 'pl': (1.5, -169, 142), 'total': (5.5, -120, 100)},
- 'WSH-COL': {'ml': (118, -138), 'pl': (1.5, -196, 169), 'total': (6.5, -126, 105)},
- 'NSH-SEA': {'ml': (-155, 132), 'pl': (-1.5, 155, -182), 'total': (6.5, -110, -110)},
- 'VAN-LAK': {'ml': (215, -262), 'pl': (1.5, -112, -108), 'total': (6.5, 100, -120)},
+DK = {  # second source: Odds API median of books opener (7:13 AM Phoenix Dec 16)
+ 'NYR-PHI': {'ml': (128, -150), 'pl': (1.5, -196, 166), 'total': (6.0, -105, -114)},
+ 'NYI-COL': {'ml': (215, -260), 'pl': (1.5, -115, -105), 'total': (6.5, 105, -125)},
+ 'VAN-ANA': {'ml': (220, -265), 'pl': (1.5, -107, -113), 'total': (7.0, 105, -124)},
+ 'SJS-VGK': {'ml': (200, -239), 'pl': (1.5, -122, 100), 'total': (6.5, -126, 105)},
 }
 WEIGHTS = {'Sharp Action':2, 'PRO Systems':1, 'Big Money':1}
 # 2025-26 final regular season (NHL API standings 2026-04-16): points % and goal differential

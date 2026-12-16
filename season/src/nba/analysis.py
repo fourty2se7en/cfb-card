@@ -1,13 +1,15 @@
-"""Dec 15: NFL style Full analysis for every NBA game doc (rundec15_common: picks.side.analysis and picks.total.analysis as full
+"""Dec 16: NFL style Full analysis for every NBA game doc (rundec16_common: picks.side.analysis and picks.total.analysis as full
 paragraphs: key players and who is out, model vs line, recent form, why the line moved, splits and sharp report).
 Also enriches game doc injuries with season averages (points, rebounds, assists), games missed and the official status.
-Run after fix15.py / writeups and after move_why is merged:  python3 w/analysis15.py <final dir> [facts json]"""
+Run after fix16.py / writeups and after move_why is merged:  python3 w/analysis16.py <final dir> [facts json]"""
 import json, glob, os, sys, re
-F = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/season/nba/dec15/run/final/'
-FACTS = json.load(open(sys.argv[2] if len(sys.argv) > 2 else '/home/claude/season/nba/dec15/w/facts15.json'))
+F = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/season/nba/dec16/run/final/'
+FACTS = json.load(open(sys.argv[2] if len(sys.argv) > 2 else '/home/claude/season/nba/dec16/w/facts16.json'))
 PL, MISS = FACTS['players'], FACTS.get('missed', {})
 INJTXT = {i['player']: i for i in FACTS['injuries']}
-NICK = {'SAS': 'San Antonio', 'CLE': 'Cleveland', 'DEN': 'Denver', 'POR': 'Portland'}
+import sys as _s; _s.path.insert(0,'/home/claude/season/nba/dec16')
+from teams import FULL as _F
+NICK = {k: ' '.join(v.split()[:-1]) if not v.endswith('Trail Blazers') else 'Portland' for k, v in _F.items()}
 # key players to name when healthy (top minutes, 20+ ppg or 28+ mpg)
 def avg(t, n):
     return PL.get(f'{t}|{n}')

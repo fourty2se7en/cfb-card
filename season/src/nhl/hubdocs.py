@@ -3,8 +3,8 @@ standings, meta and expert docs. Writes JSON files under hub/ and a batch list h
 import json, os, re, sys, glob, datetime, collections, math
 sys.argv = [sys.argv[0]]
 import render as R, model as M, rules as RL, signals as SG, standings as STD, divisions as DV
-D = '2026-12-12'; NOW = '9:30 AM'; DOW = 'Sat'; YD = '2026-12-11'; READ_AT = open('/home/claude/season/nhl/dec12/w/read_at.txt').read().strip()
-WK = '/home/claude/season/nhl/dec12/w'  # this run's scratch inputs (pull files, ledger download, plogs, game doc versions)
+D = '2026-12-16'; NOW = 'TBD'; DOW = 'Wed'; YD = '2026-12-15'; READ_AT = open('/home/claude/season/nhl/dec16/w/read_at.txt').read().strip()
+WK = '/home/claude/season/nhl/dec16/w'  # this run's scratch inputs (pull files, ledger download, plogs, game doc versions)
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, 'hub'); os.makedirs(OUT, exist_ok=True)
 SP = os.path.dirname(HERE)
 W = []
@@ -90,7 +90,7 @@ def hist(gs):
                 home_away=f"{rec(H)} home · {rec(A)} road", games=len(gs))
 def trend(t, T):
     gs = TG[t]; l5 = gs[-5:]
-    month = [x for x in gs if x['date'] >= '2026-12-01']; week = [x for x in gs if '2026-12-07' <= x['date'] <= '2026-12-13']
+    month = [x for x in gs if x['date'] >= '2026-12-01']; week = [x for x in gs if '2026-12-14' <= x['date'] <= '2026-12-20']
     st = next((r for r in STD.load()[0] if r['t'] == t), None)
     return dict(last5=['W' if x['res'] == 'W' else 'L' for x in l5], pf=T['gf'], pa=T['ga'],
                 last5_scores=[x['gf'] for x in l5], last5_against=[x['ga'] for x in l5], last5_totals=[x['gf']+x['ga'] for x in l5],

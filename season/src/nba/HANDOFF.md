@@ -381,3 +381,13 @@ season-cards SKILL.md:
 - Card picks: none. Would-be: Under 233 (MODEL_ONLY_TOTAL Lean), Over 233 (NBA_TOT_CAL Lean). Validator 0 FAIL.
 - experts.py load_lines sorts now_ files by name: now_2043 sorts after now_0126 (evening reads after midnight UTC). Sort by snap instead.
 - Hub: 1 game doc, 2 would-be, 7 experts, 11 backtest (Dec 14), standings (v15), runs.
+
+## 32. Dec 16 game day run (Run All Cards subagent, Wed Dec 16 about 10:15 to 11:35 AM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/dec16)
+
+- Inputs: w/adapt_fix12.py 2026-12-16 (open_1413 picks and prices, now_1710 moves with period lines and team totals). Season files: Dec 15 (SAS @ CLE, DEN @ POR) appended with w/fill_fix16.py; DEN-POR splits from the dec15 read (w/fill_splits16.py), SAS-CLE neutral N0. Ratings 12/15 from the repo rescaled x1.0196 / pace x0.974. daily_build.py 2026-12-16. Sportradar win chances for 10 of 13 games.
+- Chrome (own tab, closed): Action Network publicbetting API (book 15 and 30), sharp report (second select via native setter, 4.5 s waits; active button rgb(0, 121, 240)), experts from nba-game/x/<id> __NEXT_DATA__ game.experts[].picks (18 game picks). CBS staff (26). Covers matchup pages now show only EV model prop picks (no named experts). VSiN, Pickswise not read.
+- FIX setup16.py: the splits orientation guard compared the Action Network current spread with the Odds API OPENER and stopped the run on SAS-TOR (SAS -1.5 open, +1.5 now). It now checks the current line (repo: season/src/nba/setup16.py as the template).
+- NEW src/facts.py (all slate teams, games missed per injured player from repo box scores), src/lu_merge_injuries.py (lineup status and note from the ESPN feed comments: Out, Doubtful, Questionable, Probable with games missed; doubtful or out starters get the best rated healthy bench player as backup, fixes the validator "starter out with no backup named"), src/labels_fix.py (game doc picks.*.rule_label and pick doc rule_record.rule from meta labels, never the short legacy names). src/analysis.py now names every team from teams.py.
+- move_why16.json: SAS-TOR 3 point spread flip (Spurs back-to-back, Harper/Fox/Johnson/Kornet out, sharp and big money on Toronto), GSW-IND spread and total (questionable Draymond Green and Haliburton, big money on Indiana, sharp Under); web searches found no other news.
+- Card picks: 8 FG Model Only Spread Lean (CLE +4.5, DAL -3.5, GSW +1.5, LAC +3.5, MEM +2, NYK -6, SAS -1.5, CHI pk) and 5 FG Model Total With Line Move Strong Unders (WAS-BOS 218.5, LAC-CHA 212.5, PHX-DET 215.5, GSW-IND 232.5, SAS-TOR 218.5). 49 would-be (2 FG Expert Consensus). Validator 0 NBA FAIL.
+- Hub: 62 picks, 13 game docs, 44 experts, 2 backtest (Dec 15), standings v16, runs.
