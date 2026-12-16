@@ -129,7 +129,7 @@ for s in SPORTS:
         if p.get('date') != TODAY or p.get('market') != 'Prop': continue
         g = gmap.get('_'.join(p['__id'].split('_')[:2])) or {}
         L = g.get('lineups') or {}
-        sfx = lambda n: re.sub(r'\s+(jr\.?|sr\.?|ii|iii|iv|v)$', '', str(n or '').lower().strip())   # Dec 1: Robert Williams vs Robert Williams III
+        sfx = lambda n: re.sub(r'\s+(jr|sr|ii|iii|iv|v)$', '', re.sub(r'[.\']', '', str(n or '').lower().strip()))   # Dec 1: Robert Williams vs Robert Williams III; Dec 16: R.J. Barrett vs RJ Barrett (periods ignored)
         names = {sfx(x.get('player', '')) for side in ('away', 'home') for x in (L.get(side) or [])}
         if not names or sfx(p.get('player', '')) not in names: fails.append(f'{s} {p["__id"]}: player not on the validated lineup')
         if not p.get('matchup'): fails.append(f'{s} {p["__id"]}: no matchup')
