@@ -9,7 +9,7 @@
   "sports/fbs/preview": 389,
   "sports/nba/backtest": 339,
   "sports/nba/experts": 435,
-  "sports/nba/games": 223,
+  "sports/nba/games": 224,
   "sports/nba/picks": 4037,
   "sports/nba/preview": 51,
   "sports/ncaam/backtest": 4480,
@@ -25,7 +25,7 @@
   "sports/nfl/preview": 1445,
   "sports/nhl/backtest": 456,
   "sports/nhl/experts": 257,
-  "sports/nhl/games": 256,
+  "sports/nhl/games": 262,
   "sports/nhl/inputs": 202,
   "sports/nhl/picks": 2491,
   "sports/nhl/preview": 29,
@@ -35,5 +35,5 @@
  "pending_hub_file": "season/ledger/updates/2026-12-15.json",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-15 18:32 Phoenix"
+ "updated_at": "2026-12-15 18:37 Phoenix"
 }
