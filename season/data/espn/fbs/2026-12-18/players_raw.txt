@@ -1,0 +1,129 @@
+Alabama|Keelon Russell|pass|256/0,188/1,320/3,365/4,285/3,185/1,147/0,311/3,206/3,217/3,216/1
+Alabama|Austin Mack|pass|4/0,19/0,254/4
+Alabama|Jett Thomalla|pass|36/1
+Alabama|Lotzeir Brooks|rec|23/0,54/0,101/0,78/1,96/0,37/0,26/0,73/0,9/0,62/2,38/1,44/0
+Alabama|Rico Scott|rec|21/0,44/1,48/0,27/0,56/2,28/0,54/0,156/0,67/0,29/0,38/1,26/0
+Alabama|Ryan Coleman-Williams|rec|130/0,43/0,62/1,98/2,43/1,39/0,14/0,68/0,12/1,55/0
+Alabama|Kaleb Edwards|rec|21/0,34/1,44/0,32/0,9/0,8/0,24/1,50/1,16/0,63/0,21/0
+Alabama|Marshall Pritchett|rec|27/0,15/0,60/0,46/0,32/1,39/0,18/1,9/0,9/1,9/0,15/0
+Alabama|Daniel Hill|rec|10/0,12/0,19/0,5/0,24/0,7/0,17/1,13/0,17/0,3/0
+Alabama|Trae'shawn Brown|rec|8/0,6/0,12/0,7/0,0/0,4/0,20/0,43/0
+Alabama|Derek Meadows|rec|44/0,18/0,8/0,28/0
+Alabama|Cederian Morgan|rec|21/1,25/1,35/0,8/0
+Alabama|Noah Rogers|rec|36/0,19/0,11/0,8/1
+Alabama|Josh Ford|rec|3/1,23/0,15/1
+Alabama|Danny Lewis Jr.|rec|4/0,5/0,22/0,7/0
+Alabama|Kevin Riley|rec|14/0,15/1
+Alabama|Daniel Hill|rush|47/2,104/1,59/0,15/1,22/0,15/0,34/0,36/0,15/0,89/0,75/0,141/1
+Alabama|Trae'shawn Brown|rush|15/1,22/1,86/1,22/0,66/2,90/0,12/0,11/0,35/0,4/0,70/0,39/0
+Alabama|Keelon Russell|rush|86/1,-9/0,56/1,35/1,16/1,41/0,6/1,20/0,25/0,1/0,-6/0
+Alabama|EJ Crowell|rush|37/1,17/1,51/1,50/0,49/0,11/1,1/0,4/0,17/0,10/0
+Alabama|Kevin Riley|rush|17/0,18/0,-1/0,17/0,4/0,59/0
+Alabama|Austin Mack|rush|6/0,-4/1,28/1
+Alabama|Ryan Coleman-Williams|rush|9/0,4/0,10/1,-1/0
+BYU|Bear Bachmeier|pass|198/3,217/3,227/0,62/0,329/2,224/1,257/2,236/1,272/1,104/1,173/0,332/3
+BYU|Legend Glasker|rec|65/2,74/0,131/0,9/0,99/1,66/0,54/1,87/0,118/1,3/0,29/0,161/2
+BYU|Kyler Kasper|rec|42/0,51/2,23/0,22/0,40/1,66/0,129/1,57/1,43/0,17/0,41/0,90/0
+BYU|Walker Lyons|rec|22/0,22/0,40/0,5/0,61/0,49/1,7/0,49/0,97/0,49/0,59/0,66/1
+BYU|Jojo Phillips|rec|16/1,5/0,18/0,6/0,21/0,25/0,39/0,2/0,23/1,36/0
+BYU|Roger Saleapaga II|rec|23/0,5/0,8/0,72/0,2/0,10/0,26/0
+BYU|Preston Rex|rec|8/0,12/0,23/0,4/0,25/0,6/0,2/0
+BYU|Reggie Frischknecht|rec|20/0,25/1,18/0,9/0
+BYU|LJ Martin|rec|5/0,27/0,9/0,0/0,5/0,2/0,7/0
+BYU|Journee Tonga|rec|13/0,12/0
+BYU|Sione Moa|rec|8/0,7/0,6/0
+BYU|LJ Martin|rush|54/0,98/0,176/3,16/0,19/1,49/0,127/1,116/1
+BYU|Bear Bachmeier|rush|30/1,37/1,-3/0,66/2,109/0,45/2,37/1,15/0,59/0,54/3,59/2,61/1
+BYU|Preston Rex|rush|38/1,11/0,24/1,21/0,21/0,66/0,42/0,28/0,22/0,5/0
+BYU|Journee Tonga|rush|38/1,91/0,28/0,19/1,6/0,2/0
+BYU|Sione Moa|rush|22/0,36/1,20/2,37/0,37/0
+BYU|Devaughn Eka|rush|59/1,28/0,14/0,19/0
+BYU|Legend Glasker|rush|16/1,5/0,21/1,26/0,15/0,9/0,3/0,14/0,5/0,2/0
+BYU|Logan Payne|rush|30/0
+Cincinnati|JC French IV|pass|77/1,245/2,309/2,165/1,153/0,389/3,172/4,263/0,217/2,97/1,208/2,100/1
+Cincinnati|Liam O'Brien|pass|18/0,19/0
+Cincinnati|JV Gibson|rec|54/1,79/1,68/1,66/0,75/1,43/0,76/0,54/0,45/0
+Cincinnati|Malachi Henry|rec|87/0,8/0,39/1,4/0,128/0,5/1,63/0,65/0,1/0
+Cincinnati|Cole Tabb|rec|43/1,40/0,51/1,5/1,16/0,34/1,70/0,110/2,23/0
+Cincinnati|Isaiah Johnson|rec|-1/0,20/0,57/0,6/0,60/0,85/1,18/0,14/0,5/0,19/0
+Cincinnati|Larenzo Fenner|rec|11/0,2/0,57/0,32/0,22/0,33/1,28/0,18/0,14/0,8/0,19/0
+Cincinnati|Gavin Grover|rec|8/0,12/0,59/0,9/0,18/0,4/0,41/1,8/0,28/0,46/1
+Cincinnati|Zylan Perry|rec|0/0,17/0,43/0
+Cincinnati|Gi'Bran Payne|rec|14/0,7/0,-5/0,42/0
+Cincinnati|Lyviel Waters|rec|2/1,17/0,6/0,5/0,10/1,15/1
+Cincinnati|Giyahni Kontosis|rec|5/0,8/0,10/0,10/0,6/0
+Cincinnati|Elijah Jones|rec|5/0,12/0,12/0,8/0
+Cincinnati|Ka'Maurri Smith|rec|4/0,3/0,20/0
+Cincinnati|Cole Tabb|rush|37/0,72/1,78/2,124/3,19/0,118/2,173/1,131/1,60/0,165/0,120/2,128/0
+Cincinnati|Gi'Bran Payne|rush|108/0,102/2,32/0,126/0,24/0,26/0,67/0,71/0,46/0
+Cincinnati|JC French IV|rush|52/3,52/0,39/1,21/0,29/1,52/1,46/0,-2/1,24/1,41/0,38/1,47/0
+Cincinnati|Zylan Perry|rush|21/0,76/1,37/0,34/0,12/0,26/0
+Cincinnati|Zion Johnson|rush|31/0,26/1,-8/0,0/0,21/0,59/0,20/0
+Cincinnati|Samaj Jones|rush|6/0,52/1,2/0
+Cincinnati|Liam O'Brien|rush|23/1
+Florida Atlantic|Caden Veltkamp|pass|276/1,386/5,204/0,314/2,247/4,318/3,339/3,452/5,210/4,340/2,386/4,253/1
+Florida Atlantic|Drew Devillier|pass|0/0,19/0,54/0,6/0,4/0
+Florida Atlantic|Kelby Valsin|rec|92/1,115/1,56/0,123/0,126/3,89/1,78/0,73/0,77/0,94/1,112/1,95/1
+Florida Atlantic|Easton Messer|rec|73/0,179/2,85/0,20/0,88/1,102/1,162/2,189/3,85/3,50/1,64/2,15/0
+Florida Atlantic|Dominique Henry|rec|38/0,63/1,12/0,116/2,33/0,57/0,116/0,25/0,19/0,106/0,104/0
+Florida Atlantic|Branden Hoch|rec|44/0,3/0,16/0,17/0,38/1,37/1,18/0,14/0,14/0
+Florida Atlantic|AJ Johnson|rec|6/0,11/1,10/0,16/0,14/1,56/0,36/1,18/0
+Florida Atlantic|Tucker Holloway|rec|5/0,34/0,26/0,38/1,9/0,48/0
+Florida Atlantic|Leonard Farrow|rec|14/0,9/0,1/0,28/0,15/0,23/1,5/0,2/0,7/0
+Florida Atlantic|Owen Pollock|rec|14/0,29/0,19/0
+Florida Atlantic|Ethan Ervin|rec|16/0,7/0,10/0,10/0,10/0,7/0
+Florida Atlantic|Kaden Shields-Dutton|rec|6/0,8/0,8/0,4/0,22/1
+Florida Atlantic|RJ Garcia II|rec|8/0,10/0,19/0
+Florida Atlantic|Brady Tillman III|rec|3/0,4/0,18/0
+Florida Atlantic|Antojuan Woody|rec|5/0,9/0,6/0
+Florida Atlantic|Ethan Ervin|rush|50/1,67/0,36/0,139/1,23/0,46/0,7/0,1/0,92/0,21/0,33/0,84/3
+Florida Atlantic|Leonard Farrow|rush|51/0,34/0,17/1,64/1,13/0,41/0,86/0,47/0,126/1,14/0,54/0,35/0
+Florida Atlantic|Brady Tillman III|rush|10/0,10/0,14/0,22/0,48/1,19/0,10/0,30/1,12/0
+Florida Atlantic|Kaden Shields-Dutton|rush|8/0,5/0,12/0,20/0,14/0,31/0,45/0
+Florida Atlantic|Easton Messer|rush|18/2,8/0
+Florida Atlantic|Dominique Henry|rush|-6/0,21/0,9/0
+Florida Atlantic|Jordan Magwood|rush|3/0,1/0,16/0,2/0
+Florida Atlantic|Almari Brown|rush|21/1
+Indiana|Josh Hoover|pass|231/4,145/4,273/2,201/1,251/4,263/2,296/1,81/0,119/1,121/1,284/3,115/2
+Indiana|Grant Wilson|pass|54/2,7/0,13/0,156/1,305/2,119/1
+Indiana|Charlie Becker|rec|64/2,81/3,127/1,98/0,107/2,52/0,165/0,32/0,149/1,75/1,167/1,129/2,47/1
+Indiana|Nick Marsh|rec|17/1,71/1,81/0,52/1,120/1,187/2,57/1,25/0,59/1,80/0,42/1,55/1,12/0
+Indiana|Shazz Preston|rec|10/0,39/1,32/0,18/0,24/0,6/0,48/0,71/0,4/0,18/0,7/0
+Indiana|Tyler Morris|rec|35/0,14/0,5/0,2/0,26/0,3/0,14/0,22/0,5/0,46/0,43/1
+Indiana|Davion Chandler|rec|42/1,3/1,24/1,20/0,7/1,3/0,32/0
+Indiana|Brock Schott|rec|25/0,8/0,21/0,40/1,11/0,16/0
+Indiana|Turbo Richard|rec|38/0,5/0,4/0,2/0,0/0
+Indiana|Trevor Gibbs|rec|21/0,2/0,10/0,5/0,6/0
+Indiana|Lee Beebe Jr.|rec|2/0,2/0,3/0,6/0,7/0
+Indiana|Lee Beebe Jr.|rush|33/0,112/0,50/2,203/1,122/1,31/0,24/0,56/0,84/0,71/0,94/0,44/0,88/1
+Indiana|Turbo Richard|rush|58/2,108/1,149/1,68/0,204/1,10/0,46/1,68/0,34/0,38/1,94/0
+Indiana|Khobie Martin|rush|7/0,82/1,39/0,29/0
+Indiana|Grant Wilson|rush|43/1,6/0,-4/0,26/0,-6/0,5/1
+Indiana|Josh Hoover|rush|18/0,2/0,1/1,-3/0,24/0,3/0,7/1,2/0,17/0,9/0,-28/0
+Indiana|Jayreon Campbell|rush|36/0,7/0,7/0
+Indiana|Sean Cuono|rush|16/0,29/0,1/0
+Indiana|Charlie Becker|rush|22/1,5/0
+Indiana|Lebron Bond|rush|23/0
+UConn|Kalieb Osborne|pass|265/2,156/2,214/2,215/1,314/3,257/0,173/2,263/2,245/2,274/3,239/1,194/0
+UConn|Tucker McDonald|pass|105/1,9/0,4/0
+UConn|Shamar Porter|rec|11/0,62/1,50/1,61/0,12/0,39/0,30/1,43/0,25/0,135/1,41/0
+UConn|Ryder Treadway|rec|33/0,8/0,29/0,36/0,57/0,63/0,2/0,36/1,82/1,66/1,29/0
+UConn|JD Willoughby|rec|40/0,36/1,32/0,4/0,51/0,32/0,65/1,11/0,10/0,43/1,20/0,86/0
+UConn|Ky Wilson|rec|52/0,35/0,44/0,14/0,6/0,41/0,34/0
+UConn|Cam Abshire|rec|3/0,25/0,8/1,42/0,40/1,51/0,27/0,15/0
+UConn|Javon Brown|rec|92/1,17/0,44/1,49/0
+UConn|Xavier Watson|rec|12/0,27/0,37/0,30/1,8/0,4/0,35/0,2/0
+UConn|Kenji Christian|rec|22/1,14/0,36/0,3/0,22/0,19/0,18/0,-3/0,3/0,6/0,7/0
+UConn|Matt Ragan|rec|29/0,18/0,15/0,25/0,9/0,9/0,29/0
+UConn|Alex Godavitarne|rec|58/0,9/0,55/1,7/0
+UConn|Julian Allen|rec|1/0,4/0,25/0,27/0,33/0,17/0,9/0,9/0
+UConn|Raymond Liggins III|rec|58/1,14/0,8/0,2/0
+UConn|Cyncir Bowers|rec|7/0,13/0,16/0,18/0,5/0,2/1,7/0
+UConn|Kamren Flowers|rec|30/0
+UConn|Trey Cornist|rec|4/0,1/1,25/1
+UConn|Cyncir Bowers|rush|42/1,12/0,84/1,48/1,163/2,84/1,131/1,7/0,68/1,123/2,105/1,134/2
+UConn|Kalieb Osborne|rush|90/2,30/0,32/2,68/1,23/0,11/1,66/1,10/0,28/0,88/0,94/1,54/0
+UConn|Kenji Christian|rush|46/1,17/0,64/0,26/0,39/1,46/0,68/1,27/0,18/0,51/0,44/0
+UConn|Trey Cornist|rush|76/1,8/0,18/0,4/0,8/1,114/1,19/0,20/1,3/0,-4/0
+UConn|Shawn Simeon|rush|30/0,15/0
+UConn|Ky Wilson|rush|23/0
