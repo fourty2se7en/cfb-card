@@ -391,3 +391,12 @@ season-cards SKILL.md:
 - move_why16.json: SAS-TOR 3 point spread flip (Spurs back-to-back, Harper/Fox/Johnson/Kornet out, sharp and big money on Toronto), GSW-IND spread and total (questionable Draymond Green and Haliburton, big money on Indiana, sharp Under); web searches found no other news.
 - Card picks: 8 FG Model Only Spread Lean (CLE +4.5, DAL -3.5, GSW +1.5, LAC +3.5, MEM +2, NYK -6, SAS -1.5, CHI pk) and 5 FG Model Total With Line Move Strong Unders (WAS-BOS 218.5, LAC-CHA 212.5, PHX-DET 215.5, GSW-IND 232.5, SAS-TOR 218.5). 49 would-be (2 FG Expert Consensus). Validator 0 NBA FAIL.
 - Hub: 62 picks, 13 game docs, 44 experts, 2 backtest (Dec 15), standings v16, runs.
+
+## 33. Dec 17 game day run (Run All Cards subagent, Thu Dec 17 about 10:10 to 11:00 AM Phoenix, first tip 5:00 PM; folder /home/claude/season/nba/dec17)
+
+- Slate: DAL @ PHI 5:00, POR @ IND 5:00, ATL @ DEN 7:00. Inputs: w/adapt_fix12.py 2026-12-17 (open_1413 picks and prices, now_periods_1707 = 10:07 AM fresh read with periods and team totals). Every opener sign matched its moneyline. Season files: Dec 16 (13 games) appended with w/fill_fix17.py, splits from dec16/an16 (w/fill_splits17.py). Ratings 12/16 from the repo rescaled x1.0196 / pace x0.974. daily_build.py 2026-12-17 (DAL back-to-back with travel, IND back-to-back at home). Sportradar win chances for all 3 games.
+- Meta: w/meta_post17.json = /tmp/hub/meta/nba.json updated with the Dec 17 nightly meta write (season/ledger/updates/2026-12-17.json; 0 NBA tier switches). Game tiers on: MODEL_ONLY_SPREAD Lean (29-25 +1.62u), NBA_TOT_MOVE Strong, UNDER_DROP_ANY Strong.
+- Chrome (own tab, closed): Action Network publicbetting API (now under g.markets['15'|'30'].event, home oriented), sharp report (second select via native setter, 4.5 s waits), experts from nba-game/x/<id> __NEXT_DATA__ (13 game picks). CBS: cbssports.com/nba/expert-picks/ (staff, 6); the old /nba/picks/experts/ URL is gone. Covers, VSiN, Pickswise not read.
+- Backtest: 16 Dec 16 replay docs (backtest12.py, BT_DATE='Dec 17').
+- move_why: no 2+ spread or 3+ total move at the Odds API; ATL-DEN Action Network book 30 opener DEN -7.5 vs -4.5 now explained by hand (w/move_why17.json, market driven).
+- Card pick: DAL +7.5 -105 (FG Model Only Spread, Lean). 13 would-be. Validator 0 FAIL.
