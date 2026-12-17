@@ -6,7 +6,7 @@
   "sports/fbs/experts": 771,
   "sports/fbs/games": 284,
   "sports/fbs/picks": 1042,
-  "sports/fbs/preview": 389,
+  "sports/fbs/preview": 394,
   "sports/nba/backtest": 357,
   "sports/nba/experts": 498,
   "sports/nba/games": 240,
@@ -35,5 +35,5 @@
  "pending_hub_file": "season/ledger/updates/2026-12-17.json",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-17 10:39 Phoenix"
+ "updated_at": "2026-12-17 10:40 Phoenix"
 }
