@@ -1,0 +1,66 @@
+[
+ {
+  "id": 2026020551,
+  "away": "STL",
+  "home": "BOS",
+  "start": "2026-12-18T00:00:00Z",
+  "venue": "TD Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020552,
+  "away": "CGY",
+  "home": "TBL",
+  "start": "2026-12-18T00:00:00Z",
+  "venue": "Benchmark International Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020554,
+  "away": "LAK",
+  "home": "PIT",
+  "start": "2026-12-18T00:00:00Z",
+  "venue": "PPG Paints Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020555,
+  "away": "DET",
+  "home": "WSH",
+  "start": "2026-12-18T00:00:00Z",
+  "venue": "Capital One Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020556,
+  "away": "SEA",
+  "home": "CBJ",
+  "start": "2026-12-18T00:00:00Z",
+  "venue": "Nationwide Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020553,
+  "away": "TOR",
+  "home": "NJD",
+  "start": "2026-12-18T00:30:00Z",
+  "venue": "Prudential Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020557,
+  "away": "DAL",
+  "home": "EDM",
+  "start": "2026-12-18T01:00:00Z",
+  "venue": "Rogers Place",
+  "neutral": false
+ },
+ {
+  "id": 2026020558,
+  "away": "CAR",
+  "home": "UTA",
+  "start": "2026-12-18T02:00:00Z",
+  "venue": "Delta Center",
+  "neutral": false
+ }
+]
