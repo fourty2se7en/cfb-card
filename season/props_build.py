@@ -288,6 +288,12 @@ def nhl():
     props, fpath = read_props('nhl')
     sk = json.load(gzip.open(D+'skater_logs.json.gz'))
     ts = json.load(gzip.open(D+'team_stats.json.gz'))['teams']
+    if not ts:   # Dec 17: today's NHL team stats pull came back empty; use the latest day that has them
+        import glob as _g
+        for f in sorted(_g.glob(f'{REPO}/season/data/nhl/*/team_stats.json.gz'), reverse=True):
+            if f.split('/')[-2] < DATE:
+                t2 = json.load(gzip.open(f)).get('teams') or {}
+                if t2: ts = t2; print('nhl team stats fallback', f.split('/')[-2]); break
     tbyname = {v['name']: v for v in ts.values()}
     tbyname.update({v['name'].replace('St. ', 'St '): v for v in ts.values()})
     tbyname.update({v['name'].replace('é', 'e'): v for v in ts.values()})
