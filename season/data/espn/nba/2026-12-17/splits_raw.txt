@@ -1,3 +1,41 @@
-ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 17 about 9:43 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+ESPN 2025-26 home/road splits per prop stat (avg x games), built Dec 17 about 10:13 AM Phoenix. B2B rows: players with 20+ games in the repo logs, both seasons: group (S = 28+ MPG, O = 15 to 28), b2b games, b2b MPG, b2b PRA per minute, other games, other MPG, other PRA per minute
+Aaron Nesmith|a2.5:h1.7x19a2.1x26 p13.5:h14.2x19a13.5x26 r4.5:h5.2x19a3.4x26 t2.5:h2.2x19a2.5x26
+Aaron Wiggins|a2.5:h1.7x33a1.7x32 p16.5:h7.6x33a11.2x32 r3.5:h2.6x33a3.5x32 t2.5:h1.2x33a1.8x32
+Andrew Nembhard|a7.5:h7.7x30a7.6x27 p14.5:h17.3x30a16.5x27 r2.5:h2.9x30a2.7x27 t1.5:h2.1x30a1.7x27
+Anfernee Simons|p7.5:h13.0x27a15.5x28 t1.5:h2.4x27a2.9x28
+Caleb Martin|a3.5:h1.6x30a1.1x28 p7.5:h4.7x30a3.0x28 r4.5:h2.5x30a2.5x28 t1.5:h0.5x30a0.2x28
+Cameron Johnson|a2.5:h2.6x29a2.3x25 p12.5:h12.6x29a11.8x25 r3.5:h3.5x29a4.2x25 t1.5:h2.3x29a1.8x25
+Christian Braun|a2.5:h2.7x23a2.7x21 p12.5:h13.3x23a10.5x21 r4.5:h5.0x23a4.6x21 t1.5:h1.1x23a0.8x21
+Cooper Flagg|a7.5:h4.2x35a4.8x35 p27.5:h21.7x35a20.3x35 r6.5:h6.7x35a6.6x35 t1.5:h1.1x35a0.9x35
+Daniel Gafford|a1.5:h1.4x28a0.7x27 p12.5:h10.2x28a8.8x27 r7.5:h7.0x28a6.8x27
+DeMar DeRozan|p11.5:h18.1x39a18.8x38
+Deni Avdija|a6.5:h6.9x33a6.4x36 p25.5:h25.2x33a22.6x36 r7.5:h6.9x33a6.5x36 t2.5:h1.7x33a2.0x36
+Donovan Clingan|a2.5:h2.2x40a2.1x38 p11.5:h11.4x40a12.6x38 r11.5:h11.8x40a11.3x38 t0.5:h1.1x40a1.1x38
+Dyson Daniels|a7.5:h6.3x37a5.6x39 p10.5:h12.5x37a11.3x39 r8.5:h7.2x37a6.5x39 t0.5:h0.5x37a0.1x39
+Ivica Zubac|a2.5:h2.2x21a2.2x27 p14.5:h11.8x21a15.9x27 r11.5:h10.1x21a11.0x27
+Ja Morant|a6.5:h8.5x13a7.1x7 p20.5:h20.5x13a17.6x7 r3.5:h3.4x13a3.0x7 t1.5:h0.8x13a1.3x7
+Jamal Murray|a5.5:h6.6x37a7.4x40 p23.5:h23.7x37a25.9x40 r4.5:h4.3x37a4.4x40 t2.5:h3.2x37a3.2x40
+Jaylen Brown|a2.5:h4.6x41a5.4x33 p16.5:h26.3x41a29.6x33 r4.5:h6.6x41a6.9x33 t1.5:h1.7x41a2.2x33
+Joel Embiid|a4.5:h4.2x21a3.6x17 p20.5:h27.6x21a25.9x17 r8.5:h7.7x21a7.7x17 t0.5:h1.4x21a1.4x17
+Kelly Oubre Jr.|a1.5:h1.8x24a1.4x27 p13.5:h15.0x24a13.5x27 r4.5:h5.2x24a4.8x27 t1.5:h1.8x24a1.8x27
+Kentavious Caldwell-Pope|a1.5:h3.2x26a2.3x25 p5.5:h7.9x26a8.9x25 r1.5:h2.6x26a2.3x25 t1.5:h1.0x26a1.2x25
+Kingston Flemings|a6.5:h0.0x0a0.0x0 p12.5:h0.0x0a0.0x0 r3.5:h0.0x0a0.0x0 t0.5:h0.0x0a0.0x0
+LeBron James|a6.5:h7.1x33a6.8x30 p15.5:h19.2x33a21.2x30 r6.5:h5.6x33a6.2x30 t1.5:h1.3x33a1.2x30
+Luguentz Dort|p11.5:h7.9x37a8.8x32 r3.5:h3.5x37a3.6x32 t1.5:h1.7x37a2.0x32
+Morez Johnson Jr.|a1.5:h0.0x0a0.0x0 p10.5:h0.0x0a0.0x0 r6.5:h0.0x0a0.0x0
+Naji Marshall|a3.5:h3.4x38a3.1x36 p11.5:h15.1x38a15.4x36 r2.5:h4.9x38a4.5x36 t1.5:h0.9x38a0.8x36
+Nickeil Alexander-Walker|a2.5:h3.7x39a3.6x39 p22.5:h20.7x39a20.9x39 r3.5:h3.0x39a3.9x39 t3.5:h3.2x39a3.2x39
+Nikola Jokic|a9.5:h11.2x33a9.9x33 p25.5:h27.6x33a26.9x33 r11.5:h12.6x33a12.8x33 t1.5:h1.5x33a1.9x33
+Obi Toppin|a1.5:h2.5x10a2.1x14 p10.5:h12.5x10a11.0x14 r4.5:h4.0x10a4.7x14 t1.5:h1.8x10a1.4x14
+Onyeka Okongwu|a2.5:h3.2x37a3.0x37 p14.5:h14.5x37a15.9x37 r8.5:h7.9x37a7.3x37 t2.5:h1.9x37a2.0x37
+Pascal Siakam|a3.5:h3.9x31a3.5x33 p22.5:h22.9x31a23.8x33 r5.5:h6.6x31a6.3x33 t1.5:h1.5x31a1.8x33
+Robert Williams III|p4.5:h6.5x31a6.8x29 r5.5:h6.7x31a7.4x29
+Scoot Henderson|a2.5:h4.4x14a3.1x17 p14.5:h16.2x14a12.3x17 r2.5:h2.7x14a2.6x17 t2.5:h2.3x14a1.5x17
+Sidy Cissoko|p7.5:h5.3x37a4.9x38 r3.5:h2.6x37a1.8x38 t1.5:h0.8x37a0.8x38
+Toumani Camara|a1.5:h2.4x41a2.4x42 p13.5:h13.9x41a12.8x42 r4.5:h4.9x41a5.4x42 t2.5:h2.8x41a2.5x42
+Trevon Brazile|p7.5:h0.0x0a0.0x0 r5.5:h0.0x0a0.0x0 t0.5:h0.0x0a0.0x0
+Tyrese Maxey|a4.5:h6.4x37a6.3x37 p22.5:h26.8x37a27.9x37 r3.5:h3.7x37a4.3x37 t2.5:h3.0x37a3.1x37
+VJ Edgecombe|a4.5:h4.3x38a4.1x38 p12.5:h15.2x38a16.9x38 r5.5:h5.7x38a5.8x38 t1.5:h1.7x38a2.3x38
+Zaccharie Risacher|a1.5:h1.0x34a1.3x33 p10.5:h10.4x34a8.7x33 r4.5:h3.9x34a3.7x33 t1.5:h1.7x34a1.2x33
 B2B|S|412,32.38,0.9056,1889,32.13,0.8882
 B2B|O|491,22.75,0.6917,1961,21.09,0.6941
