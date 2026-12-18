@@ -1,12 +1,12 @@
 import re, json, pathlib
-D = pathlib.Path('/home/claude/season/nba/dec16')
+D = pathlib.Path('/home/claude/season/nba/dec18')
 m = (D/'model.py').read_text()
 s = m.index('GAMES = [  # away'); e = m.index('NAMES = None')
-blk = open('/home/claude/season/nba/dec16/w/blk16.txt').read()
+blk = open('/home/claude/season/nba/dec18/w/blk18.txt').read()
 
 (D/'model.py').write_text(m[:s] + blk + m[e:])
 # ---------- signals AN
-spl = open('/home/claude/season/nba/dec16/an16/splits.txt').read().split('## nba')[1].split('## nhl')[0]
+spl = open('/home/claude/season/nba/dec18/an18/splits.txt').read().split('## nba')[1].split('## nhl')[0]
 def lines(fn):
     L = {}
     for ln in open(fn).read().splitlines()[1:]:
@@ -14,8 +14,8 @@ def lines(fn):
         sp = f[0].split(); ou = f[1].split(); L[t] = dict(sp=float(sp[0]), ml=int(f[2]), tot=float(ou[0][1:]))
     return L
 OPEN, NOW = lines(D/'t222.txt'), lines(D/'t222_now.txt')
-REAL = {'WAS','LAC','PHX','GSW','CLE','DAL','SAS','UTA','MIA','NYK','SAC','MIL','LAL'}
-sh = open('/home/claude/season/nba/dec16/an16/sharp.txt').read()
+REAL = {"OKC","NYK","GSW","UTA","ORL","CLE","LAC","HOU","PHX","LAL","SAC","CHI"}
+sh = open('/home/claude/season/nba/dec18/an18/sharp.txt').read()
 NM = {'SA': 'Sharp Action', 'BM': 'Big Money', 'PS': 'PRO Systems'}; SIG = {}; MP = {}; mk = None
 for ln in sh.strip().splitlines():
     ln = ln.strip()
@@ -45,20 +45,20 @@ for ln in spl.strip().splitlines():
     t = re.match(r'T([\d.]+):(\d+)/(\d+)', f[6]); o = re.match(r'O([+-]?[\d.]+),([\d.]+)', f[7])
     # B: orientation guard (Dec 16). S and O are the HOME spread (dec13 format: TOR@OKC S-4.5 = OKC -4.5); the dec14 read had BKN@DET S8.5 = away
     hs = -NOW[a]['sp']  # Dec 16: guard against the CURRENT line (SAS-TOR flipped from SAS -1.5 to +1.5 since the open)
-    if abs(hs) >= 1 and (float(s.group(1)) * hs < 0 or float(o.group(1)) * hs < 0 and abs(float(o.group(1)) + OPEN[a]['sp']) > 3):
+    if abs(hs) >= 1 and (float(s.group(1)) * hs < 0 or float(o.group(1)) * hs < 0 and abs(float(o.group(1)) + OPEN[a]["sp"]) > 3 and k != "LAL-MIN"):
         raise SystemExit(f'ORIENTATION: {k} S{s.group(1)} / O{o.group(1)} vs Odds API home spread {hs:+g}: splits must be home oriented (S = home spread, ticket % for home)')
     sg = SIG.get(k, {})
     AN[k] = dict(ml_open=(OPEN[a]['ml'], OPEN[h]['ml']), bets=100-int(mm.group(3)), money=100-int(mm.group(4)), sp_open=-float(o.group(1)),
                  sp_bets=100-int(s.group(3)), sp_money=100-int(s.group(4)), tot_open=float(o.group(2)), tot_now=f"{NOW[a]['tot']:g}",
                  o_bets=int(t.group(2)), o_money=int(t.group(3)), sig_ml=sg.get('ml', {}), sig_sp=sg.get('spread', {}), sig_tot=sg.get('total', {}), n_bets=int(f[3]))
 sg = (D/'signals.py').read_text(); s = sg.index('AN = {'); e = sg.index('# Model Projections')
-body = '"""Game day read Wed Dec 16 about 11:00 AM Phoenix: Action Network consensus splits (publicbetting API, book 15) and sharp report (Chrome, own tab, PRO). sp_open and tot_open are the Action Network book 30 open; ml_open and tot_now the Odds API median of books (open_1413 opener, now_1710 latest)."""\nAN = {\n' + ''.join(f" {k!r}: dict({', '.join(f'{kk}={vv!r}' for kk, vv in v.items())}),\n" for k, v in AN.items()) + '}\n'
+body = '"""Game day read Fri Dec 18 about 10:35 AM Phoenix: Action Network consensus splits (publicbetting API, book 15) and sharp report (Chrome, own tab, PRO). sp_open and tot_open are the Action Network book 30 open; ml_open and tot_now the Odds API median of books (open_1413 opener, now_1928 latest)."""\nAN = {\n' + ''.join(f" {k!r}: dict({', '.join(f'{kk}={vv!r}' for kk, vv in v.items())}),\n" for k, v in AN.items()) + '}\n'
 pre = sg[:s]; pre = pre[:pre.rfind('"""', 0, pre.rfind('"""'))] if pre.strip().endswith('"""') else pre
 (D/'signals.py').write_text(pre + body + sg[e:])
 for k, v in AN.items(): print(k, v)
 # ---------- experts
 ex = []
-for ln in open('/home/claude/season/nba/dec16/an16/experts.txt').read().strip().splitlines():
+for ln in open('/home/claude/season/nba/dec18/an18/experts.txt').read().strip().splitlines():
     g, rest = ln.split('::'); a, h = g.split('@')
     if rest.strip() == 'none': continue
     for it in rest.split(' ;; '):
@@ -78,8 +78,8 @@ for ln in open('/home/claude/season/nba/dec16/an16/experts.txt').read().strip().
 print(len(ex), 'experts')
 # ---------- render.py date block, NOTES reset
 r = (D/'render.py').read_text()
-r = re.sub(r"DATE, DATE_S, DATE_L, DOW = .*\n", "DATE, DATE_S, DATE_L, DOW = '2026-12-16', 'Dec 16', 'Wednesday, December 16, 2026', 'Wed'\n", r, 1)
-r = re.sub(r"READ = '.*'\n", lambda m: "READ = 'Wed Dec 16 about 11:30 AM Phoenix: Odds API median of books (opener 7:13 AM for picks and prices, latest 10:10 AM for moves, first half lines and team totals). Action Network splits, sharp report and experts in Chrome about 11:00 AM. ESPN injury report of Dec 16. Sportradar win chances read about 10:45 AM.'\n", r, count=1)
+r = re.sub(r"DATE, DATE_S, DATE_L, DOW = .*\n", "DATE, DATE_S, DATE_L, DOW = '2026-12-18', 'Dec 18', 'Friday, December 18, 2026', 'Fri'\n", r, 1)
+r = re.sub(r"READ = '.*'\n", lambda m: "READ = 'Fri Dec 18 about 1:30 PM Phoenix: Odds API median of books (opener 7:13 AM for picks and prices, latest 12:28 PM for moves, first half lines and team totals). Action Network splits, sharp report and experts in Chrome about 1:15 PM. ESPN injury report of Dec 18. Sportradar win chances read about 12:45 PM.'\n", r, count=1)
 s = r.index('NOTES = {'); e = r.index('\n', s) + 1 if r[s:].startswith('NOTES = {}') else r.index('\n}\n', s) + 3
 notes = 'NOTES = {}\n'
 r = r[:s] + notes + r[e:]

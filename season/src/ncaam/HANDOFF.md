@@ -234,3 +234,13 @@
 - Experts: AN 3 named (Marchio ILST +9, Calabrese LIB -21.5, Bitler IDST +5.5), CBS staff 28, Covers 0 (no NCAAB matchup links), VSiN not read. 2 FG Expert Consensus Lean would-be (LIB -20.5, ILST +9.5).
 - Card 7 docs, 7 bets; 44 would-be. Validator 0 FAIL. Hub: 7 card picks, 14 full game docs, runs doc. Ledger only pending_hub: 44 would-be, 31 experts, 90 Dec 16 expert grades, 44 Dec 16 finals, 116 backtest, standings.
 - mkledger5.py no longer sets hub_short (game docs go to the hub in full).
+## Dec 18 run (Run All Cards subagent, late start 12:30 to about 1:05 PM Phoenix; folder /home/claude/season/ncaam/dec18)
+- Folder copied from dec17; dates shifted with one sed (12-18T to 12-19T, 12-17T to 12-18T, then 2026-12-17 to 18, 16 to 17; dec17 to dec18).
+- Meta: /tmp/hub already carried the Dec 18 nightly (FG Spread Move 0.5 to 1 Solid ON 18-16 +0.53u); w/hub meta and games copied from /tmp/hub; vhub = full /tmp/hub copy.
+- Lines: Odds API median now_periods_1928 (12:28 PM) vs open_1413. Slate 41, 32 lined, 0 unmatched. No Odds API spread move 2+ or total move 3+ on open games (only CLT@UIC total 141.5 to 138.5, started).
+- Started before the run (mark_started.py 9a,10a,12p): PSSH@YSU, CHCC@UAPB, CLT@UIC, PDMT@CHSO, FAU@LUC. No-pick docs for 4; PSSH@YSU skipped (no PSSH box scores, lineup would FAIL validate).
+- Season files: Dec 17 appended (mky.py 14 rows, 14 Odds API closes): games_M/box_M 1952 rows. Backtest Dec 17: 33 new docs (BT_SOURCE "backtest Dec 18"), ledger only.
+- AN public betting 12:40 PM: markets under g.markets['15'|'30'].event (B323). Spread splits 0/0 on 19 of 30 open games (totals and ML mostly posted). Sharp report 29 games (row order away/home, names mapped to AN abbr by hand).
+- B324 holds: NHVN +15.5 (FG Efficiency Spread 3+, Solid), FDU -3 (FG Model Spread Calibrated, Lean), MONT +4 (FG Efficiency Spread 3+, Solid): pick docs in held/, game docs show picks.side none with a held block.
+- Experts: AN 4 named (Marchio IU -8.5, Elliott FLA -10.5, Bitler GCU +10.5 3u, Minion LSU -7.5; OldSchool0909, Duck, Bet Labs and Action CBB Model skipped as handles or models), CBS staff 59 (LR@KSU not matched), Covers and VSiN not read. 1 FG Expert Consensus would-be (HPU@LSU side).
+- Card 9 docs, 9 bets; 73 would-be. Validator 0 NCAAM FAIL. Hub: 9 card picks, 34 game docs, runs doc. mkledger5 now reads hubw/batch_*.json for the hub set.

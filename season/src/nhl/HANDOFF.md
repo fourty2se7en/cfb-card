@@ -16,3 +16,12 @@
 - Repo skater_logs files Dylan Larkin (traded to MTL Nov 23 per DFO) under DET: repo B item.
 - Card picks 12, would-be 42. STL-BOS puck line splits 0/0 at Action Network (no card pick there). Covers had no NHL picks at 10:30 AM; Action Network experts not read. CBS 16.
 - Hub writes: 54 picks, 8 games, 8 inputs, 16 experts, standings (v16), runs/2026-12-17_nhl. validate.py on /tmp/vh_nhl17: 0 NHL FAIL.
+## Dec 18 run (Fri, 8 games; 12:28 to 12:45 PM Phoenix, late start)
+- Work dir dec18 (copy of dec17, tools redated 1218). Odds API now_1928 (12:28 PM), open_1413; CHI-OTT lines from close_1743 (it started 11 AM in Dusseldorf, Global Series, neutral site): no picks, no-pick game doc (fix1218 STARTED dict drops its pick docs and writes "started before the run" in every slot).
+- AN read 12:31 PM via api.actionnetwork.com/web/v2/scoreboard/publicbetting/nhl?bookIds=15,30 from an actionnetwork.com tab (no credentials option; book 15 has splits, 30 empty). Sharp report: set select[1] with the native value setter plus a change event, read buttons with class css-1m5q1hm (blue = lit), order away/home.
+- DFO 12:33 PM (regex on innerText misses goalies with no contract line; use the line scan in this run), RotoWire 12:33 PM.
+- divs_raw.txt rebuilt with tools/divs1218.py from review/ng.txt through 12-17 (reproduces the Dec 16 file through 12-15 exactly). sch.json built from teams_raw last/rest fields (B2B: DET, SEA, PIT, CAR).
+- OUT: MIN Kaprizov, COL MacKinnon, CHI Kane. Gibson DET day to day (Tarasov starts), Blackwood COL out (Wedgewood).
+- Goalie status notes must not contain the word "out" (validate.py reads it as an injured starter): use "injured" or "unavailable".
+- experts.py side consensus again a puck line: tools/ec1218.py converts MTL-BUF and NSH-NYR to the moneyline. tools/opp1218.py applies the opposing picks rule (MTL ML EC Lean over BUF +1.5 PL1_SA Lean). tools/final1218.py fixes card pick notes, rule_record from meta tiers, 1P rule label.
+- Order: inj, t222_nhl (head -17), gen, edit, run1218.sh, nb news, fix, wu, gfix, experts.py, ec, exp, opp, keys, lineups_build (lu18), lu1218, final, validate (0 NHL FAIL), hub writes (3 calls, 102 docs + runs).
