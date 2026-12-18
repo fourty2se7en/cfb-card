@@ -1889,69 +1889,69 @@ Florida,SEC,totalYards,4634
 Florida,SEC,totalYardsOpponent,4209
 Florida,SEC,turnovers,15
 Florida,SEC,turnoversOpponent,14
-Florida Atlantic,American Athletic,firstDowns,302
-Florida Atlantic,American Athletic,firstDownsOpponent,263
-Florida Atlantic,American Athletic,fourthDownConversions,27
-Florida Atlantic,American Athletic,fourthDownConversionsOpponent,23
-Florida Atlantic,American Athletic,fourthDowns,44
-Florida Atlantic,American Athletic,fourthDownsOpponent,37
-Florida Atlantic,American Athletic,fumblesLost,5
+Florida Atlantic,American Athletic,firstDowns,327
+Florida Atlantic,American Athletic,firstDownsOpponent,287
+Florida Atlantic,American Athletic,fourthDownConversions,28
+Florida Atlantic,American Athletic,fourthDownConversionsOpponent,24
+Florida Atlantic,American Athletic,fourthDowns,48
+Florida Atlantic,American Athletic,fourthDownsOpponent,38
+Florida Atlantic,American Athletic,fumblesLost,6
 Florida Atlantic,American Athletic,fumblesLostOpponent,9
 Florida Atlantic,American Athletic,fumblesRecovered,9
-Florida Atlantic,American Athletic,fumblesRecoveredOpponent,5
-Florida Atlantic,American Athletic,games,12
-Florida Atlantic,American Athletic,interceptions,7
-Florida Atlantic,American Athletic,interceptionsOpponent,9
+Florida Atlantic,American Athletic,fumblesRecoveredOpponent,6
+Florida Atlantic,American Athletic,games,13
+Florida Atlantic,American Athletic,interceptions,8
+Florida Atlantic,American Athletic,interceptionsOpponent,10
 Florida Atlantic,American Athletic,interceptionTDs,0
 Florida Atlantic,American Athletic,interceptionTDsOpponent,0
 Florida Atlantic,American Athletic,interceptionYards,121
-Florida Atlantic,American Athletic,interceptionYardsOpponent,10
-Florida Atlantic,American Athletic,kickReturns,38
-Florida Atlantic,American Athletic,kickReturnsOpponent,16
+Florida Atlantic,American Athletic,interceptionYardsOpponent,44
+Florida Atlantic,American Athletic,kickReturns,41
+Florida Atlantic,American Athletic,kickReturnsOpponent,18
 Florida Atlantic,American Athletic,kickReturnTDs,3
 Florida Atlantic,American Athletic,kickReturnTDsOpponent,0
-Florida Atlantic,American Athletic,kickReturnYards,1017
-Florida Atlantic,American Athletic,kickReturnYardsOpponent,282
-Florida Atlantic,American Athletic,netPassingYards,3845
-Florida Atlantic,American Athletic,netPassingYardsOpponent,2951
-Florida Atlantic,American Athletic,passAttempts,494
-Florida Atlantic,American Athletic,passAttemptsOpponent,372
-Florida Atlantic,American Athletic,passCompletions,337
-Florida Atlantic,American Athletic,passCompletionsOpponent,228
-Florida Atlantic,American Athletic,passesIntercepted,9
-Florida Atlantic,American Athletic,passesInterceptedOpponent,7
-Florida Atlantic,American Athletic,passingTDs,35
-Florida Atlantic,American Athletic,passingTDsOpponent,21
-Florida Atlantic,American Athletic,penalties,88
-Florida Atlantic,American Athletic,penaltiesOpponent,78
-Florida Atlantic,American Athletic,penaltyYards,733
-Florida Atlantic,American Athletic,penaltyYardsOpponent,629
-Florida Atlantic,American Athletic,possessionTime,20658
-Florida Atlantic,American Athletic,possessionTimeOpponent,22533
-Florida Atlantic,American Athletic,puntReturns,17
-Florida Atlantic,American Athletic,puntReturnsOpponent,5
+Florida Atlantic,American Athletic,kickReturnYards,1118
+Florida Atlantic,American Athletic,kickReturnYardsOpponent,316
+Florida Atlantic,American Athletic,netPassingYards,4231
+Florida Atlantic,American Athletic,netPassingYardsOpponent,3154
+Florida Atlantic,American Athletic,passAttempts,542
+Florida Atlantic,American Athletic,passAttemptsOpponent,402
+Florida Atlantic,American Athletic,passCompletions,371
+Florida Atlantic,American Athletic,passCompletionsOpponent,243
+Florida Atlantic,American Athletic,passesIntercepted,10
+Florida Atlantic,American Athletic,passesInterceptedOpponent,8
+Florida Atlantic,American Athletic,passingTDs,37
+Florida Atlantic,American Athletic,passingTDsOpponent,24
+Florida Atlantic,American Athletic,penalties,98
+Florida Atlantic,American Athletic,penaltiesOpponent,82
+Florida Atlantic,American Athletic,penaltyYards,819
+Florida Atlantic,American Athletic,penaltyYardsOpponent,659
+Florida Atlantic,American Athletic,possessionTime,22317
+Florida Atlantic,American Athletic,possessionTimeOpponent,24474
+Florida Atlantic,American Athletic,puntReturns,19
+Florida Atlantic,American Athletic,puntReturnsOpponent,6
 Florida Atlantic,American Athletic,puntReturnTDs,3
 Florida Atlantic,American Athletic,puntReturnTDsOpponent,0
-Florida Atlantic,American Athletic,puntReturnYards,317
-Florida Atlantic,American Athletic,puntReturnYardsOpponent,24
-Florida Atlantic,American Athletic,rushingAttempts,432
-Florida Atlantic,American Athletic,rushingAttemptsOpponent,460
+Florida Atlantic,American Athletic,puntReturnYards,322
+Florida Atlantic,American Athletic,puntReturnYardsOpponent,32
+Florida Atlantic,American Athletic,rushingAttempts,462
+Florida Atlantic,American Athletic,rushingAttemptsOpponent,504
 Florida Atlantic,American Athletic,rushingTDs,18
-Florida Atlantic,American Athletic,rushingTDsOpponent,30
-Florida Atlantic,American Athletic,rushingYards,1551
-Florida Atlantic,American Athletic,rushingYardsOpponent,2537
-Florida Atlantic,American Athletic,sacks,27
-Florida Atlantic,American Athletic,sacksOpponent,19
-Florida Atlantic,American Athletic,tacklesForLoss,71
-Florida Atlantic,American Athletic,tacklesForLossOpponent,66
-Florida Atlantic,American Athletic,thirdDownConversions,92
-Florida Atlantic,American Athletic,thirdDownConversionsOpponent,61
-Florida Atlantic,American Athletic,thirdDowns,193
-Florida Atlantic,American Athletic,thirdDownsOpponent,166
-Florida Atlantic,American Athletic,totalYards,5396
-Florida Atlantic,American Athletic,totalYardsOpponent,5488
-Florida Atlantic,American Athletic,turnovers,12
-Florida Atlantic,American Athletic,turnoversOpponent,18
+Florida Atlantic,American Athletic,rushingTDsOpponent,33
+Florida Atlantic,American Athletic,rushingYards,1626
+Florida Atlantic,American Athletic,rushingYardsOpponent,2712
+Florida Atlantic,American Athletic,sacks,30
+Florida Atlantic,American Athletic,sacksOpponent,23
+Florida Atlantic,American Athletic,tacklesForLoss,77
+Florida Atlantic,American Athletic,tacklesForLossOpponent,72
+Florida Atlantic,American Athletic,thirdDownConversions,95
+Florida Atlantic,American Athletic,thirdDownConversionsOpponent,67
+Florida Atlantic,American Athletic,thirdDowns,206
+Florida Atlantic,American Athletic,thirdDownsOpponent,180
+Florida Atlantic,American Athletic,totalYards,5857
+Florida Atlantic,American Athletic,totalYardsOpponent,5866
+Florida Atlantic,American Athletic,turnovers,14
+Florida Atlantic,American Athletic,turnoversOpponent,19
 Florida International,Conference USA,firstDowns,232
 Florida International,Conference USA,firstDownsOpponent,207
 Florida International,Conference USA,fourthDownConversions,17
@@ -7496,69 +7496,69 @@ UCLA,Big Ten,totalYards,5076
 UCLA,Big Ten,totalYardsOpponent,3581
 UCLA,Big Ten,turnovers,24
 UCLA,Big Ten,turnoversOpponent,33
-UConn,FBS Independents,firstDowns,264
-UConn,FBS Independents,firstDownsOpponent,254
-UConn,FBS Independents,fourthDownConversions,9
-UConn,FBS Independents,fourthDownConversionsOpponent,17
-UConn,FBS Independents,fourthDowns,22
-UConn,FBS Independents,fourthDownsOpponent,30
+UConn,FBS Independents,firstDowns,288
+UConn,FBS Independents,firstDownsOpponent,279
+UConn,FBS Independents,fourthDownConversions,10
+UConn,FBS Independents,fourthDownConversionsOpponent,18
+UConn,FBS Independents,fourthDowns,23
+UConn,FBS Independents,fourthDownsOpponent,34
 UConn,FBS Independents,fumblesLost,5
-UConn,FBS Independents,fumblesLostOpponent,4
-UConn,FBS Independents,fumblesRecovered,4
+UConn,FBS Independents,fumblesLostOpponent,5
+UConn,FBS Independents,fumblesRecovered,5
 UConn,FBS Independents,fumblesRecoveredOpponent,5
-UConn,FBS Independents,games,12
-UConn,FBS Independents,interceptions,7
-UConn,FBS Independents,interceptionsOpponent,6
+UConn,FBS Independents,games,13
+UConn,FBS Independents,interceptions,8
+UConn,FBS Independents,interceptionsOpponent,7
 UConn,FBS Independents,interceptionTDs,1
 UConn,FBS Independents,interceptionTDsOpponent,1
-UConn,FBS Independents,interceptionYards,77
+UConn,FBS Independents,interceptionYards,111
 UConn,FBS Independents,interceptionYardsOpponent,74
-UConn,FBS Independents,kickReturns,25
-UConn,FBS Independents,kickReturnsOpponent,19
+UConn,FBS Independents,kickReturns,27
+UConn,FBS Independents,kickReturnsOpponent,22
 UConn,FBS Independents,kickReturnTDs,1
 UConn,FBS Independents,kickReturnTDsOpponent,0
-UConn,FBS Independents,kickReturnYards,603
-UConn,FBS Independents,kickReturnYardsOpponent,322
-UConn,FBS Independents,netPassingYards,2927
-UConn,FBS Independents,netPassingYardsOpponent,2987
-UConn,FBS Independents,passAttempts,325
-UConn,FBS Independents,passAttemptsOpponent,436
-UConn,FBS Independents,passCompletions,196
-UConn,FBS Independents,passCompletionsOpponent,291
-UConn,FBS Independents,passesIntercepted,6
-UConn,FBS Independents,passesInterceptedOpponent,7
-UConn,FBS Independents,passingTDs,21
-UConn,FBS Independents,passingTDsOpponent,20
-UConn,FBS Independents,penalties,100
-UConn,FBS Independents,penaltiesOpponent,70
-UConn,FBS Independents,penaltyYards,899
-UConn,FBS Independents,penaltyYardsOpponent,704
-UConn,FBS Independents,possessionTime,20539
-UConn,FBS Independents,possessionTimeOpponent,22656
-UConn,FBS Independents,puntReturns,14
-UConn,FBS Independents,puntReturnsOpponent,5
+UConn,FBS Independents,kickReturnYards,637
+UConn,FBS Independents,kickReturnYardsOpponent,423
+UConn,FBS Independents,netPassingYards,3130
+UConn,FBS Independents,netPassingYardsOpponent,3373
+UConn,FBS Independents,passAttempts,355
+UConn,FBS Independents,passAttemptsOpponent,484
+UConn,FBS Independents,passCompletions,211
+UConn,FBS Independents,passCompletionsOpponent,325
+UConn,FBS Independents,passesIntercepted,7
+UConn,FBS Independents,passesInterceptedOpponent,8
+UConn,FBS Independents,passingTDs,24
+UConn,FBS Independents,passingTDsOpponent,22
+UConn,FBS Independents,penalties,104
+UConn,FBS Independents,penaltiesOpponent,80
+UConn,FBS Independents,penaltyYards,929
+UConn,FBS Independents,penaltyYardsOpponent,790
+UConn,FBS Independents,possessionTime,22480
+UConn,FBS Independents,possessionTimeOpponent,24315
+UConn,FBS Independents,puntReturns,15
+UConn,FBS Independents,puntReturnsOpponent,7
 UConn,FBS Independents,puntReturnTDs,1
 UConn,FBS Independents,puntReturnTDsOpponent,0
-UConn,FBS Independents,puntReturnYards,93
-UConn,FBS Independents,puntReturnYardsOpponent,34
-UConn,FBS Independents,rushingAttempts,460
-UConn,FBS Independents,rushingAttemptsOpponent,408
-UConn,FBS Independents,rushingTDs,28
+UConn,FBS Independents,puntReturnYards,101
+UConn,FBS Independents,puntReturnYardsOpponent,39
+UConn,FBS Independents,rushingAttempts,504
+UConn,FBS Independents,rushingAttemptsOpponent,438
+UConn,FBS Independents,rushingTDs,31
 UConn,FBS Independents,rushingTDsOpponent,17
-UConn,FBS Independents,rushingYards,2391
-UConn,FBS Independents,rushingYardsOpponent,1523
-UConn,FBS Independents,sacks,22
-UConn,FBS Independents,sacksOpponent,34
-UConn,FBS Independents,tacklesForLoss,61
-UConn,FBS Independents,tacklesForLossOpponent,56
-UConn,FBS Independents,thirdDownConversions,67
-UConn,FBS Independents,thirdDownConversionsOpponent,71
-UConn,FBS Independents,thirdDowns,150
-UConn,FBS Independents,thirdDownsOpponent,176
-UConn,FBS Independents,totalYards,5318
-UConn,FBS Independents,totalYardsOpponent,4503
-UConn,FBS Independents,turnovers,12
-UConn,FBS Independents,turnoversOpponent,10
+UConn,FBS Independents,rushingYards,2566
+UConn,FBS Independents,rushingYardsOpponent,1598
+UConn,FBS Independents,sacks,26
+UConn,FBS Independents,sacksOpponent,37
+UConn,FBS Independents,tacklesForLoss,67
+UConn,FBS Independents,tacklesForLossOpponent,62
+UConn,FBS Independents,thirdDownConversions,73
+UConn,FBS Independents,thirdDownConversionsOpponent,74
+UConn,FBS Independents,thirdDowns,164
+UConn,FBS Independents,thirdDownsOpponent,189
+UConn,FBS Independents,totalYards,5696
+UConn,FBS Independents,totalYardsOpponent,4964
+UConn,FBS Independents,turnovers,13
+UConn,FBS Independents,turnoversOpponent,12
 UL Monroe,Sun Belt,firstDowns,219
 UL Monroe,Sun Belt,firstDownsOpponent,249
 UL Monroe,Sun Belt,fourthDownConversions,17
