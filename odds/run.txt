@@ -1,1 +1,2 @@
-now nba,nhl,ncaam,fbs,nfl periods 12:36:00
+props_open nba,nhl,nfl,fbs,ncaam
+2026-12-18 15:28 Phoenix late props task
