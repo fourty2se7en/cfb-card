@@ -10,7 +10,7 @@
   "sports/nba/backtest": 361,
   "sports/nba/experts": 535,
   "sports/nba/games": 252,
-  "sports/nba/picks": 4585,
+  "sports/nba/picks": 4581,
   "sports/nba/preview": 51,
   "sports/ncaam/backtest": 4718,
   "sports/ncaam/experts": 1117,
@@ -35,5 +35,5 @@
  "pending_hub_file": "season/ledger/updates/2026-12-18.json",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-18 12:45 Phoenix"
+ "updated_at": "2026-12-18 14:54 Phoenix"
 }
