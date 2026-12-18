@@ -1,0 +1,66 @@
+[
+ {
+  "id": 2026020560,
+  "away": "CHI",
+  "home": "OTT",
+  "start": "2026-12-18T18:00:00Z",
+  "venue": "PSD Bank Dome",
+  "neutral": true
+ },
+ {
+  "id": 2026020561,
+  "away": "NSH",
+  "home": "NYR",
+  "start": "2026-12-19T00:00:00Z",
+  "venue": "Madison Square Garden",
+  "neutral": false
+ },
+ {
+  "id": 2026020562,
+  "away": "DET",
+  "home": "PHI",
+  "start": "2026-12-19T00:00:00Z",
+  "venue": "Xfinity Mobile Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020563,
+  "away": "SEA",
+  "home": "PIT",
+  "start": "2026-12-19T00:00:00Z",
+  "venue": "PPG Paints Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020559,
+  "away": "MTL",
+  "home": "BUF",
+  "start": "2026-12-19T00:30:00Z",
+  "venue": "KeyBank Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020564,
+  "away": "ANA",
+  "home": "MIN",
+  "start": "2026-12-19T01:00:00Z",
+  "venue": "Grand Casino Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020565,
+  "away": "CAR",
+  "home": "COL",
+  "start": "2026-12-19T02:00:00Z",
+  "venue": "Ball Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020566,
+  "away": "NYI",
+  "home": "VGK",
+  "start": "2026-12-19T03:00:00Z",
+  "venue": "T-Mobile Arena",
+  "neutral": false
+ }
+]
