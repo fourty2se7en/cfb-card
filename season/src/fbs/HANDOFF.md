@@ -365,3 +365,12 @@ QBs: TTU Castellanos confirmed (Deseret Nov 30 + box scores); UNM Moga confirmed
 - B214: AN book 30 open Indiana -2.5 vs Odds API first read BYU -2; AN kept (ESPN/ABC7 Dec 6-9 Indiana -2.5, 3 of 4 Dec 7 expert ML prices). FanDuel opened BYU -1.5 (SI Dec 7). No RLM either way.
 - Backtest: 2026-12-16_SouthAlabama-FresnoState_one_sided_1 (Over 56.5, loss; Odds API close_0013, lines.csv row seasonType set to regular in a private copy bt16/ because cfbdata.load drops postseason rows: B item).
 - Experts: Covers abbreviation "IU" did not match; raw file uses "Indiana" (B item for experts.py team aliases).
+
+## Dec 19, 2026 (Saturday, CFP first round; Run All Cards subagent, work dir /home/claude/season/fbs/dec19)
+- New container: dec11 copied (no out/ledger/raw), season/run/last/fbs scripts over it, hist from season/src/fbs/hist (txt to jsonl), repo/ from scripts/data + model_state.json + docs/index.html. CFBD still has no bowl rows: 3 rows added to private repo/games.csv (week 16, regular) and lines.csv (Odds API first read Dec 11 as opener).
+- Order: Chrome own tab (AN publicbetting API date=20261219, sharp report DOM with market select, picks API, Covers matchup picks) -> adapt_football.py fbs 2026-12-19 . 1 rots_dec19.txt -> r/build_an19.py (splits file holds HOME %; an_raw needs AWAY %, so 100 - x for spread and ML; model rules.py reads bets as away %) -> parse_live.py -> TODAY=2026-12-19 WEEK=16 model.py fbs -> build19.py (run19.json) -> lineups_fbs.py -> merge19.py (web search news, QBs, move_why, write ups, weather effective wind) -> nb_news_build_local.py merge -> an_exp + experts.py (raw lines_covers.txt) -> apply_experts19.py -> writeups.py (0 changes) -> validate (0 FBS FAIL) -> render.py fbs.
+- Iowa @ Tennessee kicked off 10:00 AM before the run: no-pick doc.
+- Card pick: Texas Tech @ Miami Under 62.5 -108 (FG One-Signal Total, Lean; money 54% on 44% tickets + top experts Under, sharp action Over). Would-be: Texas Tech +7.5 -110 (FG Expert Consensus Strong, 10 vs 3, off red 3-6).
+- Boise State @ Texas: no fits (Boise lead 3, line move 21.5 to 17.5 came with the tickets; total only sharp Over).
+- Texas Tech QB Castellanos eligibility pending at run time (FOX Sports/AP Dec 17); line Miami -9.5 after the Dec 15 ruling, back to -7.5.
+- Bugs seen: experts.py consensus pick drops the space in two word teams (TexasTech); build18/19 game doc weather text printed sustained wind as effective wind (fixed in merge19 wxfix).

@@ -1,15 +1,15 @@
 import json,glob,os
-B='/home/claude/season/ncaam/dec15'; V=B+'/vhub/sports/ncaam'
+B='/home/claude/season/ncaam/dec19'; V=B+'/vhub/sports/ncaam'
 R=[]
 def fix(d):
     s=json.dumps(d,ensure_ascii=False)
     for a,b in R: s=s.replace(a,b)
     return json.loads(s)
 PS={}
-for f in glob.glob(V+'/picks/2026-12-15_*.json'):
+for f in glob.glob(V+'/picks/2026-12-19_*.json'):
     d=fix(json.load(open(f))); json.dump(d,open(f,'w'),ensure_ascii=False); PS[os.path.basename(f)[:-5]]=d
 n=0
-for f in glob.glob(V+'/games/2026-12-15_*.json'):
+for f in glob.glob(V+'/games/2026-12-19_*.json'):
     gid=os.path.basename(f)[:-5]; d=fix(json.load(open(f)))
     lf=f'{B}/lu/ncaam/{gid}.json'
     if os.path.exists(lf):

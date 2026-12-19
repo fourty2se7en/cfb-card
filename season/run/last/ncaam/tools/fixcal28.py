@@ -26,7 +26,7 @@ for f in glob.glob('fin/*.json'):
                     if s.startswith('Our model backs'):
                         dd=dict(rule='NCAAM_SP_CAL',summary=p['summary'],pick=p.get('pick',''),model={'hit_pct':p.get('hit_pct'),'needed_pct':p.get('needed_pct')})
                         # take numbers from pick doc via vhub
-                        pd=f"/home/claude/season/ncaam/dec15/vhub/sports/ncaam/picks/{p['doc_id']}.json"
+                        pd=f"/home/claude/season/ncaam/dec19/vhub/sports/ncaam/picks/{p['doc_id']}.json"
                         if os.path.exists(pd):
                             x=json.load(open(pd)); dd['model']=x.get('model',{}); dd['pick']=x['pick']
                         if fix(dd): p['summary']=dd['summary']; ch=True; n+=1

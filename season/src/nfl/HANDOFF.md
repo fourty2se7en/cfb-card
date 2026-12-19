@@ -150,3 +150,14 @@
 - rule_label on A31 preview docs (Model only · Total etc.) rewritten to the meta labels (FG Model Only Total etc.); 8 game docs and 46 preview docs are at hub version 2.
 - Hub: 15 game docs (full), 87 preview docs (22 card in waiting incl. the NE@KC duplicate, 65 would-be), runs/2026-12-18_nfl. Ledger only (pending_hub): 144 experts docs.
 - Open: Saturday game day run for SEA@PHI (3:00 PM) and CHI@BUF (6:20 PM); period lines and team totals for Saturday on the next read; NE QB; Covers/VSiN not read.
+
+## Dec 19 run (Saturday, Week 15 game day SEA@PHI 3:00 PM and CHI@BUF 6:20 PM, Sunday and MNF preview refresh; Run All Cards NFL subagent, ~10:15 to 11:00 AM Phoenix)
+- NEW CONTAINER: folder /home/claude/season/nfl/dec19 built from dec11 plus season/src/nfl plus season/run/last/nfl; private hub = /tmp/hub meta, standings, sports/nfl. No sport code changed.
+- Stale files rebuilt: injuries.json from the Dec 18 game doc qbs (CHI, BUF, SEA, PHI Confirmed for today from the final Week 15 report); power_rankings.json Week 15 (NFL.com Dec 15, Chrome); weather.txt and props files emptied (repo weather; props task owns props).
+- Chrome (own tab, closed): an/splits_nfl_dec19.txt (AN __NEXT_DATA__ scoreboardResponse, book 15 splits, book 30 open), an/sharp_nfl_dec19.txt (spread read twice), an/experts_nfl_dec19_raw.txt (46 named AN picks). Reread SEA@PHI and CHI@BUF just before posting: unchanged. DK openers from the Dec 18 game docs lines.openers (an/espn_dk_nfl_dec19.txt). CBS Week 15 grid rebuilt from the hub experts docs (experts_raw/lines_cbs.txt).
+- Order: inputs19.py; t222_football.py nfl 2026-12-19 t222.txt 3 an_rots.txt; build_ratings, elo; run19.sh; fill19.py; all19.sh (seed19 with change entries vs the Dec 18 as_of, finish19.sh, opp19.py, labels19.py, gd19.py, sum19.py, news_build merge, opp19b.py, fix_lineups19.py); validate on vh19: 0 NFL FAIL.
+- Weather: CHI@BUF effective 15.2 mph (gusts 25), wx_adj -3.0; SEA@PHI 36F, 4.9 mph, 0.
+- Card: PHI +11.5 -110 (FG Spread Lead 3+ Strong and FG Underdog Spread Lead 2+ Strong, one bet); CHI@BUF Under 56 -110 (FG Model Only Total Lean). Would-be 6: SEA -11.5 FG Expert Consensus Strong (opposing picks: dog_spread Strong +3.0u beats consensus Strong +2.33u; the Dec 18 preview had kept SEA comparing only FG Spread Lead 3+ +1.11u), PHI ML +508 Model Only ML Strong, Under 39 Model Only Total Strong, BUF ML -182 fav_ml Solid, BUF -3.5 spread Solid, BUF -3.5 Model Only Spread Solid.
+- Preview: CIN@CAR opposing preview picks, FG Expert Consensus CIN -3.5 Strong kept over FG Model Only Spread CAR +3.5 Lean (opp19b.py).
+- Hub: 9 pick docs, 15 game docs, runs/2026-12-19_nfl. Ledger only (pending_hub): 79 preview docs, 151 experts docs.
+- Open: Sunday game day run; Covers and VSiN not read; seed19 change text bug fixed locally (signal lead parse); build_preview move_sentence IR bug still in repo (labels19 patches text).

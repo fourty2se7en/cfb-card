@@ -1,0 +1,33 @@
+GAMES = [  # away, home, tip Phoenix, venue
+ ('POR', 'CHA', '4:00 PM', 'Spectrum Center, Charlotte NC'),
+ ('ORL', 'ATL', '5:00 PM', 'State Farm Arena, Atlanta GA'),
+ ('CHI', 'DAL', '6:00 PM', 'American Airlines Center, Dallas TX'),
+ ('LAL', 'DEN', '7:00 PM', 'Ball Arena, Denver CO'),
+]
+# Neutral-site games: a key here gets no home edge (and no Home court signal point, B279). None today.
+NEUTRAL = set()
+SR = {('POR', 'CHA'): 37.7, ('ORL', 'ATL'): 62.6, ('CHI', 'DAL'): 67.2, ('LAL', 'DEN'): 65.4}
+# Starters (or regular rotation players) ruled OUT. Points of margin lost; star 4 to 6, starter 2 to 3, reduced when the absence is already in the season ratings. Shares from repo ESPN box scores. ESPN injury feed of Dec 19.
+INJ_ADJ = {'ORL':(4.5, 'Franz Wagner (ankle, 23 starts, 24.7 points, 20% of Orlando points, out since Dec 12) and Paolo Banchero (ankle, out since Oct 23, in the season ratings) out'),
+ 'DAL':(4.5, 'Kyrie Irving (knee, 20 starts, 19.4 points, 13% of Dallas points, last played Dec 16) and P.J. Washington (finger, 20 starts, 14.0 points, out since Dec 14) out; Dereck Lively II (foot) out'),
+ 'ATL':(3.5, 'Jalen Johnson (ankle, 21 starts, 19.7 points, 14% of Atlanta points, out since Dec 12), Aaron Wiggins (Achilles, 25.8 minutes, 13.7 points, played Dec 17) and CJ McCollum (calf, out since Nov 15) out'),
+ 'POR':(2.5, 'Damian Lillard (calf, 18 starts, 20.9 points, out since Nov 25), Jrue Holiday (shoulder, 28.1 minutes, 13.8 points, out since Dec 3) and Shaedon Sharpe (knee) out'),
+ 'CHI':(1.0, 'Caleb Wilson (hand, 10 starts, out since Nov 11, in the season ratings) out'),
+ 'DEN':(0.5, 'Trevon Brazile (thumb, 18.0 minutes) out; traded Aaron Gordon and Zeke Nnaji to the Clippers Dec 17 for Kris Dunn, Rui Hachimura and Derrick Jones Jr. (listed day-to-day, not injury related)'),
+}
+# Day-to-day starters: game grades LOW until confirmed at warmups.
+QUESTIONABLE = {'POR-CHA':'Brandon Miller (head, 24 starts, 19.2 points, 17% of Charlotte points, played Dec 18) is day-to-day; the model keeps him in',
+ 'ORL-ATL':'Wendell Carter Jr. (ankle, 25 starts, 12.1 points, last played Dec 16) is day-to-day; the model keeps him in',
+ 'LAL-DEN':'Matisse Thybulle (knee, 27 starts) is day-to-day; Denver newcomers Kris Dunn, Rui Hachimura and Derrick Jones Jr. are day-to-day (not injury related, trade of Dec 17); the model keeps Thybulle in and the newcomers out',
+}
+ROSTER = {}
+TRAVEL = {
+ 'POR':'One day off: won 108-100 at IND on 12-17; away tonight.',
+ 'CHA':'Back-to-back at home: beat OKC 121-109 at home on 12-18; home tonight.',
+ 'ORL':'Back-to-back with travel: won 101-97 at BKN on 12-18; away tonight.',
+ 'ATL':'One day off: won 122-115 at DEN on 12-17; home tonight.',
+ 'CHI':'Back-to-back with travel: won 111-107 at SAS on 12-18; away tonight.',
+ 'DAL':'One day off: lost 111-108 at PHI on 12-17; home tonight.',
+ 'LAL':'Back-to-back with travel: won 131-116 at MIN on 12-18; away tonight.',
+ 'DEN':'One day off: lost 122-115 at home vs ATL on 12-17; home tonight.',
+}

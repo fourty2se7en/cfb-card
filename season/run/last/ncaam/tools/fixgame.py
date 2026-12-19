@@ -1,8 +1,8 @@
 import json,glob,os
-V='/home/claude/season/ncaam/dec15/vhub/sports/ncaam'
-PS={os.path.basename(f)[:-5]:json.load(open(f)) for f in glob.glob(V+'/picks/2026-12-15_*.json')}
+V='/home/claude/season/ncaam/dec19/vhub/sports/ncaam'
+PS={os.path.basename(f)[:-5]:json.load(open(f)) for f in glob.glob(V+'/picks/2026-12-19_*.json')}
 n=0
-for f in glob.glob(V+'/games/2026-12-15_*.json'):
+for f in glob.glob(V+'/games/2026-12-19_*.json'):
     g=json.load(open(f)); ch=False
     for mk in ('side','total'):
         p=(g.get('picks') or {}).get(mk)

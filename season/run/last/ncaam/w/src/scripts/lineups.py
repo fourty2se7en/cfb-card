@@ -1,5 +1,5 @@
 import json,gzip,collections,sys
-R='/home/claude/cfb-card/season/data/espn/ncaam/'; DS=sys.argv[1]; OUT=f'/home/claude/season/ncaam/dec11/w/data/raw/lineups_m_{DS}.txt'
+R='/home/claude/cfb-card/season/data/espn/ncaam/'; DS=sys.argv[1]; OUT=f'/home/claude/season/ncaam/dec19/w/data/raw/lineups_m_{DS}.txt'
 G=collections.defaultdict(list)
 import os
 for d in sorted(os.listdir(R)):

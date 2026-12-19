@@ -3,7 +3,7 @@ from datetime import datetime,timedelta,timezone
 sys.path[:0]=['/home/claude/cfb-card/odds','/home/claude/cfb-card/season']
 import read as R, t222_college as TC
 import sys
-DAY=sys.argv[1];DS=DAY.replace('-','');W='/home/claude/season/ncaam/dec11/w/data'
+DAY=sys.argv[1];DS=DAY.replace('-','');W='/home/claude/season/ncaam/dec19/w/data'
 PHX=timezone(timedelta(hours=-7))
 ev=json.load(gzip.open(f'/home/claude/cfb-card/season/data/espn/ncaam/{DAY}/scoreboard.json.gz'))['events']
 # teaminfo

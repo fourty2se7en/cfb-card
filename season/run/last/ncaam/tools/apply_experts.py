@@ -1,5 +1,5 @@
 import json,glob,os,shutil
-B='/home/claude/season/ncaam/dec15'; V=B+'/vhub/sports/ncaam'; E=B+'/experts_out'
+B='/home/claude/season/ncaam/dec19'; V=B+'/vhub/sports/ncaam'; E=B+'/experts_out'
 pp=json.load(open(E+'/pick_patch.json')); gp=json.load(open(E+'/game_patch.json'))
 n=0
 for i,x in pp.items():

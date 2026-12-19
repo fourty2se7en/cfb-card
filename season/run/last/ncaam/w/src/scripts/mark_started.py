@@ -1,5 +1,5 @@
 import sys
-W='/home/claude/season/ncaam/dec11/w/data/'; times=set(sys.argv[1].split(','))
+W='/home/claude/season/ncaam/dec19/w/data/'; times=set(sys.argv[1].split(','))
 L=open(W+'espn_today_m.txt').read().splitlines(); ids=set()
 for i,l in enumerate(L):
     f=l.split('|')

@@ -10,12 +10,12 @@ def short(t,n=2):
     x=_r.split(r'(?<=\.) ',t or ''); return ' '.join(x[:n])
 DROP_S=('facts_for','last5','day','rule_variant')
 SHP=json.load(open('sharp.json'))
-_M=json.load(open('/home/claude/season/ncaam/dec15/w/hub/meta/ncaam.json')); _M=_M.get('data',_M)
+_M=json.load(open('/home/claude/season/ncaam/dec19/w/hub/meta/ncaam.json')); _M=_M.get('data',_M)
 TR={r['key']:(r.get('tiers') or {}) for r in _M['rules']}
 def trec(rule,tier):
     t=(TR.get(rule) or {}).get(tier) or {}; s_=t.get('real')
     if not s_: return None
-    return f"{tier} tier: {s_['w']}-{s_['l']}"+(f"-{s_['p']}" if s_.get('p') else '')+f" {s_['u']:+.2f}u (season record at the close, Dec 15 nightly rebuild)"
+    return f"{tier} tier: {s_['w']}-{s_['l']}"+(f"-{s_['p']}" if s_.get('p') else '')+f" {s_['u']:+.2f}u (season record at the close, Dec 19 nightly rebuild)"
 
 def sh_side(k,sec,i):
     a,h=k.split('-',1)
@@ -30,7 +30,7 @@ for t,pr,o in ops:
             if isinstance(tr_[s_],dict) and tr_[s_].get('games'): tr_[s_]['games']=tr_[s_]['games'][:5]
         if isinstance(d.get('lines'),dict): d['lines']['book']=LS
         k=p.split('_',1)[1]; L=SHP.get(k,[])
-        d['sharp']=[dict(market={'spread':'Spread','ml':'Moneyline','total':'Total'}[a],signal=b,side=sh_side(k,a,i),source='Action Network sharp report Dec 15 12:50 PM') for a,b,i in L]
+        d['sharp']=[dict(market={'spread':'Spread','ml':'Moneyline','total':'Total'}[a],signal=b,side=sh_side(k,a,i),source='Action Network sharp report Dec 19 10:30 AM') for a,b,i in L]
         if L: d.setdefault('notes',[]).append('Action Network sharp report: '+'; '.join(f"{x['signal']} on {x['side']} ({x['market'].lower()})" for x in d['sharp']))
     else:
         for k in DROP_S: d.pop(k,None)
@@ -38,7 +38,7 @@ for t,pr,o in ops:
         if isinstance(d.get('rule_record'),dict):
             tr=trec(d.get('rule_key') or d.get('rule'),d.get('tier'))
             if tr: d['rule_record']=dict(d['rule_record'],tier=tr)
-        d['line_source']=LS; d['run']='2026-12-15'
+        d['line_source']=LS; d['run']='2026-12-19'
         if d.get('shadow') and isinstance(d.get('summary'),dict): d['summary']={'for':short(d['summary'].get('for')),'against':short(d['summary'].get('against'))}
         k=p.split('/')[-1].split('_')[1]; mk=d.get('market')
         if mk=='Moneyline':

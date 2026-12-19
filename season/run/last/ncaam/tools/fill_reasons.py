@@ -1,5 +1,5 @@
 import json,glob,re,sys
-B='/home/claude/season/ncaam/dec15'; V=B+'/vhub/sports/ncaam/games'
+B='/home/claude/season/ncaam/dec19'; V=B+'/vhub/sports/ncaam/games'
 S=json.load(open(B+'/tools/splits.json')); SH=json.load(open(B+'/tools/sharp.json'))
 BD={}
 for l in open(B+'/w/data/espn_board.txt'):
@@ -8,7 +8,7 @@ for l in open(B+'/w/data/espn_board.txt'):
 num=lambda s:(float(re.search(r'[-+]?\d+(\.\d+)?',s).group()) if s and re.search(r'\d',s) else None)
 def row(label,detail,points,source,market): return dict(label=label,detail=detail,points=points,source=source,market=market,auto=True)
 stat={'games':0,'with_signals':0}
-for f in sorted(glob.glob(V+'/2026-12-15_*.json')):
+for f in sorted(glob.glob(V+'/2026-12-19_*.json')):
     g=json.load(open(f)); a,h=g['away']['code'],g['home']['code']; k=f"{a}-{h}"
     nm={a:g['away'].get('short') or a,h:g['home'].get('short') or h}
     v=S.get(k); b=BD.get(k,{}); sh=SH.get(k,[]); m=g.get('model') or {}

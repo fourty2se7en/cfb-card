@@ -1,9 +1,9 @@
 import json,re
-T='/home/claude/season/ncaam/dec15/tools'
+T='/home/claude/season/ncaam/dec19/tools'
 S=json.load(open(T+'/splits.json'))
 AB={tuple(v['anab']):k for k,v in S.items()}
 LBL=['Sharp Action','Big Money','PRO Systems','Model Projections','Top Experts']
-txt=open('/home/claude/season/ncaam/dec15/an/sharp_dec15.txt').read()
+txt=open('/home/claude/season/ncaam/dec19/an/sharp_dec19.txt').read()
 SH={};miss=[]
 for sec,name in (('spread','## NCAAM SPREAD'),('total','## NCAAM TOTAL'),('ml','## NCAAM ML')):
     for l in txt.split(name)[1].split('\n## ')[0].splitlines()[1:]:

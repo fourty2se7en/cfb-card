@@ -15,7 +15,7 @@ for f in glob.glob('fin/*.json'):
         else:
             for p in list((d.get('picks') or {}).values())+list(d.get('picks_extra') or []):
                 if isinstance(p,dict) and 'NCAAM_SP_CAL' in str(p.get('doc_id','')) and isinstance(p.get('summary'),dict):
-                    pd=f"/home/claude/season/ncaam/dec15/vhub/sports/ncaam/picks/{p['doc_id']}.json"
+                    pd=f"/home/claude/season/ncaam/dec19/vhub/sports/ncaam/picks/{p['doc_id']}.json"
                     if os.path.exists(pd):
                         x=json.load(open(pd))
                         if fx(p,x.get('model',{}),x['pick']): ch=True;n+=1
