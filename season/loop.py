@@ -2,7 +2,7 @@
 job itself, so the pulls no longer depend on GitHub's cron (which skipped most scheduled odds runs: B59).
 
 Every tick (about every 30 minutes, at :13 and :43):
-  odds    open (once a day after 07:05 Phoenix), props_open (once after 10:05), close (every tick; costs credits only when games
+  odds    open (once a day after 07:05 Phoenix), props_open (once after 07:35, Dec 19; passes 10:05, 13:45, 15:15), close (every tick; costs credits only when games
           start within 75 minutes)
   espn    finals for yesterday (once after 02:00), slate, injuries, standings, rankings, transactions (after 06:00, 10:00, 14:00)
   nhl     NHL API team, skater, standings, finals and DraftKings files (after 06:30 and 13:00)
@@ -58,8 +58,9 @@ def tick():
         if hm >= after_min and st.get(key) != day: st[key] = day; return True
         return False
     if hm >= 7 * 60 + 5: sh(['python3', 'odds/pull.py', 'open'])
-    if once('props_open', 10 * 60 + 5): sh(['python3', 'odds/pull.py', 'props_open'])
-    for k, t in (('props_late1', 13 * 60 + 45), ('props_late2', 15 * 60 + 15)):   # Nov 19 (Trina): every game gets props; reads only games whose props were not posted at 10:05
+    # Dec 19 (Trina): first props read earlier (weekend games start by 10 AM): 07:35, then passes at 10:05, 13:45, 15:15 that read only games not read yet
+    if once('props_open', 7 * 60 + 35): sh(['python3', 'odds/pull.py', 'props_open'])
+    for k, t in (('props_mid', 10 * 60 + 5), ('props_late1', 13 * 60 + 45), ('props_late2', 15 * 60 + 15)):   # Nov 19 (Trina): every game gets props; reads only games whose props were not posted at 10:05
         if once(k, t): sh(['python3', 'odds/pull.py', 'props_open'])
     sh(['python3', 'odds/pull.py', 'close'])
     if once('espn_finals', 2 * 60): sh(['python3', 'season/espn_pull.py', 'finals', '', day])

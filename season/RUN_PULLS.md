@@ -38,7 +38,7 @@ Pushes made with the workflow's own GITHUB_TOKEN do not start workflows; a chat'
 
 ## Scheduled reads (no request needed)
 
-`season/loop.py` (season.yml, every 30 minutes) already runs: `open` after 07:05, `props_open` after 10:05, `close` every
+`season/loop.py` (season.yml, every 30 minutes) already runs: `open` after 07:05, `props_open` after 07:35 (Dec 19, passes 10:05, 13:45, 15:15), `close` every
 tick, and (Nov 19) two `now` reads at about 13:43 and 15:43 Phoenix with period lines and team totals, for games left today,
 only for sports whose saved ESPN slate has a game not yet started. A card run starting after 13:45 can use those files
 instead of requesting a pull.
