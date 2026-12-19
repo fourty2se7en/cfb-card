@@ -74,10 +74,9 @@ model.py from the repo into your folder; run with TODAY=2026-12-19. Check the mo
 an outdoor game with 10+ mph effective wind (max of sustained and 60% of gust) shows a nonzero weather adjustment. FBS model.py has the
 same weather points on its total now (A110): use the repo copy.
 
-## Timing today (Fri Dec 19)
-- NCAAM 41 games: 5 already started (9:00 to 12:00 PM, no picks, no-pick docs). Next tip 2:30 PM: post games before 2:30 first, then the rest by 4:30 PM.
-- NHL 8 games: CHI@OTT started 11:00 AM (no-pick doc). The rest from 5:00 PM: goalies from Daily Faceoff and RotoWire; return the NHL_GOALIES map.
-- NBA 12 games, all 5:00 to 6:00 PM.
-- FBS bowls: CONN@FAU (9 AM) and CIN vs ALA (12:30 PM, neutral) already started: no-pick docs. IU @ BYU 6:00 PM gets the full card.
-- NFL: no games today. Week 15 Saturday and Sunday previews only (no card picks).
-- Gap files and snapshots are built by the main chat; do not publish.
+## Timing today (Sat Dec 19, Phoenix)
+- NBA 4 games: POR@CHA 4:00, ORL@ATL 5:00, CHI@DAL 6:00, LAL@DEN 7:00 PM.
+- NFL game day: SEA@PHI 3:00 PM and CHI@BUF 6:20 PM get card picks (Week 15 previews from Dec 18 are in the hub); Sunday and MNF games get a preview refresh.
+- FBS bowls: IOWA@TENN 10:00 AM (started, no-pick doc), BOIS@TEX 1:30 PM, TTU@MIA 5:30 PM.
+- NCAAM 89 games from 10:00 AM to 8:00 PM: post the earliest unstarted games first; started games get no-pick docs.
+- NHL done by the main chat.
