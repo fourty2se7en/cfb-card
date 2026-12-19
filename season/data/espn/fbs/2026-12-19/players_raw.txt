@@ -1,0 +1,138 @@
+Boise State|Maddux Madsen|pass|181/3,221/1,208/2,204/3,244/2,238/2,149/1,236/1,371/4,311/1,301/1,183/0
+Boise State|Max Cutforth|pass|131/3,317/4
+Boise State|Rasean Jones|rec|76/0,61/0,95/1,39/0,88/0,78/0,117/3,116/1,230/3,40/0,136/0,74/0
+Boise State|Akeem Wright|rec|84/1,23/0,23/0,36/0,15/0,24/0,116/1,39/0,11/0,30/1,76/0,28/0
+Boise State|Matt Wagner|rec|27/1,22/0,14/0,94/2,39/1,46/0,19/0,67/0,18/1,36/1,47/0,19/1
+Boise State|Dylan Riley|rec|5/0,11/0,18/0,15/0,7/0,64/1,5/0,5/0,88/1,10/0,89/0,28/0,8/0
+Boise State|Ben Ford|rec|8/0,29/0,6/1,49/1,45/0,6/0,24/0,17/0,33/0,6/0
+Boise State|Terrious Favors|rec|27/1,45/1,50/0,28/0
+Boise State|Cam Bates|rec|15/1,24/0,14/1,6/0,13/1,29/0,11/0,8/0
+Boise State|Sire Gaines|rec|44/1,4/0,10/0,0/0,10/0,32/0,8/0,-2/0
+Boise State|Keawe Browne|rec|21/0,8/0,33/0,10/0,5/0,7/0,8/0
+Boise State|Qumonte Williams Jr.|rec|11/0,4/0,21/0,4/0,38/0
+Boise State|Romeo Carter|rec|12/0,21/0,23/0
+Boise State|Dylan Riley|rush|50/0,206/0,198/2,138/1,93/2,150/1,128/2,86/1,192/2,50/0,69/0,108/3,43/0
+Boise State|Sire Gaines|rush|39/0,93/1,102/1,120/1,64/1,73/1,17/0,98/1,105/3
+Boise State|Maddux Madsen|rush|5/0,10/1,19/0,29/0,42/0,5/0,34/0,-2/2,18/0,12/1,1/1,31/0
+Boise State|Harry Stewart III|rush|9/0,6/0,26/0,10/0,7/0,89/2
+Boise State|Juelz Goff|rush|22/0,5/0,14/0,12/0,11/0,43/0
+Boise State|Rasean Jones|rush|19/1,8/0,-1/0,13/0,9/0,3/0,14/1,3/0
+Boise State|Mariyon Sloan|rush|36/0
+Boise State|Terrious Favors|rush|10/0,19/0,3/0
+Iowa|Hank Brown|pass|129/1,191/0,153/2,227/2,132/0,136/1,222/2,126/1,188/1,138/0,173/1
+Iowa|Jeremy Hecklinski|pass|76/1,65/0,67/0,202/3,62/0
+Iowa|Tony Diaz|rec|84/1,95/0,22/0,46/0,59/0,23/0,57/0,75/1,43/1,45/0,52/0,48/0
+Iowa|Reece Vander Zee|rec|32/0,32/0,13/0,66/2,35/0,69/1,69/1,51/0,36/0,31/0,34/0,10/0
+Iowa|DJ Vonnahme|rec|42/0,25/0,44/0,64/0,44/2,31/0,54/1,10/0,29/0,18/0,61/1
+Iowa|Braeden Jackson|rec|24/1,6/0,12/0,33/0,13/0,-6/0,-4/0,61/1,27/0
+Iowa|Addison Ostrenga|rec|20/0,14/1,36/0,5/0,15/0,9/0,4/0
+Iowa|Evan James|rec|3/0,35/0,14/0,6/0,18/0
+Iowa|Jarriett Buie|rec|22/0,24/0,17/0
+Iowa|Xavier Williams|rec|12/1,16/0,23/0,7/0
+Iowa|L.J. Phillips Jr.|rec|8/0,8/0,14/0,-3/0,16/0,9/0
+Iowa|Zach Ortwerth|rec|6/0,13/0,7/0,15/0,7/0,3/0
+Iowa|Thomas Meyer|rec|5/0,5/0,9/0,2/0,11/0,14/0
+Iowa|Dayton Howard|rec|11/0,17/0,15/0
+Iowa|Nathan McNeil|rec|37/0,3/0
+Iowa|Kamari Moulton|rec|31/0,2/0,-2/0
+Iowa|Mason Woods|rec|22/0
+Iowa|L.J. Phillips Jr.|rush|5/0,16/0,42/0,25/0,27/0,128/0,123/0,154/1,76/0
+Iowa|Kamari Moulton|rush|183/2,57/0,44/0,27/0,208/2,22/0
+Iowa|Xavier Williams|rush|8/0,3/0,151/3,5/0,3/0,17/0,78/0,7/0,55/1,59/1,23/0
+Iowa|Braeden Jackson|rush|30/0,125/1,13/0,2/1,7/0,1/0,15/0,11/0,9/0
+Iowa|Hank Brown|rush|12/0,22/1,-4/0,-14/0,6/0,11/0,18/1,32/1,32/1,48/3
+Iowa|Nathan McNeil|rush|8/0,9/0,111/2,3/0
+Iowa|Tony Diaz|rush|10/0,8/0,8/0,10/0,9/0,20/0,2/0,25/1,21/0
+Iowa|O'Lontae Dean|rush|5/0,38/0
+Miami|Darian Mensah|pass|401/5,252/3,220/3,338/3,227/1,326/3,387/4,274/3,269/3,382/1,241/0,431/5,222/2
+Miami|Luke Nickel|pass|27/0,144/3,33/0
+Miami|Dereon Coleman|pass|30/0
+Miami|Malachi Toney|rec|234/3,96/1,114/1,120/1,40/0,154/2,194/3,75/2,152/0
+Miami|Cooper Barkate|rec|67/1,16/1,13/0,47/1,98/1,28/0,32/0,71/0,75/2,134/0,72/0,113/2,16/0
+Miami|Daylyn Upshaw|rec|30/1,7/0,22/0,31/1,39/0,91/0,31/0,12/0,27/0,56/0,60/0,173/0,11/0
+Miami|Vandrevius Jacobs|rec|38/1,43/0,19/0,50/0,39/0,44/0,60/0,101/2,3/0
+Miami|Elija Lofton|rec|14/0,9/0,39/1,38/0,34/0,26/1,28/0,48/0,113/1,39/0
+Miami|Javian Mallory|rec|6/0,26/0,25/0,7/0,79/1,4/0,13/1
+Miami|Mark Fletcher Jr.|rec|10/0,16/0,16/0,43/1,6/0,20/0,17/0,4/0,13/0
+Miami|Somourian Wingo|rec|27/0,59/1,28/0,28/0,2/0
+Miami|Joshua Moore|rec|36/0,55/1,16/1
+Miami|Vance Spafford|rec|53/1,18/0,7/0,11/0
+Miami|Girard Pringle Jr.|rec|35/0,10/0,-2/0,10/0,8/0,14/0
+Miami|Gavin Mueller|rec|4/0,6/0,3/1,9/0,16/0
+Miami|Jordan Lyle|rec|15/0,1/0,0/0,10/1
+Miami|Israel Briggs|rec|3/0,5/0,10/1,4/0
+Miami|Mark Fletcher Jr.|rush|40/0,105/2,85/1,77/2,66/1,41/1,43/2,57/0,23/1,63/3,52/0,64/2
+Miami|Javian Mallory|rush|31/0,142/2,23/0,30/1,63/0,108/2,47/2,51/0,14/0,71/2,44/0,7/1,29/0
+Miami|Jordan Lyle|rush|16/0,42/0,31/0,9/0,2/0,54/0,13/0,35/0,8/0
+Miami|Darian Mensah|rush|5/0,21/0,5/0,21/1,27/1,6/0,-12/0,36/0,28/0,7/0,24/0,-4/0,28/0
+Miami|Girard Pringle Jr.|rush|9/0,17/1,12/0,38/0,6/0,4/0,0/0,0/0,12/0,15/0,9/0
+Miami|Chris Wheatley-Humphrey|rush|104/1,12/0
+Miami|CharMar Brown|rush|37/1,25/0,35/0
+Miami|Malachi Toney|rush|19/0,31/0,11/0
+Miami|Jack Whitehouse|rush|57/0
+Miami|Dereon Coleman|rush|25/0
+Miami|Terrell Walden II|rush|25/0
+Tennessee|George MacIntyre|pass|56/1,6/0,86/0,247/1,197/0,136/0,125/0,109/0,79/1,165/2
+Tennessee|Faizon Brandon|pass|226/3,148/2,178/1,145/1,0/0,24/1,5/1,6/0
+Tennessee|Mike Matthews|rec|132/2,16/0,41/0,72/1,57/0,78/0,85/0,47/0,38/1,42/0
+Tennessee|Braylon Staley|rec|8/0,20/1,59/1,45/0,8/0,53/0,10/0,56/0,50/0,34/0,14/0,77/1
+Tennessee|Radarious Jackson|rec|38/0,64/0,11/0,2/0,24/0,6/0,36/0,15/0,9/0,55/1
+Tennessee|DaSaahn Brame|rec|7/0,24/0,12/0,87/0,39/0,12/0,3/0,15/1,40/1,9/0
+Tennessee|DeSean Bishop|rec|15/0,15/0,8/0,16/0,10/0,-3/0,13/0
+Tennessee|TK Keys|rec|29/1,12/0,13/0,6/0
+Tennessee|Javin Gordon|rec|18/0,7/0,5/0,5/0,9/0,12/0
+Tennessee|Trent Thomas|rec|13/0,17/0,7/0,8/1
+Tennessee|Ethan Davis|rec|17/1,26/1
+Tennessee|Daune Morris|rec|9/0,2/0,21/0,3/0
+Tennessee|Luca Wolf|rec|9/0,22/0
+Tennessee|Travis Smith Jr.|rec|22/0,5/0
+Tennessee|Faizon Brandon|rec|20/0
+Tennessee|DeSean Bishop|rush|97/1,147/2,42/1,34/0,220/3,138/1,159/2,120/1,109/2,97/0,52/0
+Tennessee|Daune Morris|rush|20/0,98/1,116/1,33/0,32/0,33/0,12/0,5/0,85/1
+Tennessee|Javin Gordon|rush|47/0,32/0,41/0,9/0,78/0,54/0,129/0
+Tennessee|Faizon Brandon|rush|68/2,22/0,47/1,2/0,-9/0,29/0,36/0,112/2,1/0
+Tennessee|Justin Baker|rush|89/1,2/0,84/0
+Tennessee|Hunter Barnes|rush|12/0,63/1,13/0
+Texas|Arch Manning|pass|305/4,195/1,161/2,201/0,260/3,173/1,212/1,220/3,297/3,174/1,287/2,143/1,194/1
+Texas|KJ Lacey|pass|55/0,8/0,0/0,45/0
+Texas|Ryan Wingo|rec|121/1,22/1,22/0,74/0,57/1,49/0,111/1,14/0,53/0,68/0,68/0,37/0,93/1
+Texas|Emmett Mosley V|rec|37/0,65/0,28/0,43/0,43/0,76/0,29/0,98/1,85/0,37/0,106/1,17/0,31/0
+Texas|Cam Coleman|rec|70/2,49/0,59/2,30/0,110/1,18/1,12/0,61/1,16/0,37/1,16/0
+Texas|Jermaine Bishop Jr.|rec|25/0,22/0,34/0,15/1,24/0,14/0,17/0,60/1,41/0,28/0,7/0,23/0
+Texas|Raleek Brown|rec|11/0,1/0,10/0,8/0,-2/0,26/1,48/1,8/1,52/0,8/0,16/0
+Texas|Emaree Winston|rec|25/0,39/0,6/0,0/0,9/0,6/0,21/1,15/0,15/0
+Texas|Hollywood Smothers|rec|28/1,15/0,11/0,19/0,6/0
+Texas|Sterling Berkhalter|rec|26/0,8/0,35/0
+Texas|Michael Masunas|rec|37/0,15/0,13/0
+Texas|Derrek Cooper|rec|6/0,7/0,24/1,6/0
+Texas|Nick Townsend|rec|9/0,18/0,4/0
+Texas|Michael Terry III|rec|3/0,14/0,9/0
+Texas|Spencer Shannon|rec|11/0,4/0,9/0
+Texas|Raleek Brown|rush|34/2,54/0,41/0,67/2,22/0,47/1,157/0,30/0,85/1,35/0,13/0,23/0,6/0
+Texas|Hollywood Smothers|rush|70/0,74/2,54/0,39/0,52/0,-6/0
+Texas|Michael Terry III|rush|8/0,39/0,41/1,16/0,14/0,20/0,32/1,50/0,6/0
+Texas|Derrek Cooper|rush|6/0,44/1,7/0,41/0,5/0,2/0,9/0,26/1,2/0,62/0
+Texas|Arch Manning|rush|6/0,24/0,53/0,-1/0,20/0,6/0,2/2,10/0,-29/0,35/1,16/1,28/0,21/1
+Texas|James Simon|rush|19/1,0/0,5/0,24/0
+Texas Tech|Will Hammond|pass|298/1,189/1,257/1,224/1,134/1,232/1,227/0,5/0,4/0
+Texas Tech|Thomas Castellanos|pass|8/1,0/0,27/1,10/0,144/2,362/5,263/4,171/1,374/3,206/3
+Texas Tech|Kenny Johnson|rec|76/0,41/0,113/1,60/0,8/0,120/0,81/0,49/1,84/2,75/1,34/0,62/1,85/1
+Texas Tech|Micah Hudson|rec|26/0,18/0,18/0,16/0,34/0,12/0,17/0,76/0,89/1,47/0,20/1
+Texas Tech|Terrance Carter Jr.|rec|28/0,34/0,67/1,8/0,14/0,42/1,81/2,24/1,20/0,33/0,4/0
+Texas Tech|Coy Eakin|rec|13/0,79/1,40/0,50/1,12/0,24/1,45/0,22/0,11/0,54/0
+Texas Tech|J'Koby Williams|rec|57/0,16/0,14/0,24/0,26/0,8/0,10/0,11/0,42/0,4/0,100/1,35/1
+Texas Tech|Malcolm Simmons|rec|64/1,27/1,45/1,61/1,110/1,-3/0
+Texas Tech|Jett Carpenter|rec|10/0,27/0,39/0,7/0,1/1,26/0,5/0
+Texas Tech|Cameron Dickey|rec|8/0,13/0,24/0,49/0,6/0
+Texas Tech|Matt Ludwig|rec|30/1,24/0,6/0,15/0,5/0,4/0
+Texas Tech|Chase Campbell|rec|10/0,5/0,10/0,56/0
+Texas Tech|Bryson Jones|rec|7/0,4/0,30/0,7/0
+Texas Tech|Quinten Joyner|rec|14/0,24/0
+Texas Tech|Jalen Jones|rec|9/0,-3/0,11/0,9/0
+Texas Tech|J'Koby Williams|rush|71/1,116/1,62/1,36/0,88/0,165/2,81/0,175/1,160/1,124/1,117/1,12/0,36/0
+Texas Tech|Thomas Castellanos|rush|15/1,3/1,26/0,21/0,117/1,102/0,38/0,92/0,9/0,77/0
+Texas Tech|Cameron Dickey|rush|48/0,23/1,65/1,91/2,15/0,34/0,8/0,5/1,28/0,41/1,22/0
+Texas Tech|Quinten Joyner|rush|43/1,23/0,11/0,12/0,62/1,24/0,69/1,2/0,10/1
+Texas Tech|Will Hammond|rush|11/0,-22/0,30/0,36/1,7/0,25/1,23/0
+Texas Tech|Ashton Rowden|rush|18/0,8/0,2/0,7/0,17/0
+Texas Tech|Malcolm Simmons|rush|20/0,1/0,4/0
