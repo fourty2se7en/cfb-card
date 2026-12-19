@@ -7824,3 +7824,11 @@ ts,mode,sport,call,status,cost,remaining
 2026-12-19T19:29:24Z,props_open,nhl,event_odds,200,2,4415
 2026-12-19T19:29:24Z,props_open,nhl,event_odds,200,2,4413
 2026-12-19T19:29:24Z,props_open,nfl,event_odds,200,5,4408
+2026-12-19T19:43:00Z,close,nhl,odds,200,3,4405
+2026-12-19T19:43:00Z,close,nhl,event_odds,200,6,4399
+2026-12-19T19:43:00Z,close,ncaam,odds,200,3,4396
+2026-12-19T19:43:00Z,close,ncaam,event_odds,200,4,4392
+2026-12-19T19:43:00Z,close,ncaam,event_odds,200,4,4388
+2026-12-19T19:43:00Z,close,ncaam,event_odds,200,4,4384
+2026-12-19T19:43:00Z,close,fbs,odds,200,3,4381
+2026-12-19T19:43:00Z,close,fbs,event_odds,200,4,4377
