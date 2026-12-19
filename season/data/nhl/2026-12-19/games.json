@@ -1,0 +1,74 @@
+[
+ {
+  "id": 2026020567,
+  "away": "BOS",
+  "home": "NJD",
+  "start": "2026-12-19T17:00:00Z",
+  "venue": "Prudential Center",
+  "neutral": false
+ },
+ {
+  "id": 2026020568,
+  "away": "CGY",
+  "home": "FLA",
+  "start": "2026-12-19T18:00:00Z",
+  "venue": "Amerant Bank Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020569,
+  "away": "UTA",
+  "home": "EDM",
+  "start": "2026-12-19T20:30:00Z",
+  "venue": "Rogers Place",
+  "neutral": false
+ },
+ {
+  "id": 2026020570,
+  "away": "TBL",
+  "home": "TOR",
+  "start": "2026-12-20T00:00:00Z",
+  "venue": "Scotiabank Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020571,
+  "away": "STL",
+  "home": "WSH",
+  "start": "2026-12-20T00:00:00Z",
+  "venue": "Capital One Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020572,
+  "away": "LAK",
+  "home": "CBJ",
+  "start": "2026-12-20T00:00:00Z",
+  "venue": "Nationwide Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020573,
+  "away": "MTL",
+  "home": "MIN",
+  "start": "2026-12-20T00:00:00Z",
+  "venue": "Grand Casino Arena",
+  "neutral": false
+ },
+ {
+  "id": 2026020574,
+  "away": "DAL",
+  "home": "WPG",
+  "start": "2026-12-20T00:00:00Z",
+  "venue": "Canada Life Centre",
+  "neutral": false
+ },
+ {
+  "id": 2026020575,
+  "away": "SJS",
+  "home": "VAN",
+  "start": "2026-12-20T03:00:00Z",
+  "venue": "Rogers Arena",
+  "neutral": false
+ }
+]
