@@ -1,7 +1,7 @@
 {
  "collections": {
   "meta": 6,
-  "runs": 501,
+  "runs": 506,
   "sports/fbs/backtest": 685,
   "sports/fbs/experts": 815,
   "sports/fbs/games": 284,
@@ -35,5 +35,5 @@
  "pending_hub_file": "season/ledger/updates/2026-12-19.json",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-19 10:51 Phoenix"
+ "updated_at": "2026-12-19 10:53 Phoenix"
 }
