@@ -25,3 +25,11 @@
 - Goalie status notes must not contain the word "out" (validate.py reads it as an injured starter): use "injured" or "unavailable".
 - experts.py side consensus again a puck line: tools/ec1218.py converts MTL-BUF and NSH-NYR to the moneyline. tools/opp1218.py applies the opposing picks rule (MTL ML EC Lean over BUF +1.5 PL1_SA Lean). tools/final1218.py fixes card pick notes, rule_record from meta tiers, 1P rule label.
 - Order: inj, t222_nhl (head -17), gen, edit, run1218.sh, nb news, fix, wu, gfix, experts.py, ec, exp, opp, keys, lineups_build (lu18), lu1218, final, validate (0 NHL FAIL), hub writes (3 calls, 102 docs + runs).
+## Dec 19 run (Sat, 9 games; 10:00 to 10:20 AM Phoenix, main chat alone, no subagents)
+- Work dir dec19 = copy of dec11 folder plus season/run/last/nhl scripts (1218 tools redated 1219). review/ng.txt, review/dk.txt (keep the F row, last occurrence) and w/pull/linescores.txt appended Dec 11 to Dec 18 from repo ng_yday.txt, dk.txt and ESPN scoreboard_final (ESPN codes LA, NJ, SJ, TB).
+- Top level hubdocs, hubx, extra_nov14, stdoc, b91, gamefix, autosum, fatigue_back, ttflag carried Dec 15 dates: sed them to the run date every run.
+- odds/read.py fix (B330): one game listed under two Odds API event ids (DAL-WPG: 12 row duplicate) hid its open, periods and team totals; build() now keeps the event with the most rows.
+- t222.txt: keep only today's teams, first occurrence (tomorrow's games share team codes).
+- tier_flags.json rebuilt from /tmp/hub meta (nightly Dec 19 applied).
+- BOS-NJD started 10:00 AM before the run: no picks. Its validate FAIL (18 starters): Boston's sixth defenseman is a recall not in the repo skater logs.
+- Card picks 10, would-be 37. Experts: CBS 18, Covers 2, no consensus. Chrome dropped once at 10:03 AM and came back.

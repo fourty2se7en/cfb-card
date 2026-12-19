@@ -24,10 +24,10 @@
   "sports/nfl/picks_bg": 234,
   "sports/nfl/preview": 1532,
   "sports/nhl/backtest": 456,
-  "sports/nhl/experts": 306,
-  "sports/nhl/games": 282,
-  "sports/nhl/inputs": 222,
-  "sports/nhl/picks": 2705,
+  "sports/nhl/experts": 326,
+  "sports/nhl/games": 291,
+  "sports/nhl/inputs": 231,
+  "sports/nhl/picks": 2752,
   "sports/nhl/preview": 29,
   "standings": 6
  },
@@ -35,5 +35,5 @@
  "pending_hub_file": "season/ledger/updates/2026-12-19.json",
  "source": "hub",
  "unknown_versions": 5787,
- "updated_at": "2026-12-19 09:56 Phoenix"
+ "updated_at": "2026-12-19 10:08 Phoenix"
 }

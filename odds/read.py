@@ -96,9 +96,11 @@ def group(rs, key):
 
 
 def build(sport, day):
-    R = load(sport, day); out = {}
-    for eid, rs in group(R, lambda r: r['event_id']).items():
+    R = load(sport, day); out = {}; nrows = {}
+    for eid, rs in sorted(group(R, lambda r: r['event_id']).items(), key=lambda kv: len(kv[1])):
         h, a = rs[0]['home'], rs[0]['away']; k = f'{a} @ {h}'
+        # Dec 19 (B330): the Odds API can list one game under two event ids; keep the event with the most rows
+        nrows[k] = len(rs)
         latest = lambda kind: [r for r in rs if r['kind'] == kind and r['snap'] == max((x['snap'] for x in rs if x['kind'] == kind), default='')]
         e = dict(event_id=eid, commence=rs[0]['commence'], away=a, home=h)
         if latest('open'): e['open'] = lines(latest('open'), h, a).get('game')
