@@ -1,6 +1,6 @@
 {
  "day": "2026-12-19",
- "generated_at": "2026-12-19 02:15 Phoenix",
+ "generated_at": "2026-12-19 03:16 Phoenix",
  "source": "season/nightly_grade.py",
  "note": "Apply with season/apply_updates.py (see season/apply_updates.md). Ledger docs carry pending_hub: true until then.",
  "summary": {
